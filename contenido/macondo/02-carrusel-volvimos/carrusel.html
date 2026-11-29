@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Macondo · Carrusel 01 · Volvimos</title>
+<!--
+  Lienzo panorámico de 6480 × 1350 px que se corta en 6 láminas de 1080 × 1350.
+  Lámina n ocupa x = (n-1)·1080 … n·1080.
+  Exportar: node render.js
+-->
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<style>
+  :root {
+    --crema: #F1E8D8;
+    --papel: #FBF6EC;
+    --tinta: #1C1815;
+    --tinta-suave: #4A4038;
+    --amarillo: #FCC32E;
+    --amarillo-osc: #E9A916;
+    --rojo: #E1402B;
+    --sombra: 70, 45, 20;              /* luz desde arriba a la izquierda */
+    --display: 'Fraunces', serif;
+    --script: 'Pinyon Script', cursive;
+    --sans: 'DM Sans', sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #777; }
+
+  .lienzo {
+    position: relative; width: 6480px; height: 1350px; overflow: hidden;
+    background:
+      radial-gradient(ellipse 1300px 900px at 1080px 1350px, #F7EEDF 0%, rgba(247,238,223,0) 70%),
+      radial-gradient(ellipse 1100px 800px at 4800px 700px, #F6EDDD 0%, rgba(246,237,221,0) 70%),
+      linear-gradient(90deg, #ECE1CD 0%, var(--crema) 18%, var(--crema) 82%, #EDE3D0 100%);
+  }
+  .lienzo > * { position: absolute; }
+  .capa { left: 0; top: 0; width: 6480px; height: 1350px; overflow: visible; pointer-events: none; }
+
+  /* Papel: grano fino + manchas suaves de fibra */
+  .grano {
+    inset: 0; z-index: 50; pointer-events: none; mix-blend-mode: multiply; opacity: .5;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='360' height='360'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .45  0 0 0 0 .38  0 0 0 0 .3  0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  }
+  .fibra {
+    inset: 0; z-index: 2; pointer-events: none; mix-blend-mode: multiply; opacity: .16;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='900' height='900'><filter id='f'><feTurbulence type='fractalNoise' baseFrequency='.02' numOctaves='4' seed='4' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .55  0 0 0 0 .45  0 0 0 0 .32  0 0 0 .5 -.12'/></filter><rect width='100%' height='100%' filter='url(%23f)'/></svg>");
+  }
+
+  /* Tipografía */
+  .display { font-family: var(--display); color: var(--tinta); font-weight: 620;
+             font-variation-settings: "opsz" 144, "SOFT" 100, "WONK" 1; z-index: 20; }
+  .script { font-family: var(--script); color: var(--rojo); font-weight: 400; z-index: 21; }
+  .display .script { position: static; font-size: 1.18em; line-height: 0; letter-spacing: 0; }
+
+  /* Lámina 1 */
+  .t-volvimos { left: 76px; top: 196px; font-size: 262px; line-height: .86; letter-spacing: -.04em; }
+  .t-tiempo { left: 300px; top: 424px; font-size: 84px; transform: rotate(-5deg); white-space: nowrap; }
+
+  /* Lámina 2 */
+  .t-diciembre { left: 1430px; top: 340px; font-size: 128px; line-height: .92; letter-spacing: -.03em; }
+  .t-rituales { left: 1446px; top: 606px; font: 300 48px/1 var(--sans); color: var(--tinta); z-index: 20; white-space: nowrap; }
+  .t-rituales .script { position: static; font-size: 92px; margin-left: 4px; }
+
+  /* Lámina 3 */
+  .t-novenas { left: 2252px; top: 214px; width: 700px; font-size: 76px; line-height: 1.02; letter-spacing: -.025em; font-weight: 580; }
+
+  /* Lámina 4 */
+  .t-antojo { left: 3330px; top: 196px; width: 760px; font-size: 80px; line-height: 1.02; letter-spacing: -.025em; font-weight: 580; }
+
+  /* Lámina 5 */
+  .logo { left: 4836px; top: 340px; width: 470px; z-index: 20; filter: drop-shadow(4px 7px 8px rgba(var(--sombra), .10)); }
+  .t-planes { left: 4770px; top: 870px; font-size: 64px; line-height: 1; letter-spacing: -.02em; font-weight: 560; white-space: nowrap; }
+  .t-pena { left: 4780px; top: 940px; font-size: 86px; white-space: nowrap; transform: rotate(-3deg); }
+
+  /* Lámina 6 */
+  .t-cerca { left: 5490px; top: 300px; width: 860px; font-size: 104px; line-height: .98; letter-spacing: -.03em; }
+  .t-lee { left: 5496px; top: 742px; font: 400 46px/1 var(--sans); color: var(--tinta-suave); z-index: 20; letter-spacing: .01em; }
+  .t-lee .emoji { font-family: "Noto Color Emoji"; font-size: 40px; margin-left: 8px; }
+
+  /* Foto impresa */
+  .impresa { z-index: 15; background: var(--papel); padding: 18px;
+             box-shadow: 2px 3px 4px rgba(var(--sombra), .14), 14px 22px 34px rgba(var(--sombra), .22); }
+  .impresa img { display: block; width: 100%; height: 100%; object-fit: cover; filter: saturate(.92) contrast(1.03) sepia(.06); }
+  .cinta { z-index: 16; height: 54px; background: rgba(236, 214, 160, .78); mix-blend-mode: multiply;
+           clip-path: polygon(0 8%, 4% 0, 9% 10%, 14% 2%, 100% 0, 97% 30%, 100% 55%, 96% 78%, 100% 100%, 3% 96%, 0 70%, 4% 45%); }
+
+  /* Empaque */
+  .empaque { z-index: 17; filter: drop-shadow(16px 26px 26px rgba(var(--sombra), .26)) drop-shadow(3px 5px 4px rgba(var(--sombra), .12)); }
+
+  /* Crispetas recortadas */
+  .crispeta { pointer-events: none; }
+</style>
+</head>
+<body>
+<div class="lienzo" id="lienzo">
+  <div class="fibra"></div>
+
+  <!-- Filtros de papel recortado y forma amarilla (capa de fondo) -->
+  <svg class="capa" style="z-index:3" viewBox="0 0 6480 1350" aria-hidden="true">
+    <defs>
+      <!-- Papel cortado a mano: borde irregular, fibra y sombra suave (luz arriba-izquierda) -->
+      <filter id="papel" x="-15%" y="-15%" width="140%" height="145%" color-interpolation-filters="sRGB">
+        <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="3" result="ruido"/>
+        <feDisplacementMap in="SourceGraphic" in2="ruido" scale="6" xChannelSelector="R" yChannelSelector="G" result="borde"/>
+        <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="2" seed="9" result="fibra"/>
+        <feColorMatrix in="fibra" type="matrix" values="0 0 0 0 0.25  0 0 0 0 0.18  0 0 0 0 0.1  0 0 0 -0.8 0.40" result="motas"/>
+        <feComposite in="motas" in2="borde" operator="in" result="motasDentro"/>
+        <feMerge result="hoja"><feMergeNode in="borde"/><feMergeNode in="motasDentro"/></feMerge>
+        <feGaussianBlur in="borde" stdDeviation="6" result="desenfoque"/>
+        <feOffset in="desenfoque" dx="6" dy="10" result="desplazada"/>
+        <feFlood flood-color="#46301A" flood-opacity="0.26"/>
+        <feComposite in2="desplazada" operator="in" result="sombra"/>
+        <feMerge><feMergeNode in="sombra"/><feMergeNode in="hoja"/></feMerge>
+      </filter>
+      <filter id="papel-chico" x="-30%" y="-30%" width="170%" height="180%" color-interpolation-filters="sRGB">
+        <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="5" result="ruido"/>
+        <feDisplacementMap in="SourceGraphic" in2="ruido" scale="3.5" xChannelSelector="R" yChannelSelector="G" result="borde"/>
+        <feGaussianBlur in="borde" stdDeviation="3" result="desenfoque"/>
+        <feOffset in="desenfoque" dx="3" dy="6" result="desplazada"/>
+        <feFlood flood-color="#46301A" flood-opacity="0.24"/>
+        <feComposite in2="desplazada" operator="in" result="sombra"/>
+        <feMerge><feMergeNode in="sombra"/><feMergeNode in="borde"/></feMerge>
+      </filter>
+      <filter id="trazo" x="-5%" y="-5%" width="110%" height="110%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="2" result="r"/>
+        <feDisplacementMap in="SourceGraphic" in2="r" scale="5" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+      <filter id="halo" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="14"/></filter>
+      <radialGradient id="luz"><stop offset="0" stop-color="#FFC75A" stop-opacity=".55"/><stop offset="1" stop-color="#FFC75A" stop-opacity="0"/></radialGradient>
+      <symbol id="sol-forma" viewBox="-100 -100 200 200">
+        <path d="M0,-100 A100,100 0 1 1 -0.01,-100 Z M0,-74 C6,-74 9,-30 13,-27 C17,-24 44,-58 49,-55 C54,-52 32,-16 34,-11 C36,-6 76,-14 77,-8 C78,-2 40,10 40,15 C40,20 66,40 62,45 C58,50 26,30 21,34 C16,38 14,74 8,75 C2,76 -4,40 -9,38 C-14,36 -44,62 -49,58 C-54,54 -30,26 -32,21 C-34,16 -72,14 -73,8 C-74,2 -36,-8 -36,-13 C-36,-18 -66,-38 -62,-43 C-58,-48 -24,-28 -19,-31 C-14,-34 -6,-74 0,-74 Z" fill-rule="evenodd"/>
+      </symbol>
+    </defs>
+
+    <!-- Forma amarilla: nace abajo en la lámina 1 y cruza a la 2 -->
+    <g filter="url(#papel)">
+      <use href="#sol-forma" x="460" y="760" width="1240" height="1240" fill="#FCC32E"/>
+    </g>
+  </svg>
+
+  <!-- Ilustración de diciembre en papel recortado (la llena render.js de este archivo) -->
+  <svg class="capa" id="ilustracion" style="z-index:10" viewBox="0 0 6480 1350" aria-hidden="true"></svg>
+
+  <!-- Textos -->
+  <div class="display t-volvimos">Volvimos.</div>
+  <div class="script t-tiempo">y llegamos justo a tiempo</div>
+
+  <div class="display t-diciembre">Diciembre<br>en Cali</div>
+  <div class="t-rituales">tiene sus <span class="script">rituales.</span></div>
+
+  <div class="display t-novenas">Las novenas, las películas en casa, las reuniones que<br><span class="script">se alargan…</span></div>
+
+  <div class="display t-antojo">…y ese <span class="script">antojo</span> que siempre aparece a mitad del plan.</div>
+
+  <img class="logo" src="assets/logo/macondo-tropical-foods.png" alt="Macondo Tropical Foods">
+  <div class="display t-planes">Para los planes</div>
+  <div class="script t-pena">que valen la pena.</div>
+
+  <div class="display t-cerca">Tus crispetas favoritas vuelven a estar <span class="script">cerca.</span></div>
+  <div class="t-lee">Lee la descripción<span class="emoji">👇</span></div>
+
+  <!-- Foto impresa (lámina 3) -->
+  <div class="impresa" style="left:2262px;top:690px;width:474px;height:604px;transform:rotate(-5deg)">
+    <img src="assets/fotos/originales/bowl-crispetas.jpg" alt="" style="object-position:50% 40%">
+  </div>
+  <div class="cinta" style="left:2420px;top:664px;width:180px;transform:rotate(-9deg)"></div>
+
+  <!-- Empaque: asoma en el borde derecho de la lámina 4 y sigue en la 5 -->
+  <img class="empaque" src="assets/fotos/originales/paquete_dulcesysaladas.png" alt=""
+       style="left:4040px;top:-214px;width:690px;transform:rotate(-13deg)">
+
+  <svg class="capa" id="frente" style="z-index:30" viewBox="0 0 6480 1350" aria-hidden="true"></svg>
+  <div class="grano"></div>
+</div>
+
+<script>
+/* ---------- Utilidades ---------- */
+const NS = 'http://www.w3.org/2000/svg';
+const lienzo = document.getElementById('lienzo');
+const ilu = document.getElementById('ilustracion');
+const frente = document.getElementById('frente');
+const svg = (tag, attrs, padre) => {
+  const el = document.createElementNS(NS, tag);
+  for (const k in attrs) el.setAttribute(k, attrs[k]);
+  if (padre) padre.appendChild(el);
+  return el;
+};
+let semilla = 11;
+const azar = () => ((semilla = (semilla * 1664525 + 1013904223) >>> 0) / 4294967296);
+
+/* ---------- Crispetas recortadas ----------
+   [archivo, centro x, centro y, ancho, giro, desenfoque, opacidad, capa, espejo]
+   capa: 'atras' (detrás de texto y fotos) o 'frente' (rompen el borde de la foto y del empaque) */
+const CRISPETAS = [
+  // Lámina 1: se insinúan abajo, junto a la forma amarilla
+  ['09', 236, 1300, 430, -18, 0, 1, 'frente', false],
+  ['02', 780, 1000, 230, 24, 0, 1, 'frente', false],
+  ['03', 170, 800, 150, -12, 1.8, .9, 'atras', true],
+  ['12', 560, 760, 92, 10, 2.5, .85, 'atras', false],
+  ['03', 930, 650, 70, -30, 3.5, .7, 'atras', true],
+  // Lámina 2
+  ['02', 1300, 900, 130, 40, 2.2, .85, 'atras', true],
+  ['12', 2060, 520, 80, 0, 3, .7, 'atras', false],
+  // Lámina 3: salen del marco de la foto impresa
+  ['04', 2770, 1030, 330, 12, 0, 1, 'frente', false],
+  ['12', 2700, 742, 170, -20, 0, 1, 'frente', true],
+  ['03', 2318, 1250, 190, 30, 0, 1, 'frente', false],
+  ['03', 3010, 1000, 120, -16, 1.6, .9, 'atras', false],
+  ['02', 3185, 1150, 96, 22, 2.6, .8, 'atras', true],
+  // Lámina 4: la más apetitosa, grandes y nítidas al frente
+  ['04', 3700, 990, 600, -8, 0, 1, 'frente', true],
+  ['09', 3392, 1250, 400, 26, 0, 1, 'frente', false],
+  ['02', 4010, 1215, 300, -30, 0, 1, 'frente', false],
+  ['03', 3420, 700, 120, 0, 3.5, .75, 'atras', false],
+  ['12', 4000, 640, 80, 20, 4, .65, 'atras', false],
+  // Lámina 5: salen del empaque
+  ['03', 4330, 560, 240, -10, 0, 1, 'frente', true],
+  ['12', 4610, 470, 150, 30, 0, 1, 'frente', false],
+  ['02', 5290, 1290, 230, 18, 0, 1, 'frente', true],
+  ['03', 4560, 700, 90, 0, 2.4, .85, 'atras', false],
+  ['12', 4580, 1010, 110, -22, 2.2, .8, 'atras', true],
+  // Lámina 6: se van saliendo del encuadre
+  ['09', 6280, 1330, 340, -40, 0, 1, 'frente', true],
+  ['12', 6460, 1040, 190, 16, 0, 1, 'frente', false],
+  ['02', 5980, 1180, 120, 12, 2.2, .85, 'atras', false],
+  ['12', 6180, 880, 72, -14, 3, .7, 'atras', false],
+];
+
+function ponerCrispetas(datos) {
+  for (const [n, x, y, ancho, giro, blur, op, capa, espejo] of datos) {
+    const img = new Image();
+    img.src = `assets/fotos/recortes/crispeta-${n}.png`;
+    img.className = 'crispeta';
+    const prof = blur ? .5 : 1;
+    img.style.cssText =
+      `left:${x - ancho / 2}px;top:${y - ancho / 2}px;width:${ancho}px;` +
+      `transform:translateY(${0}px) rotate(${giro}deg) scaleX(${espejo ? -1 : 1});opacity:${op};` +
+      `z-index:${capa === 'frente' ? 26 : 6};` +
+      `filter:${blur ? `blur(${blur}px) ` : ''}drop-shadow(${10 * prof}px ${18 * prof}px ${14 * prof}px rgba(70,45,20,${.26 * prof}))` +
+      ` drop-shadow(${2 * prof}px ${3 * prof}px ${3 * prof}px rgba(70,45,20,${.14 * prof}));`;
+    lienzo.appendChild(img);
+  }
+}
+
+/* ---------- Mariposas de papel ---------- */
+function mariposa(padre, x, y, tam, giro, op = 1) {
+  const g = svg('g', { transform: `translate(${x} ${y}) rotate(${giro}) scale(${tam / 100})`, opacity: op, filter: 'url(#papel-chico)' }, padre);
+  const ala = 'M0,-2 C-8,-30 -44,-40 -44,-16 C-44,-2 -22,4 0,-2 Z';
+  const baja = 'M0,2 C-6,10 -30,28 -22,36 C-12,42 -3,20 0,2 Z';
+  svg('path', { d: ala, fill: '#E9A916', transform: 'scale(-1,1) rotate(-8)' }, g);
+  svg('path', { d: baja, fill: '#E9A916', transform: 'scale(-1,1) rotate(-6)' }, g);
+  svg('path', { d: ala, fill: '#FCC32E' }, g);
+  svg('path', { d: baja, fill: '#FCC32E' }, g);
+  svg('path', { d: 'M0,-14 L0,22', stroke: '#3A2A1C', 'stroke-width': 3.2, 'stroke-linecap': 'round' }, g);
+  svg('path', { d: 'M0,-14 C-4,-24 -9,-30 -12,-34 M0,-14 C4,-24 9,-30 12,-34', stroke: '#3A2A1C', 'stroke-width': 1.6, fill: 'none' }, g);
+}
+
+/* ---------- Guirnalda de luces (lámina 1 → 2 → 3) ---------- */
+function guirnalda(padre, puntos, caidas) {
+  let d = `M${puntos[0][0]},${puntos[0][1]}`;
+  for (let i = 1; i < puntos.length; i++) {
+    const [x0, y0] = puntos[i - 1], [x1, y1] = puntos[i];
+    d += ` Q${(x0 + x1) / 2},${Math.max(y0, y1) + caidas[i - 1]} ${x1},${y1}`;
+  }
+  const cable = svg('path', { d, fill: 'none', stroke: '#3A2A1C', 'stroke-width': 3.5, 'stroke-linecap': 'round', filter: 'url(#trazo)' }, padre);
+  const L = cable.getTotalLength();
+  const colores = ['#FCC32E', '#E1402B', '#FFF4DC', '#F29318'];
+  const luces = svg('g', {}, padre);
+  const focos = svg('g', {}, padre);
+  let i = 0;
+  for (let s = 40; s < L; s += 82, i++) {
+    const p = cable.getPointAtLength(s);
+    const q = cable.getPointAtLength(Math.min(s + 2, L));
+    const ang = Math.atan2(q.y - p.y, q.x - p.x) * 180 / Math.PI * .35;
+    svg('circle', { cx: p.x, cy: p.y + 30, r: 46, fill: 'url(#luz)' }, luces);
+    const g = svg('g', { transform: `translate(${p.x} ${p.y}) rotate(${ang})`, filter: 'url(#papel-chico)' }, focos);
+    svg('rect', { x: -7, y: -2, width: 14, height: 13, rx: 2, fill: '#3A2A1C' }, g);
+    svg('path', { d: 'M0,10 C10,13 15,28 13,40 C11,52 -11,52 -13,40 C-15,28 -10,13 0,10 Z', fill: colores[i % 4] }, g);
+    svg('path', { d: 'M-5,20 C-8,27 -8,34 -6,40', stroke: 'rgba(255,255,255,.55)', 'stroke-width': 3, fill: 'none', 'stroke-linecap': 'round' }, g);
+  }
+  return cable;
+}
+
+/* ---------- Velitas (lámina 2) ---------- */
+function velita(padre, x, base, alto, ancho, cuerpo, franja) {
+  const g = svg('g', {}, padre);
+  svg('ellipse', { cx: x, cy: base - alto - 40, rx: 70, ry: 90, fill: 'url(#luz)' }, g);
+  const v = svg('g', { filter: 'url(#papel)' }, g);
+  svg('path', { d: `M${x - ancho / 2},${base} L${x - ancho / 2 + 3},${base - alto} Q${x},${base - alto - 8} ${x + ancho / 2 - 3},${base - alto} L${x + ancho / 2},${base} Z`, fill: cuerpo }, v);
+  if (franja) svg('rect', { x: x - ancho / 2 + 1, y: base - alto * .55, width: ancho - 2, height: 22, fill: franja }, v);
+  svg('path', { d: `M${x},${base - alto - 4} L${x + 1},${base - alto - 22}`, stroke: '#2B1E14', 'stroke-width': 3 }, g);
+  const llama = svg('g', { filter: 'url(#papel-chico)' }, g);
+  svg('path', { d: `M${x},${base - alto - 92} C${x + 22},${base - alto - 54} ${x + 22},${base - alto - 22} ${x},${base - alto - 18} C${x - 22},${base - alto - 22} ${x - 20},${base - alto - 56} ${x},${base - alto - 92} Z`, fill: '#F29318' }, llama);
+  svg('path', { d: `M${x},${base - alto - 66} C${x + 10},${base - alto - 46} ${x + 10},${base - alto - 30} ${x},${base - alto - 26} C${x - 10},${base - alto - 30} ${x - 10},${base - alto - 46} ${x},${base - alto - 66} Z`, fill: '#FFE6A0' }, llama);
+}
+
+/* ---------- Estrella de Belén (lámina 3) ---------- */
+function estrella(padre, cx, cy, R) {
+  const pts = (esc, giro) => {
+    const out = [];
+    for (let k = 0; k < 16; k++) {
+      const a = (k * 22.5 + giro) * Math.PI / 180;
+      let r = k % 2 ? R * .27 : (k % 4 === 0 ? R : R * .56);
+      if (k === 8) r = R * 1.55;               // rayo inferior más largo
+      out.push([cx + Math.sin(a) * r * esc, cy - Math.cos(a) * r * esc]);
+    }
+    return 'M' + out.map(p => p.map(n => n.toFixed(1)).join(',')).join(' L') + ' Z';
+  };
+  svg('circle', { cx, cy, r: R * 1.2, fill: 'url(#luz)' }, padre);
+  svg('path', { d: pts(1.06, 0), fill: '#E9A916', filter: 'url(#papel)', transform: `rotate(4 ${cx} ${cy})` }, padre);
+  svg('path', { d: pts(.92, 0), fill: '#FCC32E', filter: 'url(#papel)' }, padre);
+  svg('circle', { cx, cy, r: R * .12, fill: '#FFF4DC', filter: 'url(#papel-chico)' }, padre);
+}
+
+/* ---------- Farol de papel (lámina 3) ---------- */
+function farol(padre, x, colgado, y, color, oscuro) {
+  svg('path', { d: `M${x},${colgado} L${x},${y - 92}`, stroke: '#3A2A1C', 'stroke-width': 2.4, filter: 'url(#trazo)' }, padre);
+  svg('ellipse', { cx: x, cy: y, rx: 110, ry: 130, fill: 'url(#luz)' }, padre);
+  const g = svg('g', { filter: 'url(#papel)' }, padre);
+  svg('path', { d: `M${x - 30},${y - 92} Q${x},${y - 112} ${x + 30},${y - 92}`, stroke: '#3A2A1C', 'stroke-width': 3, fill: 'none' }, g);
+  svg('rect', { x: x - 44, y: y - 92, width: 88, height: 16, rx: 3, fill: '#3A2A1C' }, g);
+  svg('path', { d: `M${x - 44},${y - 76} C${x - 64},${y - 30} ${x - 64},${y + 30} ${x - 44},${y + 76} L${x + 44},${y + 76} C${x + 64},${y + 30} ${x + 64},${y - 30} ${x + 44},${y - 76} Z`, fill: color }, g);
+  svg('rect', { x: x - 44, y: y + 76, width: 88, height: 16, rx: 3, fill: '#3A2A1C' }, g);
+  const pliegues = svg('g', { stroke: oscuro, 'stroke-width': 2.4, fill: 'none', opacity: .8 }, padre);
+  for (const dx of [-28, -10, 10, 28]) {
+    svg('path', { d: `M${x + dx},${y - 74} C${x + dx * 1.35},${y - 25} ${x + dx * 1.35},${y + 25} ${x + dx},${y + 74}`, filter: 'url(#trazo)' }, pliegues);
+  }
+  svg('ellipse', { cx: x, cy: y + 6, rx: 22, ry: 34, fill: '#FFE9A8', opacity: .55, filter: 'url(#halo)' }, padre);
+  svg('path', { d: `M${x - 6},${y + 92} L${x},${y + 118} L${x + 6},${y + 92} Z`, fill: '#3A2A1C' }, padre);
+}
+
+/* ---------- Papel de colores (lámina 3) ---------- */
+function papelitos(padre, zona, n) {
+  const colores = ['#FCC32E', '#E1402B', '#F29318', '#FFF4DC', '#E9A916'];
+  const g = svg('g', { filter: 'url(#papel-chico)' }, padre);
+  for (let i = 0; i < n; i++) {
+    const x = zona.x + azar() * zona.w, y = zona.y + azar() * zona.h, s = 12 + azar() * 16, a = azar() * 180;
+    const pts = [[-s, -s * .4], [s * .9, -s * .6], [s * .7, s * .5], [-s * .8, s * .45]]
+      .map(([px, py]) => [px + (azar() - .5) * 6, py + (azar() - .5) * 6].join(',')).join(' ');
+    svg('polygon', { points: pts, fill: colores[i % colores.length], transform: `translate(${x} ${y}) rotate(${a})` }, g);
+  }
+}
+
+/* ---------- Montaje ---------- */
+// Guirnalda: entra por arriba a la derecha de la lámina 1, cuelga en la 2 y sigue en la 3
+const cable = guirnalda(ilu, [[780, -20], [1620, 70], [2470, 40], [3290, -20]], [190, 150, 170]);
+// Faroles colgando de la guirnalda en la lámina 3
+farol(ilu, 2985, 150, 600, '#E1402B', '#A82A1C');
+farol(ilu, 3170, 92, 780, '#FCC32E', '#C98A10');
+estrella(ilu, 3045, 330, 92);
+papelitos(ilu, { x: 2840, y: 860, w: 380, h: 160 }, 9);
+papelitos(ilu, { x: 2900, y: 1180, w: 300, h: 120 }, 6);
+// Velitas en la lámina 2: suben desde el borde inferior
+velita(ilu, 1820, 1370, 230, 46, '#FFF4DC', '#E1402B');
+velita(ilu, 1910, 1370, 330, 52, '#E1402B', null);
+velita(ilu, 2000, 1370, 190, 44, '#FFF4DC', '#FCC32E');
+velita(ilu, 2085, 1370, 280, 48, '#FCC32E', '#FFF4DC');
+
+// Mariposas: cruzan entre láminas
+[[300, 690, 40, 22], [690, 640, 62, -14], [905, 545, 44, 12], [1030, 660, 34, -30], [1225, 490, 52, 20], [1380, 760, 30, -8],
+ [2650, 640, 40, 18], [3280, 520, 46, -22], [3420, 470, 30, 10],
+ [5345, 330, 44, 20], [5395, 470, 34, -12], [5560, 980, 50, 16], [6180, 1060, 58, -24], [6455, 860, 46, 30]]
+  .forEach(([x, y, t, g], i) => mariposa(frente, x, y, t, g));
+
+// Vuelo punteado de la lámina 5 a la 6
+svg('path', { d: 'M5372,560 C5430,800 5470,960 5600,985 S5900,1180 6180,1060', fill: 'none', stroke: '#E1402B',
+  'stroke-width': 3, 'stroke-dasharray': '1 14', 'stroke-linecap': 'round', opacity: .75, filter: 'url(#trazo)' }, frente);
+
+ponerCrispetas(CRISPETAS);
+
+/* Guías de corte: solo con ?guias */
+if (location.search.includes('guias')) for (let i = 1; i < 6; i++) {
+  const c = document.createElement('div');
+  c.style.cssText = `left:${i * 1080}px;top:0;bottom:0;border-left:2px dashed #f0a;z-index:99`;
+  lienzo.appendChild(c);
+}
+</script>
+</body>
+</html>
