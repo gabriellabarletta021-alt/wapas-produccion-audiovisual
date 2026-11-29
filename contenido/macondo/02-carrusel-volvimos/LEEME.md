@@ -1,6 +1,6 @@
 # Carrusel 01 · "Volvimos" (Macondo Tropical Foods)
 
-Primer carrusel de la cuenta, dirección **realismo mágico**: papel crema con grano, collage en capas, mariposas amarillas, la forma amarilla del logo y crispetas recortadas que cruzan entre láminas.
+Primer carrusel de la cuenta, dirección **realismo mágico**: papel crema con grano, letras protagonistas, fotos de producto nítidas, ilustración de trazo limpio, mariposas amarillas, la forma amarilla del logo y crispetas recortadas que cruzan entre láminas.
 
 ## Para publicar
 
@@ -21,6 +21,7 @@ Todo está en `final/`:
 ## Imágenes
 
 - `assets/fotos/originales/`: fotos tal como llegaron (bowl de crispetas, crispetas flotando, empaque).
-- `assets/fotos/recortes/`: crispetas recortadas de la foto con fondo negro, con el color ajustado para que se parezcan a las del empaque. Se regeneran con `python3 herramientas/recortar_crispetas.py` (necesita `numpy`, `scipy` y `Pillow`).
+- `assets/fotos/hd/`: fotos reescaladas con super-resolución (EDSR) para que se vean nítidas: `python3 herramientas/reescalar.py RUTA_MODELOS` (necesita `opencv-contrib-python-headless<5` y los modelos `EDSR_x2.pb` / `EDSR_x3.pb`).
+- `assets/fotos/recortes/`: crispetas recortadas de la foto HD con fondo negro, con el color ajustado. Se regeneran con `python3 herramientas/recortar_crispetas.py` (necesita `numpy`, `scipy` y `Pillow`).
 - `assets/logo/`: logo original y versión sin fondo.
 - `direcciones/`: las 3 direcciones que se propusieron antes de elegir esta.

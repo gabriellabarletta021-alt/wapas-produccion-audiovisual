@@ -50,14 +50,14 @@
   .s { font-family: var(--script); color: var(--rojo); z-index: 21; font-weight: 400; letter-spacing: 0; white-space: nowrap; }
   .t .s { position: static; font-size: 1.25em; line-height: 0; }
   .c { text-align: center; width: 1080px; }
-  .apoyo { font: 400 50px/1 var(--sans); color: var(--tinta-suave); z-index: 20; letter-spacing: -.01em; }
+  .apoyo { font: 400 60px/1 var(--sans); color: var(--tinta-suave); z-index: 20; letter-spacing: -.01em; }
 
   /* Lámina 1 */
-  .t1 { left: 0; top: 232px; font-size: 300px; line-height: .86; }
-  .s1 { left: 250px; top: 470px; font-size: 118px; transform: rotate(-5deg); }
+  .t1 { left: 0; top: 250px; font-size: 258px; line-height: .86; }
+  .s1 { left: 150px; top: 486px; font-size: 104px; transform: rotate(-5deg); }
 
   /* Lámina 2 */
-  .t2 { left: 1080px; top: 262px; font-size: 236px; line-height: .86; }
+  .t2 { left: 1080px; top: 262px; font-size: 212px; line-height: .86; }
   .a2 { left: 1080px; top: 486px; text-align: center; width: 1080px; }
   .s2 { left: 1080px; top: 520px; width: 1080px; text-align: center; font-size: 228px; transform: rotate(-4deg); }
 
@@ -66,13 +66,13 @@
 
   /* Lámina 4 */
   .a4 { left: 3240px; top: 196px; text-align: center; width: 1080px; font-size: 64px; }
-  .s4 { left: 3240px; top: 204px; width: 1080px; text-align: center; font-size: 330px; transform: rotate(-4deg); }
-  .t4 { left: 3240px; top: 560px; font-size: 82px; line-height: 1; padding: 0 130px; }
+  .s4 { left: 3240px; top: 200px; width: 1080px; text-align: center; font-size: 300px; transform: rotate(-4deg); }
+  .t4 { left: 3240px; top: 574px; font-size: 82px; line-height: 1; padding: 0 130px; }
 
   /* Lámina 5 */
-  .logo { left: 4580px; top: 214px; width: 640px; z-index: 20; filter: drop-shadow(6px 10px 10px rgba(var(--sombra), .12)); }
-  .t5 { left: 4320px; top: 846px; font-size: 92px; line-height: 1; }
-  .s5 { left: 4320px; top: 908px; width: 1080px; text-align: center; font-size: 128px; transform: rotate(-3deg); }
+  .logo { left: 4630px; top: 200px; width: 620px; z-index: 20; filter: drop-shadow(6px 10px 10px rgba(var(--sombra), .12)); }
+  .t5 { left: 4560px; top: 820px; width: 760px; text-align: center; font-size: 92px; line-height: 1; }
+  .s5 { left: 4560px; top: 888px; width: 760px; text-align: center; font-size: 106px; transform: rotate(-3deg); }
 
   /* Lámina 6 */
   .t6 { left: 5486px; top: 238px; width: 900px; font-size: 136px; line-height: .92; }
@@ -129,7 +129,7 @@
   <div class="t c t4">que siempre aparece a&nbsp;mitad del plan.</div>
 
   <img class="logo" src="assets/logo/macondo-tropical-foods.png" alt="Macondo Tropical Foods">
-  <div class="t c t5">Para los planes</div>
+  <div class="t t5">Para los planes</div>
   <div class="s s5">que valen la pena.</div>
 
   <div class="t t6">Tus crispetas favoritas vuelven a estar <span class="s">cerca.</span></div>
@@ -143,7 +143,7 @@
 
   <!-- Empaque: asoma por el borde derecho de la lámina 4 y sigue en la 5 -->
   <img class="empaque" src="assets/fotos/hd/paquete_dulcesysaladas.png" alt=""
-       style="left:4010px;top:720px;width:700px;transform:rotate(12deg)">
+       style="left:3950px;top:800px;width:680px;transform:rotate(12deg)">
 
   <svg class="capa" id="frente" style="z-index:30" viewBox="0 0 6480 1350" aria-hidden="true"></svg>
   <div class="grano"></div>
@@ -181,12 +181,13 @@ const CRISPETAS = [
   ['03', 3090, 1240, 240, 26, 0, 'frente', false],
   ['02', 3250, 990, 170, -12, 1.2, 'atras', true],     // cruza a la lámina 4
   // Lámina 4: la más apetitosa
-  ['04', 3600, 1080, 720, -6, 0, 'frente', true],
+  ['04', 3600, 1150, 680, -6, 0, 'frente', true],
   ['09', 3300, 1250, 380, 22, 0, 'frente', false],
   ['02', 4010, 1270, 300, -28, 0, 'frente', false],
   // Lámina 5: salen del empaque y tapan su parte de arriba
-  ['03', 4380, 820, 300, -14, 0, 'frente', false],
-  ['12', 4620, 770, 220, 24, 0, 'frente', true],
+  ['03', 4340, 890, 300, -14, 0, 'frente', false],
+  ['12', 4460, 990, 250, 24, 0, 'frente', true],
+  ['02', 4500, 760, 170, 10, 0, 'frente', false],
   ['09', 5230, 1210, 300, -16, 0, 'frente', true],
   // Lámina 6: se van saliendo del encuadre
   ['04', 6230, 1200, 520, 24, 0, 'frente', false],
