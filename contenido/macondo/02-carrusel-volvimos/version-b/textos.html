@@ -6,8 +6,8 @@
 <!--
   Capas de texto del fotomontaje (6480 × 1350, fondo transparente).
   #detras: textos que quedan detrás de la ciudad (el montaje los recorta con la máscara del cielo).
-  #delante: textos que van por delante de la ciudad.
-  Se exportan con render_textos.js y se integran en montaje.py.
+  #delante: textos por delante de la ciudad.
+  Exportar: node render_textos.js
 -->
 <link rel="stylesheet" href="../assets/fonts/fonts.css">
 <style>
@@ -15,20 +15,22 @@
   html, body { background: transparent; }
   .capa { position: relative; width: 6480px; height: 1350px; overflow: hidden; }
   .capa > * { position: absolute; }
-  .t { font-family: 'Fraunces', serif; font-weight: 660; color: #1E1813; text-align: center; width: 1080px;
+  .t { font-family: 'Fraunces', serif; font-weight: 640; color: #FFF3E0; text-align: center; width: 1080px;
        font-variation-settings: "opsz" 144, "SOFT" 100, "WONK" 1; letter-spacing: -.035em; white-space: nowrap; }
-  .s { font-family: 'Pinyon Script', cursive; color: #A3160E; -webkit-text-stroke: 2px #A3160E; text-align: center; width: 1080px; white-space: nowrap; }
+  .s { font-family: 'Pinyon Script', cursive; color: #FCC32E; text-align: center; width: 1080px; white-space: nowrap;
+       -webkit-text-stroke: 2.5px #FCC32E; }
 </style>
 </head>
 <body>
 <div class="capa" id="detras">
-  <!-- Lámina 1 -->
-  <div class="t" style="left:0;top:262px;font-size:268px;line-height:.9">Volvimos.</div>
-  <div class="s" style="left:0;top:540px;font-size:108px;transform:rotate(-4deg)">y llegamos justo a tiempo.</div>
-  <!-- Lámina 4 -->
-  <div class="t" style="left:3240px;top:118px;font-size:86px;line-height:1">…y ese</div>
-  <div class="s" style="left:3240px;top:190px;font-size:330px;line-height:1.1;transform:rotate(-4deg);-webkit-text-stroke:5px #A3160E">antojo…</div>
+  <!-- Lámina 1: detrás de las antenas y de las hojas -->
+  <div class="t" style="left:0;top:270px;font-size:258px;line-height:.9">Volvimos.</div>
+  <!-- Lámina 4: detrás de la aguja de la Ermita -->
+  <div class="t" style="left:3330px;top:66px;width:auto;font-size:84px;line-height:1;text-align:left">…y ese</div>
+  <div class="s" style="left:3285px;top:112px;font-size:352px;line-height:1.1;transform:rotate(-4deg);-webkit-text-stroke:6px #FCC32E">antojo…</div>
 </div>
-<div class="capa" id="delante"></div>
+<div class="capa" id="delante">
+  <div class="s" style="left:0;top:580px;font-size:112px;transform:rotate(-4deg)">y llegamos justo a tiempo.</div>
+</div>
 </body>
 </html>
