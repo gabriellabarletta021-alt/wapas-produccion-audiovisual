@@ -1,0 +1,569 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Macondo · Carrusel 01 · Versión B ilustrada</title>
+<!--
+  "Lluvia de crispetas sobre Cali", versión ilustrada (editorial plana).
+  Lienzo panorámico 6480 × 1350 cortado en 6 láminas de 1080 × 1350. Exportar: node render.js
+
+  Capas (de atrás hacia adelante):
+    #cielo        degradado de anochecer que se oscurece de la lámina 1 a la 6, estrellas, luna
+    #lejos        cordillera lejana, ciudad lejana
+    .texto.detras textos que quedan detrás de los cerros y la Ermita
+    #medio        cerros (Cristo Rey, Tres Cruces), ciudad cercana, San Antonio, Ermita, palmas, alumbrado
+    #lluvia       crispetas lejanas y medias
+    .texto        textos por delante de la ciudad
+    #frente       empaque, crispetas cercanas, montones
+  Sistema de color: cada plano más lejano es más claro y se acerca al color del horizonte.
+-->
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<style>
+  :root {
+    --crema: #FFF4E2;
+    --amarillo: #FFC93C;
+    --display: 'Fraunces', serif;
+    --script: 'Pinyon Script', cursive;
+    --sans: 'DM Sans', sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #222; }
+  .lienzo { position: relative; width: 6480px; height: 1350px; overflow: hidden; }
+  .lienzo > * { position: absolute; }
+  svg.capa { left: 0; top: 0; width: 6480px; height: 1350px; overflow: hidden; }
+  .grano { inset: 0; pointer-events: none; mix-blend-mode: overlay; opacity: .28; z-index: 90;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 .8 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); }
+
+  .t { font-family: var(--display); color: var(--crema); text-align: center; width: 1080px; white-space: nowrap;
+       font-weight: 640; font-variation-settings: "opsz" 144, "SOFT" 100, "WONK" 1; letter-spacing: -.035em;
+       text-shadow: 0 8px 40px rgba(20, 10, 40, .45); }
+  .s { font-family: var(--script); color: var(--amarillo); text-align: center; width: 1080px; white-space: nowrap;
+       -webkit-text-stroke: 2.5px var(--amarillo); text-shadow: 0 6px 30px rgba(20, 10, 40, .5); }
+  .a { font-family: var(--sans); color: var(--crema); text-align: center; width: 1080px; font-weight: 400;
+       text-shadow: 0 4px 20px rgba(20, 10, 40, .5); }
+  .t .s { position: static; font-size: 1.3em; line-height: 0; -webkit-text-stroke: 2px var(--amarillo); }
+  .boton { left: 5700px; top: 830px; width: 480px; height: 92px; border-radius: 46px; background: var(--crema); z-index: 60;
+           display: flex; align-items: center; justify-content: center; gap: 14px;
+           font: 600 38px/1 var(--sans); color: #2A1E44; box-shadow: 0 18px 40px rgba(10, 5, 30, .45); }
+  .boton .emoji { font-family: 'Noto Color Emoji'; font-size: 36px; }
+  .logo { left: 4640px; top: 160px; width: 560px; z-index: 55; filter: drop-shadow(0 10px 30px rgba(10,5,30,.5)); }
+</style>
+</head>
+<body>
+<div class="lienzo" id="lienzo">
+  <svg class="capa" id="cielo" style="z-index:1" viewBox="0 0 6480 1350"></svg>
+  <svg class="capa" id="lejos" style="z-index:5" viewBox="0 0 6480 1350"></svg>
+
+  <!-- Textos detrás de cerros / Ermita -->
+  <div class="s" style="left:0;top:520px;font-size:112px;transform:rotate(-4deg);z-index:8">y llegamos justo a tiempo.</div>
+  <div class="s" style="left:3290px;top:150px;font-size:350px;line-height:1.1;transform:rotate(-4deg);z-index:8;-webkit-text-stroke:6px var(--amarillo)">antojo…</div>
+
+  <svg class="capa" id="medio" style="z-index:10" viewBox="0 0 6480 1350"></svg>
+  <svg class="capa" id="lluvia" style="z-index:20" viewBox="0 0 6480 1350"></svg>
+
+  <!-- Textos por delante -->
+  <div class="t" style="left:0;top:250px;font-size:256px;line-height:.9;z-index:40">Volvimos.</div>
+
+  <div class="t" style="left:1080px;top:196px;font-size:212px;line-height:.9;z-index:40">Diciembre</div>
+  <div class="a" style="left:1080px;top:404px;font-size:60px;z-index:40">en Cali tiene sus</div>
+  <div class="s" style="left:1080px;top:478px;font-size:236px;transform:rotate(-4deg);z-index:40">rituales.</div>
+
+  <div class="t" style="left:2160px;top:170px;font-size:90px;line-height:1.02;white-space:normal;padding:0 100px;z-index:40">Las novenas, las películas en casa, las reuniones que <span class="s">se&nbsp;alargan…</span></div>
+
+  <div class="t" style="left:3350px;top:92px;width:auto;font-size:86px;line-height:1;text-align:left;z-index:40">…y ese</div>
+
+  <img class="logo" src="../assets/logo/macondo-tropical-foods.png" alt="Macondo Tropical Foods">
+  <div class="t" style="left:4320px;top:770px;font-size:92px;line-height:1;z-index:40">Para los planes</div>
+  <div class="s" style="left:4320px;top:836px;font-size:124px;transform:rotate(-3deg);z-index:40">que valen la pena.</div>
+
+  <div class="t" style="left:5400px;top:250px;font-size:126px;line-height:.96;white-space:normal;padding:0 90px;z-index:40">Tus crispetas favoritas vuelven a estar <span class="s">cerca.</span></div>
+  <div class="boton">Lee la descripción <span class="emoji">👇</span></div>
+
+  <svg class="capa" id="frente" style="z-index:50" viewBox="0 0 6480 1350"></svg>
+  <div class="grano"></div>
+</div>
+
+<script>
+const NS = 'http://www.w3.org/2000/svg';
+const $ = id => document.getElementById(id);
+const el = (tag, attrs = {}, padre) => {
+  const e = document.createElementNS(NS, tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  if (padre) padre.appendChild(e);
+  return e;
+};
+function azar(semilla) { let s = semilla >>> 0; return () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296); }
+const R = azar(2026);
+const entre = (a, b, r = R) => a + (b - a) * r();
+const W = 6480, H = 1350;
+
+/* ============================================================ PALETA
+   Escalera tonal: horizonte (claro, cálido) → lejos → medio → cerca (oscuro, frío) */
+const C = {
+  cieloTop: '#16163A', cieloMedio: '#3A2A62', cieloRosa: '#B85C86', cieloDurazno: '#F4A774', horizonte: '#FFD7A0',
+  cordillera: '#8C5C8C', cordilleraSombra: '#7A4F80',
+  ciudadLejos: '#5E3F72', cerros: '#45305F', cerrosLuz: '#583C70',
+  ciudadCerca: '#2C2146', ciudadCercaLuz: '#3A2B57', palma: '#1C1531',
+  ventana: '#FFC768', ventanaTenue: '#FFB45C',
+  crema: '#FFF4E2', dorado: '#E9B04E', casco: '#C9722A',
+  ermita: '#ECE7F4', ermitaSombra: '#C6BCDC', ermitaDetalle: '#8F82B0',
+  teja: '#B9553A', tejaSombra: '#93402C', muro: ['#F3E5CF', '#EEDCC0', '#F6EDE0', '#E8C99A'],
+};
+
+/* ============================================================ CIELO */
+function cielo() {
+  const s = $('cielo');
+  const defs = el('defs', {}, s);
+  const g = el('linearGradient', { id: 'gCielo', x1: 0, y1: 0, x2: 0, y2: 1 }, defs);
+  [[0, C.cieloTop], [.3, C.cieloMedio], [.5, C.cieloRosa], [.6, C.cieloDurazno], [.7, C.horizonte]]
+    .forEach(([o, c]) => el('stop', { offset: o, 'stop-color': c }, g));
+  // la noche avanza hacia la derecha
+  const n = el('linearGradient', { id: 'gNoche', x1: 0, y1: 0, x2: 1, y2: 0 }, defs);
+  [[0, 0], [.35, .1], [.7, .26], [1, .42]].forEach(([o, a]) => el('stop', { offset: o, 'stop-color': '#0E0C2A', 'stop-opacity': a }, n));
+  const brillo = el('radialGradient', { id: 'gBrillo' }, defs);
+  el('stop', { offset: 0, 'stop-color': '#FFE6B8', 'stop-opacity': .55 }, brillo);
+  el('stop', { offset: 1, 'stop-color': '#FFE6B8', 'stop-opacity': 0 }, brillo);
+  const luz = el('radialGradient', { id: 'gLuz' }, defs);
+  el('stop', { offset: 0, 'stop-color': '#FFD27A', 'stop-opacity': .7 }, luz);
+  el('stop', { offset: 1, 'stop-color': '#FFD27A', 'stop-opacity': 0 }, luz);
+
+  el('rect', { width: W, height: H, fill: 'url(#gCielo)' }, s);
+  // resplandor donde acaba de ponerse el sol (lámina 1)
+  el('ellipse', { cx: 300, cy: 900, rx: 1300, ry: 420, fill: 'url(#gBrillo)' }, s);
+  el('rect', { width: W, height: H, fill: 'url(#gNoche)' }, s);
+  // estrellas: más hacia la derecha, donde ya es de noche
+  for (let i = 0; i < 520; i++) {
+    const x = entre(0, W), y = entre(0, 560) ** 1 ;
+    const p = Math.min(1, x / W * 1.3 + .1);
+    if (R() > p) continue;
+    el('circle', { cx: x, cy: y, r: entre(.8, 2.4), fill: '#FFF4E2', opacity: entre(.25, .85) * (1 - y / 700) }, s);
+  }
+  // luna creciente (lámina 6)
+  const lx = 6230, ly = 170;
+  el('circle', { cx: lx, cy: ly, r: 190, fill: 'url(#gBrillo)' }, s);
+  const m = el('mask', { id: 'mLuna' }, defs);
+  el('circle', { cx: lx, cy: ly, r: 58, fill: '#fff' }, m);
+  el('circle', { cx: lx + 26, cy: ly - 14, r: 52, fill: '#000' }, m);
+  el('circle', { cx: lx, cy: ly, r: 58, fill: '#FFF1D6', mask: 'url(#mLuna)' }, s);
+}
+
+/* ============================================================ RELIEVE */
+function perfil(base, picos, ruido, semilla) {
+  const r = azar(semilla);
+  const fase = [r() * 9, r() * 9, r() * 9];
+  return x => {
+    let y = base;
+    for (const [px, h, w] of picos) y -= h * Math.exp(-(((x - px) / w) ** 2));
+    y += ruido * (Math.sin(x / 210 + fase[0]) * .6 + Math.sin(x / 83 + fase[1]) * .3 + Math.sin(x / 31 + fase[2]) * .1);
+    return y;
+  };
+}
+function cordon(padre, f, fill, paso = 6) {
+  let d = `M0,${H} L0,${f(0)}`;
+  for (let x = paso; x <= W; x += paso) d += ` L${x},${f(x).toFixed(1)}`;
+  d += ` L${W},${H} Z`;
+  return el('path', { d, fill }, padre);
+}
+
+const fCordillera = perfil(900, [[200, 140, 420], [1250, 210, 520], [2300, 170, 450], [3150, 240, 600],
+  [4200, 190, 500], [5200, 230, 560], [6200, 170, 460]], 24, 3);
+const fCerros = perfil(1080, [[860, 300, 330], [1820, 330, 300], [2500, 120, 400], [4700, 180, 420],
+  [5850, 220, 380]], 14, 9);
+
+/* ============================================================ EDIFICIOS */
+function edificio(padre, x, w, top, base, color, ventanas, r, opc = {}) {
+  el('rect', { x, y: top, width: w, height: base - top, fill: color }, padre);
+  if (opc.remate) el('rect', { x: x + w * .2, y: top - opc.remate, width: w * .6, height: opc.remate, fill: color }, padre);
+  if (opc.antena) el('rect', { x: x + w * .5 - 1.5, y: top - opc.antena, width: 3, height: opc.antena, fill: color }, padre);
+  const { vw, vh, gx, gy, prop, tenue } = ventanas;
+  for (let yy = top + gy; yy + vh < base - 10; yy += vh + gy) {
+    for (let xx = x + gx; xx + vw <= x + w - gx * .6; xx += vw + gx) {
+      const on = r() < prop;
+      el('rect', { x: xx, y: yy, width: vw, height: vh,
+        fill: on ? (r() < .3 ? C.ventanaTenue : C.ventana) : tenue, opacity: on ? entre(.65, 1, r) : 1 }, padre);
+    }
+  }
+}
+
+function capa_popcorn(padre, x, y, w, escala, r) {
+  // nieve de crispeta sobre un techo: lóbulos cremas con sombra dorada
+  if (escala <= 0) return;
+  const g = el('g', {}, padre);
+  const n = Math.max(3, Math.round(w / (14 * escala)));
+  const pts = [];
+  for (let i = 0; i <= n; i++) pts.push([x + w * i / n + entre(-3, 3, r), y + entre(-2, 2, r), entre(7, 13, r) * escala]);
+  pts.forEach(([px, py, pr]) => el('circle', { cx: px + pr * .12, cy: py + pr * .2, r: pr, fill: C.dorado }, g));
+  pts.forEach(([px, py, pr]) => el('circle', { cx: px, cy: py, r: pr, fill: C.crema }, g));
+  pts.forEach(([px, py, pr]) => el('circle', { cx: px - pr * .3, cy: py - pr * .35, r: pr * .4, fill: '#FFFDF8' }, g));
+}
+
+const NIEVE = x => [0, .35, .6, .7, .8, 1.05][Math.min(5, Math.floor(x / 1080))];
+
+/* ============================================================ CRISPETA ILUSTRADA */
+let idCrispeta = 0;
+function crispeta(padre, x, y, r, giro, semilla, opc = {}) {
+  // Crispeta "mariposa": lóbulos irregulares de distinto tamaño, sombra dorada abajo a la derecha,
+  // sombreado interno recortado a la silueta, cáscara tostada en un pliegue y brillos solo arriba.
+  const rr = azar(semilla * 7919 + 13);
+  const g = el('g', { transform: `translate(${x} ${y}) rotate(${giro})`, ...(opc.attrs || {}) }, padre);
+  const n = 4 + Math.floor(rr() * 3);
+  const lob = [[r * (rr() - .5) * .15, r * (rr() - .5) * .15, r * (.42 + rr() * .1)]];
+  let a = rr() * Math.PI * 2;
+  for (let i = 0; i < n; i++) {
+    a += Math.PI * 2 / n * (.7 + rr() * .6);
+    const d = r * (.36 + rr() * .26);
+    const lr = r * (.24 + rr() * .26);
+    lob.push([Math.cos(a) * d, Math.sin(a) * d, lr]);
+    if (rr() < .55) {                                   // lóbulo pequeño pegado (más irregular)
+      const a2 = a + (rr() - .5) * .9, d2 = d + lr * .7;
+      lob.push([Math.cos(a2) * d2, Math.sin(a2) * d2, lr * (.4 + rr() * .25)]);
+    }
+  }
+  const circ = (lst, dx, dy, k, fill, dest) => lst.forEach(([lx, ly, lr]) => el('circle', { cx: lx + dx, cy: ly + dy, r: lr * k, fill }, dest));
+  circ(lob, r * .09, r * .13, 1, '#D4923E', g);            // sombra dorada
+  circ(lob, 0, 0, 1, C.crema, g);                          // cuerpo
+  if (r > 12) {
+    const id = 'cr' + (idCrispeta++);
+    const cp = el('clipPath', { id }, g);
+    circ(lob, 0, 0, 1, '#000', cp);
+    const sh = el('g', { 'clip-path': `url(#${id})` }, g);
+    circ(lob, r * .16, r * .2, .82, '#F3D59E', sh);         // sombreado interno de cada lóbulo
+    circ(lob, -r * .02, -r * .03, .78, C.crema, sh);
+    // cáscara tostada
+    const k = lob[1 + Math.floor(rr() * (lob.length - 1))];
+    const hx = k[0] * .5, hy = k[1] * .5, hr = r * (.14 + rr() * .06), ha = rr() * 360;
+    const casco = el('g', { transform: `translate(${hx} ${hy}) rotate(${ha})` }, sh);
+    el('path', { d: `M${-hr},0 Q${-hr * .3},${-hr * 1.1} ${hr},${-hr * .2} Q${hr * .4},${hr * .9} ${-hr},0 Z`, fill: '#C26A22' }, casco);
+    el('path', { d: `M${-hr * .5},${-hr * .05} Q${0},${-hr * .55} ${hr * .55},${-hr * .15}`, stroke: '#8E4514', 'stroke-width': Math.max(1, hr * .22), fill: 'none', 'stroke-linecap': 'round' }, casco);
+    // pliegues entre lóbulos
+    lob.slice(1).forEach(([lx, ly, lr], i) => {
+      if (i % 2 || lr < r * .2) return;
+      el('path', { d: `M${lx * .3},${ly * .3} Q${lx * .5 + ly * .12},${ly * .5 - lx * .12} ${lx * .62},${ly * .62}`,
+        stroke: '#E2B776', 'stroke-width': Math.max(1, r * .03), fill: 'none', 'stroke-linecap': 'round', opacity: .8 }, sh);
+    });
+  }
+  // brillos solo en los lóbulos de arriba a la izquierda (luz de la luna / del cielo)
+  lob.filter(([lx, ly]) => lx + ly < r * .1).forEach(([lx, ly, lr]) =>
+    el('ellipse', { cx: lx - lr * .32, cy: ly - lr * .38, rx: lr * .3, ry: lr * .2, fill: '#FFFEFA', transform: `rotate(-35 ${lx - lr * .32} ${ly - lr * .38})` }, g));
+  return g;
+}
+
+/* ============================================================ HITOS DE CALI */
+function cristoRey(padre, x, y) {
+  el('ellipse', { cx: x, cy: y - 70, rx: 150, ry: 150, fill: 'url(#gLuz)' }, padre);
+  const c = '#FFEBD0';
+  const g = el('g', {}, padre);
+  el('rect', { x: x - 16, y: y - 24, width: 32, height: 26, fill: '#E9D2B8' }, g);           // pedestal
+  el('path', { d: `M${x - 13},${y - 24} L${x - 9},${y - 104} L${x + 9},${y - 104} L${x + 13},${y - 24} Z`, fill: c }, g); // túnica
+  el('path', { d: `M${x - 62},${y - 100} L${x + 62},${y - 100} L${x + 60},${y - 92} L${x + 8},${y - 88} L${x - 8},${y - 88} L${x - 60},${y - 92} Z`, fill: c }, g); // brazos
+  el('circle', { cx: x, cy: y - 113, r: 9, fill: c }, g);
+  el('path', { d: `M${x + 1},${y - 104} L${x + 9},${y - 104} L${x + 13},${y - 24} L${x + 3},${y - 24} Z`, fill: '#E2C9AE' }, g); // sombra
+}
+
+function tresCruces(padre, x, y) {
+  el('ellipse', { cx: x, cy: y - 40, rx: 150, ry: 110, fill: 'url(#gLuz)' }, padre);
+  const c = '#FFEBD0';
+  [[-46, 56], [0, 76], [46, 56]].forEach(([dx, h]) => {
+    el('rect', { x: x + dx - 4, y: y - h, width: 8, height: h, fill: c }, padre);
+    el('rect', { x: x + dx - h * .26, y: y - h * .78, width: h * .52, height: 8, fill: c }, padre);
+  });
+  [[-120, 70], [-95, 52], [110, 64]].forEach(([dx, h]) => el('rect', { x: x + dx, y: y - h + 6, width: 3, height: h, fill: C.cerros }, padre));
+}
+
+function ermita(padre, cx, base) {
+  const g = el('g', {}, padre);
+  const E = C.ermita, S = C.ermitaSombra, D = C.ermitaDetalle;
+  el('ellipse', { cx, cy: base - 300, rx: 520, ry: 520, fill: 'url(#gBrillo)', opacity: .6 }, g);
+  const arco = (x, y, w, h, fill) => el('path', { d: `M${x},${y + h} L${x},${y + w * .55} Q${x},${y} ${x + w / 2},${y - w * .25} Q${x + w},${y} ${x + w},${y + w * .55} L${x + w},${y + h} Z`, fill }, g);
+  const agujita = (x, y, w, h, fill = E) => el('path', { d: `M${x - w / 2},${y} L${x},${y - h} L${x + w / 2},${y} Z`, fill }, g);
+
+  // naves laterales
+  [-1, 1].forEach(sd => {
+    const x0 = sd < 0 ? cx - 300 : cx + 190;
+    el('rect', { x: x0, y: base - 300, width: 110, height: 300, fill: sd < 0 ? E : S }, g);
+    agujita(x0 + 55, base - 300, 110, 70, sd < 0 ? E : S);
+    arco(x0 + 32, base - 240, 46, 150, C.ventana);
+    agujita(x0 + 6, base - 300, 14, 80, sd < 0 ? E : S);
+    agujita(x0 + 104, base - 300, 14, 80, sd < 0 ? E : S);
+  });
+  // cuerpo central
+  el('rect', { x: cx - 190, y: base - 470, width: 380, height: 470, fill: E }, g);
+  el('rect', { x: cx, y: base - 470, width: 190, height: 470, fill: S, opacity: .55 }, g);
+  agujita(cx - 120, base - 470, 130, 120);
+  agujita(cx + 120, base - 470, 130, 120, S);
+  // contrafuertes con pináculos
+  [-190, -130, 130, 190].forEach((dx, i) => {
+    const f = dx > 0 ? S : E;
+    el('rect', { x: cx + dx - 12, y: base - 520, width: 24, height: 520, fill: f }, g);
+    agujita(cx + dx, base - 520, 26, 110, f);
+  });
+  // torre
+  el('rect', { x: cx - 74, y: base - 760, width: 148, height: 760, fill: E }, g);
+  el('rect', { x: cx, y: base - 760, width: 74, height: 760, fill: S, opacity: .6 }, g);
+  // aguja con crestería
+  el('path', { d: `M${cx - 74},${base - 760} L${cx},${base - 1080} L${cx + 74},${base - 760} Z`, fill: E }, g);
+  el('path', { d: `M${cx},${base - 1080} L${cx + 74},${base - 760} L${cx},${base - 760} Z`, fill: S, opacity: .7 }, g);
+  for (let k = 1; k < 7; k++) {
+    const t = k / 7, yy = base - 760 - 320 * t, ww = 74 * (1 - t);
+    agujita(cx - ww - 4, yy + 6, 12, 18); agujita(cx + ww + 4, yy + 6, 12, 18, S);
+  }
+  el('rect', { x: cx - 3, y: base - 1130, width: 6, height: 52, fill: E }, g);
+  el('rect', { x: cx - 16, y: base - 1116, width: 32, height: 6, fill: E }, g);
+  [-74, 74].forEach(dx => agujita(cx + dx, base - 740, 20, 120, dx > 0 ? S : E));
+  // campanario y reloj
+  arco(cx - 50, base - 720, 36, 120, D); arco(cx + 14, base - 720, 36, 120, D);
+  el('circle', { cx, cy: base - 520, r: 30, fill: '#FFF7E8' });
+  el('circle', { cx, cy: base - 520, r: 30, fill: 'none', stroke: D, 'stroke-width': 5 }, g);
+  el('circle', { cx, cy: base - 520, r: 30, fill: '#FFF7E8' }, g);
+  el('path', { d: `M${cx},${base - 520} L${cx},${base - 540} M${cx},${base - 520} L${cx + 13},${base - 514}`, stroke: D, 'stroke-width': 4, 'stroke-linecap': 'round' }, g);
+  // rosetón
+  el('circle', { cx, cy: base - 390, r: 52, fill: C.ventana }, g);
+  for (let i = 0; i < 8; i++) {
+    const a = i * Math.PI / 4;
+    el('line', { x1: cx, y1: base - 390, x2: cx + Math.cos(a) * 52, y2: base - 390 + Math.sin(a) * 52, stroke: D, 'stroke-width': 5 }, g);
+  }
+  el('circle', { cx, cy: base - 390, r: 52, fill: 'none', stroke: E, 'stroke-width': 8 }, g);
+  el('circle', { cx, cy: base - 390, r: 14, fill: D }, g);
+  // ventanales y portada
+  arco(cx - 160, base - 330, 50, 190, C.ventana); arco(cx + 110, base - 330, 50, 190, C.ventana);
+  arco(cx - 56, base - 250, 112, 250, '#FFB04E');
+  el('path', { d: `M${cx - 74},${base} L${cx - 74},${base - 200} Q${cx - 74},${base - 280} ${cx},${base - 310} Q${cx + 74},${base - 280} ${cx + 74},${base - 200} L${cx + 74},${base}`, fill: 'none', stroke: D, 'stroke-width': 8 }, g);
+  return g;
+}
+
+function casaColonial(padre, x, base, w, h, muro, r, nieve) {
+  const g = el('g', {}, padre);
+  el('rect', { x, y: base - h, width: w, height: h, fill: muro }, g);
+  el('rect', { x, y: base - 16, width: w, height: 16, fill: '#C9A27A', opacity: .5 }, g);          // zócalo
+  const alero = 16, techo = h * .38;
+  el('path', { d: `M${x - alero},${base - h + 4} L${x + w * .5},${base - h - techo} L${x + w + alero},${base - h + 4} Z`, fill: C.teja }, g);
+  el('path', { d: `M${x + w * .5},${base - h - techo} L${x + w + alero},${base - h + 4} L${x + w * .5},${base - h + 4} Z`, fill: C.tejaSombra }, g);
+  for (let i = 1; i < 6; i++) {
+    const t = i / 6;
+    el('line', { x1: x - alero + (w + alero * 2) * t, y1: base - h + 4, x2: x + w * .5 + (x - alero + (w + alero * 2) * t - x - w * .5) * .15, y2: base - h - techo * .85,
+      stroke: C.tejaSombra, 'stroke-width': 2.5, opacity: .5 }, g);
+  }
+  // nieve de crispeta sobre el techo
+  if (nieve > 0) {
+    const n = Math.round(w / 22);
+    for (let i = 0; i <= n; i++) {
+      const t = i / n, px = x - alero + (w + alero * 2) * t;
+      const py = base - h + 4 - techo * (1 - Math.abs(t - .5) * 2) - 4;
+      const pr = entre(9, 15, r) * nieve;
+      el('circle', { cx: px + pr * .12, cy: py + pr * .2, r: pr, fill: C.dorado }, g);
+      el('circle', { cx: px, cy: py, r: pr, fill: C.crema }, g);
+      el('circle', { cx: px - pr * .3, cy: py - pr * .35, r: pr * .4, fill: '#FFFDF8' }, g);
+    }
+  }
+  // ventanas con reja y puerta
+  const nv = Math.max(1, Math.floor(w / 70));
+  for (let i = 0; i < nv; i++) {
+    const vx = x + (w / (nv + 1)) * (i + 1) - 17, vy = base - h + h * .28;
+    const on = r() < .75;
+    el('rect', { x: vx - 4, y: vy - 4, width: 42, height: 60, fill: '#7A4A2E' }, g);
+    el('rect', { x: vx, y: vy, width: 34, height: 52, fill: on ? C.ventana : '#5A3F55' }, g);
+    for (let k = 1; k < 4; k++) el('rect', { x: vx + k * 8.5 - 1, y: vy, width: 2, height: 52, fill: '#5B3520' }, g);
+  }
+  if (w > 120) {
+    el('path', { d: `M${x + w - 52},${base} L${x + w - 52},${base - 62} Q${x + w - 34},${base - 80} ${x + w - 16},${base - 62} L${x + w - 16},${base} Z`, fill: '#6E3F26' }, g);
+  }
+}
+
+function capillaSanAntonio(padre, cx, base, nieve) {
+  const g = el('g', {}, padre);
+  const m = '#F7EEDF', s = '#E2D2BC';
+  el('rect', { x: cx - 90, y: base - 150, width: 180, height: 150, fill: m }, g);
+  el('path', { d: `M${cx - 104},${base - 146} L${cx},${base - 214} L${cx + 104},${base - 146} Z`, fill: C.teja }, g);
+  el('rect', { x: cx - 30, y: base - 300, width: 60, height: 160, fill: m }, g);
+  el('rect', { x: cx, y: base - 300, width: 30, height: 160, fill: s }, g);
+  el('path', { d: `M${cx - 38},${base - 296} L${cx},${base - 352} L${cx + 38},${base - 296} Z`, fill: C.teja }, g);
+  el('rect', { x: cx - 3, y: base - 384, width: 6, height: 34, fill: m }, g);
+  el('rect', { x: cx - 12, y: base - 374, width: 24, height: 5, fill: m }, g);
+  el('path', { d: `M${cx - 14},${base - 250} L${cx - 14},${base - 222} Q${cx},${base - 240} ${cx + 14},${base - 222} L${cx + 14},${base - 250} Q${cx},${base - 266} ${cx - 14},${base - 250} Z`, fill: C.ventana }, g);
+  el('path', { d: `M${cx - 26},${base} L${cx - 26},${base - 66} Q${cx},${base - 92} ${cx + 26},${base - 66} L${cx + 26},${base} Z`, fill: '#FFB04E' }, g);
+  if (nieve) {
+    const r = azar(77);
+    capa_popcorn(g, cx - 104, base - 150, 208, nieve, r);
+    capa_popcorn(g, cx - 38, base - 300, 76, nieve * .8, r);
+  }
+}
+
+function palma(padre, x, base, h, inclina, r) {
+  const g = el('g', {}, padre);
+  const tx = x + inclina, ty = base - h;
+  el('path', { d: `M${x - 9},${base} Q${x + inclina * .3},${base - h * .5} ${tx - 4},${ty} L${tx + 4},${ty} Q${x + inclina * .3 + 10},${base - h * .5} ${x + 9},${base} Z`, fill: C.palma }, g);
+  for (let i = 0; i < 9; i++) {
+    const a = -Math.PI / 2 + (i - 4) * .42 + entre(-.08, .08, r);
+    const L = entre(110, 160, r);
+    const ex = tx + Math.cos(a) * L, ey = ty + Math.sin(a) * L * .55 + L * .35;
+    const mx = tx + Math.cos(a) * L * .5, my = ty + Math.sin(a) * L * .5 - 20;
+    el('path', { d: `M${tx},${ty} Q${mx},${my - 16} ${ex},${ey} Q${mx},${my + 14} ${tx},${ty} Z`, fill: C.palma }, g);
+  }
+}
+
+/* ============================================================ ALUMBRADO */
+function alumbrado(padre, puntos, caida) {
+  const g = el('g', {}, padre);
+  const colores = ['#FFC93C', '#FF7A59', '#FFF4E2', '#7FD6C2', '#FF9BC2'];
+  for (let i = 1; i < puntos.length; i++) {
+    const [x0, y0] = puntos[i - 1], [x1, y1] = puntos[i];
+    const cx = (x0 + x1) / 2, cy = Math.max(y0, y1) + caida;
+    const p = el('path', { d: `M${x0},${y0} Q${cx},${cy} ${x1},${y1}`, fill: 'none', stroke: '#2A1E3E', 'stroke-width': 2.5 }, g);
+    const L = p.getTotalLength();
+    for (let s = 14, k = 0; s < L; s += 30, k++) {
+      const q = p.getPointAtLength(s);
+      el('circle', { cx: q.x, cy: q.y + 6, r: 18, fill: 'url(#gLuz)' }, g);
+      el('circle', { cx: q.x, cy: q.y + 6, r: 5.5, fill: colores[(k + i) % colores.length] }, g);
+    }
+  }
+  puntos.forEach(([x, y]) => el('rect', { x: x - 3, y, width: 6, height: H - y, fill: '#2A1E3E' }, g));
+}
+
+/* ============================================================ MONTAJE */
+function escena() {
+  cielo();
+  const lejos = $('lejos'), medio = $('medio');
+
+  // cordillera lejana
+  cordon(lejos, fCordillera, C.cordillera);
+  cordon(lejos, x => fCordillera(x) + 70 + 30 * Math.sin(x / 300), C.cordilleraSombra);
+
+  // ciudad lejana
+  const rl = azar(5);
+  for (let x = -20; x < W; ) {
+    const w = entre(40, 110, rl);
+    const centro = Math.exp(-(((x - 3300) / 1500) ** 2));
+    const h = entre(40, 90, rl) + 160 * centro * entre(.5, 1, rl);
+    edificio(lejos, x, w, 1150 - h, 1350, C.ciudadLejos, { vw: 5, vh: 7, gx: 9, gy: 10, prop: .3, tenue: C.ciudadLejos }, rl,
+      { antena: rl() < .15 ? entre(20, 50, rl) : 0 });
+    x += w + entre(-6, 6, rl);
+  }
+
+  // cerros con Cristo Rey y Tres Cruces
+  cordon(medio, fCerros, C.cerros);
+  cordon(medio, x => fCerros(x) + 40 + 20 * Math.sin(x / 140), C.cerrosLuz).setAttribute('opacity', .35);
+  const rv = azar(31);
+  for (let i = 0; i < 260; i++) {                                     // casitas encendidas en las laderas
+    const x = entre(0, W, rv), y0 = fCerros(x);
+    const y = entre(y0 + 30, 1160, rv);
+    if (y < y0 + 25) continue;
+    el('rect', { x, y, width: 4, height: 4, fill: C.ventana, opacity: entre(.4, .9, rv) }, medio);
+  }
+  cristoRey(medio, 860, fCerros(860) + 6);
+  tresCruces(medio, 1820, fCerros(1820) + 6);
+
+  // ciudad cercana (deja libre San Antonio y la Ermita)
+  const rc = azar(12);
+  for (let x = -30; x < W; ) {
+    const w = entre(70, 170, rc);
+    if ((x > 2160 && x < 3240) || (x > 3420 && x < 4140)) { x += w; continue; }
+    const centro = Math.exp(-(((x - 3700) / 1100) ** 2));
+    const h = entre(110, 200, rc) + 220 * centro * entre(.4, 1, rc);
+    const color = rc() < .5 ? C.ciudadCerca : C.ciudadCercaLuz;
+    edificio(medio, x, w, H - h, H, color, { vw: 10, vh: 14, gx: 12, gy: 14, prop: .38, tenue: '#3E3160' }, rc,
+      { remate: rc() < .25 ? entre(14, 30, rc) : 0, antena: rc() < .12 ? entre(30, 70, rc) : 0 });
+    if (rc() < .3) {                                                  // luces navideñas en la cornisa
+      const cols = ['#FFC93C', '#FF7A59', '#FFF4E2', '#7FD6C2', '#FF9BC2'];
+      for (let lx = x + 6, k = 0; lx < x + w - 4; lx += 13, k++) {
+        el('circle', { cx: lx, cy: H - h + 10, r: 9, fill: 'url(#gLuz)' }, medio);
+        el('circle', { cx: lx, cy: H - h + 10, r: 3.2, fill: cols[k % 5] }, medio);
+      }
+    }
+    capa_popcorn(medio, x, H - h - 4, w, NIEVE(x), rc);
+    x += w + entre(-4, 8, rc);
+  }
+
+  // San Antonio (lámina 3): capilla y dos hileras de casas coloniales
+  const rs = azar(44);
+  for (let x = 2150; x < 3250; ) {
+    const w = entre(120, 190, rs);
+    if (Math.abs(x + w / 2 - 2470) > 130) casaColonial(medio, x, 1215, w, entre(95, 130, rs), C.muro[Math.floor(rs() * 4)], rs, .7);
+    x += w + 26;
+  }
+  capillaSanAntonio(medio, 2470, 1215, .7);
+  for (let x = 2120; x < 3260; ) {
+    const w = entre(150, 230, rs);
+    casaColonial(medio, x, 1350, w, entre(150, 190, rs), C.muro[Math.floor(rs() * 4)], rs, .85);
+    x += w + 30;
+  }
+
+  // La Ermita (lámina 4)
+  ermita(medio, 3800, 1350);
+
+  // palmas
+  const rp = azar(8);
+  [[120, 1350, 420, 30], [330, 1350, 330, -24], [1010, 1350, 380, 18], [1260, 1350, 300, -16],
+   [4180, 1350, 400, -26], [5000, 1350, 360, 22], [5560, 1350, 420, -20], [6400, 1350, 360, 24]]
+    .forEach(([x, b, h, i]) => palma(medio, x, b, h, i, rp));
+
+  // alumbrado sobre el río (láminas 2 → 3)
+  alumbrado(medio, [[1150, 1030], [1520, 1060], [1900, 1020], [2160, 1090], [2420, 1080]], 70);
+
+  // ---------------- lluvia
+  const lluvia = $('lluvia');
+  const defs = el('defs', {}, lluvia);
+  const f1 = el('filter', { id: 'desenfoqueLejos', x: '-50%', y: '-50%', width: '200%', height: '200%' }, defs);
+  el('feGaussianBlur', { stdDeviation: 1.4 }, f1);
+  const f2 = el('filter', { id: 'desenfoqueMedio', x: '-50%', y: '-50%', width: '200%', height: '200%' }, defs);
+  el('feGaussianBlur', { stdDeviation: .6 }, f2);
+  const textos = [[0, 230, 1080, 700], [1080, 180, 2160, 720], [2260, 150, 3140, 600], [3240, 60, 4320, 560],
+    [4500, 140, 5240, 1000], [5450, 230, 6380, 940]];
+  const libre = (x, y) => !textos.some(([a, b, c, d]) => x > a && x < c && y > b && y < d);
+  const densidad = [[22, 6], [45, 10], [60, 14], [70, 16], [60, 14], [26, 6]];
+  const rl2 = azar(99);
+  densidad.forEach(([nl, nm], i) => {
+    for (let k = 0; k < nl; k++) {
+      const x = entre(i * 1080, (i + 1) * 1080, rl2), y = entre(-20, 1300, rl2);
+      crispeta(lluvia, x, y, entre(4, 9, rl2), entre(0, 360, rl2), k * 7 + i, { attrs: { opacity: .42, filter: 'url(#desenfoqueLejos)' } });
+    }
+    let puestas = 0, intentos = 0;
+    while (puestas < nm && intentos++ < 500) {
+      const x = entre(i * 1080 + 20, (i + 1) * 1080 - 20, rl2), y = entre(20, 1250, rl2);
+      if (!libre(x, y) && rl2() < .85) continue;
+      crispeta(lluvia, x, y, entre(16, 30, rl2), entre(0, 360, rl2), 500 + puestas * 13 + i, { attrs: { filter: 'url(#desenfoqueMedio)' } });
+      puestas++;
+    }
+  });
+
+  // ---------------- frente
+  const frente = $('frente');
+  const fd = el('defs', {}, frente);
+  const sh = el('filter', { id: 'sombraFrente', x: '-30%', y: '-30%', width: '170%', height: '180%' }, fd);
+  el('feDropShadow', { dx: 8, dy: 16, stdDeviation: 14, 'flood-color': '#120A28', 'flood-opacity': .45 }, sh);
+  const gl = el('radialGradient', { id: 'gHalo' }, fd);
+  el('stop', { offset: 0, 'stop-color': '#FFD27A', 'stop-opacity': .55 }, gl);
+  el('stop', { offset: 1, 'stop-color': '#FFD27A', 'stop-opacity': 0 }, gl);
+
+  // montones de crispeta al pie (crecen hacia el final)
+  const rm = azar(61);
+  [[3240, 3420, .7], [4140, 4320, .7], [4320, 5400, .55], [5400, 6480, 1]].forEach(([a, b, s]) => {
+    for (let x = a; x < b; x += entre(26, 40, rm) * s + 8) {
+      crispeta(frente, x, 1350 - entre(0, 30, rm) * s, entre(20, 34, rm) * s + 8, entre(0, 360, rm), Math.floor(x));
+    }
+  });
+
+  // empaque descendiendo (láminas 4 → 5) con su estela de crispetas
+  el('circle', { cx: 4410, cy: 420, r: 360, fill: 'url(#gHalo)' }, frente);
+  const estela = [[4330, 690, 26], [4280, 790, 22], [4350, 860, 30], [4250, 930, 18], [4420, 960, 24], [4310, 1040, 28], [4470, 1080, 20]];
+  estela.forEach(([x, y, r], i) => crispeta(frente, x, y, r, i * 47, 900 + i, { attrs: { filter: 'url(#sombraFrente)' } }));
+  const img = el('image', { href: '../assets/fotos/hd/paquete_dulcesysaladas.png', x: 4410 - 230, y: 420 - 230, width: 460, height: 460,
+    transform: 'rotate(-18 4410 420)', filter: 'url(#sombraFrente)' }, frente);
+
+  // crispetas cercanas puestas a mano: [x, y, r, giro]
+  [[130, 1190, 96, 20], [990, 1070, 68, -30], [860, 140, 30, 40],
+   [1260, 1230, 74, 12], [2070, 230, 34, -18],
+   [2280, 760, 40, 30], [3130, 1180, 84, -14],
+   [3390, 1180, 200, -10], [4150, 1080, 170, 24], [3320, 660, 62, 16], [4220, 600, 46, -26], [3700, 1320, 120, 30], [3560, 900, 40, 50],
+   [5520, 1230, 92, 18], [6360, 1130, 120, -22], [6020, 960, 38, 30], [5640, 150, 30, 8]]
+    .forEach(([x, y, r, g], i) => crispeta(frente, x, y, r, g, 300 + i * 17, { attrs: { filter: 'url(#sombraFrente)' } }));
+}
+
+escena();
+if (location.search.includes('guias')) for (let i = 1; i < 6; i++) {
+  const c = document.createElement('div');
+  c.style.cssText = `left:${i * 1080}px;top:0;bottom:0;border-left:2px dashed #0ff;z-index:99`;
+  $('lienzo').appendChild(c);
+}
+</script>
+</body>
+</html>
