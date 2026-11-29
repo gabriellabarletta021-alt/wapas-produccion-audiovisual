@@ -56,6 +56,21 @@ Actualizado: 2026-11-29 · Gabriella Barletta
 - **Registro "sin cuento"**: collage editorial ilustrado (versión A del primer post).
 - **El color viene de los empaques**, muy coloridos, más un acento distinto por post.
 
+### Estilo de ilustración (el mismo en todos los posts)
+
+Nombre del estilo: **"Macondo mágico"**, ilustración vectorial editorial con volumen suave. Parte del carrusel ilustrado aprobado (Cali de noche con lluvia de crispetas).
+
+- **Técnica**: formas planas con sombreado suave de 2 o 3 tonos por forma, sin contornos negros. Degradados solo en cielos y luces. Textura de grano fina en toda la pieza, para que se sienta impresa y no digital-plana.
+- **Formas**: geometría simplificada y amable, esquinas levemente redondeadas. Detalle medio: lo justo para reconocer los lugares (La Ermita, Cristo Rey, Tres Cruces), sin saturar.
+- **Realismo mágico**: lo cotidiano dibujado con fidelidad y un solo elemento imposible por pieza (crispetas que llueven, flotan o son gigantes). Los productos siempre se ven un poco más grandes y luminosos que en la realidad.
+- **Crispetas**: siempre el mismo modelo: blancas cremosas con bordes caramelo, volumen suave y un brillo. Se dibuja un set fijo de crispetas y se reutiliza en todos los posts.
+- **Luz**: siempre hay una fuente cálida (luces navideñas, faroles, luna, ventanas encendidas) con un resplandor suave. Es lo que da la sensación mágica.
+- **Paleta**: registro "magia" con noche en morados y azules profundos; registro "sin cuento" sobre fondo crema. Acentos fijos: amarillo de marca y rojo de la manuscrita, más el color del empaque de cada sabor.
+- **Empaque**: aparece como imagen real del producto, integrado a la ilustración con la misma luz, un resplandor y sombra suave. Sin editar los sellos.
+- **Personas**: no aparecen personas reales.
+- **Tono**: divertido, chevere y elegante a la vez. Nada infantil, nada de clip-art, nada de iconos genéricos ni de estilo 3D plástico.
+- **Consistencia**: todo sale de un **kit de ilustración** reutilizable guardado en el repositorio (set de crispetas, edificios y monumentos de Cali, luces, estrellas, mariposas, nubes) y de una guía de estilo. Cada post nuevo usa ese kit, no dibujos nuevos desde cero.
+
 ### Cuidados con los mensajes
 
 - No construir el concepto sobre "saludable" para las crispetas: las Dulces & Saladas tienen sellos de exceso de azúcares y grasas saturadas. Sí se puede hablar de ingredientes de verdad y proceso artesanal.
