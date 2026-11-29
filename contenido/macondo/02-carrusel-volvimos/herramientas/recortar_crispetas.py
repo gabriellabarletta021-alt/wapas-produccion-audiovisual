@@ -10,7 +10,10 @@ from PIL import Image, ImageFilter
 from scipy import ndimage
 
 RAIZ = Path(__file__).resolve().parent.parent
-ORIGEN = RAIZ / 'assets/fotos/originales/crispetas-flotando.jpg'
+# Usa la versión reescalada (assets/fotos/hd) si existe; si no, la original
+HD = RAIZ / 'assets/fotos/hd/crispetas-flotando.png'
+ORIGEN = HD if HD.exists() else RAIZ / 'assets/fotos/originales/crispetas-flotando.jpg'
+K = 2 if HD.exists() else 1  # factor de escala para áreas y márgenes
 DESTINO = RAIZ / 'assets/fotos/recortes'
 
 
@@ -39,10 +42,10 @@ lum = img.max(-1)
 
 
 def ajustar_color(rgb):
-    """Más blancas, con caramelo solo en las zonas sombreadas (como en el empaque)."""
+    """Un poco menos amarillas (más cerca del empaque) sin perder el dorado ni el contraste."""
     h, s, v = rgb_a_hsv(rgb)
-    s = s * (0.20 + 0.50 * (1 - v) ** 1.2)
-    v = np.clip(v ** 0.82 * 1.04, 0, 1)
+    s = s * (0.62 + 0.25 * (1 - v))
+    v = np.clip(v ** 0.95, 0, 1)
     return hsv_a_rgb(h % 1, s, v)
 
 
@@ -55,23 +58,23 @@ for f in DESTINO.glob('crispeta-*.png'):
 info = []
 k = 0
 for idx, sl in enumerate(ndimage.find_objects(etiquetas), start=1):
-    if (sl[0].stop - sl[0].start) * (sl[1].stop - sl[1].start) < 2500:
+    if (sl[0].stop - sl[0].start) * (sl[1].stop - sl[1].start) < 2500 * K * K:
         continue
-    pad = 16
+    pad = 16 * K
     y0, y1 = max(sl[0].start - pad, 0), min(sl[0].stop + pad, img.shape[0])
     x0, x1 = max(sl[1].start - pad, 0), min(sl[1].stop + pad, img.shape[1])
-    propia = ndimage.binary_dilation(etiquetas[y0:y1, x0:x1] == idx, iterations=6)
+    propia = ndimage.binary_dilation(etiquetas[y0:y1, x0:x1] == idx, iterations=6 * K)
     L = lum[y0:y1, x0:x1] * propia
     C = img[y0:y1, x0:x1]
     lap = ndimage.laplace(lum[y0:y1, x0:x1])
-    nitida = float(lap[L > 0.42].var()) * 1e4 > 8 if (L > 0.42).any() else False
+    nitida = float(lap[L > 0.42].var()) * 1e4 > 8 / K ** 3 if (L > 0.42).any() else False
     if nitida:
         # Nítida: núcleo opaco (las grietas sombreadas son sombra, no transparencia),
         # contorno suave y color del borde tomado desde más adentro (sin halo oscuro)
         nucleo = ndimage.binary_fill_holes(L > 0.42)
         nucleo = ndimage.binary_opening(nucleo, iterations=1)
         a = np.where(nucleo, 1.0, np.clip((L - 0.10) / 0.32, 0, 1) ** 1.4)
-        centro = ndimage.binary_erosion(nucleo, iterations=4)
+        centro = ndimage.binary_erosion(nucleo, iterations=4 * K)
         _, (iy, ix) = ndimage.distance_transform_edt(~centro, return_indices=True)
         c = np.where(centro[..., None], C, C[iy, ix])
     else:
@@ -81,7 +84,7 @@ for idx, sl in enumerate(ndimage.find_objects(etiquetas), start=1):
         a = np.clip(L / (0.9 * m), 0, 1) ** 1.35
         c = np.clip(C / np.maximum(a, 0.55)[..., None], 0, 1)
         nucleo = a > 0.9
-    a = ndimage.gaussian_filter(a, 0.5) * propia
+    a = ndimage.gaussian_filter(a, 0.5 * K) * propia
     c = ajustar_color(c)
     nitidez = float(lap[nucleo].var())
     pil = Image.fromarray((np.dstack([c, a]) * 255).round().astype(np.uint8), 'RGBA')
