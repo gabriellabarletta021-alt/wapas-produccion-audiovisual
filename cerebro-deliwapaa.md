@@ -7,7 +7,7 @@ Actualizado: 2026-11-29 · Gabriella Barletta
 ## 1. Dónde estamos hoy (nov 2026)
 
 - **La marca activa es Macondo**: cuenta de ventas en Cali de los productos de la fábrica **Macondo Tropical Foods SAS** (crispetas Delipop, papas Wapas y quizás más productos de la fábrica).
-- **Lanzamiento**: estaba planeado para el 13 de noviembre de 2026; a fin de noviembre la cuenta sigue sin publicar y el primer carrusel está en diseño.
+- **Lanzamiento**: planeado para el 1 de diciembre de 2026 (antes se había planeado para el 13 de noviembre, pero no se llegó a publicar).
 - **Arranca vendiendo solo crispetas (packs)**; las papas y otros productos se suman después.
 - **Sin pauta por ahora**: no se invierte en ads todavía.
 - **deliwapas ya no existe**: se descartó en octubre 2026.
@@ -41,7 +41,7 @@ Actualizado: 2026-11-29 · Gabriella Barletta
 
 | Lo que piensa el consumidor | Pilar | Cómo se ve |
 |---|---|---|
-| "Esto me detuvo el scroll" | **La magia** (los planes) | Realismo mágico fotográfico; letras gigantes |
+| "Esto me detuvo el scroll" | **La magia** (los planes) | Realismo mágico ilustrado; letras gigantes |
 | "¿Y qué tienen de especial?" | **Sin cuento** (ingredientes) | Un ingrediente de verdad como héroe; editorial y limpio |
 | "¿Cómo se hacen?" | **Hecho en olla pequeña** (proceso) | Ollas, caramelo, sal marina, 10 años como pioneros |
 | "¿Cómo sé qué estoy comiendo?" | **Lee la etiqueta** (educación) | Carruseles editoriales con datos claros, sin clip-art |
@@ -49,9 +49,11 @@ Actualizado: 2026-11-29 · Gabriella Barletta
 
 ### Sistema visual
 
+> 🎨 **Decidido (29 nov 2026): todo el contenido es ilustrado.** Ya no se usan fotos reales de la ciudad ni de escenas. En el carrusel ilustrado aprobado, el empaque aparece como imagen real del producto.
+
 - **Constante**: las letras grandes y contundentes (inspiración: feed de Coca-Cola), la serif negra con el acento manuscrito en rojo, las mariposas amarillas y el fondo crema con grano.
-- **Registro "magia"**: fotomontaje fotorrealista (versión B del primer post: lluvia de crispetas sobre Cali).
-- **Registro "sin cuento"**: collage editorial (versión A del primer post).
+- **Registro "magia"**: ilustración (versión B ilustrada del primer post, la favorita: Cali de noche con lluvia de crispetas, Cristo Rey, Tres Cruces y La Ermita dibujados).
+- **Registro "sin cuento"**: collage editorial ilustrado (versión A del primer post).
 - **El color viene de los empaques**, muy coloridos, más un acento distinto por post.
 
 ### Cuidados con los mensajes
@@ -64,6 +66,7 @@ Actualizado: 2026-11-29 · Gabriella Barletta
 
 - Titular propuesto para el primer carrusel: **"Volvimos. Y no venimos solos."** Le habla a quien seguía a Wapas y presenta las crispetas como la novedad. Cierre: *"Magia sí. Cuento no."* con la firma pequeña de Macondo.
 - Orden de la transición: 1) archivar (no borrar) los posts viejos; 2) cambiar usuario, nombre, biografía, enlace y destacadas (*Cómo pedir*, *Delipop*, *Sin cuento*, *Wapas (pronto)*); 3) 2 o 3 días de historias explicando el cambio; 4) lanzar la primera fila (ver el ejemplo de filas más abajo).
+- **Carrusel ilustrado (versión B)**: es el favorito. Cuenta la historia de diciembre ("Volvimos.", "Diciembre en Cali tiene sus rituales", "…y ese antojo", "Para los planes que valen la pena", "Tus crispetas favoritas vuelven a estar cerca") sobre una Cali ilustrada de noche con lluvia de crispetas. Falta decidir si sale como primer post con ajustes o después.
 
 ### Tipos de post
 
@@ -134,7 +137,7 @@ Cuando haya papas, se suma **Wapas pronto / Wapas llegaron** como tipo de lanzam
 - **Oct 2026** — Se descarta deliwapas. Macondo empieza solo con crispetas. Por ahora no aparecen personas reales en los videos.
 - **Fin oct 2026** — Se menciona trabajar Macondo con la cuenta @papaswapas.
 - **13 nov 2026** — Fecha planeada de lanzamiento de la cuenta Macondo (no se llegó a publicar).
-- **28-29 nov 2026** — Ningún post con precio; concepto "Magia sí. Cuento no."; @papaswapas se renombra a @macondosnacks.co; tipos de post y ritmo del feed definidos.
+- **28-29 nov 2026** — Ningún post con precio; concepto "Magia sí. Cuento no."; @papaswapas se renombra a @macondosnacks.co; tipos de post y ritmo del feed definidos; todo el contenido será ilustrado; nueva fecha de lanzamiento planeada: 1 de diciembre de 2026.
 - **Nov 2026** — Reglas del feed definidas (ver sección 4). Sin ads por ahora.
 
 ## 4. Estrategia de contenido de Macondo
@@ -206,7 +209,7 @@ Cuando haya papas, se suma **Wapas pronto / Wapas llegaron** como tipo de lanzam
 - [x] Confirmar cuál cuenta de Instagram es la de Macondo → @papaswapas renombrada a @macondosnacks.co.
 - [ ] Confirmar el nombre de perfil y la biografía propuestos, y hacer el cambio de usuario a @macondosnacks.co.
 - [ ] Verificar si siguen vigentes las frases de "únicos" antes de reutilizarlas.
-- [ ] Elegir entre la versión A (collage) y la versión B (lluvia de crispetas) del primer carrusel, con el nuevo titular "Volvimos. Y no venimos solos."
+- [ ] Decidir cómo sale el carrusel ilustrado (versión B, el favorito): como primer post con ajustes, o después del post "Volvimos. Y no venimos solos."
 - [ ] Definir el costo de envío / domicilio.
 - [ ] Decidir si los combos (Lunch, Parche, Fiesta) pasan a Macondo y a qué precio.
 - [ ] Decidir si el personaje crispeta y el símbolo de la gorra roja siguen en la identidad de Macondo.

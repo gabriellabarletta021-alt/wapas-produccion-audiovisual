@@ -15,7 +15,7 @@ Papas en bolsas de **100 g**, en cinco sabores:
 | **Aceite de Oliva y Romero** | Suave y aromático |
 | **Sal y Vinagre** | Intenso y refrescante |
 
-Instagram: [@papaswapas](https://www.instagram.com/papaswapas/)
+Todavía no están a la venta: se suman a la cuenta de Macondo cuando haya producto.
 
 ### Delipop — crispetas gourmet
 Crispetas con sabor dulce y saladito, ya conocidas en Cali.
@@ -23,17 +23,22 @@ Crispetas con sabor dulce y saladito, ya conocidas en Cali.
 Instagram: [@delipopgourmet](https://www.instagram.com/delipopgourmet/)
 
 ### Macondo Tropical Foods
-Venta directa en Cali de los productos de la fábrica Macondo Tropical Foods SAS. Abrimos el **13 de noviembre de 2026** con packs de crispetas Delipop; las papas Wapas llegan pronto.
+Marca sombrilla de la venta directa en Cali de los productos de la fábrica Macondo Tropical Foods SAS. Aparece solo como firma pequeña: los protagonistas son los productos.
 
-- Pedidos por mensaje directo en Instagram y por WhatsApp Business.
+- **Instagram**: la cuenta @papaswapas se renombra a **@macondosnacks.co**. Lanzamiento planeado para el **1 de diciembre de 2026**.
+- **Por ahora solo se venden crispetas Delipop.** Las papas Wapas llegan cuando haya producto.
+- **Pedidos**: enlace del perfil → página web → botón de WhatsApp.
 - Entregas a domicilio en Cali y envíos a otras ciudades.
 - Atención a revendedores por WhatsApp Business.
 
 ## Identidad
 
 - **Tono**: divertido y espontáneo, pero siempre formal y cuidado.
-- **Estética**: feed neutro y limpio, alineado con la imagen de Delipop.
-- **Personaje**: una crispeta animada de gorra roja, tierna y expresiva, con estilo de caricatura clásica mezclada con rasgos realistas.
+- **Concepto**: "Magia sí. Cuento no."
+- **Estética**: todo el contenido es ilustrado; letras grandes y contundentes; alineado con la imagen de Delipop.
+- **Sin precios** en ningún post.
+
+La guía completa de marca y contenido está en [`cerebro-deliwapaa.md`](cerebro-deliwapaa.md).
 
 ## Contenido de este repositorio
 
