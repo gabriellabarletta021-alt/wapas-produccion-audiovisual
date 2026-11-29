@@ -7,6 +7,6 @@ Es la fuente de verdad de la marca: estado actual, concepto ("Magia sí. Cuento 
 Reglas que nunca se rompen:
 - Ningún post muestra precios.
 - Por ahora solo se venden crispetas Delipop; las papas Wapas todavía no están disponibles.
-- No escribir "distribuidores" ni nombrar "Delipop" en los textos como si fuéramos la marca; el empaque con su logo sí se puede mostrar.
+- No decir "distribuidores" en los textos. El empaque de Delipop con su logo sí se puede mostrar.
 - No mostrar personas reales.
 - No editar ni borrar los sellos de advertencia de los empaques.
