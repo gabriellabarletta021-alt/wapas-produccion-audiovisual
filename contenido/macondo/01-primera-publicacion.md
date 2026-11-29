@@ -1,7 +1,10 @@
 # Macondo Snacks · Publicación 01: Presentación
 
 **Objetivo:** presentar la cuenta. Que quien llegue entienda en 3 segundos qué es Macondo, qué vende y cómo pedir.
-**Formato:** carrusel de 5 imágenes, 1080 × 1350 px (4:5).
+**Formato:** carrusel de 4 imágenes, 1080 × 1350 px (4:5).
+**Diseño:** primera versión en [`01-presentacion/exportado`](01-presentacion/exportado) (fuente editable en `01-presentacion/fuente`).
+**Texto elegido:** opción C.
+**Tipografía propuesta:** Fraunces (títulos) + DM Sans (textos).
 **Precio:** no lleva. Es una publicación de presentación, no un "post estrella".
 
 ## Reglas que cumple
@@ -10,7 +13,7 @@
 - Sin personas reales.
 - Tono divertido pero formal; nada de jerga "milenial".
 - Entramos como distribuidores de unas crispetas que Cali ya conoce. No contamos la historia de la fábrica.
-- Solo crispetas. Las papas Wapas no aparecen todavía.
+- Solo crispetas: Dulces & Saladitas, Sal Marina y Cheddar Blanco. Las papas Wapas no aparecen todavía.
 - Es una foto/carrusel, así que deja libre el espacio del reel en la primera fila.
 
 ## Dirección visual

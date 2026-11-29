@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Macondo · Publicación 01</title>
+<link rel="stylesheet" href="fonts/local.css">
+<style>
+  :root {
+    --crema: #F3EDE3;
+    --arena: #E7DCC9;
+    --arena-osc: #D9CAB1;
+    --cafe: #2B2420;
+    --cafe-suave: #5E534B;
+    --rojo: #D7262B;
+    --morado: #6B2C91;
+    --azul: #1F4FA8;
+    --naranja: #E8711C;
+    --titulo: 'Fraunces', serif;
+    --texto: 'DM Sans', sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #999; font-family: var(--texto); color: var(--cafe); }
+  .slide {
+    width: 1080px; height: 1350px; position: relative; overflow: hidden;
+    background: radial-gradient(ellipse at 50% 35%, #F8F3EB 0%, var(--crema) 60%, #EDE5D8 100%);
+    margin: 0 auto 40px;
+  }
+  .marca {
+    position: absolute; top: 76px; left: 0; right: 0; text-align: center;
+    font: 600 22px/1 var(--texto); letter-spacing: .32em; text-transform: uppercase; color: var(--cafe-suave);
+  }
+  .marca b { color: var(--rojo); font-weight: 600; }
+  h1, h2 {
+    font-family: var(--titulo); font-weight: 600; text-align: center; color: var(--cafe);
+    font-variation-settings: "opsz" 144, "SOFT" 100, "WONK" 0; letter-spacing: -.01em;
+  }
+  h1 em, h2 em { font-style: normal; color: var(--rojo); }
+  .sub { font: 400 36px/1.38 var(--texto); text-align: center; color: var(--cafe-suave); }
+
+  /* 1 · Portada */
+  #s1 h1 { position: absolute; top: 168px; left: 0; right: 0; font-size: 112px; line-height: .98; }
+  #s1 .sub { position: absolute; top: 418px; left: 0; right: 0; }
+  #s1 .disco { position: absolute; width: 760px; height: 760px; border-radius: 50%; background: var(--arena); left: 160px; top: 560px; }
+  #s1 .bolsas { position: absolute; width: 880px; left: 100px; top: 570px; filter: drop-shadow(0 30px 34px rgba(60,40,20,.22)); }
+  #s1 .desliza { position: absolute; right: 84px; bottom: 64px; font: 500 24px/1 var(--texto); color: var(--cafe-suave); letter-spacing: .04em; }
+
+  /* 2 · Sabores */
+  #s2 h2 { position: absolute; top: 168px; left: 0; right: 0; font-size: 96px; line-height: 1; }
+  #s2 .bolsas { position: absolute; width: 900px; left: 90px; top: 410px; filter: drop-shadow(0 26px 30px rgba(60,40,20,.2)); }
+  #s2 .sabores { position: absolute; left: 90px; right: 90px; top: 1060px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; text-align: center; }
+  #s2 .sabores i { display: block; width: 56px; height: 6px; border-radius: 3px; margin: 0 auto 20px; }
+  #s2 .sabores h3 { font: 600 38px/1.08 var(--titulo); font-variation-settings: "opsz" 72, "SOFT" 100; margin-bottom: 12px; }
+  #s2 .sabores p { font: 400 25px/1.35 var(--texto); color: var(--cafe-suave); }
+
+  /* 3 · Cómo pedir */
+  #s3 h2 { position: absolute; top: 168px; left: 0; right: 0; font-size: 112px; line-height: 1; }
+  #s3 .pasos { position: absolute; left: 110px; right: 110px; top: 420px; display: grid; gap: 34px; }
+  #s3 .paso { background: var(--arena); border-radius: 36px; padding: 56px 56px; display: flex; align-items: center; gap: 44px; }
+  #s3 .num { font: 600 140px/.8 var(--titulo); font-variation-settings: "opsz" 144, "SOFT" 100; color: var(--rojo); width: 96px; text-align: center; }
+  #s3 .paso h3 { font: 600 44px/1.1 var(--texto); margin-bottom: 10px; }
+  #s3 .paso p { font: 400 30px/1.35 var(--texto); color: var(--cafe-suave); }
+
+  /* 4 · Pedido */
+  #s4 h2 { position: absolute; top: 290px; left: 0; right: 0; font-size: 132px; line-height: .96; }
+  #s4 .sub { position: absolute; top: 580px; left: 0; right: 0; font-size: 40px; color: var(--cafe); }
+  #s4 .pastilla { position: absolute; top: 690px; left: 50%; transform: translateX(-50%); white-space: nowrap;
+    border: 2px solid var(--arena-osc); border-radius: 999px; padding: 20px 40px; font: 500 28px/1 var(--texto); color: var(--cafe-suave); }
+  #s4 .personaje { position: absolute; width: 440px; left: 320px; bottom: -70px; filter: drop-shadow(0 -8px 22px rgba(60,40,20,.12)); }
+</style>
+</head>
+<body>
+
+<section class="slide" id="s1">
+  <div class="marca">Macondo <b>·</b> Snacks</div>
+  <h1>Bienvenidos<br>a <em>Macondo</em></h1>
+  <p class="sub">Las crispetas que ya conoces,<br>ahora a un mensaje de distancia.</p>
+  <div class="disco"></div>
+  <img class="bolsas" src="pack-delipop.png" alt="Crispetas Delipop en tres sabores">
+  <div class="desliza">Desliza →</div>
+</section>
+
+<section class="slide" id="s2">
+  <div class="marca">Macondo <b>·</b> Snacks</div>
+  <h2>Tres sabores<br>para elegir</h2>
+  <img class="bolsas" src="pack-delipop.png" alt="">
+  <div class="sabores">
+    <div><i style="background:var(--morado)"></i><h3>Dulces &amp; Saladitas</h3><p>Dulce y sal<br>en cada puñado</p></div>
+    <div><i style="background:var(--azul)"></i><h3>Sal<br>Marina</h3><p>La clásica,<br>ligera y crocante</p></div>
+    <div><i style="background:var(--naranja)"></i><h3>Cheddar<br>Blanco</h3><p>Con todo el sabor<br>del queso</p></div>
+  </div>
+</section>
+
+<section class="slide" id="s3">
+  <div class="marca">Macondo <b>·</b> Snacks</div>
+  <h2>Pedir es fácil</h2>
+  <div class="pasos">
+    <div class="paso"><div class="num">1</div><div><h3>Escríbenos</h3><p>Por mensaje directo<br>o WhatsApp</p></div></div>
+    <div class="paso"><div class="num">2</div><div><h3>Elige tus sabores</h3><p>Y la cantidad de packs<br>que quieras</p></div></div>
+    <div class="paso"><div class="num">3</div><div><h3>Recíbelo en casa</h3><p>Domicilios en Cali y envíos<br>a otras ciudades</p></div></div>
+  </div>
+</section>
+
+<section class="slide" id="s4">
+  <div class="marca">Macondo <b>·</b> Snacks</div>
+  <h2>Haz tu<br><em>pedido</em> hoy</h2>
+  <p class="sub">Escríbenos por DM o WhatsApp</p>
+  <div class="pastilla">Domicilios en Cali · Envíos a otras ciudades</div>
+  <!-- Personaje crispeta (versión discreta, provisional): solo se asoma desde abajo -->
+  <svg class="personaje" viewBox="0 0 400 330" aria-hidden="true">
+    <g fill="#FFF9EE" stroke="#E6D6BC" stroke-width="3">
+      <circle cx="110" cy="200" r="78"/>
+      <circle cx="290" cy="200" r="78"/>
+      <circle cx="200" cy="230" r="110"/>
+      <circle cx="150" cy="140" r="68"/>
+      <circle cx="250" cy="140" r="68"/>
+    </g>
+    <g fill="#F2D58C" opacity=".55">
+      <ellipse cx="96" cy="230" rx="26" ry="18"/>
+      <ellipse cx="300" cy="248" rx="22" ry="15"/>
+    </g>
+    <g fill="#2B2420">
+      <ellipse cx="168" cy="196" rx="13" ry="18"/>
+      <ellipse cx="232" cy="196" rx="13" ry="18"/>
+    </g>
+    <g fill="#fff"><circle cx="172" cy="189" r="4.5"/><circle cx="236" cy="189" r="4.5"/></g>
+    <path d="M114 118 C 120 40, 280 40, 286 118 Z" fill="#D7262B"/>
+    <path d="M200 52 L 200 118" stroke="#B51E22" stroke-width="3"/>
+    <path d="M262 112 C 320 100, 372 112, 384 132 C 340 138, 290 132, 258 124 Z" fill="#B51E22"/>
+    <circle cx="200" cy="50" r="8" fill="#B51E22"/>
+  </svg>
+</section>
+
+</body>
+</html>
