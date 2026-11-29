@@ -1,0 +1,221 @@
+# Cerebro Deliwapaa — Wapas, Delipop y Macondo
+
+Actualizado: 2026-11-29 · Gabriella Barletta
+
+> Todo lo que hemos trabajado en este proyecto, en un solo lugar. Las decisiones más recientes van primero; el historial de lo descartado queda al final como referencia.
+
+## 1. Dónde estamos hoy (nov 2026)
+
+- **La marca activa es Macondo**: cuenta de ventas en Cali de los productos de la fábrica **Macondo Tropical Foods SAS** (crispetas Delipop, papas Wapas y quizás más productos de la fábrica).
+- **Lanzamiento**: estaba planeado para el 13 de noviembre de 2026; a fin de noviembre la cuenta sigue sin publicar y el primer carrusel está en diseño.
+- **Arranca vendiendo solo crispetas (packs)**; las papas y otros productos se suman después.
+- **Sin pauta por ahora**: no se invierte en ads todavía.
+- **deliwapas ya no existe**: se descartó en octubre 2026.
+- **WhatsApp Business de Macondo Snacks**: canal de venta a clientes revendedores (p. ej. Crisp Petas).
+- **Las papas Wapas todavía no se venden**: no hay producto. Aunque la cuenta cambie de nombre, por ahora solo se venden crispetas Delipop.
+
+## Concepto y estrategia de la cuenta (29 nov 2026)
+
+### Nombre y rol de cada marca
+
+- **Usuario**: @macondosnacks.co (la actual @papaswapas renombrada).
+- **Nombre del perfil** (propuesta): *"Delipop y Wapas · Cali"*, para que la busquen por las marcas que la gente ya conoce.
+- **Biografía** (propuesta): *"Crispetas Delipop y papas Wapas en Cali · Pide por WhatsApp 👇"*. Mientras no haya papas, mencionar Wapas como *pronto*.
+- **Macondo es la marca sombrilla**: aparece solo como firma pequeña. Los protagonistas son los productos.
+- **Por ahora solo se venden crispetas.** Las papas Wapas se suman cuando haya producto; ahí se rehacen sus posts informativos con el nuevo nivel.
+
+### El concepto: "Magia sí. Cuento no."
+
+- **Magia** = Macondo y el realismo mágico: el sabor, los planes, lo visual.
+- **Sin cuento** = viene del *"No comas más cuento"* de Wapas: lo que dice el paquete es lo que hay.
+- Cada post responde a la pregunta del consumidor: *"¿por qué estas y no las del supermercado?"*
+
+**Razones del catálogo para usar en los posts:**
+
+- Cocción artesanal en ollas pequeñas y curadas, con recetas tradicionales.
+- Primera marca en Colombia con crispetas dulces y saladas, hace 10 años.
+- Queso cheddar rojo y mantequilla de verdad, sin colorantes ni sabores artificiales; sin tartrazina ni glutamato monosódico.
+- Wapas (cuando haya papas): aceite de girasol prensado en frío, sin TBHQ, certificación kosher.
+
+### Pilares de contenido
+
+| Lo que piensa el consumidor | Pilar | Cómo se ve |
+|---|---|---|
+| "Esto me detuvo el scroll" | **La magia** (los planes) | Realismo mágico fotográfico; letras gigantes |
+| "¿Y qué tienen de especial?" | **Sin cuento** (ingredientes) | Un ingrediente de verdad como héroe; editorial y limpio |
+| "¿Cómo se hacen?" | **Hecho en olla pequeña** (proceso) | Ollas, caramelo, sal marina, 10 años como pioneros |
+| "¿Cómo sé qué estoy comiendo?" | **Lee la etiqueta** (educación) | Carruseles editoriales con datos claros, sin clip-art |
+| "Bueno, lo quiero" | **El antojo** | Producto apetitoso y cómo pedir: enlace del perfil → web → WhatsApp, sin precios |
+
+### Sistema visual
+
+- **Constante**: las letras grandes y contundentes (inspiración: feed de Coca-Cola), la serif negra con el acento manuscrito en rojo, las mariposas amarillas y el fondo crema con grano.
+- **Registro "magia"**: fotomontaje fotorrealista (versión B del primer post: lluvia de crispetas sobre Cali).
+- **Registro "sin cuento"**: collage editorial (versión A del primer post).
+- **El color viene de los empaques**, muy coloridos, más un acento distinto por post.
+
+### Cuidados con los mensajes
+
+- No construir el concepto sobre "saludable" para las crispetas: las Dulces & Saladas tienen sellos de exceso de azúcares y grasas saturadas. Sí se puede hablar de ingredientes de verdad y proceso artesanal.
+- Verificar antes de reutilizar frases de "únicos" ("las únicas papas sin sellos", "las únicas kosher en Colombia"): la publicidad tiene que poder sustentarse y esos datos pueden haber cambiado desde 2023.
+- No editar ni borrar los sellos de advertencia de los empaques en los diseños.
+
+### Primer post y transición
+
+- Titular propuesto para el primer carrusel: **"Volvimos. Y no venimos solos."** Le habla a quien seguía a Wapas y presenta las crispetas como la novedad. Cierre: *"Magia sí. Cuento no."* con la firma pequeña de Macondo.
+- Orden de la transición: 1) archivar (no borrar) los posts viejos; 2) cambiar usuario, nombre, biografía, enlace y destacadas (*Cómo pedir*, *Delipop*, *Sin cuento*, *Wapas (pronto)*); 3) 2 o 3 días de historias explicando el cambio; 4) lanzar la primera fila (ver el ejemplo de filas más abajo).
+
+### Tipos de post
+
+| Tipo | Qué cuenta | Pilar | Formatos | ¿Para ads? |
+|---|---|---|---|---|
+| **Sabor protagonista** | Un solo sabor por post: qué lo hace especial y con qué plan va (Dulces & Saladas, Azúcar morena, Queso cheddar, De película, Sal marina) | Sin cuento / El antojo | Foto, carrusel, reel | Opcional |
+| **Capítulo de la historia** | Una escena de la saga de realismo mágico (la lluvia de crispetas, Cali, diciembre); cada post continúa el anterior | La magia | Carrusel, reel | No |
+| **Beneficio de verdad** | Un beneficio concreto y sustentado por el catálogo: cheddar real, mantequilla de verdad, sin tartrazina ni glutamato | Sin cuento | Carrusel, foto | Opcional |
+| **Hecho en olla pequeña** | Proceso artesanal, recetas tradicionales, 10 años como pioneros del dulce y sal | Proceso | Reel, carrusel | No |
+| **Lee la etiqueta** | Educación: cómo leer ingredientes y qué significan | Educación | Carrusel | No |
+| **El plan** | Un momento de consumo: novena, película, oficina, paseo, lonchera, fiesta | La magia / El antojo | Foto, reel | Opcional |
+| **Pide en la web** (conversión) | Que hay página web, que ahí están los packs y cómo pedir: web → botón de WhatsApp; domicilio en Cali y envíos | El antojo | Foto, carrusel, reel | **Sí: son los posts para pautar** |
+| **Temporada** | Fechas especiales: Navidad, velitas, amor y amistad, Halloween, partidos | La magia | Cualquiera | Según la fecha |
+| **Comunidad** | Reacciones reales de clientes y revendedores, compartidas con permiso (nunca reseñas inventadas) | El antojo | Foto, reel | No |
+
+Cuando haya papas, se suma **Wapas pronto / Wapas llegaron** como tipo de lanzamiento.
+
+### Reglas de los posts de conversión (los que se pautarán)
+
+- Se tienen que entender sin conocer la cuenta: un anuncio le llega a gente que nunca nos ha visto.
+- Muestran el producto y el empaque de forma apetitosa.
+- Dicen **qué** (crispetas Delipop), **dónde** (Cali y envíos a otras ciudades) y **cómo** (página web → botón de WhatsApp), con la dirección web visible.
+- Pueden contar que hay packs en la web, **sin precios**.
+- Llamado a la acción con verbo: *"Haz tu pedido en…"*, *"Entra y pide…"*.
+- Una sola idea por post y la misma estética de la marca: venden sin verse a volante.
+
+### Ritmo del feed
+
+- **Cada fila = 3 posts: 1 reel + 2 fotos o carruseles.** El reel puede ser de cualquier tipo (historia, proceso, sabor, plan o conversión), pero solo uno por fila.
+- Regla práctica: **de cada 3 publicaciones, una es reel, siempre en la misma posición del ciclo.** No borrar ni archivar posts ya publicados, porque eso corre toda la cuadrícula y desarma las filas.
+- Mezcla sugerida por fila: 1 reel + 1 post de valor (sabor, beneficio, proceso o etiqueta) + 1 post rotativo (historia, plan, temporada, comunidad o conversión).
+- **Conversión**: al menos 1 post dedicado cada 2 filas, y todas las descripciones cierran con la ruta enlace del perfil → web → WhatsApp.
+- Conviene que algunos posts de conversión sean reels, porque se pueden pautar en Reels y en Historias.
+
+### Ejemplo de las primeras 3 filas
+
+| Fila | Post | Tipo | Formato |
+|---|---|---|---|
+| 1 | "Volvimos. Y no venimos solos." | Capítulo de la historia | Carrusel |
+| 1 | La lluvia de crispetas sobre Cali | Capítulo de la historia | **Reel** |
+| 1 | "Ya puedes pedir tus crispetas en nuestra web" | Pide en la web | Foto |
+| 2 | Dulces & Saladas: las primeras del país, hace 10 años | Sabor protagonista | Foto |
+| 2 | Hechas en olla pequeña | Hecho en olla pequeña | **Reel** |
+| 2 | La novena no está completa sin… | El plan | Carrusel |
+| 3 | Cheddar rojo de verdad, sin colorantes | Beneficio de verdad | Carrusel |
+| 3 | Pide en 3 pasos: web → WhatsApp → a tu casa | Pide en la web | **Reel** |
+| 3 | Noche de velitas | Temporada | Foto |
+
+## 2. Mapa de marcas y cuentas
+
+| Marca / cuenta | Qué es | Estado |
+|---|---|---|
+| **Macondo Tropical Foods** (perfil) / **@macondosnacks.co** (usuario) | Cuenta de ventas: venta directa de los productos de la fábrica | Por lanzar; será la cuenta @papaswapas renombrada |
+| **@delipopgourmet** | Cuenta principal de Delipop: reconocimiento de marca, poca venta directa | Existente; la cuenta de ventas debe ir alineada con su imagen |
+| **@papaswapas** | Instagram de Wapas, con mucho contenido ya publicado sobre las papas | Inactiva; se transforma en la cuenta de Macondo (cambio de usuario) |
+| **Wapas** | Marca de chips de papa premium; proyecto de grado | Activa |
+| ~~deliwapas~~ | Tienda que iba a reunir Wapas + Delipop | Descartada (oct 2026) |
+| ~~@crispetasdelipop~~ | Perfil secundario planeado como distribuidora de Delipop en Cali | Reemplazado por Macondo |
+
+> ✅ **Decidido (29 nov 2026)**: la cuenta @papaswapas se transforma en la de Macondo y cambia su usuario a **@macondosnacks.co**; conserva seguidores e historial. Nombre de perfil propuesto: *"Delipop y Wapas · Cali"*.
+
+## 3. Línea de tiempo de decisiones
+
+- **Ago 2026** — Pedido de 200 unidades de Wapas para lanzamiento y prueba de mercado.
+- **Sep 2026** — Se elige el diseño definitivo del personaje crispeta (hecho con Leonardo). Se trabaja el rediseño del logo de deliwapas.
+- **3 oct 2026** — La cuenta de ventas deja de llamarse Delipop; tomará un nombre derivado de la fábrica, Macondo Tropical Foods SAS.
+- **10 oct 2026** — Usuario de Instagram: **@macondosnacks.co**; nombre del perfil: **Macondo Tropical Foods** (idea del hermano).
+- **Oct 2026** — Se descarta deliwapas. Macondo empieza solo con crispetas. Por ahora no aparecen personas reales en los videos.
+- **Fin oct 2026** — Se menciona trabajar Macondo con la cuenta @papaswapas.
+- **13 nov 2026** — Fecha planeada de lanzamiento de la cuenta Macondo (no se llegó a publicar).
+- **28-29 nov 2026** — Ningún post con precio; concepto "Magia sí. Cuento no."; @papaswapas se renombra a @macondosnacks.co; tipos de post y ritmo del feed definidos.
+- **Nov 2026** — Reglas del feed definidas (ver sección 4). Sin ads por ahora.
+
+## 4. Estrategia de contenido de Macondo
+
+**Feed**
+- Estética **neutra**.
+- **Máximo 1 video/reel por fila**; el resto, fotos o carruseles.
+- Los posts que se pautarán con ads son los de conversión ("Pide en la web"), en cualquier formato; ver "Tipos de post" y "Ritmo del feed".
+
+**Precios en las publicaciones**
+- Ningún post muestra precios (decisión del 28 nov 2026); los precios se dan solo por WhatsApp. Los posts de conversión sí pueden contar que hay packs disponibles en la web, sin precio.
+
+**Personas en el contenido**
+- Por ahora **no aparecen personas reales** en los videos (puede cambiar después).
+
+**Alineación**
+- La imagen debe ir en línea con @delipopgourmet.
+
+## 5. Tono de marca
+
+- Divertida pero a la vez **muy formal**; espontánea y un poco relajada.
+- **Evitar copys que suenen "muy milenial".**
+- No resaltar la historia de la fábrica familiar: la entrada es como distribuidores de unas crispetas que ya tienen recordación en Cali.
+
+## 6. Productos y precios
+
+### Crispetas Delipop
+- Las produce la fábrica familiar; los pedidos se le hacen al hermano.
+- **Costo**: $1.200 por crispeta (precio del hermano).
+- **Precio máximo al consumidor final**: $3.500 por crispeta.
+- Idea de combos por ocasión (planteada para deliwapas): **Combo Lunch** (7), **Combo Parche** (12) y **Combo Fiesta** (19).
+- Venta por DM de Instagram (y página web en el plan original), con domicilio; envíos también a otras ciudades.
+
+### Wapas (chips de papa premium)
+- Proyecto de grado con dos entregables: **plan de negocio** y **estrategia digital**.
+- Formato: bolsas de **100 g**.
+- 5 sabores:
+  - **Sal de los Andes** — de los más vendidos
+  - **BBQ Dulce** — de los más vendidos
+  - **Queso Crema Jalapeño** — el polémico: o lo aman o lo odian
+  - **Aceite de Oliva y Romero** — apetecido, no polémico
+  - **Sal y Vinagre** — apetecido, no polémico
+- **Pedido de lanzamiento (ago 2026, 200 und.)**: BBQ 55 · Sal de los Andes 50 · Sal y Vinagre 35 · Aceite de Oliva y Romero 35 · Queso Crema Jalapeño 25.
+
+## 7. Identidad visual
+
+**Personaje crispeta**
+- Crispeta animada con personalidad, protagonista del contenido, con una historia de su vida en cada post.
+- Estilo: caricatura expresiva y colorida con rasgos realistas (toon clásico mezclado con realidad).
+- Tierno; sabor dulce y saladito; lleva **gorra roja**.
+- Se presentaba con teasers de expectativa.
+
+**Logo (trabajo de sep 2026, para deliwapas)**
+- Base: letras manuscritas con tagline "Macondo Tropical Foods" sobre fondo negro.
+- Se quería quitar el anillo arcoíris.
+- Buscaba chispa, diversión, recordación y adaptabilidad a varias presentaciones.
+- Símbolo favorito: **crispeta con la gorra roja dentro de un círculo amarillo**.
+
+> 💡 Con el cambio a Macondo, el personaje y el símbolo de la crispeta con gorra se pueden reutilizar; queda por decidir si siguen siendo parte de la identidad nueva.
+
+## 8. Personas y roles
+
+- **Gabriella** — dirige marca, contenido, redes y ventas.
+- **Hermano** — producción; a él se le pasan los pedidos (cantidades por sabor). Propuso el nombre Macondo Tropical Foods para el perfil.
+- **Papá** — dueño de la fábrica que produce las crispetas.
+
+## 9. Pendientes y preguntas abiertas
+
+- [x] Confirmar cuál cuenta de Instagram es la de Macondo → @papaswapas renombrada a @macondosnacks.co.
+- [ ] Confirmar el nombre de perfil y la biografía propuestos, y hacer el cambio de usuario a @macondosnacks.co.
+- [ ] Verificar si siguen vigentes las frases de "únicos" antes de reutilizarlas.
+- [ ] Elegir entre la versión A (collage) y la versión B (lluvia de crispetas) del primer carrusel, con el nuevo titular "Volvimos. Y no venimos solos."
+- [ ] Definir el costo de envío / domicilio.
+- [ ] Decidir si los combos (Lunch, Parche, Fiesta) pasan a Macondo y a qué precio.
+- [ ] Decidir si el personaje crispeta y el símbolo de la gorra roja siguen en la identidad de Macondo.
+- [ ] Elegir cuándo sumar las papas Wapas a la cuenta de ventas.
+- [ ] Decidir cuándo empezar con ads (sobre los posts de conversión "Pide en la web").
+
+## 10. Historial: deliwapas (descartada)
+
+- Iba a ser la tienda en Cali que reuniera Wapas y Delipop, con Instagram como canal principal.
+- Entraba vendiendo solo crispetas y luego sumaría Wapas y otros productos.
+- Comunicación de expectativa, centrada en combos por ocasión.
+- Se desistió en octubre 2026; Wapas y Delipop siguen en cuentas aparte y la venta pasó a Macondo.
