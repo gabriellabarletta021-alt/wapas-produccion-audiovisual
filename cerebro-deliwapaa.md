@@ -81,7 +81,7 @@ Nombre del estilo: **"Macondo mágico"**, ilustración vectorial editorial con v
 
 - Titular propuesto para el primer carrusel: **"Volvimos. Y no venimos solos."** Le habla a quien seguía a Wapas y presenta las crispetas como la novedad. Cierre: *"Magia sí. Cuento no."* con la firma pequeña de Macondo.
 - Orden de la transición: 1) archivar (no borrar) los posts viejos; 2) cambiar usuario, nombre, biografía, enlace y destacadas (*Cómo pedir*, *Delipop*, *Sin cuento*, *Wapas (pronto)*); 3) 2 o 3 días de historias explicando el cambio; 4) lanzar la primera fila (ver el ejemplo de filas más abajo).
-- **Carrusel ilustrado (versión B)**: es el favorito. Cuenta la historia de diciembre ("Volvimos.", "Diciembre en Cali tiene sus rituales", "…y ese antojo", "Para los planes que valen la pena", "Tus crispetas favoritas vuelven a estar cerca") sobre una Cali ilustrada de noche con lluvia de crispetas. Falta decidir si sale como primer post con ajustes o después.
+- **Carrusel ilustrado (versión B)**: es el favorito. Cuenta la historia de diciembre ("Volvimos.", "Diciembre en Cali tiene sus rituales", "…y ese antojo", "Para los planes que valen la pena", "Tus crispetas favoritas vuelven a estar cerca") sobre una Cali ilustrada de noche con lluvia de crispetas. **Decidido (29 nov 2026): es el primer post (1 de diciembre)**, con ajustes: lámina 1 con *"y no venimos solos."*, logo de Macondo pequeño en la lámina 5 con el empaque como protagonista, *"Magia sí. Cuento no."* en la lámina 6, mejor dibujo de La Ermita y "antojo" legible.
 
 ### Tipos de post
 
@@ -120,8 +120,8 @@ Cuando haya papas, se suma **Wapas pronto / Wapas llegaron** como tipo de lanzam
 
 | Fila | Post | Tipo | Formato |
 |---|---|---|---|
-| 1 | "Volvimos. Y no venimos solos." | Capítulo de la historia | Carrusel |
-| 1 | La lluvia de crispetas sobre Cali | Capítulo de la historia | **Reel** |
+| 1 | Carrusel ilustrado "Volvimos. Y no venimos solos." (Cali de noche con lluvia de crispetas) | Capítulo de la historia | Carrusel |
+| 1 | La misma ilustración animada: crispetas cayendo sobre Cali | Capítulo de la historia | **Reel** |
 | 1 | "Ya puedes pedir tus crispetas en nuestra web" | Pide en la web | Foto |
 | 2 | Dulces & Saladas: las primeras del país, hace 10 años | Sabor protagonista | Foto |
 | 2 | Hechas en olla pequeña | Hecho en olla pequeña | **Reel** |
@@ -224,7 +224,7 @@ Cuando haya papas, se suma **Wapas pronto / Wapas llegaron** como tipo de lanzam
 - [x] Confirmar cuál cuenta de Instagram es la de Macondo → @papaswapas renombrada a @macondosnacks.co.
 - [ ] Confirmar el nombre de perfil y la biografía propuestos, y hacer el cambio de usuario a @macondosnacks.co.
 - [ ] Verificar si siguen vigentes las frases de "únicos" antes de reutilizarlas.
-- [ ] Decidir cómo sale el carrusel ilustrado (versión B, el favorito): como primer post con ajustes, o después del post "Volvimos. Y no venimos solos."
+- [x] Decidir cómo sale el carrusel ilustrado → primer post del 1 de diciembre, con ajustes.
 - [ ] Definir el costo de envío / domicilio.
 - [ ] Decidir si los combos (Lunch, Parche, Fiesta) pasan a Macondo y a qué precio.
 - [ ] Decidir si el personaje crispeta y el símbolo de la gorra roja siguen en la identidad de Macondo.
