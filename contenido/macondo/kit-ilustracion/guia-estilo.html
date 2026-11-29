@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Guía de estilo · Macondo mágico</title>
+<!-- Guía de estilo de una lámina (1080 × 1350). Exportar: node render.js -->
+<link rel="stylesheet" href="kit.css">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { width: 1080px; height: 1350px; position: relative; overflow: hidden; }
+  svg#s { position: absolute; left: 0; top: 0; }
+  .abs { position: absolute; z-index: 20; }
+  .et { font: 500 15px/1 'DM Mono', monospace; letter-spacing: .2em; text-transform: uppercase; color: rgba(255,244,226,.7); }
+  .tx { font: 400 19px/1.42 'DM Sans'; color: rgba(255,244,226,.9); }
+  .tx b { color: var(--mk-crema); font-weight: 600; }
+  .sw { display: inline-block; width: 74px; margin-right: 10px; vertical-align: top; }
+  .sw i { display: block; height: 62px; border-radius: 8px; margin-bottom: 6px; box-shadow: 0 8px 18px rgba(10,5,30,.35); }
+  .sw span { font: 400 12px/1.3 'DM Mono', monospace; color: rgba(255,244,226,.75); }
+  .no { color: #FF9B8A; }
+  .si { color: #9BE3C8; }
+</style>
+</head>
+<body class="mk-noche">
+<svg id="s" width="1080" height="1350" viewBox="0 0 1080 1350"></svg>
+
+<div class="abs" style="left:70px;top:58px">
+  <div class="et">Macondo Tropical Foods · Guía de estilo</div>
+  <div class="mk-titular" style="font-size:98px;line-height:.92;margin-top:16px">Macondo</div>
+  <div class="mk-script" style="font-size:96px;margin:-6px 0 0 180px;transform:rotate(-4deg)">mágico</div>
+</div>
+
+<div class="abs" style="left:70px;top:330px;width:520px">
+  <div class="et">01 · Técnica</div>
+  <p class="tx" style="margin-top:12px"><b>Vector editorial con volumen suave.</b> Formas planas con 2 o 3 tonos por forma y <b>sin contornos negros</b>. Degradados solo en cielos y luces. Grano fino en toda la pieza. Esquinas levemente redondeadas.</p>
+  <div class="et" style="margin-top:28px">02 · Realismo mágico</div>
+  <p class="tx" style="margin-top:12px">Lo cotidiano dibujado con fidelidad (La Ermita, Cristo Rey, Tres Cruces, San Antonio) y <b>un solo elemento imposible por pieza</b>: crispetas que llueven, flotan o son gigantes. El producto, siempre un poco más grande y luminoso.</p>
+  <div class="et" style="margin-top:28px">03 · Luz</div>
+  <p class="tx" style="margin-top:12px">Siempre una fuente cálida con resplandor: luces navideñas, faroles, ventanas, luna. Cada plano lejano es más claro y cálido; cada plano cercano, más oscuro.</p>
+</div>
+
+<div class="abs" style="left:640px;top:330px;width:380px">
+  <div class="et">04 · Set fijo de crispetas</div>
+  <p class="tx" style="margin-top:12px">Crema con borde caramelo, volumen suave, cáscara tostada y <b>un solo brillo</b>. Tres profundidades: lejos, medio, cerca.</p>
+</div>
+
+<div class="abs" style="left:70px;top:900px;width:520px">
+  <div class="et">05 · Paleta</div>
+  <div style="margin-top:14px">
+    <div class="sw"><i style="background:#16163A"></i><span>#16163A<br>noche</span></div><div class="sw"><i style="background:#3A2A62"></i><span>#3A2A62<br>cielo</span></div><div class="sw"><i style="background:#B85C86"></i><span>#B85C86<br>rosa</span></div><div class="sw"><i style="background:#FFD7A0"></i><span>#FFD7A0<br>horizonte</span></div><div class="sw"><i style="background:#FFF4E2"></i><span>#FFF4E2<br>crema</span></div><div class="sw"><i style="background:#FFC93C"></i><span>#FFC93C<br>amarillo</span></div>
+  </div>
+  <p class="tx" style="margin-top:10px">Registro "sin cuento": fondo crema con la manuscrita en rojo #E1402B. El color extra lo pone el empaque de cada sabor.</p>
+</div>
+
+<div class="abs" style="left:640px;top:900px;width:380px">
+  <div class="et">06 · Letras</div>
+  <div class="mk-titular" style="font-size:58px;line-height:1;margin-top:14px">Fraunces 640</div>
+  <div class="mk-script" style="font-size:52px;line-height:1.2">acento manuscrito</div>
+  <p class="tx" style="margin-top:4px">Titulares gigantes, una idea por lámina. Siempre por delante de los monumentos.</p>
+</div>
+
+<div class="abs tx" style="left:70px;top:1222px;width:950px;font-size:17px">
+  <span class="si">Sí:</span> el kit (kit.js), luz cálida, grano, empaque real con resplandor sin tocar sus sellos. &nbsp;
+  <span class="no">No:</span> fotos de la ciudad, clip-art, iconos genéricos, 3D plástico, contornos negros, personas reales, precios.
+</div>
+<div class="mk-grano"></div>
+
+<script src="kit.js"></script>
+<script>
+MK.iniciar();
+const s = document.getElementById('s');
+const { el, P } = MK;
+MK.cielo(s, 1080, 1350, { paradas: [[0, '#1B1940'], [.55, '#2B2150'], [.85, '#3A2A5E'], [1, '#4A3168']] });
+MK.estrellas(s, 0, 0, 1080, 320, 90, 3);
+MK.luna(s, 960, 110, 40);
+// crispetas en tres profundidades
+MK.crispetaEn(s, 690, 560, 9, 20, 3, 'lejos');
+MK.crispetaEn(s, 722, 528, 7, 50, 6, 'lejos');
+MK.crispetaEn(s, 780, 560, 22, 30, 1, 'medio');
+MK.crispetaEn(s, 900, 545, 58, -12, 2, 'cerca');
+[['lejos', 705], ['medio', 780], ['cerca', 900]].forEach(([t, x]) => { const e = el('text', { x, y: 640, fill: 'rgba(255,244,226,.6)', 'font-family': 'DM Mono', 'font-size': 14, 'text-anchor': 'middle' }, s); e.textContent = t; });
+// mini escena: Ermita entre samanes, con luz cálida
+const g = el('g', {}, s);
+MK.saman(g, 700, 880, 120, 140, 4, { luces: 6 });
+MK.saman(g, 1000, 880, 120, 150, 6, { luces: 6 });
+MK.ermita(g, 850, 880, .17);
+MK.rio(g, 620, 1080, 878, 900, [[850, 40]]);
+MK.mariposa(s, 655, 740, 30, -14);
+</script>
+</body>
+</html>

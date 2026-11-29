@@ -1,0 +1,33 @@
+/* Kit "Macondo mágico": tipografía y grano compartidos.
+   Importar desde cada pieza:  <link rel="stylesheet" href="RUTA/kit-ilustracion/kit.css"> */
+@import url("fuentes/fonts.css");
+
+:root {
+  --mk-crema: #FFF4E2;
+  --mk-amarillo: #FFC93C;
+  --mk-rojo: #E1402B;
+  --mk-tinta: #1E1813;
+  --mk-noche: #2A1E44;
+  --mk-display: 'Fraunces', serif;
+  --mk-script: 'Pinyon Script', cursive;
+  --mk-sans: 'DM Sans', sans-serif;
+}
+
+/* Grano fino en toda la pieza (para que se sienta impresa) */
+.mk-grano {
+  position: absolute; inset: 0; pointer-events: none; mix-blend-mode: overlay; opacity: .28; z-index: 90;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 .8 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+
+/* Titular: serif grande y contundente */
+.mk-titular {
+  font-family: var(--mk-display); font-weight: 640; letter-spacing: -.035em;
+  font-variation-settings: "opsz" 144, "SOFT" 100, "WONK" 1;
+}
+/* Acento manuscrito (amarillo sobre noche, rojo sobre crema) */
+.mk-script { font-family: var(--mk-script); font-weight: 400; }
+.mk-apoyo { font-family: var(--mk-sans); }
+
+/* Sobre la noche: texto crema y manuscrita amarilla con sombra suave para separarlos del cielo */
+.mk-noche .mk-titular, .mk-noche .mk-apoyo { color: var(--mk-crema); text-shadow: 0 8px 40px rgba(20, 10, 40, .45); }
+.mk-noche .mk-script { color: var(--mk-amarillo); -webkit-text-stroke: 2.5px var(--mk-amarillo); text-shadow: 0 6px 30px rgba(20, 10, 40, .55); }

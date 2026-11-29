@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Kit Macondo mágico · Catálogo</title>
+<!-- Hoja de catálogo del kit (2160 × 2700). Exportar: node render.js -->
+<link rel="stylesheet" href="kit.css">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { width: 2160px; height: 2700px; position: relative; overflow: hidden; }
+  svg { position: absolute; left: 0; top: 0; }
+  .rot { position: absolute; font: 500 22px/1 'DM Mono', monospace; letter-spacing: .18em; text-transform: uppercase; color: rgba(255,244,226,.7); z-index: 50; }
+  h1 { position: absolute; left: 90px; top: 70px; font-size: 120px; line-height: .9; z-index: 50; }
+  .sub { position: absolute; left: 96px; top: 210px; font-size: 96px; z-index: 50; transform: rotate(-3deg); }
+</style>
+</head>
+<body class="mk-noche">
+<svg id="s" width="2160" height="2700" viewBox="0 0 2160 2700"></svg>
+<h1 class="mk-titular" style="color:var(--mk-crema)">Kit de ilustración</h1>
+<div class="sub mk-script">Macondo mágico</div>
+<div class="rot" style="left:96px;top:380px">01 · Set fijo de crispetas (variantes 0–9)</div>
+<div class="rot" style="left:96px;top:820px">02 · Monumentos de Cali</div>
+<div class="rot" style="left:1250px;top:820px">03 · La Ermita</div>
+<div class="rot" style="left:96px;top:1620px">04 · Ciudad · San Antonio</div>
+<div class="rot" style="left:96px;top:2160px">05 · Vegetación · Luces · Cielo · Mariposas</div>
+<div class="mk-grano"></div>
+<script src="kit.js"></script>
+<script>
+MK.iniciar();
+const s = document.getElementById('s');
+const { el, P } = MK;
+MK.cielo(s, 2160, 2700, { paradas: [[0, '#1B1940'], [.6, '#2E2350'], [1, '#3A2A5E']] });
+MK.estrellas(s, 0, 0, 2160, 2700, 260, 4);
+
+// 01 crispetas
+for (let i = 0; i < 10; i++) MK.crispeta(s, 190 + (i % 5) * 390, 520 + Math.floor(i / 5) * 180 + (i % 2) * 20, 72, i * 23, i, { filtro: 'mk-sombra' });
+for (let i = 0; i < 10; i++) { const t = el('text', { x: 190 + (i % 5) * 390 + 90, y: 470 + Math.floor(i / 5) * 180, fill: 'rgba(255,244,226,.5)', 'font-family': 'DM Mono', 'font-size': 20 }, s); t.textContent = i; }
+
+// 02 monumentos
+const g2 = el('g', {}, s);
+MK.cordon(g2, MK.perfil(1560, [[340, 420, 260]], 6, 3), 60, 640, 1560, P.cerros);
+MK.cristoRey(g2, 340, MK.perfil(1560, [[340, 420, 260]], 6, 3)(340) + 6, 1.6);
+MK.cordon(g2, MK.perfil(1560, [[880, 380, 240]], 6, 4), 640, 1140, 1560, P.cerrosLuz);
+MK.tresCruces(g2, 880, MK.perfil(1560, [[880, 380, 240]], 6, 4)(880) + 6, 1.4);
+MK.farol(g2, 1100, 1560, 160);
+
+// 03 Ermita junto al río con samanes
+const g3 = el('g', {}, s);
+MK.ermita(g3, 1640, 1500, .62);
+MK.saman(g3, 1290, 1520, 300, 330, 3, { luces: 18 });
+MK.saman(g3, 1990, 1520, 300, 360, 5, { luces: 18 });
+MK.palma(g3, 1170, 1520, 380, -20, 2);
+MK.rio(g3, 1150, 2100, 1510, 1590, [[1640, 160]]);
+
+// 04 ciudad y San Antonio
+const g4 = el('g', {}, s);
+const r4 = MK.azar(9);
+[[100, 150, 1880, P.ciudad[0], { luces: true }], [270, 130, 1820, P.ciudad[1], { tanque: true, nieve: .8 }], [420, 170, 1760, P.ciudad[2], { antena: 50 }],
+ [610, 120, 1850, P.ciudad[0], { remate: 26, nieve: 1 }]]
+  .forEach(([x, w, top, color, o]) => MK.edificio(g4, x, w, top, 2080, { color, azar: r4, ...o }));
+MK.capillaSanAntonio(g4, 1020, 2080, { nieve: .7 });
+MK.casaColonial(g4, 1180, 2080, 190, 150, { muro: P.muros[0], nieve: .85 });
+MK.casaColonial(g4, 1400, 2080, 160, 130, { muro: P.muros[3], nieve: .85 });
+MK.casaColonial(g4, 1590, 2080, 210, 170, { muro: P.muros[2] });
+MK.monton(g4, 1830, 2100, 2085, .8, 3);
+
+// 05 vegetación, luces, cielo, mariposas
+const g5 = el('g', {}, s);
+MK.saman(g5, 250, 2600, 320, 330, 8);
+MK.palma(g5, 520, 2600, 330, 18, 6);
+MK.guirnalda(g5, [[680, 2330], [960, 2370], [1240, 2320]], 60, { suelo: 2600 });
+MK.nube(g5, 1500, 2330, 360, 3, .9);
+MK.luna(g5, 1840, 2330, 54);
+MK.mariposa(g5, 1450, 2520, 70, -14); MK.mariposa(g5, 1560, 2470, 46, 18);
+MK.nieve(g5, 1700, 2560, 300, 1, 9);
+[1, 2, 3].forEach(i => MK.crispetaEn(g5, 1180 + i * 70, 2560, [0, 8, 18, 34][i], i * 40, i, ['', 'lejos', 'medio', 'cerca'][i]));
+</script>
+</body>
+</html>

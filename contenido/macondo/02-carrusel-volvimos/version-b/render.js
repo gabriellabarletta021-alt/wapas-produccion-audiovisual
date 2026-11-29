@@ -12,6 +12,8 @@ fs.mkdirSync(salida, { recursive: true });
 (async () => {
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: 6480, height: 1350 }, deviceScaleFactor: 1 });
+  p.on('pageerror', e => console.log('ERROR', e.message));
+  p.on('requestfailed', r => console.log('FALLA', r.url()));
   await p.goto('file://' + path.join(__dirname, 'carrusel-ilustrado.html'));
   await p.evaluate(() => document.fonts.ready);
   await p.waitForFunction(() => [...document.images].every(i => i.complete));

@@ -1,0 +1,54 @@
+# Kit de ilustración "Macondo mágico"
+
+Kit reutilizable para todos los posts ilustrados de Macondo Snacks. Sigue el estilo definido en `cerebro-deliwapaa.md` → *Estilo de ilustración*: vector editorial con volumen suave, 2 o 3 tonos por forma, sin contornos negros, grano fino y siempre una luz cálida.
+
+- **Guía de estilo (1 lámina):** [`exportado/guia-estilo.png`](exportado/guia-estilo.png)
+- **Catálogo de elementos:** [`exportado/catalogo.png`](exportado/catalogo.png)
+
+## Archivos
+
+| Archivo | Qué es |
+|---|---|
+| `kit.js` | Todos los elementos dibujados en SVG (`window.MK`) |
+| `kit.css` | Tipografías, grano y estilos de texto (`.mk-titular`, `.mk-script`, `.mk-apoyo`, `.mk-grano`, `.mk-noche`) |
+| `fuentes/` | Fraunces, Pinyon Script, DM Sans y DM Mono |
+| `marca/` | Logo de Macondo Tropical Foods sin fondo (solo como firma pequeña) |
+| `productos/` | Empaque Dulces & Saladitas en alta resolución (no editar los sellos) |
+| `catalogo.html`, `guia-estilo.html` | Fuentes de las dos hojas; se exportan con `node render.js` |
+
+## Cómo usarlo en un post nuevo
+
+```html
+<link rel="stylesheet" href="../../kit-ilustracion/kit.css">
+<svg id="escena" viewBox="0 0 1080 1350"></svg>
+<script src="../../kit-ilustracion/kit.js"></script>
+<script>
+  MK.iniciar();                                   // degradados y filtros compartidos
+  const s = document.getElementById('escena');
+  MK.cielo(s, 1080, 1350);
+  MK.estrellas(s, 0, 0, 1080, 500, 120, 3);
+  MK.ermita(s, 540, 1250, .6);
+  MK.crispetaEn(s, 300, 900, 80, 15, 2, 'cerca'); // x, y, radio, giro, variante 0–9, plano
+</script>
+```
+
+La pieza de referencia completa es el primer post: `../02-carrusel-volvimos/version-b/carrusel-ilustrado.html`.
+
+## Elementos
+
+- **Crispetas:** `crispeta(p, x, y, r, giro, variante)` con el set fijo de 10 variantes; `crispetaEn(..., plano)` con `'lejos'`, `'medio'` o `'cerca'`; `nieve()` para techos y cornisas; `monton()` para el suelo.
+- **Cielo:** `cielo()` (degradado de anochecer, opción `nocheHaciaDerecha`), `estrellas()`, `luna()`, `nube()`.
+- **Relieve:** `perfil()` + `relieve()` (cordillera y cerros en 3 tonos).
+- **Monumentos:** `ermita()`, `cristoRey()`, `tresCruces()`, `capillaSanAntonio()`.
+- **Ciudad:** `edificio()` (ventanas encendidas, luces de cornisa, nieve de crispeta, tanques, antenas), `casaColonial()` (San Antonio).
+- **Vegetación y agua:** `saman()` (con luces navideñas opcionales), `palma()`, `rio()` (con reflejos).
+- **Luces:** `guirnalda()` (alumbrado), `lucesCornisa()`, `farol()`.
+- **Marca:** `mariposa()` (pocas y sutiles).
+- **Paleta:** `MK.P` reúne todos los colores (noche, relieve, ciudad, luz, crispeta, monumentos, marca).
+
+## Reglas
+
+- No dibujar elementos nuevos desde cero si el kit ya los tiene: se reutilizan y, si hace falta algo nuevo, se agrega al kit.
+- Un solo elemento imposible por pieza.
+- Los textos van siempre por delante de los monumentos.
+- Ningún precio, nada de "distribuidores", no escribir "Delipop" en los textos y sin personas reales (ver `CLAUDE.md`).
