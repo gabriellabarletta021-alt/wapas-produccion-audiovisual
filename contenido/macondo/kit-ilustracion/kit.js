@@ -459,10 +459,11 @@
     return g;
   }
 
-  /* La Ermita (Cali): neogótica, blanca con paneles gris azulado; torre central alta y puntiaguda
+  /* Variante detallada de La Ermita (alternativa; la elegida para los posts es ermita()).
+     La Ermita (Cali): neogótica, blanca con paneles gris azulado; torre central alta y puntiaguda
      rodeada de agujas pequeñas; arcos en punta, rosetón, reloj; portada con puertas doradas.
      Coordenadas a escala 1: ancho ≈ 620, alto ≈ 1200 (cx = centro, base = suelo). */
-  function ermita(p, cx, base, escala = 1) {
+  function ermitaDetallada(p, cx, base, escala = 1) {
     const g = el('g', { transform: `translate(${cx} ${base}) scale(${escala})` }, p);
     const B = P.ermitaBlanco, PA = P.ermitaPanel, S = P.ermitaSombra, O = P.ermitaOscuro;
     el('ellipse', { cx: 0, cy: -420, rx: 560, ry: 620, fill: 'url(#mk-brillo)', opacity: .7 }, g);   // reflectores
@@ -574,6 +575,72 @@
     return g;
   }
 
+
+  /* La Ermita — versión elegida (29 nov 2026): silueta clara y asentada en el suelo.
+     Torre central con aguja y crestería, campanario con dos arcos, reloj, rosetón, portada en arco
+     apuntado encendida, contrafuertes con pináculos y naves laterales.
+     A escala 1: ancho ≈ 620, alto ≈ 1130 (cx = centro, base = suelo). Dibujarla con la base en el
+     borde inferior de la lámina (o sobre el suelo de la escena) para que no se vea flotando. */
+  function ermita(p, cx, base, escala = 1) {
+    const g = el('g', { transform: `translate(${cx} ${base}) scale(${escala})` }, p);
+    const E = '#ECE7F4', S = '#C6BCDC', D = '#8F82B0';
+    el('ellipse', { cx: 0, cy: -300, rx: 520, ry: 520, fill: 'url(#mk-brillo)', opacity: .6 }, g);
+    const arco = (x, y, w, h, fill) => el('path', { d: `M${x},${y + h} L${x},${y + w * .55} Q${x},${y} ${x + w / 2},${y - w * .25} Q${x + w},${y} ${x + w},${y + w * .55} L${x + w},${y + h} Z`, fill }, g);
+    const agujita = (x, y, w, h, fill = E) => el('path', { d: `M${x - w / 2},${y} L${x},${y - h} L${x + w / 2},${y} Z`, fill }, g);
+    // naves laterales
+    [-1, 1].forEach(sd => {
+      const x0 = sd < 0 ? -300 : 190;
+      el('rect', { x: x0, y: -300, width: 110, height: 300, fill: sd < 0 ? E : S }, g);
+      agujita(x0 + 55, -300, 110, 70, sd < 0 ? E : S);
+      arco(x0 + 32, -240, 46, 150, P.ventana);
+      agujita(x0 + 6, -300, 14, 80, sd < 0 ? E : S);
+      agujita(x0 + 104, -300, 14, 80, sd < 0 ? E : S);
+    });
+    // cuerpo central
+    el('rect', { x: -190, y: -470, width: 380, height: 470, fill: E }, g);
+    el('rect', { x: 0, y: -470, width: 190, height: 470, fill: S, opacity: .55 }, g);
+    agujita(-120, -470, 130, 120);
+    agujita(120, -470, 130, 120, S);
+    // contrafuertes con pináculos
+    [-190, -130, 130, 190].forEach(dx => {
+      const f = dx > 0 ? S : E;
+      el('rect', { x: dx - 12, y: -520, width: 24, height: 520, fill: f }, g);
+      agujita(dx, -520, 26, 110, f);
+    });
+    // torre
+    el('rect', { x: -74, y: -760, width: 148, height: 760, fill: E }, g);
+    el('rect', { x: 0, y: -760, width: 74, height: 760, fill: S, opacity: .6 }, g);
+    // aguja con crestería
+    el('path', { d: 'M-74,-760 L0,-1080 L74,-760 Z', fill: E }, g);
+    el('path', { d: 'M0,-1080 L74,-760 L0,-760 Z', fill: S, opacity: .7 }, g);
+    for (let k = 1; k < 7; k++) {
+      const t = k / 7, yy = -760 - 320 * t, ww = 74 * (1 - t);
+      agujita(-ww - 4, yy + 6, 12, 18); agujita(ww + 4, yy + 6, 12, 18, S);
+    }
+    el('rect', { x: -3, y: -1130, width: 6, height: 52, fill: E }, g);
+    el('rect', { x: -16, y: -1116, width: 32, height: 6, fill: E }, g);
+    [-74, 74].forEach(dx => agujita(dx, -740, 20, 120, dx > 0 ? S : E));
+    // campanario y reloj
+    arco(-50, -720, 36, 120, D); arco(14, -720, 36, 120, D);
+    el('circle', { cx: 0, cy: -520, r: 30, fill: 'none', stroke: D, 'stroke-width': 5 }, g);
+    el('circle', { cx: 0, cy: -520, r: 30, fill: '#FFF7E8' }, g);
+    el('path', { d: 'M0,-520 L0,-540 M0,-520 L13,-514', stroke: D, 'stroke-width': 4, 'stroke-linecap': 'round' }, g);
+    // rosetón
+    el('circle', { cx: 0, cy: -390, r: 52, fill: P.ventana }, g);
+    for (let i = 0; i < 8; i++) {
+      const a = i * Math.PI / 4;
+      el('line', { x1: 0, y1: -390, x2: Math.cos(a) * 52, y2: -390 + Math.sin(a) * 52, stroke: D, 'stroke-width': 5 }, g);
+    }
+    el('circle', { cx: 0, cy: -390, r: 52, fill: 'none', stroke: E, 'stroke-width': 8 }, g);
+    el('circle', { cx: 0, cy: -390, r: 14, fill: D }, g);
+    // ventanales y portada
+    arco(-160, -330, 50, 190, P.ventana); arco(110, -330, 50, 190, P.ventana);
+    el('ellipse', { cx: 0, cy: -120, rx: 140, ry: 150, fill: 'url(#mk-luz)' }, g);
+    arco(-56, -250, 112, 250, '#FFB04E');
+    el('path', { d: 'M-74,0 L-74,-200 Q-74,-280 0,-310 Q74,-280 74,-200 L74,0', fill: 'none', stroke: D, 'stroke-width': 8 }, g);
+    return g;
+  }
+
   window.MK = {
     P, el, azar, entre, iniciar,
     cielo, estrellas, luna, nube,
@@ -582,6 +649,6 @@
     guirnalda, lucesCornisa, farol, mariposa,
     edificio, casaColonial, capillaSanAntonio,
     palma, saman, rio,
-    cristoRey, tresCruces, ermita,
+    cristoRey, tresCruces, ermita, ermitaDetallada,
   };
 })();

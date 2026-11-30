@@ -39,7 +39,7 @@ La pieza de referencia completa es el primer post: `../02-carrusel-volvimos/vers
 - **Crispetas:** `crispeta(p, x, y, r, giro, variante)` con el set fijo de 10 variantes; `crispetaEn(..., plano)` con `'lejos'`, `'medio'` o `'cerca'`; `nieve()` para techos y cornisas; `monton()` para el suelo.
 - **Cielo:** `cielo()` (degradado de anochecer, opción `nocheHaciaDerecha`), `estrellas()`, `luna()`, `nube()`.
 - **Relieve:** `perfil()` + `relieve()` (cordillera y cerros en 3 tonos).
-- **Monumentos:** `ermita()`, `cristoRey()`, `tresCruces()`, `capillaSanAntonio()`.
+- **Monumentos:** `ermita()` (la versión elegida: silueta clara, siempre asentada en el suelo de la escena), `ermitaDetallada()` (alternativa con más detalle), `cristoRey()`, `tresCruces()`, `capillaSanAntonio()`.
 - **Ciudad:** `edificio()` (ventanas encendidas, luces de cornisa, nieve de crispeta, tanques, antenas), `casaColonial()` (San Antonio).
 - **Vegetación y agua:** `saman()` (con luces navideñas opcionales), `palma()`, `rio()` (con reflejos).
 - **Luces:** `guirnalda()` (alumbrado), `lucesCornisa()`, `farol()`.

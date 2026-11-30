@@ -48,14 +48,14 @@
   <div class="c mk-titular" style="left:0;top:250px;font-size:256px;line-height:.9">Volvimos.</div>
   <div class="c mk-script" style="left:0;top:512px;font-size:124px;transform:rotate(-4deg)">y no venimos solos.</div>
   <!-- 2 -->
-  <div class="c mk-titular" style="left:1080px;top:196px;font-size:212px;line-height:.9">Diciembre</div>
-  <div class="c mk-apoyo" style="left:1080px;top:404px;font-size:60px">en Cali tiene sus</div>
-  <div class="c mk-script" style="left:1080px;top:478px;font-size:236px;transform:rotate(-4deg)">rituales.</div>
+  <div class="c mk-titular" style="left:1080px;top:184px;font-size:212px;line-height:.9">Diciembre</div>
+  <div class="c mk-apoyo" style="left:1080px;top:390px;font-size:60px">en Cali tiene sus</div>
+  <div class="c mk-script" style="left:1080px;top:460px;font-size:236px;transform:rotate(-4deg)">rituales.</div>
   <!-- 3 -->
   <div class="c mk-titular" style="left:2160px;top:170px;font-size:90px;line-height:1.02;white-space:normal;padding:0 100px">Las novenas, las películas en casa, las reuniones que <span class="mk-script">se&nbsp;alargan…</span></div>
   <!-- 4 -->
   <div class="c mk-titular" style="left:3240px;top:96px;font-size:86px;line-height:1">…y ese</div>
-  <div class="c mk-script antojo" style="left:3240px;top:150px;font-size:340px;line-height:1.1;transform:rotate(-4deg);-webkit-text-stroke:6px var(--mk-amarillo)">antojo…</div>
+  <div class="c mk-script antojo" style="left:3240px;top:150px;font-size:340px;line-height:1.1;transform:rotate(-4deg);-webkit-text-stroke:6px var(--mk-amarillo);z-index:8">antojo…</div>
   <!-- 5 -->
   <div class="c mk-titular" style="left:4320px;top:896px;font-size:92px;line-height:1">Para los planes</div>
   <div class="c mk-script" style="left:4320px;top:960px;font-size:124px;transform:rotate(-3deg)">que valen la pena.</div>
@@ -103,7 +103,7 @@ for (let x = -20; x < W;) {
 
 /* ---------------- medio */
 const medio = $('medio');
-const fCerros = MK.perfil(1080, [[900, 300, 330], [1820, 330, 300], [2500, 120, 400], [4700, 180, 420], [5850, 220, 380]], 14, 9);
+const fCerros = MK.perfil(1080, [[900, 300, 330], [1820, 245, 300], [2500, 120, 400], [4700, 180, 420], [5850, 220, 380]], 14, 9);
 MK.relieve(medio, fCerros, 0, W, H, [P.cerros, P.cerrosLuz, P.cerrosSombra]);
 const rv = azar(31);
 for (let i = 0; i < 260; i++) {                                    // casitas encendidas en las laderas
@@ -118,7 +118,7 @@ const NIEVE = x => [0, .35, .6, .7, .8, 1.05][Math.min(5, Math.floor(x / 1080))]
 const rc = azar(12);
 for (let x = -30; x < W;) {
   const w = entre(rc, 70, 170);
-  if ((x > 2130 && x < 3240) || (x > 3300 && x < 4250)) { x += w; continue; }
+  if ((x > 2130 && x < 3240) || (x > 3540 && x < 4120)) { x += w; continue; }
   const enLamina5 = x > 4380 && x < 5340;
   const h = enLamina5 ? entre(rc, 80, 130) : entre(rc, 110, 200) + 200 * Math.exp(-(((x - 3700) / 1100) ** 2)) * entre(rc, .4, 1);
   MK.edificio(medio, x, w, H - h, H, { color: P.ciudad[Math.floor(rc() * 3)], azar: rc, luces: rc() < .3, nieve: NIEVE(x),
@@ -141,14 +141,9 @@ for (let x = 2120; x < 3260;) {
 }
 MK.guirnalda(medio, [[1150, 1030], [1520, 1060], [1900, 1020], [2160, 1090], [2420, 1080]], 70);
 
-// La Ermita junto al río, entre samanes
-MK.saman(medio, 3360, 1262, 300, 330, 4, { luces: 16 });
-MK.ermita(medio, 3780, 1262, .64);
-MK.saman(medio, 4200, 1262, 320, 360, 6, { luces: 18 });
-MK.palma(medio, 3290, 1262, 360, -18, 3);
-MK.palma(medio, 4290, 1262, 330, 22, 5);
-MK.farol(medio, 3560, 1262, 110); MK.farol(medio, 4000, 1262, 110);
-MK.rio(medio, 3240, 4320, 1256, H, [[3780, 150], [3560, 30], [4000, 30]]);
+// La Ermita, asentada en el suelo de la escena; la aguja pasa por la unión entre la "o" y la "j"
+MK.ermita(medio, 3840, H, .86);
+MK.palma(medio, 4250, H, 400, -26, 3);
 
 // palmas del resto
 [[120, 420, 30], [330, 330, -24], [1010, 380, 18], [1260, 300, -16], [5000, 360, 22], [5560, 420, -20], [6400, 360, 24]]
@@ -199,7 +194,7 @@ MK.mariposa(frente, 5200, 720, 30, 18);
 [[130, 1190, 96, 20, 0], [1000, 1080, 66, -30, 1], [860, 140, 30, 40, 2],
  [1260, 1230, 74, 12, 3], [2070, 230, 34, -18, 4],
  [2280, 740, 40, 30, 5], [3130, 1180, 84, -14, 6],
- [3370, 1215, 150, -10, 7], [4210, 1170, 128, 24, 8], [3330, 700, 52, 16, 9], [4250, 640, 40, -26, 0],
+ [3420, 1180, 160, -10, 7], [4240, 1150, 140, 24, 8], [3330, 700, 52, 16, 9], [4250, 640, 40, -26, 0],
  [5520, 1210, 92, 18, 1], [6360, 1120, 120, -22, 2], [6060, 1140, 44, 30, 3], [5620, 150, 26, 8, 4]]
   .forEach(([x, y, r, g, v]) => MK.crispetaEn(frente, x, y, r, g, v, 'cerca'));
 MK.mariposa(frente, 6250, 900, 40, 22);
