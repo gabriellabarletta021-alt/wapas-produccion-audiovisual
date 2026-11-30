@@ -71,7 +71,7 @@ Nombre del estilo: **"Macondo mágico"**, ilustración vectorial editorial con v
 - **Tono**: divertido, chevere y elegante a la vez. Nada infantil, nada de clip-art, nada de iconos genéricos ni de estilo 3D plástico.
 - **Consistencia**: todo sale de un **kit de ilustración** reutilizable guardado en el repositorio (set de crispetas, edificios y monumentos de Cali, luces, estrellas, mariposas, nubes) y de una guía de estilo. Cada post nuevo usa ese kit, no dibujos nuevos desde cero.
 
-### Sistema de color del feed (propuesta, 30 nov 2026)
+### Sistema de color del feed (aprobado, 30 nov 2026)
 
 **Regla principal: el color dominante de cada post lo da el empaque del sabor que aparece.** Así el feed nunca es de un solo color y cada post combina con su producto. Lo que se mantiene siempre igual es el estilo: tipografía, crispetas, luz cálida y grano.
 
@@ -83,7 +83,7 @@ Cada sabor tiene su color y su momento del día en Cali:
 | Queso cheddar | Naranja | Atardecer caleño, tarde de parche |
 | Sal marina | Azul | Mañana despejada o noche azul |
 | De película | Negro con amarillo mantequilla | Noche de cine, luz de pantalla |
-| Azúcar morena | Lila (por confirmar) | Amanecer suave |
+| Dulce de caramelo | Amarillo mostaza | Mañana dorada, domingo en casa |
 | Posts "sin cuento" o con todos los sabores | Crema | Fondo neutro que da respiro al feed |
 
 **Reglas de orden:**
@@ -109,7 +109,7 @@ Cada sabor tiene su color y su momento del día en Cali:
 
 | Tipo | Qué cuenta | Pilar | Formatos | ¿Para ads? |
 |---|---|---|---|---|
-| **Sabor protagonista** | Un solo sabor por post: qué lo hace especial y con qué plan va (Dulces & Saladas, Azúcar morena, Queso cheddar, De película, Sal marina) | Sin cuento / El antojo | Foto, carrusel, reel | Opcional |
+| **Sabor protagonista** | Un solo sabor por post: qué lo hace especial y con qué plan va (Dulces & Saladas, Dulce de caramelo, Queso cheddar, De película, Sal marina) | Sin cuento / El antojo | Foto, carrusel, reel | Opcional |
 | **Capítulo de la historia** | Una escena de la saga de realismo mágico (la lluvia de crispetas, Cali, diciembre); cada post continúa el anterior | La magia | Carrusel, reel | No |
 | **Beneficio de verdad** | Un beneficio concreto y sustentado por el catálogo: cheddar real, mantequilla de verdad, sin tartrazina ni glutamato | Sin cuento | Carrusel, foto | Opcional |
 | **Hecho en olla pequeña** | Proceso artesanal, recetas tradicionales, 10 años como pioneros del dulce y sal | Proceso | Reel, carrusel | No |
@@ -147,7 +147,7 @@ Cuando haya papas, se suma **Wapas pronto / Wapas llegaron** como tipo de lanzam
 | 3 | Sáb 5 dic | "Ya puedes pedir tus crispetas en nuestra web", con todos los empaques | Pide en la web | Foto | Crema |
 | 4 | Lun 7 dic | Noche de velitas | Temporada | Foto | Azul de noche |
 | 5 | Jue 10 dic | De película: noche de cine, hechas en olla pequeña | Hecho en olla pequeña | **Reel** | Negro y mantequilla (De película) |
-| 6 | Sáb 12 dic | La novena no está completa sin… | El plan | Carrusel | Lila (Azúcar morena, por confirmar) |
+| 6 | Sáb 12 dic | La novena no está completa sin… | El plan | Carrusel | Amarillo mostaza (Dulce de caramelo) |
 | 7 | Mar 15 dic | Cheddar rojo de verdad, sin colorantes | Beneficio de verdad | Carrusel | Crema con acento naranja |
 | 8 | Jue 17 dic | Pide en 3 pasos: web → WhatsApp → a tu casa | Pide en la web | **Reel** | Morado |
 | 9 | Sáb 19 dic | Sal marina: la mañana despejada | Sabor protagonista | Foto | Azul (Sal marina) |
@@ -160,7 +160,20 @@ Así se ve la cuadrícula cuando están las 9 (lo más nuevo queda arriba a la i
 
 - Gabriella le dedica unas 4 horas diarias a Macondo y aprueba sola los posts.
 - Ritmo propuesto: **3 posts por semana (una fila)** más historias casi a diario.
-- Cuentas de referencia que le gustan: **@paranice** y **@natif**. Ojo: Natif también vende crispetas (Popz), así que es competencia directa: sirve como referencia, pero hay que diferenciarse.
+- Cuentas de referencia que le gustan: **@paranice** y **@natif**. Le gustan porque se ven coloridas y divertidas, muestran el valor de los productos y de sus ingredientes, y lo fácil que es incluirlos en el día a día. Ojo: Natif también vende crispetas (Popz), así que es competencia directa: sirve como referencia, pero hay que diferenciarse.
+
+**Qué tomamos de @natif:**
+- **El empaque sobre su ingrediente**: el producto flotando sobre una textura gigante de lo que lo hace rico (gomitas, chocolate). Versión Macondo, ilustrada: el empaque sobre un mar de caramelo, una ola de cheddar o mantequilla derritiéndose.
+- **Carruseles de producto claros**: empaque → producto servido → sus diferenciales en etiquetas tipo sticker. Versión Macondo: stickers como "Cheddar rojo de verdad", "Sin tartrazina", "Hecho en olla pequeña".
+- **Un ícono enorme comiéndose el producto** (la Estatua de la Libertad con chocolate): realismo mágico puro. Versión Macondo con íconos que no sean religiosos ni obras de arte de autor (evitar Cristo Rey, Tres Cruces o el Gato del Río para el humor): por ejemplo la luna convertida en crispeta o mariposas amarillas gigantes cargando un empaque.
+- **El producto en planes cotidianos** ("Sin importar el plan…") y **momentos de actualidad** (los guayos colgados después del Mundial).
+
+**Qué tomamos de @paranice:**
+- **Un mundo ilustrado propio** con colores fuertes y el producto como héroe.
+- **Personajes con personalidad** (la nuez con alas). Esto reabre la idea del personaje crispeta de gorra roja, adaptado al estilo "Macondo mágico".
+- **Reels con texto cinético**: una frase corta por toma, palabra por palabra ("80% nueces", "sin azúcar"), que cuentan el valor del producto en segundos.
+- **Historia con villano**: un personaje malo (el azúcar) contra el héroe. Versión Macondo: el villano es **"el cuento"** (lo artificial: colorantes, sabores artificiales) y lo vence la crispeta de verdad. Sin mencionar ni atacar marcas de la competencia.
+- Ojo: Paranice usa contornos gruesos oscuros; nuestro estilo no lleva contornos negros. Tomamos la idea, no el trazo.
 
 ## 2. Mapa de marcas y cuentas
 
@@ -257,11 +270,12 @@ Así se ve la cuadrícula cuando están las 9 (lo más nuevo queda arriba a la i
 - [ ] Confirmar el nombre de perfil y la biografía propuestos, y hacer el cambio de usuario a @macondosnacks.co.
 - [ ] Verificar si siguen vigentes las frases de "únicos" antes de reutilizarlas.
 - [x] Decidir cómo sale el carrusel ilustrado → primer post del 1 de diciembre, con ajustes.
-- [ ] Confirmar el color del empaque de Azúcar morena.
-- [ ] Aprobar el sistema de color y el plan de las primeras 9 publicaciones.
+- [x] Color del empaque de Dulce de caramelo → amarillo mostaza (no existe empaque de Azúcar morena).
+- [x] Aprobar el sistema de color.
+- [ ] Aprobar el plan de las primeras 9 publicaciones.
 - [ ] Definir el costo de envío / domicilio.
 - [ ] Decidir si los combos (Lunch, Parche, Fiesta) pasan a Macondo y a qué precio.
-- [ ] Decidir si el personaje crispeta y el símbolo de la gorra roja siguen en la identidad de Macondo.
+- [ ] Decidir si el personaje crispeta de gorra roja vuelve como personaje de Macondo (las referencias de Paranice muestran que los personajes funcionan muy bien).
 - [ ] Elegir cuándo sumar las papas Wapas a la cuenta de ventas.
 - [ ] Decidir cuándo empezar con ads (sobre los posts de conversión "Pide en la web").
 
