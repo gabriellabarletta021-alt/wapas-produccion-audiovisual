@@ -22,20 +22,21 @@
 
   // ------------------------------------------------------------ fichas de sabor
   const SABORES = {
-    protagonista: {                         // Dulces & Saladas: la de gorra roja
-      nombre: 'La de gorra roja', sabor: 'Dulces & Saladas',
+    protagonista: {                         // Dulces & Saladas: la de gorra morada (accesorios del morado del empaque)
+      nombre: 'La de gorra morada', sabor: 'Dulces & Saladas',
       cuerpo: '#FFF4E2', volumen: '#F3D59E', borde: '#D4923E', tostado: '#E3A452',
       extremidad: '#E2BD86', extremidadSombra: '#C99D62',
-      media: '#7B3FA0', mediaLuz: '#9A5CC2',
-      tenis: '#E1402B', tenisSombra: '#B52F1E', tenisLuz: '#F2664F', suela: '#FFF4E2', suelaSombra: '#E6D3B4',
+      media: '#FFF4E2', mediaLuz: '#E8D6BC',
+      tenis: '#8C449C', tenisSombra: '#6A2F7A', tenisLuz: '#A963BA', suela: '#FFF4E2', suelaSombra: '#E6D3B4',
+      gorra: { R: '#8C449C', RS: '#6E3380', RL: '#B070C0', VISERA: '#7C3A8D', BAJO: '#4E2160' },
       accesorio: 'gorra',
     },
     parche: {                               // Queso cheddar: la del parche
       nombre: 'La del parche', sabor: 'Queso cheddar',
-      cuerpo: '#FFF1DA', volumen: '#F8CB8C', borde: '#E07B22', tostado: '#EE8E2C',
+      cuerpo: '#FFEBCB', volumen: '#F7BE74', borde: '#D9661A', tostado: '#EE8E2C',
       espolvoreado: ['#F39A3B', '#EC8428', '#F7B256'],
       extremidad: '#EDB26A', extremidadSombra: '#D2903F',
-      media: '#FFF4E2', mediaLuz: '#F39A3B',
+      media: '#FFF4E2', mediaLuz: '#E8D6BC',
       tenis: '#F07A1E', tenisSombra: '#C65E10', tenisLuz: '#FF9C45', suela: '#FFF4E2', suelaSombra: '#E6D3B4',
       accesorio: 'gafas',
     },
@@ -67,10 +68,15 @@
     });
     if (S.espolvoreado) {
       // cheddar: cada lóbulo con su borde naranja abajo a la derecha (como las crispetas del empaque)
-      const capa = el('g', { opacity: .9 }, sh);
-      lob.forEach(([x, y, r]) => el('circle', { cx: x + r * .3, cy: y + r * .36, r: r * .8, fill: '#F5A447' }, capa));
-      lob.forEach(([x, y, r]) => el('circle', { cx: x - r * .14, cy: y - r * .16, r: r * .72, fill: S.cuerpo }, capa));
-      el('ellipse', { cx: 0, cy: -4, rx: 92, ry: 70, fill: S.cuerpo }, capa);            // la cara queda limpia
+      const capa = el('g', {}, sh);
+      lob.forEach(([x, y, r]) => el('circle', { cx: x + r * .2, cy: y + r * .26, r: r * .92, fill: '#EE8A30' }, capa));
+      lob.forEach(([x, y, r]) => el('circle', { cx: x - r * .12, cy: y - r * .14, r: r * .74, fill: '#F7A84A' }, capa));
+      if (vista !== 'espalda') {                                                            // la cara: más clara, con borde difuso
+        const fid = 'mkp-f' + (uid++);
+        const f = el('filter', { id: fid, x: '-40%', y: '-40%', width: '180%', height: '180%' }, capa);
+        el('feGaussianBlur', { stdDeviation: 14 }, f);
+        el('ellipse', { cx: vista === 'perfil' ? 30 : -2, cy: -4, rx: vista === 'perfil' ? 78 : 92, ry: 70, fill: S.cuerpo, filter: `url(#${fid})` }, capa);
+      }
       // pocas motas sueltas, lejos de la cara
       const r = MK.azar(17);
       for (let i = 0; i < 26; i++) {
@@ -78,7 +84,7 @@
         const x = Math.cos(a) * d * (vista === 'perfil' ? .86 : 1), y = Math.sin(a) * d;
         if (vista !== 'espalda' && Math.abs(x) < 84 && y > -60 && y < 64) continue;
         const rr = 3 + r() * 5;
-        el('ellipse', { cx: x, cy: y, rx: rr, ry: rr * .65, fill: S.espolvoreado[i % 3], opacity: .7, transform: `rotate(${r() * 180} ${x} ${y})` }, sh);
+        el('ellipse', { cx: x, cy: y, rx: rr, ry: rr * .65, fill: ['#D9661A', '#FFE2B0', '#EE8E2C'][i % 3], opacity: .85, transform: `rotate(${r() * 180} ${x} ${y})` }, sh);
       }
     }
     // un solo brillo
@@ -168,8 +174,8 @@
   }
 
   // ------------------------------------------------------------ accesorios
-  function gorra(g, vista) {
-    const R = '#E1402B', RS = '#B8301F', RL = '#F26A52', VISERA = '#D23A26', BAJO = '#8E2417';
+  function gorra(g, vista, C) {
+    const { R, RS, RL, VISERA, BAJO } = C;
     const t = el('g', { transform: 'translate(4 -118) rotate(-6)' }, g);
     if (vista === 'espalda') {
       el('path', { d: 'M-88,8 Q-90,-62 0,-70 Q90,-62 88,8 Z', fill: R }, t);
@@ -241,18 +247,22 @@
     const c = [hombro[0] + (izq ? codo[0] : -codo[0]), hombro[1] + codo[1]];
     const m = [hombro[0] + (izq ? mano[0] : -mano[0]), hombro[1] + mano[1]];
     if (vista === 'perfil' && !izq) { c[0] = 64; c[1] = 100; m[0] = 70; m[1] = 140; }
-    el('path', { d: `M${hombro[0]},${hombro[1]} Q${c[0]},${c[1]} ${m[0]},${m[1]}`, stroke: S.extremidad, 'stroke-width': 14, fill: 'none', 'stroke-linecap': 'round' }, g);
-    el('path', { d: `M${(hombro[0] + c[0]) / 2 + 3},${(hombro[1] + c[1]) / 2 + 3} Q${c[0] + 3},${c[1] + 3} ${m[0] + 2},${m[1] + 2}`, stroke: S.extremidadSombra, 'stroke-width': 5, fill: 'none', 'stroke-linecap': 'round', opacity: .6 }, g);
+    el('path', { d: `M${hombro[0]},${hombro[1]} Q${c[0]},${c[1]} ${m[0]},${m[1]}`, stroke: S.extremidad, 'stroke-width': 22, fill: 'none', 'stroke-linecap': 'round' }, g);
+    el('path', { d: `M${(hombro[0] + c[0]) / 2 + 5},${(hombro[1] + c[1]) / 2 + 5} Q${c[0] + 5},${c[1] + 5} ${m[0] + 4},${m[1] + 4}`, stroke: S.extremidadSombra, 'stroke-width': 8, fill: 'none', 'stroke-linecap': 'round', opacity: .6 }, g);
     // mano: mitón redondeado orientado según el antebrazo, con pulgar pegado
     const ang = Math.atan2(m[1] - c[1], m[0] - c[0]) * 180 / Math.PI;
     const h = el('g', { transform: `translate(${m[0]} ${m[1]}) rotate(${ang})` }, g);
     if (pose === 'pulgar') {
-      el('ellipse', { cx: 4, cy: 0, rx: 16, ry: 14, fill: S.extremidad }, h);
-      el('rect', { x: -2, y: -30, width: 13, height: 26, rx: 6.5, fill: S.extremidad, transform: `rotate(${-ang - 90 + 90} 4 0)` }, h);
+      const hp = el('g', { transform: `rotate(${-ang})` }, h);                        // puño derecho, pulgar hacia arriba
+      el('rect', { x: -20, y: -16, width: 40, height: 34, rx: 15, fill: S.extremidad }, hp);
+      el('rect', { x: -20, y: 4, width: 40, height: 14, rx: 7, fill: S.extremidadSombra, opacity: .55 }, hp);
+      el('rect', { x: -7, y: -44, width: 15, height: 34, rx: 7.5, fill: S.extremidad }, hp);
+      el('rect', { x: 1, y: -42, width: 6, height: 28, rx: 3, fill: S.extremidadSombra, opacity: .45 }, hp);
     } else {
-      el('ellipse', { cx: 6, cy: 0, rx: 17, ry: 14.5, fill: S.extremidad }, h);
-      el('ellipse', { cx: -1, cy: izq ? -11 : 11, rx: 8, ry: 6, fill: S.extremidad, transform: `rotate(${izq ? -30 : 30} -1 ${izq ? -11 : 11})` }, h);
-      el('ellipse', { cx: 9, cy: 3, rx: 9, ry: 7, fill: S.extremidadSombra, opacity: .45 }, h);
+      el('ellipse', { cx: 8, cy: 0, rx: 22, ry: 19, fill: S.extremidad }, h);
+      el('ellipse', { cx: 12, cy: 6, rx: 13, ry: 9, fill: S.extremidadSombra, opacity: .5 }, h);
+      el('ellipse', { cx: -2, cy: izq ? -15 : 15, rx: 10, ry: 7.5, fill: S.extremidad, transform: `rotate(${izq ? -35 : 35} -2 ${izq ? -15 : 15})` }, h);
+      el('ellipse', { cx: 2, cy: -6, rx: 7, ry: 4, fill: '#FFFFFF', opacity: .35 }, h);
     }
   }
   function pierna(g, S, lado, vista, paso) {
@@ -260,10 +270,10 @@
     const x0 = sx * (vista === 'perfil' ? 24 : 38), y0 = 118;
     const desfase = paso ? sx * 20 : 0;
     const x1 = x0 + desfase, y1 = 200;
-    el('path', { d: `M${x0},${y0} L${x1},${y1}`, stroke: S.extremidad, 'stroke-width': 14, 'stroke-linecap': 'round' }, g);
-    el('path', { d: `M${x0 + 3},${y0 + 30} L${x1 + 3},${y1 - 20}`, stroke: S.extremidadSombra, 'stroke-width': 4, 'stroke-linecap': 'round', opacity: .6 }, g);
+    el('path', { d: `M${x0},${y0} L${x1},${y1}`, stroke: S.extremidad, 'stroke-width': 19, 'stroke-linecap': 'round' }, g);
+    el('path', { d: `M${x0 + 4},${y0 + 30} L${x1 + 4},${y1 - 20}`, stroke: S.extremidadSombra, 'stroke-width': 6, 'stroke-linecap': 'round', opacity: .6 }, g);
     // media
-    el('path', { d: `M${x1},${y1 - 18} L${x1},${y1 + 4}`, stroke: S.media, 'stroke-width': 19, 'stroke-linecap': 'round' }, g);
+    el('path', { d: `M${x1},${y1 - 18} L${x1},${y1 + 4}`, stroke: S.media, 'stroke-width': 23, 'stroke-linecap': 'round' }, g);
     el('path', { d: `M${x1 - 10},${y1 - 12} L${x1 + 10},${y1 - 12}`, stroke: S.mediaLuz, 'stroke-width': 5, 'stroke-linecap': 'round' }, g);
     // tenis
     const pie = vista === 'perfil' ? 1 : sx;
@@ -299,7 +309,7 @@
     pierna(g, S, 'der', vista, opc.piernas === 'paso');
     cuerpo(g, S, vista);
     cara(g, exp, vista);
-    if (S.accesorio === 'gorra') gorra(g, vista); else gafas(g, vista);
+    if (S.accesorio === 'gorra') gorra(g, vista, S.gorra); else gafas(g, vista);
     if (vista === 'frente') lados.forEach(([l, pz]) => brazo(g, S, l, pz, vista));
     if (vista === 'perfil') brazo(g, S, 'der', bd, vista);
     if (exp === 'emocionada' && opc.destellos !== false) {                                          // destellos de emoción

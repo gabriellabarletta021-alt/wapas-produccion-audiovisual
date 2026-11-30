@@ -6,7 +6,7 @@ const fs = require('fs');
 const guias = process.argv.includes('guias');
 const salida = path.join(__dirname, 'fotogramas-clave');
 fs.mkdirSync(salida, { recursive: true });
-const tomas = [[5, '1-la-ola-rompe'], [7, '2-el-empaque-surfea'], [14.6, '3-cierre']];
+const tomas = [[5, '1-el-tubo'], [7, '2-el-empaque-surfea'], [14.6, '3-cierre']];
 
 (async () => {
   const b = await chromium.launch();

@@ -62,4 +62,4 @@ MKP.personaje(svg, x, y, escala, { sabor: 'protagonista' | 'parche', vista: 'fre
   expresion: 'feliz' | 'emocionada' | 'guino' | 'sorprendida' | 'segura', brazos: ['saludo', 'pulgar'], piernas: 'paso' });
 ```
 
-Fichas: `personajes/personaje-protagonista.png` (la de gorra roja) y `personajes/personaje-la-del-parche.png` (Queso cheddar). Se regeneran con `node personajes/render.js`.
+Fichas: `personajes/personaje-protagonista.png` (la de gorra morada) y `personajes/personaje-la-del-parche.png` (Queso cheddar). Se regeneran con `node personajes/render.js`.

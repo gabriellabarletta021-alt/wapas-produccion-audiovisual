@@ -2,12 +2,13 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<title>Reel Queso cheddar · La tarde que Cali se volvió naranja</title>
+<title>Reel Queso cheddar · La tarde que todo se volvió naranja</title>
 <!--
-  Escena del reel (1080 × 1920). reel.html?t=SEGUNDOS dibuja el fotograma de ese instante.
-  Por ahora están montados los 3 fotogramas clave (t = 5, 7 y 14.6); la animación completa
-  se construye sobre estas mismas funciones.
-  Zonas seguras: nada importante debajo de y = 1536 (20 % inferior) ni pegado al borde derecho.
+  El mar de cheddar (1080 × 1920). reel.html?t=SEGUNDOS dibuja el fotograma de ese instante.
+  Ronda 2: montados los 3 fotogramas clave (t = 5 tubo, 7 surf, 14.6 cierre); la animación se
+  construye sobre estas mismas funciones.
+  Capas: cielo (sol, nubes) → mar lejano → ola → personajes/producto → espuma y crispetas de primer plano → textos.
+  Zonas seguras: nada importante debajo de y = 1536 ni pegado al borde derecho.
 -->
 <link rel="stylesheet" href="../kit-ilustracion/kit.css">
 <style>
@@ -16,26 +17,28 @@
   #escena { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
   #escena > * { position: absolute; }
   svg.capa { left: 0; top: 0; width: 1080px; height: 1920px; }
-  .txt { left: 0; width: 1080px; text-align: center; z-index: 40; white-space: nowrap; padding: 0 110px 0 70px; }
-  .t { font-family: var(--mk-display); font-weight: 660; color: var(--mk-crema); letter-spacing: -.035em;
-       font-variation-settings: "opsz" 144, "SOFT" 100, "WONK" 1; text-shadow: 0 8px 36px rgba(60, 10, 30, .45); }
-  .s { font-family: var(--mk-script); color: #E1402B; -webkit-text-stroke: 2px #E1402B;
-       text-shadow: 0 0 2px #FFF4E2, 0 0 18px rgba(255, 244, 226, .85), 0 0 40px rgba(255, 244, 226, .55); }
-  .pill { display: inline-block; font: 600 38px/1 var(--mk-sans); color: #3A1608; background: var(--mk-crema);
-          padding: 22px 38px; border-radius: 48px; box-shadow: 0 14px 34px rgba(60, 10, 30, .35); }
-  .lema { font-family: var(--mk-display); font-style: italic; font-weight: 420; font-size: 44px; color: var(--mk-crema);
-          font-variation-settings: "opsz" 48, "SOFT" 100; text-shadow: 0 4px 18px rgba(60,10,30,.55); }
-  .firma { z-index: 45; width: 150px; left: 465px; filter: drop-shadow(0 6px 16px rgba(60,10,30,.45)); }
+  .txt { left: 0; width: 1080px; text-align: center; white-space: nowrap; padding: 0 110px 0 70px; }
+  .t { font-family: var(--mk-display); font-weight: 680; color: #3A1405; letter-spacing: -.04em;
+       font-variation-settings: "opsz" 144, "SOFT" 100, "WONK" 1; }
+  .tc { color: #FFF4E2; text-shadow: 0 6px 30px rgba(120, 30, 0, .35); }
+  .s { font-family: var(--mk-script); color: #B3201A; -webkit-text-stroke: 2px #B3201A; }
+  .lema { font-family: var(--mk-display); font-weight: 600; font-style: italic; color: #3A1405; letter-spacing: -.02em;
+          font-variation-settings: "opsz" 144, "SOFT" 100, "WONK" 1; }
+  .cta { font-family: var(--mk-display); font-weight: 500; font-size: 44px; color: #3A1405; letter-spacing: .01em;
+         font-variation-settings: "opsz" 48, "SOFT" 100; display: inline-flex; align-items: center; gap: 18px; }
+  .cta i { display: block; width: 60px; height: 3px; background: #B3201A; border-radius: 2px; }
+  .firma { width: 128px; }
   .guia { left: 0; width: 1080px; border-top: 3px dashed #00E5FF; z-index: 99; }
 </style>
 </head>
 <body>
 <div id="escena">
-  <svg class="capa" id="fondo" style="z-index:1" viewBox="0 0 1080 1920"></svg>
-  <svg class="capa" id="ciudad" style="z-index:5" viewBox="0 0 1080 1920"></svg>
-  <svg class="capa" id="ola" style="z-index:10" viewBox="0 0 1080 1920"></svg>
-  <svg class="capa" id="frente" style="z-index:30" viewBox="0 0 1080 1920"></svg>
-  <div class="mk-grano"></div>
+  <svg class="capa" id="cielo" style="z-index:1" viewBox="0 0 1080 1920"></svg>
+  <svg class="capa" id="mar" style="z-index:5" viewBox="0 0 1080 1920"></svg>
+  <svg class="capa" id="ola" style="z-index:20" viewBox="0 0 1080 1920"></svg>
+  <svg class="capa" id="medio" style="z-index:25" viewBox="0 0 1080 1920"></svg>
+  <svg class="capa" id="frente" style="z-index:40" viewBox="0 0 1080 1920"></svg>
+  <div class="mk-grano" style="opacity:.32"></div>
 </div>
 
 <script src="../kit-ilustracion/kit.js"></script>
@@ -48,197 +51,276 @@ const W = 1080, H = 1920;
 const params = new URLSearchParams(location.search);
 const T = parseFloat(params.get('t') || '5');
 
-/* ============================================================ PALETA DEL ATARDECER (Queso cheddar) */
-const A = {
-  cielo: [[0, '#2E1840'], [.22, '#5A2452'], [.4, '#A83D55'], [.55, '#E2683A'], [.68, '#F79A3E'], [.76, '#FFC871']],
-  sol: '#FFE6A8',
-  cordillera: '#C0566A', cordilleraSombra: '#AA4A61',
-  cerros: '#86385A', cerrosLuz: '#9C4565', cerrosSombra: '#742F50',
-  ciudadLejos: '#9A4562', ciudad: ['#5A2446', '#64294C', '#4E2040'], ciudadSombra: '#43193A', ciudadLuz: '#7A3657', apagada: '#6C2E52',
-  ventana: '#FFD07A',
-  // cheddar derretido
-  quesoOscuro: '#C4520F', queso: '#EE7F1F', quesoMedio: '#F7972D', quesoLuz: '#FFB648', quesoBrillo: '#FFE5A3', quesoCurva: '#A9430B',
+/* ============================================================ PALETA: el mar de cheddar al atardecer */
+const C = {
+  cielo: [[0, '#D9531A'], [.18, '#E8691F'], [.36, '#F2862A'], [.52, '#F9A63E'], [.64, '#FFC765'], [.72, '#FFDC93']],
+  sol: '#FFF3CF', solHalo: '#FFE7A8',
+  nube: '#F59A45', nubeLuz: '#FFD27E', nubeSombra: '#E27A2E',
+  marLejos: '#F6A445', marLejosLuz: '#FFD58A',
+  queso: '#E5701A', quesoMedio: '#EE8726', quesoLuz: '#FBAA3E', quesoBrillo: '#FFE6A6', quesoOscuro: '#BF530E', quesoEspeso: '#963A06',
+  tubo: '#A9420B', tuboLuz: '#FFD27A',
+  arena: '#F3C475', arenaSombra: '#DDA052',
+  palma: '#8A3510', palmaLuz: '#A8481A',
 };
 
-/* ============================================================ FONDO Y CIUDAD */
-function fondo() {
-  const s = $('fondo');
-  MK.cielo(s, W, H, { paradas: A.cielo });
-  el('circle', { cx: 330, cy: 1060, r: 520, fill: 'url(#mk-brillo)' }, s);
-  el('circle', { cx: 330, cy: 1060, r: 92, fill: A.sol }, s);
-  el('circle', { cx: 330, cy: 1060, r: 150, fill: A.sol, opacity: .25 }, s);
-  MK.estrellas(s, 0, 0, W, 360, 50, 4);
-  [[180, 620, 380, 2], [820, 760, 340, 6], [520, 470, 260, 9]].forEach(([x, y, w, sd]) => {
-    const n = MK.nube(s, x, y, w, sd, .9);
-    n.querySelectorAll('circle,rect').forEach(c => {           // nubes del atardecer: rosado arriba, durazno abajo
-      const f = c.getAttribute('fill');
-      c.setAttribute('fill', f === MK.P.nubeLuz ? '#F6A27A' : f === MK.P.nube ? '#D7706F' : '#B5566B');
-    });
-  });
+let uid = 0;
+const id = p => p + (uid++);
+function defs(p) { return p.querySelector('defs') || el('defs', {}, p); }
+function lineal(p, paradas, x1 = 0, y1 = 0, x2 = 0, y2 = 1) {
+  const i = id('g'); const g = el('linearGradient', { id: i, x1, y1, x2, y2 }, defs(p));
+  paradas.forEach(([o, c, a = 1]) => el('stop', { offset: o, 'stop-color': c, 'stop-opacity': a }, g)); return `url(#${i})`;
+}
+function radial(p, paradas, cx = .5, cy = .5, r = .5) {
+  const i = id('r'); const g = el('radialGradient', { id: i, cx, cy, r }, defs(p));
+  paradas.forEach(([o, c, a = 1]) => el('stop', { offset: o, 'stop-color': c, 'stop-opacity': a }, g)); return `url(#${i})`;
+}
+function desenfoque(p, sd) {
+  const i = id('b'); const f = el('filter', { id: i, x: '-50%', y: '-50%', width: '200%', height: '200%' }, defs(p));
+  el('feGaussianBlur', { stdDeviation: sd }, f); return `url(#${i})`;
 }
 
-function ciudad(nivelQueso = 0) {
-  const s = $('ciudad');
-  const fCord = MK.perfil(1120, [[150, 120, 260], [620, 170, 300], [1000, 140, 240]], 14, 3);
-  MK.relieve(s, fCord, 0, W, H, [A.cordillera, '#CC6373', A.cordilleraSombra]);
-  const fCer = MK.perfil(1250, [[260, 260, 230], [880, 200, 240]], 10, 9);
-  MK.relieve(s, fCer, 0, W, H, [A.cerros, A.cerrosLuz, A.cerrosSombra]);
-  MK.cristoRey(s, 260, fCer(260) + 4, .8);
-  const r = azar(21);
-  for (let x = -20; x < W;) {                                        // ciudad lejana
-    const w = entre(r, 40, 90), h = entre(r, 50, 120);
-    MK.edificio(s, x, w, 1320 - h, H, { color: A.ciudadLejos, sombra: '#8A3C59', cornisa: '#A9506D', apagada: A.ciudadLejos, azar: r,
-      ventanas: { w: 5, h: 7, gx: 9, gy: 10, prop: .35 } });
-    x += w + entre(r, -4, 4);
+/* ============================================================ CIELO: sol enorme, nubes alargadas */
+function cielo(horizonte, solX = 540) {
+  const s = $('cielo');
+  const i = id('g'); const g = el('linearGradient', { id: i, x1: 0, y1: 0, x2: 0, y2: horizonte, gradientUnits: 'userSpaceOnUse' }, defs(s));
+  [[0, '#C9461A'], [.3, '#E2621F'], [.58, '#F2852B'], [.8, '#F9AA45'], [.93, '#FFCB6E'], [1, '#FFE2A2']].forEach(([o, c]) => el('stop', { offset: o, 'stop-color': c }, g));
+  el('rect', { width: W, height: H, fill: `url(#${i})` }, s);
+  el('circle', { cx: solX, cy: horizonte, r: 980, fill: radial(s, [[0, '#FFF1C4', .85], [.25, '#FFD98A', .5], [1, '#FFB04A', 0]]) }, s);
+  // rayos muy sutiles
+  for (let k = 0; k < 11; k++) {
+    const a = Math.PI + (k + .5) * Math.PI / 11;
+    el('path', { d: `M${solX},${horizonte} L${solX + Math.cos(a - .04) * 1600},${horizonte + Math.sin(a - .04) * 1600} L${solX + Math.cos(a + .04) * 1600},${horizonte + Math.sin(a + .04) * 1600} Z`, fill: '#FFF3CF', opacity: .06 }, s);
   }
-  for (let x = -30; x < W;) {                                        // ciudad cercana
-    const w = entre(r, 80, 160), h = entre(r, 140, 300);
-    const g = MK.edificio(s, x, w, 1440 - h, H, { color: A.ciudad[Math.floor(r() * 3)], sombra: A.ciudadSombra, cornisa: A.ciudadLuz,
-      apagada: A.apagada, azar: r, tanque: r() < .2, antena: r() < .12 ? entre(r, 30, 60) : 0, ventanas: { w: 10, h: 14, gx: 12, gy: 14, prop: .45 } });
-    g.querySelectorAll('rect').forEach(v => { if (v.getAttribute('fill') === MK.P.ventana) v.setAttribute('fill', A.ventana); });
-    x += w + entre(r, -2, 8);
-  }
-  MK.palma(s, 70, 1480, 330, 24, 2); MK.palma(s, 990, 1470, 300, -20, 5);
+  // nubes alargadas: cuerpo rosado-naranja, borde de abajo encendido por el sol
+  const nubes = [[200, horizonte - 900, 560, 1], [860, horizonte - 760, 480, 2], [420, horizonte - 560, 700, 3], [980, horizonte - 400, 420, 4], [110, horizonte - 300, 360, 5]];
+  nubes.forEach(([x, y, w, sd]) => {
+    const r = azar(sd * 13);
+    const g = el('g', {}, s);
+    const lob = [];
+    let cx = x - w / 2;
+    while (cx < x + w / 2) { const rx = entre(r, w * .12, w * .22); lob.push([cx + rx, y - entre(r, 0, 16), rx, entre(r, 18, 34)]); cx += rx * entre(r, 1.1, 1.5); }
+    lob.forEach(([lx, ly, rx, ry]) => el('ellipse', { cx: lx, cy: ly + 9, rx, ry, fill: '#FFD98C' }, g));        // borde encendido
+    lob.forEach(([lx, ly, rx, ry]) => el('ellipse', { cx: lx, cy: ly, rx, ry, fill: '#EE8340' }, g));            // cuerpo
+    lob.forEach(([lx, ly, rx, ry], k) => k % 2 || el('ellipse', { cx: lx - rx * .2, cy: ly - ry * .3, rx: rx * .6, ry: ry * .5, fill: '#F49A55' }, g));
+  });
+  // sol enorme a medio esconder
+  el('circle', { cx: solX, cy: horizonte + 40, r: 340, fill: '#FFE9A6', opacity: .4 }, s);
+  el('circle', { cx: solX, cy: horizonte + 40, r: 280, fill: '#FFF2C6' }, s);
+  el('circle', { cx: solX - 60, cy: horizonte - 70, r: 150, fill: '#FFFBEA', opacity: .45 }, s);
 }
 
-/* ============================================================ CHEDDAR DERRETIDO */
-// brillo de queso: franjas claras que siguen la forma
-function brillos(p, pts, k = 1) {
-  pts.forEach(([x, y, w, h, a]) => {
-    el('ellipse', { cx: x, cy: y, rx: w * k, ry: h * k, fill: A.quesoBrillo, opacity: .9, transform: `rotate(${a} ${x} ${y})` }, p);
+/* ============================================================ MAR LEJANO con reflejo del sol */
+function marLejano(horizonte, solX = 540) {
+  const s = $('mar');
+  el('rect', { x: 0, y: horizonte, width: W, height: H - horizonte, fill: lineal(s, [[0, C.marLejosLuz], [.08, C.marLejos], [.5, C.queso], [1, C.quesoOscuro]]) }, s);
+  el('rect', { x: 0, y: horizonte - 2, width: W, height: 5, fill: '#FFF0C0', opacity: .8 }, s);
+  // columna de destellos del sol sobre el cheddar
+  const r = azar(9);
+  for (let y = horizonte + 8; y < H; y += 9 + (y - horizonte) * .03) {
+    const t = (y - horizonte) / (H - horizonte);
+    const ancho = 70 + t * 520;
+    for (let k = 0; k < 3; k++) {
+      const w = entre(r, 20, 90) * (1 + t * 2), x = solX + entre(r, -ancho / 2, ancho / 2);
+      el('rect', { x: x - w / 2, y, width: w, height: 3 + t * 7, rx: 3, fill: k ? C.quesoBrillo : '#FFF6D8', opacity: (1 - t) * .9 }, s);
+    }
+  }
+  // ondulaciones lejanas
+  for (let i = 0; i < 40; i++) {
+    const y = horizonte + 20 + Math.pow(r(), 1.6) * (H - horizonte), w = 30 + (y - horizonte) * .25;
+    el('rect', { x: entre(r, -40, W), y, width: w, height: 3 + (y - horizonte) * .006, rx: 2, fill: C.quesoLuz, opacity: .6 }, s);
+  }
+}
+
+/* ============================================================ CHEDDAR: detalles de material */
+function gotas(p, pts) {                                   // gotas que se desprenden (forma de lágrima con brillo)
+  pts.forEach(([x, y, r, a = 0]) => {
+    const g = el('g', { transform: `translate(${x} ${y}) rotate(${a})` }, p);
+    el('path', { d: `M0,${-r * 2.3} Q${r * 1.05},${-r * .3} 0,${r} Q${-r * 1.05},${-r * .3} 0,${-r * 2.3} Z`, fill: C.quesoMedio }, g);
+    el('path', { d: `M${r * .15},${-r * 1.4} Q${r * .9},${-r * .2} ${r * .25},${r * .8} Q${r * .9},${r * .1} ${r * .15},${-r * 1.4} Z`, fill: C.quesoOscuro, opacity: .55 }, g);
+    el('ellipse', { cx: -r * .32, cy: -r * .25, rx: r * .24, ry: r * .42, fill: '#FFF4D2' }, g);
   });
 }
-function gotas(p, pts) {                                             // gotas que escurren del borde
-  pts.forEach(([x, y, l, w]) => {
-    el('path', { d: `M${x - w},${y} L${x - w * .7},${y + l} Q${x},${y + l + w * 1.6} ${x + w * .7},${y + l} L${x + w},${y} Z`, fill: A.queso }, p);
-    el('ellipse', { cx: x - w * .25, cy: y + l * .7, rx: w * .25, ry: l * .22, fill: A.quesoBrillo, opacity: .7 }, p);
+function burbujas(p, pts) {
+  pts.forEach(([x, y, r]) => {
+    el('circle', { cx: x, cy: y, r, fill: C.quesoLuz, opacity: .5 }, p);
+    el('circle', { cx: x, cy: y, r, fill: 'none', stroke: C.quesoBrillo, 'stroke-width': Math.max(1.5, r * .18), opacity: .9 }, p);
+    el('circle', { cx: x - r * .35, cy: y - r * .35, r: r * .22, fill: '#FFFBEA' }, p);
   });
 }
-function salpicadura(p, x, y, n, rad, semilla) {
+function hilos(p, pts) {                                    // brillos largos que siguen la curva de la ola
+  pts.forEach(([d, w, op = .9]) => el('path', { d, fill: 'none', stroke: C.quesoBrillo, 'stroke-width': w, 'stroke-linecap': 'round', opacity: op }, p));
+}
+function espuma(p, x, y, w, semilla, k = 1) {               // espuma dorada: burbujas grandes + crispetas sueltas
+  const r = azar(semilla);
+  const g = el('g', {}, p);
+  for (let i = 0; i < w / 18; i++) {
+    const cx = x + entre(r, 0, w), cy = y + entre(r, -14, 14) * k, rr = entre(r, 10, 26) * k;
+    el('circle', { cx: cx + rr * .15, cy: cy + rr * .2, r: rr, fill: C.quesoOscuro, opacity: .5 }, g);
+    el('circle', { cx, cy, r: rr, fill: C.quesoLuz }, g);
+    el('circle', { cx: cx - rr * .3, cy: cy - rr * .3, r: rr * .45, fill: '#FFE9B4' }, g);
+  }
+  return g;
+}
+
+/* ============================================================ LA OLA: tubo de cheddar con volumen
+   Coordenadas de diseño: el tubo abre hacia la izquierda; el labio cae en (230, 1300). */
+function tubo(p, tf = '', opc = {}) {
+  // ola de perfil que rompe hacia la izquierda: espalda larga a la derecha, labio que se enrosca en espiral
+  const g = el('g', { transform: tf }, p);
+  const halo = id('h'); const fh = el('filter', { id: halo, x: '-20%', y: '-20%', width: '140%', height: '140%' }, defs(p));
+  el('feGaussianBlur', { stdDeviation: 22 }, fh);
+  const crestaD = 'M1180,1460 C1150,1200 1080,900 940,720 C820,570 640,500 470,540 C320,575 210,680 180,820 C160,920 210,1000 290,1000 C360,1000 400,940 380,880 C364,836 320,830 300,860';
+  const cuerpo = crestaD + ' C340,820 420,800 490,830 C590,875 650,980 670,1120 C690,1260 660,1380 620,1460 Z';
+  el('path', { d: cuerpo, fill: '#FFF0BE', opacity: .85, filter: `url(#${halo})` }, g);   // contraluz: halo del sol detrás de la cresta
+  el('path', { d: cuerpo, fill: lineal(p, [[0, C.quesoLuz], [.25, C.quesoMedio], [.55, C.queso], [.85, C.quesoOscuro], [1, C.quesoEspeso]]) }, g);
+  // cara de la ola (bajo el labio): más oscura y espesa
+  el('path', { d: 'M490,830 C590,875 650,980 670,1120 C690,1260 660,1380 620,1460 L760,1460 C790,1300 780,1120 720,980 C670,880 600,840 490,830 Z', fill: C.quesoOscuro, opacity: .6 }, g);
+  // interior del rizo: contraluz dorado que se oscurece hacia adentro
+  el('path', { d: 'M300,860 C340,820 420,800 490,830 C560,860 612,920 640,1000 C580,948 500,918 430,914 C370,910 322,898 300,860 Z',
+    fill: radial(p, [[0, '#FFE6A0'], [.5, '#FFBE55'], [1, C.tubo]], .35, .4, .8) }, g);
+  el('path', { d: 'M300,860 C320,830 364,836 380,880 C392,920 370,960 330,972 C360,940 356,890 300,860 Z', fill: C.tubo, opacity: .8 }, g);
+  // brillos largos de la cresta y del rizo
+  hilos(g, [
+    ['M1150,1320 C1110,1100 1040,900 920,760 C810,630 650,570 500,600', 28],
+    ['M460,606 C340,640 250,730 226,840', 16],
+    ['M1090,1240 C1060,1080 1010,960 950,880', 9, .7],
+    ['M238,900 C250,950 280,975 316,978', 8, .8],
+    ['M1010,1100 C990,1180 980,1280 980,1380', 7, .45],
+    ['M880,980 C860,1080 850,1200 850,1330', 6, .4],
+  ]);
+  // escurridos verticales en la cara
+  [[700, 1130, 90], [735, 1200, 120], [610, 1010, 70]].forEach(([x, y, l]) => el('path', { d: `M${x},${y} L${x + 4},${y + l}`, stroke: C.quesoEspeso, 'stroke-width': 10, 'stroke-linecap': 'round', opacity: .35 }, g));
+  burbujas(g, [[1060, 1060, 16], [990, 960, 9], [1110, 1210, 12], [930, 860, 7], [1030, 1330, 10], [880, 1180, 8], [800, 1050, 6]]);
+  // gotas que caen del labio al mar
+  gotas(g, [[330, 1050, 12], [300, 1140, 8], [360, 1230, 10], [320, 1330, 7], [420, 1000, 7], [270, 1050, 6]]);
+  // corona de espuma en la cresta: burbujas doradas y crispetas
+  espuma(g, 380, 530, 300, 31, .8);
+  [[520, 500, 30, 2], [640, 520, 24, 5], [420, 540, 22, 8], [740, 560, 26, 1]].forEach(([x, y, r, v], i) => MK.crispeta(g, x, y, r, i * 60, v));
+  // espuma en la base
+  espuma(g, 500, 1450, 700, 8, 1);
+  return g;
+}
+
+// gotas y crispetas que salen volando desde la cresta
+function rocio(p, x, y, rad, n, semilla, opc = {}) {
   const r = azar(semilla);
   for (let i = 0; i < n; i++) {
-    const a = -Math.PI * (.1 + r() * .8), d = rad * (.4 + r() * .9);
-    const cx = x + Math.cos(a) * d, cy = y + Math.sin(a) * d * .8, rr = 5 + r() * 14;
-    el('circle', { cx, cy, r: rr, fill: r() < .3 ? A.quesoLuz : A.queso }, p);
-    el('circle', { cx: cx - rr * .3, cy: cy - rr * .35, r: rr * .3, fill: A.quesoBrillo }, p);
+    const a = (opc.a0 ?? -Math.PI * .95) + r() * (opc.da ?? Math.PI * .8), d = rad * (.3 + r());
+    const gx = x + Math.cos(a) * d, gy = y + Math.sin(a) * d;
+    if (r() < .35) gotas(p, [[gx, gy, entre(r, 5, 12), a * 57.3 + 90]]);
+    else burbujas(p, [[gx, gy, entre(r, 4, 10)]]);
   }
 }
 
-// Ola rompiendo sobre la ciudad (fotograma de los 5 s): sube por la derecha y su labio se curva hacia la izquierda
-function olaRompiendo() {
-  const s = $('ola');
-  const g = el('g', {}, s);
-  const d = el('defs', {}, g);
-  const gr = el('linearGradient', { id: 'gOla', x1: 0, y1: 0, x2: 0, y2: 1 }, d);
-  [[0, A.quesoMedio], [.35, A.queso], [1, A.quesoOscuro]].forEach(([o, c]) => el('stop', { offset: o, 'stop-color': c }, gr));
-  // inundación suave al pie de la ciudad
-  el('path', { d: 'M0,1470 C200,1450 360,1490 560,1465 C760,1440 900,1470 1080,1455 L1080,1920 L0,1920 Z', fill: A.queso }, g);
-  el('path', { d: 'M0,1540 C220,1520 400,1560 620,1540 C820,1520 950,1545 1080,1530 L1080,1920 L0,1920 Z', fill: A.quesoMedio }, g);
-  brillos(g, [[160, 1500, 80, 8, -2], [420, 1600, 150, 11, 1], [880, 1610, 120, 10, -2], [640, 1700, 170, 12, 0]]);
-  // ola
-  const borde = 'M1080,940 C1010,750 840,560 620,535 C470,518 340,566 280,656 C232,728 250,812 318,822 C362,828 392,790 380,756';
-  el('path', { d: borde + ' C410,744 470,742 520,770 C590,810 630,900 630,1020 C630,1180 590,1320 520,1420 C440,1500 300,1490 0,1500 L0,1920 L1080,1920 Z', fill: 'url(#gOla)' }, g);
-  // túnel bajo el labio
-  el('path', { d: 'M380,756 C410,744 470,742 520,770 C590,810 630,900 630,1020 C600,930 540,862 470,842 C430,830 398,800 380,756 Z', fill: A.quesoCurva }, g);
-  el('path', { d: 'M470,842 C540,862 600,930 630,1020 C628,1080 620,1130 608,1180 C590,1060 540,960 470,842 Z', fill: A.quesoOscuro, opacity: .6 }, g);
-  // luz de la cresta siguiendo el borde
-  el('path', { d: borde, fill: 'none', stroke: A.quesoLuz, 'stroke-width': 34, 'stroke-linecap': 'round', transform: 'translate(10 18)' }, g);
-  el('path', { d: borde, fill: 'none', stroke: A.quesoBrillo, 'stroke-width': 9, 'stroke-linecap': 'round', opacity: .85, transform: 'translate(18 30)' }, g);
-  brillos(g, [[880, 760, 24, 110, -30], [760, 900, 18, 120, -18], [960, 1060, 20, 160, -10], [820, 1180, 16, 130, -6], [720, 1320, 14, 90, 20]]);
-  // gotas que caen del labio sobre la ciudad
-  [[300, 900, 9], [330, 990, 7], [290, 1090, 11], [350, 1180, 6], [320, 1290, 8], [410, 900, 6]].forEach(([x, y, r]) => {
-    el('path', { d: `M${x},${y - r * 2.4} Q${x + r},${y - r * .2} ${x},${y + r} Q${x - r},${y - r * .2} ${x},${y - r * 2.4} Z`, fill: A.queso }, g);
-    el('circle', { cx: x - r * .3, cy: y - r * .2, r: r * .3, fill: A.quesoBrillo }, g);
-  });
-  // espuma: salpicadura de cheddar y crispetas en el labio
-  salpicadura(g, 420, 560, 24, 240, 4);
-  [[560, 440, 34, 2], [700, 470, 26, 5], [400, 500, 24, 8], [860, 560, 30, 1], [270, 600, 20, 3], [640, 360, 22, 6]]
-    .forEach(([x, y, r, v], i) => MK.crispetaEn($('frente'), x, y, r, i * 50, v, 'cerca'));
+/* ============================================================ ORILLA: arena de crispetas, palmeras */
+function palma(p, x, base, h, inclina, sd) {
+  const g = MK.palma(p, x, base, h, inclina, sd);
+  g.querySelectorAll('path').forEach((n, i) => n.setAttribute('fill', i % 3 ? C.palma : C.palmaLuz));
 }
-
-// Superficie de la ola con cresta diagonal (fotogramas de surf y cierre)
-function olaSurf(calma = false) {
-  const s = $('ola');
-  const g = el('g', {}, s);
-  if (!calma) {
-    el('path', { d: 'M0,1920 L0,1180 C200,1100 420,1000 640,920 C760,880 900,860 1080,880 L1080,1920 Z', fill: A.queso }, g);
-    el('path', { d: 'M0,1180 C200,1100 420,1000 640,920 C760,880 900,860 1080,880 L1080,950 C900,935 760,960 640,1000 C420,1080 200,1170 0,1250 Z', fill: A.quesoLuz }, g);
-    el('path', { d: 'M0,1920 L0,1500 C300,1420 600,1360 1080,1300 L1080,1920 Z', fill: A.quesoOscuro, opacity: .45 }, g);
-    brillos(g, [[300, 1150, 140, 10, -20], [760, 960, 120, 9, -12], [520, 1240, 180, 12, -16], [880, 1120, 140, 11, -8], [200, 1420, 160, 12, -14]]);
-    gotas(g, []);
-    salpicadura(g, 760, 880, 26, 220, 12);
-  } else {
-    el('path', { d: 'M0,1920 L0,1330 C260,1300 520,1350 760,1320 C900,1300 1000,1310 1080,1300 L1080,1920 Z', fill: A.queso }, g);
-    el('path', { d: 'M0,1330 C260,1300 520,1350 760,1320 C900,1300 1000,1310 1080,1300 L1080,1350 C1000,1360 900,1350 760,1372 C520,1400 260,1355 0,1385 Z', fill: A.quesoLuz }, g);
-    brillos(g, [[200, 1420, 160, 10, -2], [640, 1450, 200, 11, -1], [880, 1520, 120, 9, -2], [380, 1560, 180, 12, 1]]);
+function orilla(p, y0) {
+  // arena: cordón con relieve suave hecho de crispetas
+  const f = x => y0 + 26 * Math.sin(x / 170) + 14 * Math.sin(x / 63 + 1);
+  let d = `M0,${H} L0,${f(0)}`; for (let x = 6; x <= W; x += 6) d += ` L${x},${f(x).toFixed(1)}`; d += ` L${W},${H} Z`;
+  el('path', { d, fill: C.arenaSombra }, p);
+  el('path', { d, fill: C.arena, transform: 'translate(0 18)' }, p);
+  const r = azar(41);
+  el('path', { d, fill: lineal(p, [[0, '#F7CF84'], [.4, C.arena], [1, C.arenaSombra]]), transform: 'translate(0 18)' }, p);
+  for (let k = 0; k < 70; k++) {                                     // granos de arena
+    el('ellipse', { cx: entre(r, 0, W), cy: y0 + 40 + Math.pow(r(), 1.3) * (H - y0), rx: entre(r, 3, 8), ry: entre(r, 2, 4), fill: '#E6AE5C', opacity: .7 }, p);
+  }
+  // crispetas sueltas, más grandes hacia la cámara
+  for (let k = 0; k < 34; k++) {
+    const t = Math.pow(r(), .8), y = y0 + 30 + t * (H - y0 - 30);
+    MK.crispeta(p, entre(r, -20, W + 20), y, 12 + t * 46, entre(r, 0, 360), Math.floor(r() * 10));
   }
 }
+function boya(p, x, y, r, sd) {                              // crispeta flotando con su sombrero de cheddar
+  el('ellipse', { cx: x, cy: y + r * .55, rx: r * 1.5, ry: r * .32, fill: C.quesoOscuro, opacity: .5 }, p);
+  MK.crispeta(p, x, y, r, sd * 37, sd);
+  el('ellipse', { cx: x, cy: y + r * .6, rx: r * 1.25, ry: r * .26, fill: C.quesoLuz }, p);
+  el('ellipse', { cx: x - r * .3, cy: y + r * .54, rx: r * .4, ry: r * .08, fill: C.quesoBrillo }, p);
+}
 
-/* ============================================================ PRODUCTO Y PERSONAJE */
-function empaque(x, y, ancho, giro, halo = true) {
-  const s = $('frente');
-  if (halo) {
-    el('circle', { cx: x, cy: y, r: ancho * .95, fill: 'url(#mk-halo)' }, s);
-    el('circle', { cx: x, cy: y, r: ancho * .6, fill: 'url(#mk-brillo)' }, s);
-  }
-  // el render oficial es 3000 × 3000 con la bolsa centrada (≈ 1422 × 2178): se escala completo, sin recortar
-  const lado = ancho / 1422 * 3000;
+/* ============================================================ PRODUCTO */
+function empaque(p, x, y, ancho, giro) {
+  el('circle', { cx: x, cy: y, r: ancho * 1.05, fill: radial(p, [[0, '#FFF3CF', .85], [.45, '#FFD98A', .45], [1, '#FFB04A', 0]]) }, p);
+  const lado = ancho / 1422 * 3000;            // render oficial 3000 × 3000 con la bolsa ≈ 1422 × 2178 al centro
   el('image', { href: 'assets/paquete-queso-cheddar.png', x: x - lado / 2, y: y - lado / 2, width: lado, height: lado,
-    transform: `rotate(${giro} ${x} ${y})`, filter: 'url(#mk-sombra)' }, s);
+    transform: `rotate(${giro} ${x} ${y})`, filter: 'url(#mk-sombra)' }, p);
 }
 
-function textoEn(html, top, extra = '') {
+function texto(html, top, extra = '') {
   const d = document.createElement('div');
   d.className = 'txt';
-  d.style.cssText = `top:${top}px;${extra}`;
+  d.style.cssText = `top:${top}px;z-index:30;${extra}`;
   d.innerHTML = html;
   $('escena').appendChild(d);
   return d;
 }
 
 /* ============================================================ FOTOGRAMAS CLAVE */
-fondo();
-ciudad();
 if (T < 6) {
-  // 4–6 s · La ola rompe y baña la ciudad de naranja
-  olaRompiendo();
-  textoEn('<span class="t" style="font-size:198px;line-height:1">NARANJA.</span>', 250);
-} else if (T < 12) {
-  // 6–8 s · El empaque sale de la ola, surfeándola
-  olaSurf();
+  // 4–6 s · La ola forma el tubo, brillante, con gotas al aire
+  cielo(1240, 600);
+  marLejano(1240, 600);
+  const t = tubo($('ola'));
+  rocio($('ola'), 520, 540, 220, 26, 3);
+  rocio($('ola'), 260, 760, 150, 14, 7, { a0: Math.PI * .5, da: Math.PI * .7 });
+  // texto detrás de la cresta: la ola pasa por delante de la base de las letras
+  texto('<span class="t" style="font-size:214px;line-height:1">NARANJA.</span>', 330, 'z-index:15');
+  // primer plano: espuma y crispetas desenfocadas
   const fr = $('frente');
-  el('path', { d: 'M220,1130 C360,1060 480,1010 600,990', stroke: A.quesoBrillo, 'stroke-width': 14, fill: 'none', 'stroke-linecap': 'round', opacity: .8 }, $('ola'));
-  el('path', { d: 'M180,1200 C340,1120 470,1070 600,1050', stroke: A.quesoLuz, 'stroke-width': 10, fill: 'none', 'stroke-linecap': 'round' }, $('ola'));
-  empaque(560, 740, 430, -14);
-  el('path', { d: 'M360,1015 C420,950 470,940 500,965 C525,905 600,885 640,935 C680,885 760,905 772,962 C805,942 850,962 850,1012 C700,1055 500,1055 360,1015 Z', fill: A.quesoLuz }, fr);
-  el('path', { d: 'M300,1000 C330,960 360,950 380,980 M880,990 C860,950 840,945 820,970', stroke: A.quesoLuz, 'stroke-width': 14, fill: 'none', 'stroke-linecap': 'round' }, fr);
-  el('path', { d: 'M400,1005 C460,975 520,980 560,995 C620,975 700,975 810,1000', stroke: A.quesoBrillo, 'stroke-width': 8, fill: 'none', 'stroke-linecap': 'round' }, fr);
-  salpicadura(fr, 470, 960, 12, 120, 3); salpicadura(fr, 760, 960, 12, 120, 7);
-  [[330, 560, 30, 2], [800, 520, 34, 5], [420, 1000, 26, 7], [860, 1010, 38, 1], [640, 400, 24, 9], [240, 900, 22, 4]]
-    .forEach(([x, y, r, v], i) => MK.crispetaEn($('frente'), x, y, r, i * 41, v, 'cerca'));
-  textoEn('<span class="t" style="font-size:150px;line-height:1">Cheddar rojo</span>', 200);
+  const b1 = desenfoque(fr, 5);
+  const ef = espuma(fr, -40, 1600, 1160, 12, 2.2); ef.setAttribute('filter', b1); ef.setAttribute('opacity', .75);
+  [[90, 1500, 78, 3, 'cerca'], [980, 1620, 96, 6, 'cerca'], [820, 330, 34, 2, 'medio'], [140, 560, 26, 8, 'medio'], [700, 1700, 60, 1, 'cerca']]
+    .forEach(([x, y, r, v, pl], i) => MK.crispetaEn(fr, x, y, r, i * 47, v, pl));
+  boya($('mar'), 120, 1480, 26, 4); boya($('mar'), 1000, 1450, 22, 7);
+} else if (T < 12) {
+  // 6–8 s · El empaque sale del tubo de cheddar, surfeándolo
+  cielo(1360, 560);
+  marLejano(1360, 560);
+  tubo($('ola'), 'translate(-60 30) scale(1.12)');
+  const m = $('medio');
+  rocio(m, 520, 1390, 300, 22, 11, { a0: -Math.PI * .98, da: Math.PI * .96 });
+  empaque(m, 520, 1140, 390, -16);
+  espuma(m, 330, 1400, 420, 21, 1.2);
+  gotas(m, [[330, 1270, 12, -40], [290, 1220, 8, -50], [740, 1250, 11, 40], [790, 1190, 8, 50], [270, 1320, 6, -30]]);
+  el('path', { d: 'M760,1420 C880,1380 980,1360 1080,1360', stroke: '#FFF0C8', 'stroke-width': 16, fill: 'none', 'stroke-linecap': 'round', opacity: .8 }, m);
+  texto('<span class="t" style="font-size:168px;line-height:1">Cheddar</span>', 200);
+  texto('<span class="s" style="font-size:190px;line-height:1;-webkit-text-stroke:3px #B3201A">rojo</span>', 330, 'transform:rotate(-4deg)');
+  const fr = $('frente');
+  const b1 = desenfoque(fr, 6);
+  [[110, 760, 40, 2], [960, 640, 46, 5], [880, 1330, 30, 8], [980, 1560, 110, 4], [70, 1680, 90, 7], [200, 1300, 26, 3]]
+    .forEach(([x, y, r, v], i) => MK.crispetaEn(fr, x, y, r, i * 39, v, r > 80 ? 'cerca' : 'medio').setAttribute('filter', r > 80 ? b1 : 'url(#mk-sombra)'));
 } else {
-  // 14–15 s · Cierre: empaque + crispeta, firma pequeña
-  olaSurf(true);
-  empaque(380, 930, 360, -6);
-  MKP.personaje($('frente'), 760, 1360, 1.02, { sabor: 'parche', expresion: 'guino', brazos: ['cintura', 'pulgar'] });
-  [[150, 560, 24, 3], [930, 640, 30, 6], [700, 520, 20, 8], [560, 1300, 22, 1]]
-    .forEach(([x, y, r, v], i) => MK.crispetaEn($('frente'), x, y, r, i * 41, v, 'cerca'));
-  textoEn('<div class="lema">Magia sí. Cuento no.</div>', 286);
-  textoEn('<div class="pill">Pide en el enlace del perfil</div>', 380);
+  // 14–15 s · Cierre: empaque y la del parche en la orilla
+  cielo(1110, 540);
+  marLejano(1110, 540);
+  const m = $('mar');
+  // olas suaves que llegan a la orilla
+  [[1240, .9], [1300, .8]].forEach(([y, k]) => {
+    el('path', { d: `M0,${y} C200,${y - 18} 420,${y + 14} 640,${y - 6} C820,${y - 20} 960,${y + 8} 1080,${y - 4} L1080,${y + 40} L0,${y + 40} Z`, fill: C.quesoLuz, opacity: .7 * k }, m);
+  });
+  boya(m, 150, 1235, 22, 2); boya(m, 930, 1205, 18, 5); boya(m, 760, 1260, 14, 8);
+  palma(m, 40, 1420, 460, 36, 3);
+  palma(m, 1050, 1420, 400, -30, 6);
+  orilla($('medio'), 1400);
+  const md = $('medio');
+  // protagonistas apoyados en la orilla, con sombra
+  el('ellipse', { cx: 360, cy: 1440, rx: 190, ry: 26, fill: '#7A2E0A', opacity: .35 }, md);
+  empaque(md, 360, 1150, 360, -5);
+  MKP.personaje(md, 735, 1452, 1.08, { sabor: 'parche', expresion: 'guino', brazos: ['cintura', 'pulgar'] });
+  MK.mariposa(md, 590, 900, 40, -14);
+  texto('<span class="lema" style="font-size:118px;line-height:1">Magia sí.</span>', 210);
+  texto('<span class="lema" style="font-size:118px;line-height:1">Cuento no.</span>', 336);
+  texto('<span class="cta"><i></i>Pide en el enlace del perfil<i></i></span>', 500);
   const f = document.createElement('img');
   f.src = '../kit-ilustracion/marca/macondo-tropical-foods.png';
   f.className = 'firma';
-  f.style.top = '96px'; f.style.left = '455px';
+  f.style.cssText = 'left:476px;top:610px;z-index:30;filter:brightness(.32) sepia(1) saturate(2.4) hue-rotate(-12deg)';
   $('escena').appendChild(f);
 }
-// crispetas flotando en el mar de cheddar (zona inferior: solo decoración)
-[[130, 1700, 40, 1], [420, 1790, 54, 4], [760, 1720, 46, 7], [960, 1840, 38, 2], [260, 1880, 30, 9], [620, 1660, 26, 5]]
-  .forEach(([x, y, r, v], i) => {
-    const c = MK.crispetaEn($('ola'), x, y, r, i * 63, v, 'cerca');
-    el('ellipse', { cx: x + 4, cy: y + r * .55, rx: r * 1.2, ry: r * .28, fill: A.quesoLuz, opacity: .9 }, $('ola'));
-  });
-if (params.has('guias')) {                                           // zona segura: 20 % inferior
+if (params.has('guias')) {
   const gd = document.createElement('div'); gd.className = 'guia'; gd.style.top = '1536px'; $('escena').appendChild(gd);
 }
 </script>
