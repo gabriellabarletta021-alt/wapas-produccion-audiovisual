@@ -1,6 +1,6 @@
 # Cerebro Deliwapaa — Wapas, Delipop y Macondo
 
-Actualizado: 2026-11-29 · Gabriella Barletta
+Actualizado: 2026-11-30 · Gabriella Barletta
 
 > Todo lo que hemos trabajado en este proyecto, en un solo lugar. Las decisiones más recientes van primero; el historial de lo descartado queda al final como referencia.
 
@@ -71,6 +71,28 @@ Nombre del estilo: **"Macondo mágico"**, ilustración vectorial editorial con v
 - **Tono**: divertido, chevere y elegante a la vez. Nada infantil, nada de clip-art, nada de iconos genéricos ni de estilo 3D plástico.
 - **Consistencia**: todo sale de un **kit de ilustración** reutilizable guardado en el repositorio (set de crispetas, edificios y monumentos de Cali, luces, estrellas, mariposas, nubes) y de una guía de estilo. Cada post nuevo usa ese kit, no dibujos nuevos desde cero.
 
+### Sistema de color del feed (propuesta, 30 nov 2026)
+
+**Regla principal: el color dominante de cada post lo da el empaque del sabor que aparece.** Así el feed nunca es de un solo color y cada post combina con su producto. Lo que se mantiene siempre igual es el estilo: tipografía, crispetas, luz cálida y grano.
+
+Cada sabor tiene su color y su momento del día en Cali:
+
+| Sabor | Color del empaque | Escena / momento |
+|---|---|---|
+| Dulces & Saladas | Morado | Noche mágica (el primer post) |
+| Queso cheddar | Naranja | Atardecer caleño, tarde de parche |
+| Sal marina | Azul | Mañana despejada o noche azul |
+| De película | Negro con amarillo mantequilla | Noche de cine, luz de pantalla |
+| Azúcar morena | Lila (por confirmar) | Amanecer suave |
+| Posts "sin cuento" o con todos los sabores | Crema | Fondo neutro que da respiro al feed |
+
+**Reglas de orden:**
+
+- Nunca el mismo color en dos posts vecinos: ni al lado, ni arriba o abajo en la cuadrícula.
+- Cada fila tiene 3 colores distintos.
+- Un post crema más o menos cada fila, como respiro entre los colores fuertes.
+- Antes de diseñar un post, se revisa en el plan qué colores tiene alrededor.
+
 ### Cuidados con los mensajes
 
 - No construir el concepto sobre "saludable" para las crispetas: las Dulces & Saladas tienen sellos de exceso de azúcares y grasas saturadas. Sí se puede hablar de ingredientes de verdad y proceso artesanal.
@@ -116,19 +138,29 @@ Cuando haya papas, se suma **Wapas pronto / Wapas llegaron** como tipo de lanzam
 - **Conversión**: al menos 1 post dedicado cada 2 filas, y todas las descripciones cierran con la ruta enlace del perfil → web → WhatsApp.
 - Conviene que algunos posts de conversión sean reels, porque se pueden pautar en Reels y en Historias.
 
-### Ejemplo de las primeras 3 filas
+### Plan de las primeras 9 publicaciones (propuesta, 30 nov 2026)
 
-| Fila | Post | Tipo | Formato |
-|---|---|---|---|
-| 1 | Carrusel ilustrado "Volvimos. Y no venimos solos." (Cali de noche con lluvia de crispetas) | Capítulo de la historia | Carrusel |
-| 1 | La misma ilustración animada: crispetas cayendo sobre Cali | Capítulo de la historia | **Reel** |
-| 1 | "Ya puedes pedir tus crispetas en nuestra web" | Pide en la web | Foto |
-| 2 | Dulces & Saladas: las primeras del país, hace 10 años | Sabor protagonista | Foto |
-| 2 | Hechas en olla pequeña | Hecho en olla pequeña | **Reel** |
-| 2 | La novena no está completa sin… | El plan | Carrusel |
-| 3 | Cheddar rojo de verdad, sin colorantes | Beneficio de verdad | Carrusel |
-| 3 | Pide en 3 pasos: web → WhatsApp → a tu casa | Pide en la web | **Reel** |
-| 3 | Noche de velitas | Temporada | Foto |
+| # | Post | Tipo | Formato | Color dominante |
+|---|---|---|---|---|
+| 1 | Carrusel ilustrado "Volvimos. Y no venimos solos." (1 dic) | Capítulo de la historia | Carrusel | Morado (Dulces & Saladas) |
+| 2 | Queso cheddar: la tarde caleña que se volvió naranja | Sabor protagonista | **Reel** | Naranja (Queso cheddar) |
+| 3 | "Ya puedes pedir tus crispetas en nuestra web", con todos los empaques | Pide en la web | Foto | Crema |
+| 4 | Sal marina: la mañana despejada | Sabor protagonista | Foto | Azul (Sal marina) |
+| 5 | De película: noche de cine, hechas en olla pequeña | Hecho en olla pequeña | **Reel** | Negro y mantequilla (De película) |
+| 6 | La novena no está completa sin… | El plan | Carrusel | Lila (Azúcar morena, por confirmar) |
+| 7 | Cheddar rojo de verdad, sin colorantes | Beneficio de verdad | Carrusel | Crema con acento naranja |
+| 8 | Pide en 3 pasos: web → WhatsApp → a tu casa | Pide en la web | **Reel** | Morado |
+| 9 | Noche de velitas (7 dic) | Temporada | Foto | Azul de noche |
+
+Así se ve la cuadrícula cuando están las 9 (lo más nuevo queda arriba a la izquierda): ningún color se repite al lado ni arriba o abajo, y los 3 reels (2, 5 y 8) quedan siempre en la columna del centro.
+
+- La animación de la ilustración morada (crispetas cayendo sobre Cali) se usa en **Historias** el día del lanzamiento, en vez de como reel del feed, para no poner dos posts morados juntos.
+
+### Ritmo de trabajo y referencias
+
+- Gabriella le dedica unas 4 horas diarias a Macondo y aprueba sola los posts.
+- Ritmo propuesto: **3 posts por semana (una fila)** más historias casi a diario.
+- Cuentas de referencia que le gustan: **@paranice** y **@natif**. Ojo: Natif también vende crispetas (Popz), así que es competencia directa: sirve como referencia, pero hay que diferenciarse.
 
 ## 2. Mapa de marcas y cuentas
 
@@ -225,6 +257,8 @@ Cuando haya papas, se suma **Wapas pronto / Wapas llegaron** como tipo de lanzam
 - [ ] Confirmar el nombre de perfil y la biografía propuestos, y hacer el cambio de usuario a @macondosnacks.co.
 - [ ] Verificar si siguen vigentes las frases de "únicos" antes de reutilizarlas.
 - [x] Decidir cómo sale el carrusel ilustrado → primer post del 1 de diciembre, con ajustes.
+- [ ] Confirmar el color del empaque de Azúcar morena.
+- [ ] Aprobar el sistema de color y el plan de las primeras 9 publicaciones.
 - [ ] Definir el costo de envío / domicilio.
 - [ ] Decidir si los combos (Lunch, Parche, Fiesta) pasan a Macondo y a qué precio.
 - [ ] Decidir si el personaje crispeta y el símbolo de la gorra roja siguen en la identidad de Macondo.
