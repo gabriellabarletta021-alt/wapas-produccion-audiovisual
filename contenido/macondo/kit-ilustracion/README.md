@@ -52,3 +52,14 @@ La pieza de referencia completa es el primer post: `../02-carrusel-volvimos/vers
 - Un solo elemento imposible por pieza.
 - Los textos van siempre por delante de los monumentos.
 - Ningún precio, nada de "distribuidores", no escribir "Delipop" en los textos y sin personas reales (ver `CLAUDE.md`).
+
+## Personajes (la pandilla de crispetas)
+
+`personajes/personajes.js` (requiere `kit.js`) dibuja la pandilla con la misma forma base, cara y trazo:
+
+```js
+MKP.personaje(svg, x, y, escala, { sabor: 'protagonista' | 'parche', vista: 'frente' | 'perfil' | 'espalda',
+  expresion: 'feliz' | 'emocionada' | 'guino' | 'sorprendida' | 'segura', brazos: ['saludo', 'pulgar'], piernas: 'paso' });
+```
+
+Fichas: `personajes/personaje-protagonista.png` (la de gorra roja) y `personajes/personaje-la-del-parche.png` (Queso cheddar). Se regeneran con `node personajes/render.js`.

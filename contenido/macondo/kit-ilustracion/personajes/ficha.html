@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Ficha de personaje</title>
+<!-- Ficha de personaje (2400 × 1800). ficha.html?sabor=protagonista | ?sabor=parche. Exportar: node render.js -->
+<link rel="stylesheet" href="../kit.css">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { width: 2400px; height: 1800px; position: relative; overflow: hidden; background: #F2E9D9; }
+  svg#s { position: absolute; left: 0; top: 0; }
+  .abs { position: absolute; z-index: 10; }
+  .et { font: 500 22px/1 'DM Mono', monospace; letter-spacing: .2em; text-transform: uppercase; color: #6E6155; text-align: center; width: 520px; }
+  h1 { font-size: 120px; line-height: .9; color: var(--mk-tinta); }
+  .script { color: var(--mk-rojo); font-size: 92px; }
+  .notas { font: 400 24px/1.45 'DM Sans'; color: #4A3F36; width: 640px; }
+  .notas b { color: var(--mk-tinta); }
+  .muestra { display: inline-block; width: 70px; height: 70px; border-radius: 12px; margin-right: 10px; box-shadow: 0 6px 14px rgba(70,45,20,.18); }
+</style>
+</head>
+<body>
+<svg id="s" width="2400" height="1800" viewBox="0 0 2400 1800"></svg>
+<div class="abs" style="left:90px;top:80px">
+  <div class="et" style="text-align:left;width:auto" id="sabor"></div>
+  <h1 class="mk-titular" style="margin-top:22px" id="nombre"></h1>
+  <div class="mk-script script" style="margin:0 0 0 60px;transform:rotate(-3deg)" id="lema"></div>
+</div>
+<div class="abs notas" style="left:90px;top:420px" id="notas"></div>
+<div class="abs" style="left:90px;top:760px" id="muestras"></div>
+<div class="mk-grano" style="mix-blend-mode:multiply;opacity:.35"></div>
+
+<script src="../kit.js"></script>
+<script src="personajes.js"></script>
+<script>
+MK.iniciar();
+const sabor = new URLSearchParams(location.search).get('sabor') || 'protagonista';
+const S = MKP.SABORES[sabor];
+const s = document.getElementById('s');
+const { el } = MK;
+const T = {
+  protagonista: { lema: 'la soñadora de la pandilla', notas: '<b>Dulces &amp; Saladas.</b> Soñadora y pionera: 10 años siendo la primera. Cara de Macondo.<br><br><b>Se queda:</b> cuerpo de crispeta cremosa con bordes caramelo, gorra roja, tenis rojos, ojos grandes y rubor.<br><b>Cambia:</b> ilustración plana con 2–3 tonos y grano, sin contornos; manos simples del color del cuerpo; medias moradas (su sabor); cara más simple, base de toda la pandilla.',
+    muestras: ['#FFF4E2', '#F3D59E', '#D4923E', '#E1402B', '#7B3FA0'] },
+  parche: { lema: 'orgullosa de su cheddar', notas: '<b>Queso cheddar.</b> Extrovertida, segura y alegre; orgullosa de su cheddar rojo de verdad.<br><br><b>Hermana de la protagonista:</b> misma forma, misma cara, mismo trazo.<br><b>Lo suyo:</b> cuerpo espolvoreado de cheddar (como las crispetas del empaque), gafas de sol naranjas subidas a la cabeza, tenis naranjas y medias crema con franja naranja. Mirada segura y media sonrisa.',
+    muestras: ['#FFF0D6', '#F8C98A', '#E07B22', '#F07A1E', '#3A1E2A'] },
+}[sabor];
+document.getElementById('sabor').textContent = 'Pandilla de crispetas · ' + S.sabor;
+document.getElementById('nombre').textContent = S.nombre;
+document.getElementById('lema').textContent = T.lema;
+document.getElementById('notas').innerHTML = T.notas;
+document.getElementById('muestras').innerHTML = T.muestras.map(c => `<span class="muestra" style="background:${c}"></span>`).join('');
+
+// vistas
+const vistas = [['frente', 1080, 'De frente'], ['perfil', 1600, 'De perfil'], ['espalda', 2110, 'De espaldas']];
+vistas.forEach(([v, x, t]) => {
+  MKP.personaje(s, x, 790, 1.18, { sabor, vista: v, brazos: sabor === 'parche' && v === 'frente' ? ['cintura', 'abajo'] : ['abajo', 'abajo'] });
+  const e = el('text', { x, y: 860, 'text-anchor': 'middle', fill: '#6E6155', 'font-family': 'DM Mono', 'font-size': 22, 'letter-spacing': 4 }, s); e.textContent = t.toUpperCase();
+});
+el('line', { x1: 90, y1: 930, x2: 2310, y2: 930, stroke: '#D9CBB2', 'stroke-width': 2 }, s);
+// expresiones
+const exps = sabor === 'parche'
+  ? [['segura', 'Segura', ['cintura', 'pulgar']], ['emocionada', 'Emocionada', ['arriba', 'arriba']], ['guino', 'Guiño', ['abajo', 'pulgar']], ['sorprendida', 'Sorprendida', ['mejilla', 'mejilla']]]
+  : [['feliz', 'Feliz', ['saludo', 'abajo']], ['emocionada', 'Emocionada', ['arriba', 'arriba']], ['guino', 'Guiño', ['abajo', 'pulgar']], ['sorprendida', 'Sorprendida', ['mejilla', 'mejilla']]];
+exps.forEach(([ex, t, br], i) => {
+  const x = 330 + i * 580;
+  MKP.personaje(s, x, 1640, 1.05, { sabor, vista: 'frente', expresion: ex, brazos: br, piernas: i % 2 ? 'paso' : 'quieta' });
+  const e = el('text', { x, y: 1720, 'text-anchor': 'middle', fill: '#6E6155', 'font-family': 'DM Mono', 'font-size': 22, 'letter-spacing': 4 }, s); e.textContent = t.toUpperCase();
+});
+</script>
+</body>
+</html>
