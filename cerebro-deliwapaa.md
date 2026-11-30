@@ -93,6 +93,23 @@ Cada sabor tiene su color y su momento del día en Cali:
 - Un post crema más o menos cada fila, como respiro entre los colores fuertes.
 - Antes de diseñar un post, se revisa en el plan qué colores tiene alrededor.
 
+### Personajes: la pandilla de crispetas (decidido, 30 nov 2026)
+
+**Cada sabor es un personaje, y el personaje es la crispeta, no el empaque** (al empaque no se le ponen ojos ni brazos: tiene sellos y logo que no se tocan). Todas comparten la misma forma base, y cada una lleva el color de su empaque en un detalle (accesorio, brillo o cobertura). El empaque aparece junto al personaje.
+
+| Sabor | Personaje | Personalidad |
+|---|---|---|
+| Dulces & Saladas (morado) | **La de gorra roja**, la que ya existía | La protagonista y cara de Macondo. Soñadora y pionera: 10 años siendo la primera |
+| Queso cheddar (naranja) | La del parche | Extrovertida, orgullosa de su cheddar rojo de verdad |
+| Sal marina (azul) | La clásica | Tranquila y sencilla: pocos ingredientes, cero drama |
+| De película (negro y mantequilla) | La cinéfila | Dramática y nocturna, nunca se pierde un estreno |
+| Dulce de caramelo (amarillo mostaza) | La consentida | Tierna y hogareña, la del domingo en casa |
+
+- **El villano es "el cuento"**: lo artificial (colorantes, sabores artificiales). La pandilla siempre le gana. Nunca representa ni ataca a una marca de la competencia.
+- **Se presentan uno por uno**, como serie ("Te presentamos a…"), cuando a cada sabor le toca su post. La primera en debutar es la de Queso cheddar (reel del 3 de diciembre).
+- **La protagonista ancla la cuenta**: es la que aparece en los posts de conversión y en la imagen principal.
+- **Estilo**: "Macondo mágico", expresivas pero elegantes, sin contornos negros; más de agencia que de dibujo animado infantil.
+
 ### Cuidados con los mensajes
 
 - No construir el concepto sobre "saludable" para las crispetas: las Dulces & Saladas tienen sellos de exceso de azúcares y grasas saturadas. Sí se puede hablar de ingredientes de verdad y proceso artesanal.
@@ -143,7 +160,7 @@ Cuando haya papas, se suma **Wapas pronto / Wapas llegaron** como tipo de lanzam
 | # | Fecha sugerida | Post | Tipo | Formato | Color dominante |
 |---|---|---|---|---|---|
 | 1 | Mar 1 dic | Carrusel ilustrado "Volvimos. Y no venimos solos." | Capítulo de la historia | Carrusel | Morado (Dulces & Saladas) |
-| 2 | Jue 3 dic | Queso cheddar: la tarde caleña que se volvió naranja | Sabor protagonista | **Reel** | Naranja (Queso cheddar) |
+| 2 | Jue 3 dic | Queso cheddar: la tarde caleña que se volvió naranja (debut de la crispeta de Queso cheddar; brief en contenido/macondo/03-reel-queso-cheddar/) | Sabor protagonista | **Reel** | Naranja (Queso cheddar) |
 | 3 | Sáb 5 dic | "Ya puedes pedir tus crispetas en nuestra web", con todos los empaques | Pide en la web | Foto | Crema |
 | 4 | Lun 7 dic | Noche de velitas | Temporada | Foto | Azul de noche |
 | 5 | Jue 10 dic | De película: noche de cine, hechas en olla pequeña | Hecho en olla pequeña | **Reel** | Negro y mantequilla (De película) |
@@ -256,7 +273,7 @@ Así se ve la cuadrícula cuando están las 9 (lo más nuevo queda arriba a la i
 - Buscaba chispa, diversión, recordación y adaptabilidad a varias presentaciones.
 - Símbolo favorito: **crispeta con la gorra roja dentro de un círculo amarillo**.
 
-> 💡 Con el cambio a Macondo, el personaje y el símbolo de la crispeta con gorra se pueden reutilizar; queda por decidir si siguen siendo parte de la identidad nueva.
+> ✅ La crispeta de gorra roja vuelve como protagonista de la pandilla de crispetas de Macondo (ver "Personajes").
 
 ## 8. Personas y roles
 
@@ -275,7 +292,7 @@ Así se ve la cuadrícula cuando están las 9 (lo más nuevo queda arriba a la i
 - [ ] Aprobar el plan de las primeras 9 publicaciones.
 - [ ] Definir el costo de envío / domicilio.
 - [ ] Decidir si los combos (Lunch, Parche, Fiesta) pasan a Macondo y a qué precio.
-- [ ] Decidir si el personaje crispeta de gorra roja vuelve como personaje de Macondo (las referencias de Paranice muestran que los personajes funcionan muy bien).
+- [x] Personajes: la pandilla de crispetas, una por sabor, con la de gorra roja como protagonista (decidido el 30 nov).
 - [ ] Elegir cuándo sumar las papas Wapas a la cuenta de ventas.
 - [ ] Decidir cuándo empezar con ads (sobre los posts de conversión "Pide en la web").
 
