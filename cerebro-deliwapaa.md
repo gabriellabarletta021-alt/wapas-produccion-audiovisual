@@ -140,17 +140,17 @@ Cuando haya papas, se suma **Wapas pronto / Wapas llegaron** como tipo de lanzam
 
 ### Plan de las primeras 9 publicaciones (propuesta, 30 nov 2026)
 
-| # | Post | Tipo | Formato | Color dominante |
-|---|---|---|---|---|
-| 1 | Carrusel ilustrado "Volvimos. Y no venimos solos." (1 dic) | Capítulo de la historia | Carrusel | Morado (Dulces & Saladas) |
-| 2 | Queso cheddar: la tarde caleña que se volvió naranja | Sabor protagonista | **Reel** | Naranja (Queso cheddar) |
-| 3 | "Ya puedes pedir tus crispetas en nuestra web", con todos los empaques | Pide en la web | Foto | Crema |
-| 4 | Sal marina: la mañana despejada | Sabor protagonista | Foto | Azul (Sal marina) |
-| 5 | De película: noche de cine, hechas en olla pequeña | Hecho en olla pequeña | **Reel** | Negro y mantequilla (De película) |
-| 6 | La novena no está completa sin… | El plan | Carrusel | Lila (Azúcar morena, por confirmar) |
-| 7 | Cheddar rojo de verdad, sin colorantes | Beneficio de verdad | Carrusel | Crema con acento naranja |
-| 8 | Pide en 3 pasos: web → WhatsApp → a tu casa | Pide en la web | **Reel** | Morado |
-| 9 | Noche de velitas (7 dic) | Temporada | Foto | Azul de noche |
+| # | Fecha sugerida | Post | Tipo | Formato | Color dominante |
+|---|---|---|---|---|---|
+| 1 | Mar 1 dic | Carrusel ilustrado "Volvimos. Y no venimos solos." | Capítulo de la historia | Carrusel | Morado (Dulces & Saladas) |
+| 2 | Jue 3 dic | Queso cheddar: la tarde caleña que se volvió naranja | Sabor protagonista | **Reel** | Naranja (Queso cheddar) |
+| 3 | Sáb 5 dic | "Ya puedes pedir tus crispetas en nuestra web", con todos los empaques | Pide en la web | Foto | Crema |
+| 4 | Lun 7 dic | Noche de velitas | Temporada | Foto | Azul de noche |
+| 5 | Jue 10 dic | De película: noche de cine, hechas en olla pequeña | Hecho en olla pequeña | **Reel** | Negro y mantequilla (De película) |
+| 6 | Sáb 12 dic | La novena no está completa sin… | El plan | Carrusel | Lila (Azúcar morena, por confirmar) |
+| 7 | Mar 15 dic | Cheddar rojo de verdad, sin colorantes | Beneficio de verdad | Carrusel | Crema con acento naranja |
+| 8 | Jue 17 dic | Pide en 3 pasos: web → WhatsApp → a tu casa | Pide en la web | **Reel** | Morado |
+| 9 | Sáb 19 dic | Sal marina: la mañana despejada | Sabor protagonista | Foto | Azul (Sal marina) |
 
 Así se ve la cuadrícula cuando están las 9 (lo más nuevo queda arriba a la izquierda): ningún color se repite al lado ni arriba o abajo, y los 3 reels (2, 5 y 8) quedan siempre en la columna del centro.
 
