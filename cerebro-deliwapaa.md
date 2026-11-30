@@ -109,6 +109,7 @@ Cada sabor tiene su color y su momento del día en Cali:
 - **Se presentan uno por uno**, como serie ("Te presentamos a…"), cuando a cada sabor le toca su post. La primera en debutar es la de Queso cheddar (reel del 3 de diciembre).
 - **La protagonista ancla la cuenta**: es la que aparece en los posts de conversión y en la imagen principal.
 - **Estilo**: "Macondo mágico", expresivas pero elegantes, sin contornos negros; más de agencia que de dibujo animado infantil.
+- **La protagonista se rediseña al estilo Macondo** (decidido el 30 nov): la versión original es un render 3D tipo animación de cine que se sale del estilo. Se conservan el cuerpo de crispeta, la gorra roja, los tenis rojos, los ojos grandes y el rubor; se pasa a ilustración plana con grano, sin guantes blancos de caricatura, con medias moradas (su color) en vez de arcoíris y una cara más simple que sirva de base para toda la pandilla.
 
 ### Cuidados con los mensajes
 

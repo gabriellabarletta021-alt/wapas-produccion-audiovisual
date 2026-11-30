@@ -33,12 +33,29 @@ Antes de empezar, lee `cerebro-deliwapaa.md` (raíz del repositorio), sobre todo
 
 Los textos de producto salen del catálogo: "Preparadas con queso cheddar rojo, sin colorantes ni sabores artificiales". No agregues otras afirmaciones (nada de "saludable" ni de "el mejor").
 
-## El personaje: la del parche
+## Los personajes
 
-- Es parte de la pandilla: **misma forma base que el resto de crispetas del kit**. Si existe la protagonista de gorra roja, debe verse como su hermana.
-- Cobertura con un toque naranja cheddar (como espolvoreada de queso) y un detalle de su color: por ejemplo unas gafas de sol o una bandana naranja. Elige lo que mejor transmita "la del parche".
+### 1. Primero: adaptar a la protagonista al estilo Macondo
+
+La referencia original está en `assets/protagonista-gorra-roja-original.png` (hecha con IA, estilo 3D tipo animación de cine). **No se usa tal cual**: su acabado 3D brillante choca con el estilo "Macondo mágico" (plano, sombreado suave, grano, sin 3D plástico) y se ve como una mascota genérica.
+
+Rediséñala en nuestro estilo **conservando lo que la hace reconocible**:
+- **Se queda**: el cuerpo de crispeta blanca cremosa con bordes caramelo, la **gorra roja**, los **tenis rojos**, los ojos grandes y expresivos, el rubor en las mejillas y su personalidad alegre y cálida.
+- **Cambia**:
+  - De 3D brillante a **ilustración plana con 2 o 3 tonos por forma**, grano fino y sin contornos negros.
+  - **Sin guantes blancos de caricatura clásica**: manos simples del mismo color del cuerpo, o más sencillas.
+  - **Medias en morado** (el color de su sabor, Dulces & Saladas) en vez de las rayas arcoíris.
+  - Cara un poco más simple (ojos, cejas, boca y rubor), para que todas las crispetas de la pandilla se dibujen igual de fácil y se vean de la misma familia.
+
+Entrega su ficha: de frente, de perfil, de espaldas y 4 expresiones (feliz, emocionada, guiño, sorprendida). Guárdala en el kit como base de la pandilla.
+
+### 2. Después: la del parche (Queso cheddar)
+
+- **Misma forma base, misma cara y mismo estilo que la protagonista**: tiene que verse como su hermana.
+- Cuerpo con un toque naranja cheddar, como espolvoreado de queso (como las crispetas del empaque).
+- Su detalle en naranja: por ejemplo gafas de sol, una bandana o tenis naranjas. Elige lo que mejor transmita "la del parche".
 - Personalidad: extrovertida, segura, alegre, orgullosa de su cheddar de verdad.
-- Cara expresiva y simple (ojos y boca), sin contornos negros. Elegante, de agencia: nada infantil.
+- Elegante, de agencia: nada infantil.
 
 ## Reglas
 
@@ -51,13 +68,13 @@ Los textos de producto salen del catálogo: "Preparadas con queso cheddar rojo, 
 
 ## Material
 
-- Empaque de Queso cheddar: `assets/paquete-queso-cheddar.png` (si no está, pídelo antes de empezar; no lo dibujes).
-- Personaje protagonista (crispeta de gorra roja), si existe: `assets/protagonista-gorra-roja.png`, como referencia para que la nueva sea de la misma familia.
+- Empaque de Queso cheddar: `assets/paquete-queso-cheddar.png` (render oficial, 3000 × 3000, fondo transparente). No lo dibujes ni lo edites.
+- Protagonista original (referencia para adaptar): `assets/protagonista-gorra-roja-original.png`.
 - Skyline, crispetas, luces y mariposas: del kit de ilustración.
 
 ## Proceso (para no perder rondas)
 
-1. **Primero**: la ficha del personaje (de frente + 3 expresiones) y **3 fotogramas clave** (la ola rompiendo, el empaque surfeando y el cierre). Espera la aprobación.
+1. **Primero**: la ficha de la protagonista adaptada, la ficha de la del parche y **3 fotogramas clave** (la ola rompiendo, el empaque surfeando y el cierre). Espera la aprobación.
 2. Con la aprobación, anima el reel completo.
 3. Revisa antes de entregar: legibilidad en celular, zonas seguras, sellos intactos y que el texto entre al ritmo.
 4. Guarda todo en esta carpeta y súbelo al repositorio.
@@ -66,7 +83,7 @@ Los textos de producto salen del catálogo: "Preparadas con queso cheddar rojo, 
 
 - `reel-queso-cheddar.mp4`
 - `portada.png` (1080 × 1920, con el centro pensado para el recorte 3:4)
-- `personaje-la-del-parche.png` (ficha del personaje), y guárdala también en el kit, para reutilizarla
+- `personaje-protagonista.png` y `personaje-la-del-parche.png` (fichas), guardadas también en `kit-ilustracion/personajes/` para reutilizarlas
 - `descripcion.txt` con el texto de abajo
 - El código fuente
 
