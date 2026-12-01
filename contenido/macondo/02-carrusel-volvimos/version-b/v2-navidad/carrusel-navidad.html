@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Volvimos · Navidad</title>
+<!--
+  v2 NAVIDAD (dic 2026): copia de ../carrusel-ilustrado.html con morado cálido de diciembre, letras doradas,
+  alumbrados, La Ermita iluminada y crispetas con forma real sobre los techos. La composición, los textos y
+  las posiciones son las del post aprobado; los cambios de luz y color están en navidad.js.
+  Variantes: carrusel-navidad.html?v=a  (A)   ·   carrusel-navidad.html?v=b  (B, un poco más de rojo).
+  Exportar: node render.js
+
+  Primer post (1 de diciembre de 2026). Estilo "Macondo mágico", hecho con el kit de
+  contenido/macondo/kit-ilustracion/. Lienzo panorámico 6480 × 1350 cortado en 6 láminas de 1080 × 1350.
+  Exportar: node render.js
+
+  Capas (de atrás hacia adelante):
+    #cielo   degradado de anochecer (la noche avanza hacia la derecha), estrellas, luna, nubes
+    #lejos   cordillera y ciudad lejana
+    #medio   cerros con Cristo Rey y Tres Cruces, ciudad, San Antonio, La Ermita con samanes y río
+    #lluvia  crispetas lejanas y medias
+    textos   (siempre por delante de los monumentos, para que se lean perfecto)
+    #frente  empaque, crispetas cercanas, montones
+-->
+<link rel="stylesheet" href="../../../kit-ilustracion/kit.css">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #222; }
+  .lienzo { position: relative; width: 6480px; height: 1350px; overflow: hidden; }
+  .lienzo > * { position: absolute; }
+  svg.capa { left: 0; top: 0; width: 6480px; height: 1350px; }
+  .c { text-align: center; width: 1080px; white-space: nowrap; z-index: 40; }
+  .mk-titular .mk-script { font-size: 1.3em; line-height: 0; -webkit-text-stroke: 2px var(--mk-amarillo); }
+  .boton { left: 5700px; top: 790px; width: 480px; height: 92px; border-radius: 46px; background: var(--mk-crema); z-index: 60;
+           display: flex; align-items: center; justify-content: center; gap: 14px;
+           font: 600 38px/1 var(--mk-sans); color: var(--mk-noche); box-shadow: 0 18px 40px rgba(10, 5, 30, .45); }
+  .boton .emoji { font-family: 'Noto Color Emoji'; font-size: 36px; }
+  .lema { left: 5400px; top: 960px; width: 1080px; z-index: 60; display: flex; align-items: center; justify-content: center; gap: 22px;
+          font-family: var(--mk-display); font-style: italic; font-weight: 420; font-size: 40px; letter-spacing: .02em;
+          font-variation-settings: "opsz" 48, "SOFT" 100; color: var(--mk-crema); text-shadow: 0 4px 20px rgba(20,10,40,.6); }
+  .lema i { display: block; width: 46px; height: 1.5px; background: rgba(255,244,226,.55); }
+  .firma { left: 4765px; top: 1168px; width: 190px; z-index: 60; filter: drop-shadow(0 6px 18px rgba(10,5,30,.6)); }
+  /* ---- v2 navidad: manuscrita dorada (lámina de oro), nítida y sin halo difuso ---- */
+  .lienzo { --mk-crema: #FFF1DC; }
+  .mk-noche .mk-script {
+    color: transparent !important; -webkit-text-stroke-color: transparent !important;
+    background-image: linear-gradient(180deg, #FFF6DC 0%, #FBE3A0 16%, #F8D98A 30%, #EDBE5C 56%, #DFA436 78%, #D99A2B 100%);
+    -webkit-background-clip: text; background-clip: text;
+    text-shadow: none !important;
+    filter: drop-shadow(0 1.5px 1px rgba(30, 10, 34, .55));
+  }
+  .mk-titular .mk-script { filter: none; }
+  .mk-noche .mk-titular, .mk-noche .mk-apoyo { color: var(--mk-crema); }
+  .antojo { z-index: 40 !important; filter: drop-shadow(0 2px 1.5px rgba(30, 10, 34, .6)) !important; }
+  .fondo-texto { z-index: 39; pointer-events: none; }
+  /* control de calidad: solo las letras, para medir qué toca cada crispeta */
+  .mascara body { background: transparent; }
+  .mascara svg.capa, .mascara .mk-grano, .mascara .firma, .mascara .fondo-texto, .mascara .fondo-firma, .mascara img { visibility: hidden; }
+  .mascara .lienzo * { text-shadow: none !important; filter: none !important; box-shadow: none !important; }
+</style>
+</head>
+<body>
+<div class="lienzo mk-noche" id="lienzo">
+  <svg class="capa" id="cielo" style="z-index:1" viewBox="0 0 6480 1350"></svg>
+  <svg class="capa" id="lejos" style="z-index:5" viewBox="0 0 6480 1350"></svg>
+  <svg class="capa" id="medio" style="z-index:10" viewBox="0 0 6480 1350"></svg>
+  <svg class="capa" id="lluvia" style="z-index:20" viewBox="0 0 6480 1350"></svg>
+
+  <!-- 1 -->
+  <div class="c mk-titular" style="left:0;top:250px;font-size:256px;line-height:.9">Volvimos.</div>
+  <div class="c mk-script" style="left:0;top:512px;font-size:124px;transform:rotate(-4deg)">y no venimos solos.</div>
+  <!-- 2 -->
+  <div class="c mk-titular" style="left:1080px;top:184px;font-size:212px;line-height:.9">Diciembre</div>
+  <div class="c mk-apoyo" style="left:1080px;top:390px;font-size:60px">en Cali tiene sus</div>
+  <div class="c mk-script" style="left:1080px;top:460px;font-size:236px;transform:rotate(-4deg)">rituales.</div>
+  <!-- 3 -->
+  <div class="c mk-titular" style="left:2160px;top:170px;font-size:90px;line-height:1.02;white-space:normal;padding:0 100px">Las novenas, las películas en casa, las reuniones que <span class="mk-script">se&nbsp;alargan…</span></div>
+  <!-- 4 -->
+  <div class="c mk-titular" style="left:3240px;top:96px;font-size:86px;line-height:1">…y ese</div>
+  <div class="fondo-texto" style="left:3300px;top:150px;width:960px;height:430px;background:radial-gradient(ellipse at 50% 52%, rgba(28,10,38,.34) 0%, rgba(28,10,38,.2) 42%, rgba(28,10,38,0) 70%)"></div>
+  <div class="c mk-script antojo" style="left:3240px;top:150px;font-size:340px;line-height:1.1;transform:rotate(-4deg);-webkit-text-stroke:6px var(--mk-amarillo);z-index:8">antojo…</div>
+  <!-- 5 -->
+  <div class="c mk-titular" style="left:4320px;top:896px;font-size:92px;line-height:1">Para los planes</div>
+  <div class="c mk-script" style="left:4320px;top:960px;font-size:124px;transform:rotate(-3deg)">que valen la pena.</div>
+  <div class="fondo-firma" style="left:4660px;top:1110px;width:400px;height:260px;z-index:58;background:radial-gradient(ellipse at center, rgba(22,14,44,.82) 0%, rgba(22,14,44,.5) 45%, rgba(22,14,44,0) 72%)"></div>
+  <img class="firma" src="../../../kit-ilustracion/marca/macondo-tropical-foods.png" alt="Macondo Tropical Foods">
+  <!-- 6 -->
+  <div class="c mk-titular" style="left:5400px;top:250px;font-size:126px;line-height:.96;white-space:normal;padding:0 90px">Tus crispetas favoritas vuelven a estar <span class="mk-script">cerca.</span></div>
+  <div class="boton">Lee la descripción <span class="emoji">👇</span></div>
+  <div class="lema"><i></i>Magia sí. Cuento no.<i></i></div>
+
+  <svg class="capa" id="frente" style="z-index:50" viewBox="0 0 6480 1350"></svg>
+  <div class="mk-grano"></div>
+</div>
+
+<script src="../../../kit-ilustracion/kit.js"></script>
+<script src="navidad.js"></script>
+<script>
+MK.iniciar();
+const { el, P, azar, entre } = MK;
+const $ = id => document.getElementById(id);
+const W = 6480, H = 1350;
+
+/* ---------------- cielo */
+const cielo = $('cielo');
+MK.cielo(cielo, W, H, { nocheHaciaDerecha: true });
+el('ellipse', { cx: 300, cy: 900, rx: 1300, ry: 420, fill: 'url(#mk-brillo)' }, cielo);   // el sol acaba de ponerse
+MK.estrellas(cielo, 0, 0, W, 560, 560, 7, true);
+MK.luna(cielo, 6330, 118, 46);
+MK.nube(cielo, 1520, 650, 420, 3, .5);
+MK.nube(cielo, 3040, 640, 380, 5, .45);
+MK.nube(cielo, 5560, 640, 420, 8, .45);
+
+/* ---------------- lejos */
+const lejos = $('lejos');
+const fCordillera = MK.perfil(900, [[200, 140, 420], [1250, 210, 520], [2300, 170, 450], [3150, 240, 600],
+  [4200, 190, 500], [5200, 230, 560], [6200, 170, 460]], 24, 3);
+MK.relieve(lejos, fCordillera, 0, W, H, [P.cordillera, '#9A6898', P.cordilleraSombra]);
+const rl = azar(5);
+for (let x = -20; x < W;) {
+  const w = entre(rl, 40, 110);
+  const h = entre(rl, 40, 90) + 160 * Math.exp(-(((x - 3300) / 1500) ** 2)) * entre(rl, .5, 1);
+  MK.edificio(lejos, x, w, 1150 - h, H, { color: P.ciudadLejos, sombra: P.ciudadLejosSombra, cornisa: '#6A4A7E', apagada: P.ciudadLejos,
+    azar: rl, ventanas: { w: 5, h: 7, gx: 9, gy: 10, prop: .3 }, antena: rl() < .15 ? entre(rl, 20, 50) : 0 });
+  x += w + entre(rl, -6, 6);
+}
+
+/* ---------------- medio */
+const medio = $('medio');
+const fCerros = MK.perfil(1080, [[900, 300, 330], [1820, 245, 300], [2500, 120, 400], [4700, 180, 420], [5850, 220, 380]], 14, 9);
+MK.relieve(medio, fCerros, 0, W, H, [P.cerros, P.cerrosLuz, P.cerrosSombra]);
+const rv = azar(31);
+for (let i = 0; i < 260; i++) {                                    // casitas encendidas en las laderas
+  const x = entre(rv, 0, W), y = entre(rv, fCerros(x) + 30, 1160);
+  if (y > fCerros(x) + 25) el('rect', { x, y, width: 4, height: 4, rx: 1, fill: P.ventana, opacity: entre(rv, .4, .9) }, medio);
+}
+MK.cristoRey(medio, 900, fCerros(900) + 6);
+MK.tresCruces(medio, 1820, fCerros(1820) + 6);
+
+// ciudad cercana: deja libres San Antonio (lámina 3) y el entorno de La Ermita (lámina 4); baja en la lámina 5
+const NIEVE = x => [0, .35, .6, .7, .8, 1.05][Math.min(5, Math.floor(x / 1080))];
+const rc = azar(12);
+for (let x = -30; x < W;) {
+  const w = entre(rc, 70, 170);
+  if ((x > 2130 && x < 3240) || (x > 3540 && x < 4120)) { x += w; continue; }
+  const enLamina5 = x > 4380 && x < 5340;
+  const h = enLamina5 ? entre(rc, 80, 130) : entre(rc, 110, 200) + 200 * Math.exp(-(((x - 3700) / 1100) ** 2)) * entre(rc, .4, 1);
+  MK.edificio(medio, x, w, H - h, H, { color: P.ciudad[Math.floor(rc() * 3)], azar: rc, luces: rc() < .3, nieve: NIEVE(x),
+    remate: rc() < .2 ? entre(rc, 14, 30) : 0, tanque: rc() < .15, antena: rc() < .1 ? entre(rc, 30, 70) : 0 });
+  x += w + entre(rc, -4, 8);
+}
+
+// San Antonio
+const rs = azar(44);
+for (let x = 2150; x < 3250;) {
+  const w = entre(rs, 120, 190);
+  if (Math.abs(x + w / 2 - 2470) > 130) MK.casaColonial(medio, x, 1215, w, entre(rs, 95, 130), { muro: P.muros[Math.floor(rs() * 4)], azar: rs, nieve: .7 });
+  x += w + 26;
+}
+MK.capillaSanAntonio(medio, 2470, 1215, { nieve: .7 });
+for (let x = 2120; x < 3260;) {
+  const w = entre(rs, 150, 230);
+  MK.casaColonial(medio, x, 1350, w, entre(rs, 150, 190), { muro: P.muros[Math.floor(rs() * 4)], azar: rs, nieve: .85 });
+  x += w + 30;
+}
+MK.guirnalda(medio, [[1150, 1030], [1520, 1060], [1900, 1020], [2160, 1090], [2420, 1080]], 70);
+
+// La Ermita, asentada en el suelo de la escena; la aguja pasa por la unión entre la "o" y la "j"
+MK.ermita(medio, 3840, H, .86);
+MK.palma(medio, 4250, H, 400, -26, 3);
+
+// palmas del resto
+[[120, 420, 30], [330, 330, -24], [1010, 380, 18], [1260, 300, -16], [5000, 360, 22], [5560, 420, -20], [6400, 360, 24]]
+  .forEach(([x, h, i], k) => MK.palma(medio, x, H, h, i, k + 1));
+
+/* ---------------- v2 navidad: luces que doran las crispetas cercanas */
+const NAV_B = MK.VARIANTE === 'b';
+const GUIRNALDAS = [   // [puntos, caída, opciones] — alumbrados nuevos, en la parte baja de la ciudad
+  [[[-20, 1100], [380, 1125], [760, 1090], [1110, 1115]], 55, {}],
+  [[[2150, 1172], [2340, 1178]], 30, { postes: false }],
+  [[[2600, 1178], [2880, 1168], [3170, 1180]], 34, { postes: false }],
+  [[[3250, 1070], [3420, 1100], [3560, 1080]], 40, {}],
+  [[[4095, 1105], [4300, 1125]], 36, {}],
+  [[[5250, 1185], [5420, 1160], [5800, 1180], [6180, 1150], [6500, 1172]], 44, {}],
+];
+MK.LUCES = [[4860, 520, 540, 1], [3840, 1150, 430, .75], [2470, 1000, 320, .65],
+  [900, fCerros(900) - 70, 280, .55], [1820, fCerros(1820) - 40, 230, .45], [6330, 118, 320, .45],
+  [1700, 1080, 360, .5], [4860, 1350, 300, .4]];
+GUIRNALDAS.forEach(([pts]) => pts.slice(1).forEach(([x, y], i) => MK.LUCES.push([(x + pts[i][0]) / 2, y + 30, 240, .5])));
+
+/* ---------------- lluvia de crispetas */
+const lluvia = $('lluvia');
+const textos = [[0, 230, 1080, 700], [1080, 180, 2160, 720], [2260, 150, 3140, 600], [3240, 60, 4320, 600],
+  [4400, 880, 5320, 1130], [5450, 230, 6380, 1030]];
+const libre = (x, y) => !textos.some(([a, b, c, d]) => x > a && x < c && y > b && y < d);
+const densidad = [[22, 6], [45, 10], [60, 14], [70, 14], [60, 12], [26, 6]];
+const rl2 = azar(99);
+densidad.forEach(([nl, nm], i) => {
+  for (let k = 0; k < nl; k++) MK.crispetaEn(lluvia, entre(rl2, i * 1080, (i + 1) * 1080), entre(rl2, -20, 1300), entre(rl2, 4, 9), entre(rl2, 0, 360), k, 'lejos');
+  let n = 0, intentos = 0;
+  while (n < nm && intentos++ < 500) {
+    const x = entre(rl2, i * 1080 + 20, (i + 1) * 1080 - 20), y = entre(rl2, 20, 1250);
+    if (!libre(x, y) && rl2() < .9) continue;
+    MK.crispetaEn(lluvia, x, y, entre(rl2, 16, 30), entre(rl2, 0, 360), n + i, 'medio');
+    n++;
+  }
+});
+
+/* ---------------- frente */
+const frente = $('frente');
+// montones al pie (crecen hacia el final; libres bajo la firma de la lámina 5)
+MK.monton(frente, 3240, 3330, 1350, .7, 2);
+MK.monton(frente, 4260, 4660, 1350, .6, 3);
+MK.monton(frente, 5060, 5400, 1350, .6, 4);
+MK.monton(frente, 5400, 6480, 1350, 1, 5);
+
+// lámina 5: el empaque protagonista, con resplandor y crispetas saliendo
+const ex = 4860, ey = 520;
+el('circle', { cx: ex, cy: ey, r: 520, fill: 'url(#mk-halo)' }, frente);
+el('circle', { cx: ex, cy: ey - 40, r: 300, fill: 'url(#mk-brillo)' }, frente);
+// crispetas que salen por detrás del empaque
+[[4700, 210, 40, 3], [5040, 190, 46, 5], [4860, 120, 34, 8], [4580, 300, 30, 1], [5160, 300, 32, 6]]
+  .forEach(([x, y, r, v], i) => MK.crispetaEn(frente, x, y, r, i * 50, v, 'cerca'));
+el('image', { href: '../../../kit-ilustracion/productos/paquete-dulces-y-saladitas.png', x: ex - 330, y: ey - 330, width: 660, height: 660,
+  transform: `rotate(-8 ${ex} ${ey})`, filter: 'url(#mk-sombra)' }, frente);
+// crispetas que brotan por delante de la boca del empaque
+[[4790, 260, 58, 2], [4950, 240, 52, 9], [4660, 380, 36, 4], [5080, 370, 40, 7], [4870, 30, 26, 0], [4500, 130, 22, 5], [5240, 120, 24, 3]]
+  .forEach(([x, y, r, v], i) => MK.crispetaEn(frente, x, y, r, i * 37, v, 'cerca'));
+MK.mariposa(frente, 4540, 600, 38, -16);
+MK.mariposa(frente, 5200, 720, 30, 18);
+
+// crispetas cercanas: [x, y, r, giro, variante]
+[[130, 1190, 96, 20, 0], [1000, 1080, 66, -30, 1], [860, 140, 30, 40, 2],
+ [1260, 1230, 74, 12, 3], [2070, 230, 34, -18, 4],
+ [2280, 740, 40, 30, 5], [3130, 1180, 84, -14, 6],
+ [3420, 1180, 160, -10, 7], [4240, 1150, 140, 24, 8], [3330, 700, 52, 16, 9], [4250, 640, 40, -26, 0],
+ [5520, 1210, 92, 18, 1], [6360, 1120, 120, -22, 2], [6060, 1140, 44, 30, 3], [5620, 150, 26, 8, 4]]
+  .forEach(([x, y, r, g, v]) => MK.crispetaEn(frente, x, y, r, g, v, 'cerca'));
+MK.mariposa(frente, 6250, 900, 40, 22);
+
+/* ---------------- v2 navidad: más estrellas cálidas, bokeh, alumbrados */
+MK.estrellas(cielo, 0, 0, W, 640, 420, 21, false);
+MK.bokeh(cielo, 0, W, 560, 780, 46, 5, textos);
+GUIRNALDAS.forEach(([pts, caida, o]) => MK.guirnalda(medio, pts, caida, { ...o, monos: NAV_B ? true : false }));
+if (NAV_B) {   // B: algunos moños rojos más en las guirnaldas que ya existían
+  [[1150, 1030], [1900, 1020], [2420, 1080]].forEach(([x, y]) => MK.mono(medio, x, y - 4, 1));
+}
+
+if (location.search.includes('mascara')) document.documentElement.classList.add('mascara');
+
+if (location.search.includes('guias')) for (let i = 1; i < 6; i++) {
+  const c = document.createElement('div');
+  c.style.cssText = `left:${i * 1080}px;top:0;bottom:0;border-left:2px dashed #0ff;z-index:99`;
+  $('lienzo').appendChild(c);
+}
+</script>
+</body>
+</html>
