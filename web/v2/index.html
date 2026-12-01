@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Macondo Snacks · Crispetas Delipop a domicilio en Cali</title>
+<meta name="description" content="Arma tu combo de crispetas Delipop y pídelo por WhatsApp. Domicilio en Cali y envíos a otras ciudades. Magia sí. Cuento no.">
+<meta name="theme-color" content="#2A1747">
+<meta property="og:title" content="Macondo Snacks · Arma tu combo de crispetas">
+<meta property="og:description" content="Cinco sabores, tres combos y tu pedido por WhatsApp. Magia sí. Cuento no.">
+<meta property="og:image" content="../og-imagen.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fuentes/Fraunces-macondo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<!-- ============ barra superior ============ -->
+<header class="top">
+  <a class="top__logo" href="#inicio" aria-label="Macondo Snacks, inicio"><img src="img/macondo-tropical-foods.webp" alt="Macondo Tropical Foods" width="92" height="46"></a>
+  <a class="top__pedir" href="#combo">Arma tu combo</a>
+</header>
+
+<main>
+
+<!-- ============ 1. portada ============ -->
+<section class="hero" id="inicio" aria-label="Portada">
+  <div class="hero__cielo" aria-hidden="true"></div>
+
+  <p class="hero__pre">Macondo Snacks · Cali</p>
+  <h1 class="hero__titulo">
+    <span class="hero__l1">Magia sí.</span>
+    <span class="hero__l2">Cuento no.</span>
+  </h1>
+  <p class="hero__sub">Crispetas Delipop a domicilio en Cali.<br><strong>Arma tu combo y pídelo por WhatsApp.</strong></p>
+
+  <div class="hero__empaques" id="heroEmpaques">
+    <button class="emp emp--izq" data-sabor="cheddar" aria-label="Queso cheddar: toca para reventar crispetas"><img src="img/empaque-queso-cheddar.webp" alt="Empaque Delipop Queso cheddar" width="418" height="640"></button>
+    <button class="emp emp--centro" data-sabor="dulces" aria-label="Dulces y Saladas: toca para reventar crispetas"><img src="img/empaque-dulces-y-saladas.webp" alt="Empaque Delipop Dulces y Saladitas" width="502" height="497"></button>
+    <button class="emp emp--der" data-sabor="sal" aria-label="Sal marina: toca para reventar crispetas"><img src="img/empaque-sal-marina.webp" alt="Empaque Delipop Sal marina" width="503" height="496"></button>
+    <svg class="hero__personaje" id="heroPersonaje" viewBox="-220 -520 440 560" aria-hidden="true"></svg>
+  </div>
+  <p class="hero__toca" aria-hidden="true">✦ Toca los empaques ✦</p>
+
+  <a class="desliza" href="#combo">
+    <span class="desliza__txt">Desliza para armar tu combo</span>
+    <span class="desliza__flecha" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M12 4v15m0 0-6-6m6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </span>
+  </a>
+</section>
+
+<!-- cinta -->
+<div class="cinta cinta--amarilla" aria-hidden="true"><div class="cinta__pista">
+  <span>5 sabores</span><i>✺</i><span>3 combos</span><i>✺</i><span>Pedido por WhatsApp</span><i>✺</i><span>Domicilio en Cali</span><i>✺</i><span>Envíos a otras ciudades</span><i>✺</i>
+  <span>5 sabores</span><i>✺</i><span>3 combos</span><i>✺</i><span>Pedido por WhatsApp</span><i>✺</i><span>Domicilio en Cali</span><i>✺</i><span>Envíos a otras ciudades</span><i>✺</i>
+</div></div>
+
+<!-- ============ 2. ¿venías por las papas? ============ -->
+<section class="papas" id="papas" aria-labelledby="papasTitulo">
+  <p class="eti">Para los que nos siguen desde antes</p>
+  <h2 class="papas__titulo" id="papasTitulo">¿Venías por <em>las papas?</em></h2>
+
+  <button class="flip" id="flipPapas" aria-label="Toca para ver el cambio" aria-pressed="false">
+    <span class="flip__cara flip__frente">
+      <svg viewBox="0 0 200 160" class="flip__ilus" aria-hidden="true">
+        <ellipse cx="100" cy="146" rx="70" ry="9" fill="#00000022"/>
+        <path d="M40 92c0-36 30-62 64-60 34 2 58 26 56 58-2 32-30 52-62 52S40 124 40 92z" fill="#F2C46B"/>
+        <path d="M60 70c10-18 32-28 52-24" stroke="#FFE3A3" stroke-width="7" fill="none" stroke-linecap="round"/>
+        <path d="M44 104c6 22 28 36 56 36 28 0 48-14 56-34-12 12-30 20-56 20s-44-8-56-22z" fill="#D9A043"/>
+        <circle cx="82" cy="88" r="5" fill="#B9802B"/><circle cx="120" cy="104" r="4" fill="#B9802B"/><circle cx="108" cy="72" r="3.5" fill="#B9802B"/>
+      </svg>
+      <span class="flip__nombre">Papas Wapas</span>
+      <span class="flip__hint">toca ↻</span>
+    </span>
+    <span class="flip__cara flip__dorso">
+      <svg viewBox="-110 -110 220 200" class="flip__ilus" id="flipCrispeta" aria-hidden="true"></svg>
+      <span class="flip__nombre">Macondo Snacks</span>
+      <span class="flip__hint">la casa de las crispetas</span>
+    </span>
+  </button>
+
+  <p class="papas__txt">Esta cuenta era <strong>Papas Wapas</strong>. Ahora somos <strong>Macondo Snacks</strong>: la casa de las crispetas Delipop. <span class="resalta">Y las papas Wapas vuelven pronto.</span></p>
+</section>
+
+<!-- ============ 3. los sabores ============ -->
+<section class="sabores" id="sabores" aria-labelledby="saboresTitulo">
+  <p class="eti eti--claro">La pandilla</p>
+  <h2 class="sabores__titulo" id="saboresTitulo">Cinco sabores, <em>cero cuento.</em></h2>
+  <p class="sabores__ayuda">Desliza → y toca un empaque</p>
+  <div class="carrusel" id="carrusel" tabindex="0" aria-label="Sabores, desliza para ver más"></div>
+  <div class="puntos" id="puntos" aria-hidden="true"></div>
+</section>
+
+<!-- ============ 4. arma tu combo ============ -->
+<section class="combo" id="combo" aria-labelledby="comboTitulo">
+  <p class="eti">Arma tu combo</p>
+  <h2 class="combo__titulo" id="comboTitulo">Elige tu <em>plan.</em></h2>
+
+  <ol class="pasos-mini" aria-hidden="true"><li class="activo" data-p="1">Tamaño</li><li data-p="2">Sabores</li><li data-p="3">Pedir</li></ol>
+
+  <!-- paso 1 -->
+  <div class="packs" id="packs" role="radiogroup" aria-label="Tamaño del combo"></div>
+
+  <!-- paso 2 -->
+  <div class="armado" id="armado" hidden>
+    <div class="caja">
+      <div class="caja__cabeza">
+        <p class="caja__nombre" id="cajaNombre">Combo</p>
+        <p class="caja__cuenta"><span id="cuenta">0</span>/<span id="total">0</span></p>
+      </div>
+      <div class="caja__slots" id="slots" aria-live="polite"></div>
+      <p class="caja__nota" id="cajaNota">Toca + para llenar tu combo. Si no eliges, te lo mandamos surtido.</p>
+    </div>
+
+    <ul class="selector" id="selector" aria-label="Sabores de tu combo"></ul>
+
+    <div class="armado__acciones">
+      <button class="btn-sec" id="btnSurtido" type="button">✦ Llénalo surtido</button>
+      <button class="btn-sec btn-sec--claro" id="btnVaciar" type="button">Vaciar</button>
+    </div>
+
+    <!-- paso 3 -->
+    <div class="pedido" id="pedido">
+      <p class="pedido__resumen" id="resumen"></p>
+      <a class="btn-wa btn-wa--grande" id="btnPedir" href="#" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg>
+        <span id="btnPedirTxt">Pedir por WhatsApp</span>
+      </a>
+      <p class="pedido__letra">Precios en pesos colombianos. El envío no está incluido: te lo confirmamos por WhatsApp.</p>
+    </div>
+  </div>
+</section>
+
+<!-- cinta -->
+<div class="cinta cinta--naranja" aria-hidden="true"><div class="cinta__pista">
+  <span>Magia sí</span><i>✺</i><span>Cuento no</span><i>✺</i><span>Magia sí</span><i>✺</i><span>Cuento no</span><i>✺</i><span>Magia sí</span><i>✺</i><span>Cuento no</span><i>✺</i>
+  <span>Magia sí</span><i>✺</i><span>Cuento no</span><i>✺</i><span>Magia sí</span><i>✺</i><span>Cuento no</span><i>✺</i><span>Magia sí</span><i>✺</i><span>Cuento no</span><i>✺</i>
+</div></div>
+
+<!-- ============ 5. sin cuento ============ -->
+<section class="cuento" id="sin-cuento" aria-labelledby="cuentoTitulo">
+  <p class="eti eti--claro">Sin cuento</p>
+  <h2 class="cuento__titulo" id="cuentoTitulo">Lo que dice el paquete <em>es lo que hay.</em></h2>
+  <p class="cuento__ayuda">Toca cada sticker</p>
+  <div class="stickers">
+    <button class="sticker s1" aria-pressed="false"><span class="sticker__f"><b>10</b>años</span><span class="sticker__d">Pioneras de las crispetas dulces y saladas en Colombia.</span></button>
+    <button class="sticker s2" aria-pressed="false"><span class="sticker__f"><b>Olla</b>pequeña</span><span class="sticker__d">Cocción artesanal en ollas pequeñas, con recetas tradicionales.</span></button>
+    <button class="sticker s3" aria-pressed="false"><span class="sticker__f"><b>Cheddar</b>rojo</span><span class="sticker__d">Queso cheddar rojo de verdad, sin colorantes ni sabores artificiales.</span></button>
+    <button class="sticker s4" aria-pressed="false"><span class="sticker__f"><b>Sin</b>tartrazina</span><span class="sticker__d">Sin tartrazina ni glutamato monosódico.</span></button>
+  </div>
+</section>
+
+<!-- ============ 6. cómo funciona ============ -->
+<section class="como" id="como" aria-labelledby="comoTitulo">
+  <p class="eti eti--claro">Así de fácil</p>
+  <h2 class="como__titulo" id="comoTitulo">Tres pasos <em>y a comer.</em></h2>
+  <ol class="como__lista">
+    <li><span class="como__n">1</span><b>Arma tu combo</b><span>Elige el tamaño y, si quieres, los sabores.</span></li>
+    <li><span class="como__n">2</span><b>Escríbenos</b><span>El botón abre WhatsApp con tu pedido ya escrito.</span></li>
+    <li><span class="como__n">3</span><b>Te llega</b><span>Domicilio en Cali y envíos a otras ciudades.</span></li>
+  </ol>
+  <a class="btn-amarillo" href="#combo">Armar mi combo ↑</a>
+</section>
+
+</main>
+
+<!-- ============ pie ============ -->
+<footer class="pie">
+  <p class="pie__grande">Magia sí.<br><em>Cuento no.</em></p>
+  <div class="pie__links">
+    <a id="lnkIg" href="#" target="_blank" rel="noopener">Instagram</a>
+    <a id="lnkWa" href="#" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+  <img class="pie__logo" src="img/macondo-tropical-foods.webp" alt="Macondo Tropical Foods" width="120" height="60" loading="lazy">
+  <p class="pie__legal">Crispetas Delipop · Hechas por Macondo Tropical Foods S.A.S.</p>
+</footer>
+
+<!-- ============ barra inferior fija ============ -->
+<div class="barra" id="barra">
+  <a class="barra__guia" id="barraGuia" href="#combo">
+    <span class="barra__crisp" aria-hidden="true">🍿</span>
+    <span><b>Desliza y arma tu combo</b><small>Lunch, Parche o Fiesta</small></span>
+    <span class="barra__flecha" aria-hidden="true">↓</span>
+  </a>
+  <div class="barra__pedido" id="barraPedido" hidden>
+    <span class="barra__info"><b id="barraNombre">Combo</b><small id="barraDetalle"></small></span>
+    <a class="btn-wa" id="barraBtn" href="#" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg>
+      Pedir
+    </a>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/kit.js"></script>
+<script src="js/personajes.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
