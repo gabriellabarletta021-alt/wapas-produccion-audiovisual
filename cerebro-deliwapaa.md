@@ -1,6 +1,6 @@
 # Cerebro Deliwapaa — Wapas, Delipop y Macondo
 
-Actualizado: 2026-11-30 · Gabriella Barletta
+Actualizado: 2026-12-01 · Gabriella Barletta
 
 > Todo lo que hemos trabajado en este proyecto, en un solo lugar. Las decisiones más recientes van primero; el historial de lo descartado queda al final como referencia.
 
@@ -174,7 +174,7 @@ Cuando haya papas, se suma **Wapas pronto / Wapas llegaron** como tipo de lanzam
 |---|---|---|---|---|---|
 | 1 | Mar 1 dic | Carrusel ilustrado "Volvimos. Y no venimos solos." | Capítulo de la historia | Carrusel | Morado (Dulces & Saladas) |
 | 2 | Jue 3 dic | Queso cheddar: la tarde que todo se volvió naranja, en el mar de cheddar (debut de la crispeta de Queso cheddar; brief en contenido/macondo/03-reel-queso-cheddar/) | Sabor protagonista | **Reel** | Naranja (Queso cheddar) |
-| 3 | Sáb 5 dic | "Ya puedes pedir tus crispetas en nuestra web", con todos los empaques | Pide en la web | Foto | Crema |
+| 3 | Sáb 5 dic (se corre si la web no está lista) | "Ya puedes pedir tus crispetas en nuestra web", con todos los empaques | Pide en la web | Foto | Crema |
 | 4 | Lun 7 dic | Noche de velitas | Temporada | Foto | Azul de noche |
 | 5 | Jue 10 dic | De película: noche de cine, hechas en olla pequeña | Hecho en olla pequeña | **Reel** | Negro y mantequilla (De película) |
 | 6 | Sáb 12 dic | La novena no está completa sin… | El plan | Carrusel | Amarillo mostaza (Dulce de caramelo) |
@@ -213,6 +213,10 @@ Así se ve la cuadrícula cuando están las 9 (lo más nuevo queda arriba a la i
 - **Tiene que ser súper interactiva, divertida y con datos chéveres**, muy acorde a la marca: estilo "Macondo mágico", la pandilla de crispetas y el concepto "Magia sí. Cuento no.".
 - Se hace a medida con Claude Code en el repositorio, y se publica con ayuda de Claude (dominio y hosting por definir).
 - Es el destino de toda la ruta de conversión: enlace del perfil → web → WhatsApp.
+- **Decidido el 1 dic**: los 3 packs son **Combo Lunch (7 crispetas), Combo Parche (12) y Combo Fiesta (19)**. **La web sí muestra precios** (las publicaciones de Instagram siguen sin precios). Precios por confirmar.
+- **WhatsApp de pedidos**: +57 311 889 7559 (enlace `wa.me/573118897559`). En la web se pueden elegir sabores (opcional) y se agregan al mensaje; si no, el pedido es surtido.
+- **Prioridad**: tener la web lista ya (etapa 1: portada, "¿Venías por las papas?" para los seguidores viejos, los 3 packs, sabores, datos "sin cuento", cómo funciona). La etapa 2 suma los mundos, el villano y el quiz. Brief en `web/brief.md`.
+- El post 3 ("Ya puedes pedir en nuestra web") se corre si la web no está lista a tiempo.
 
 ## 2. Mapa de marcas y cuentas
 
@@ -316,7 +320,8 @@ Así se ve la cuadrícula cuando están las 9 (lo más nuevo queda arriba a la i
 - [ ] Decidir si los combos (Lunch, Parche, Fiesta) pasan a Macondo y a qué precio.
 - [x] Personajes: la pandilla de crispetas, una por sabor, con la de gorra morada como protagonista (decidido el 30 nov).
 - [ ] Elegir cuándo sumar las papas Wapas a la cuenta de ventas.
-- [ ] Web: definir los 3 packs (nombre y contenido), si la web muestra precios, el número de WhatsApp y el dominio.
+- [x] Web: packs (Lunch 7, Parche 12, Fiesta 19), sí muestra precios, WhatsApp +57 311 889 7559.
+- [ ] Web: precios de los 3 packs, dominio y publicación.
 - [ ] Decidir cuándo empezar con ads (sobre los posts de conversión "Pide en la web").
 
 ## 10. Historial: deliwapas (descartada)
