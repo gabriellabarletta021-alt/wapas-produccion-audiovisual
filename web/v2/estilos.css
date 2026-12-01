@@ -283,3 +283,4 @@ h2 em { display: inline-block; font-size: 1.08em; transform: rotate(-4deg); marg
 [hidden] { display: none !important; }
 .cinta--naranja { background: var(--negro); color: var(--amarillo); border-color: var(--negro); }
 html { scroll-behavior: auto; }
+.flip__logo { width: 180px; height: auto; transform: rotate(-4deg); filter: drop-shadow(0 6px 0 rgba(0,0,0,.12)); }

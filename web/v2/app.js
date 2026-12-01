@@ -164,7 +164,7 @@
       <span class="pack__nombre">Combo <em>${p.nombre}</em></span>
       <span class="pack__para">${p.para}</span>
       <span class="pack__n"><span><b>${p.n}</b><small>crispetas</small></span></span>
-      <span class="pack__precio">${pesos(p.precio)}<small>sale a ${pesos(Math.round(p.precio / p.n))} c/u</small></span>
+      <span class="pack__precio">${pesos(p.precio)}</span>
       ${CONFIG.mostrarAhorro ? `<span class="pack__tag">Ahorras ${pesos(ahorro)}</span>` : ''}`;
     b.addEventListener('click', () => elegirPack(p.id, b));
     contPacks.appendChild(b);

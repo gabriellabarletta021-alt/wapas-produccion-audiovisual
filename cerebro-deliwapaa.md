@@ -222,6 +222,8 @@ Así se ve la cuadrícula cuando están las 9 (lo más nuevo queda arriba a la i
   - **Deslizar para comprar**: botón "Desliza para armar tu combo" con flecha que rebota en la portada, y una barra fija abajo que guía ("Desliza y arma tu combo ↓") y, al elegir combo, se vuelve el resumen con el botón verde de WhatsApp. El mensaje sale escrito con combo, precio y sabores.
   - Dulce de caramelo no tiene foto de empaque todavía: se muestra con ilustración hasta tenerla.
   - El ahorro está apagado (`mostrarAhorro: false` en `web/v2/app.js`).
+  - **No se muestra el precio por unidad** de cada combo, solo el precio del combo (decidido el 1 dic).
+  - Cuando se mencionan las papas Wapas se usa **el logo de Wapas** (`web/v2/img/logo-wapas.webp`), no un dibujo de papa.
   - Vista previa privada: https://claude.ai/artifact/ADRpYeyvz4ZALsP5E4aPnT. Pendiente: aprobación de Gabriella y publicación en Vercel.
 
 ## 2. Mapa de marcas y cuentas
