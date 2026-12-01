@@ -17,13 +17,17 @@ Casi todos llegan desde Instagram, en el celular: **se diseña primero para celu
 
 - **WhatsApp de pedidos**: +57 311 889 7559 → enlace `https://wa.me/573118897559?text=...` (en el celular abre la app; en computador, WhatsApp Web).
 - **Instagram**: @macondosnacks.co (déjalo en una variable de configuración por si el usuario cambia).
-- **Los 3 packs** (precios en una variable de configuración; si no están definidos, pon `$ —` y avisa):
+- **Los 3 packs** (precios en una variable de configuración, para cambiarlos fácil):
 
-| Pack | Crispetas | Para | Precio |
-|---|---|---|---|
-| Combo Lunch | 7 | La semana, la lonchera, la oficina | Por definir |
-| Combo Parche | 12 | El plan con amigos, la película | Por definir |
-| Combo Fiesta | 19 | La reunión, la novena, la fiesta | Por definir |
+| Pack | Crispetas | Para | Precio | Sale a (por crispeta) | Ahorro frente a sueltas a $3.500 |
+|---|---|---|---|---|---|
+| Combo Lunch | 7 | La semana, la lonchera, la oficina | **$21.900** | $3.129 | $2.600 |
+| Combo Parche | 12 | El plan con amigos, la película | **$35.900** | $2.992 | $6.100 |
+| Combo Fiesta | 19 | La reunión, la novena, la fiesta | **$53.900** | $2.837 | $12.600 |
+
+  - Muestra el precio del pack bien grande y, debajo, "sale a $X por crispeta".
+  - **El ahorro ("Ahorras $X") va detrás de una opción de configuración `mostrarAhorro`, apagada por defecto.** Solo se enciende si Gabriella confirma que de verdad vende crispetas sueltas a $3.500; si no, no se muestra (un precio de referencia que no existe se ve engañoso).
+  - El costo del envío no está incluido: se confirma por WhatsApp.
 
 - **Sabores** (color de su empaque): Dulces & Saladas (morado), Queso cheddar (naranja), Sal marina (azul), De película (negro y mantequilla), Dulce de caramelo (amarillo mostaza).
 - **La web sí muestra precios** (decisión del 1 dic). En las publicaciones de Instagram siguen sin precios.

@@ -213,7 +213,7 @@ Así se ve la cuadrícula cuando están las 9 (lo más nuevo queda arriba a la i
 - **Tiene que ser súper interactiva, divertida y con datos chéveres**, muy acorde a la marca: estilo "Macondo mágico", la pandilla de crispetas y el concepto "Magia sí. Cuento no.".
 - Se hace a medida con Claude Code en el repositorio, y se publica con ayuda de Claude (dominio y hosting por definir).
 - Es el destino de toda la ruta de conversión: enlace del perfil → web → WhatsApp.
-- **Decidido el 1 dic**: los 3 packs son **Combo Lunch (7 crispetas), Combo Parche (12) y Combo Fiesta (19)**. **La web sí muestra precios** (las publicaciones de Instagram siguen sin precios). Precios por confirmar.
+- **Decidido el 1 dic**: los 3 packs son **Combo Lunch (7 crispetas), Combo Parche (12) y Combo Fiesta (19)**. **La web sí muestra precios** (las publicaciones de Instagram siguen sin precios). Precios definidos el 1 dic: **Lunch $21.900 · Parche $35.900 · Fiesta $53.900** (ver "Productos y precios").
 - **WhatsApp de pedidos**: +57 311 889 7559 (enlace `wa.me/573118897559`). En la web se pueden elegir sabores (opcional) y se agregan al mensaje; si no, el pedido es surtido.
 - **Prioridad**: tener la web lista ya (etapa 1: portada, "¿Venías por las papas?" para los seguidores viejos, los 3 packs, sabores, datos "sin cuento", cómo funciona). La etapa 2 suma los mundos, el villano y el quiz. Brief en `web/brief.md`.
 - El post 3 ("Ya puedes pedir en nuestra web") se corre si la web no está lista a tiempo.
@@ -271,7 +271,15 @@ Así se ve la cuadrícula cuando están las 9 (lo más nuevo queda arriba a la i
 - Las produce la fábrica familiar; los pedidos se le hacen al hermano.
 - **Costo**: $1.200 por crispeta (precio del hermano).
 - **Precio máximo al consumidor final**: $3.500 por crispeta.
-- Idea de combos por ocasión (planteada para deliwapas): **Combo Lunch** (7), **Combo Parche** (12) y **Combo Fiesta** (19).
+- **Packs de Macondo (precios definidos el 1 dic 2026)** — sin envío, que se confirma por WhatsApp:
+
+| Pack | Precio | Sale a (por crispeta) | Si las comprara sueltas a $3.500 | Ahorro del cliente |
+|---|---|---|---|---|
+| Combo Lunch (7) | $21.900 | $3.129 | $24.500 | $2.600 |
+| Combo Parche (12) | $35.900 | $2.992 | $42.000 | $6.100 |
+| Combo Fiesta (19) | $53.900 | $2.837 | $66.500 | $12.600 |
+
+- El "ahorro" solo se muestra en la web si de verdad se venden crispetas sueltas a $3.500; si no, un precio de referencia que no existe se vería engañoso.
 - Venta por DM de Instagram (y página web en el plan original), con domicilio; envíos también a otras ciudades.
 
 ### Wapas (chips de papa premium)
@@ -317,11 +325,12 @@ Así se ve la cuadrícula cuando están las 9 (lo más nuevo queda arriba a la i
 - [x] Aprobar el sistema de color.
 - [ ] Aprobar el plan de las primeras 9 publicaciones.
 - [ ] Definir el costo de envío / domicilio.
-- [ ] Decidir si los combos (Lunch, Parche, Fiesta) pasan a Macondo y a qué precio.
+- [x] Combos y precios: Lunch $21.900, Parche $35.900, Fiesta $53.900 (1 dic).
+- [ ] Confirmar si se venden crispetas sueltas a $3.500 (para mostrar o no el ahorro en la web).
 - [x] Personajes: la pandilla de crispetas, una por sabor, con la de gorra morada como protagonista (decidido el 30 nov).
 - [ ] Elegir cuándo sumar las papas Wapas a la cuenta de ventas.
 - [x] Web: packs (Lunch 7, Parche 12, Fiesta 19), sí muestra precios, WhatsApp +57 311 889 7559.
-- [ ] Web: precios de los 3 packs, dominio y publicación.
+- [ ] Web: dominio y publicación.
 - [ ] Decidir cuándo empezar con ads (sobre los posts de conversión "Pide en la web").
 
 ## 10. Historial: deliwapas (descartada)
