@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<!-- Imagen para compartir el enlace (1200 × 630). Se exporta con: node fuente-imagenes/exportar.js -->
+<link rel="stylesheet" href="../estilos.css">
+<style>
+  body { width: 1200px; height: 630px; overflow: hidden; margin: 0; }
+  body::after { opacity: .25; }
+  .og { position: relative; width: 1200px; height: 630px; overflow: hidden;
+    background: linear-gradient(180deg, #17142F 0%, #2A1E4C 40%, #5A3270 68%, #B2608A 86%, #F0A877 100%); color: #FBF6EC; }
+  .og svg { position: absolute; inset: 0; }
+  .og h1 { position: absolute; left: 80px; top: 120px; font-family: var(--serif); font-weight: 680; font-size: 120px; line-height: .9; letter-spacing: -.045em; }
+  .og h1 span { display: block; font-family: var(--script); font-weight: 400; color: #FFC93C; letter-spacing: 0; font-size: .95em; transform: rotate(-4deg); -webkit-text-stroke: 1.5px #FFC93C; margin-top: 6px; }
+  .og p { position: absolute; left: 84px; top: 432px; font: 500 34px/1.2 var(--sans); }
+  .og .marca { position: absolute; left: 84px; top: 520px; font: 600 20px/1 var(--sans); letter-spacing: .22em; text-transform: uppercase; color: rgba(251,246,236,.7); }
+  .og img.bolsa { position: absolute; right: 90px; top: 70px; width: 380px; transform: rotate(-8deg); filter: drop-shadow(0 24px 28px rgba(15,8,40,.45)); }
+</style></head>
+<body>
+<div class="og">
+  <svg id="s" viewBox="0 0 1200 630"></svg>
+  <h1>Magia sí.<span>Cuento no.</span></h1>
+  <p>Crispetas Delipop a domicilio en Cali.</p>
+  <div class="marca">Macondo Snacks</div>
+  <img class="bolsa" src="../assets/img/empaque-dulces-y-saladas.webp" alt="">
+</div>
+<script src="../js/kit.js"></script>
+<script>
+MK.iniciar();
+const s = document.getElementById('s');
+const r = MK.azar(4);
+for (let i = 0; i < 90; i++) MK.el('circle', { cx: r() * 1200, cy: r() * 420, r: .8 + r() * 2, fill: '#FFF4E2', opacity: .3 + r() * .5 }, s);
+MK.el('circle', { cx: 920, cy: 330, r: 330, fill: 'url(#mk-brillo)' }, s);
+[[700, 90, 28, 1], [1120, 520, 40, 3], [640, 560, 34, 5], [760, 380, 22, 7], [1150, 140, 26, 2], [560, 250, 18, 8]].forEach(([x, y, rr, v], i) => MK.crispeta(s, x, y, rr, i * 50, v, { filtro: 'mk-sombra-suave' }));
+</script>
+</body></html>
