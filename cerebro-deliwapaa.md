@@ -205,7 +205,7 @@ Así se ve la cuadrícula cuando están las 9 (lo más nuevo queda arriba a la i
 - **Historia con villano**: un personaje malo (el azúcar) contra el héroe. Versión Macondo: el villano es **"el cuento"** (lo artificial: colorantes, sabores artificiales) y lo vence la crispeta de verdad. Sin mencionar ni atacar marcas de la competencia.
 - Ojo: Paranice usa contornos gruesos oscuros; nuestro estilo no lleva contornos negros. Tomamos la idea, no el trazo.
 
-### Página web (en planeación, 30 nov 2026)
+### Página web (v2 en revisión, 1 dic 2026)
 
 - **No existe nada todavía**: ni dominio ni página.
 - **Solo vende los 3 packs** de crispetas.
@@ -217,6 +217,12 @@ Así se ve la cuadrícula cuando están las 9 (lo más nuevo queda arriba a la i
 - **WhatsApp de pedidos**: +57 311 889 7559 (enlace `wa.me/573118897559`). En la web se pueden elegir sabores (opcional) y se agregan al mensaje; si no, el pedido es surtido.
 - **Prioridad**: tener la web lista ya (etapa 1: portada, "¿Venías por las papas?" para los seguidores viejos, los 3 packs, sabores, datos "sin cuento", cómo funciona). La etapa 2 suma los mundos, el villano y el quiz. Brief en `web/brief.md`.
 - El post 3 ("Ya puedes pedir en nuestra web") se corre si la web no está lista a tiempo.
+- **Web v2 (1 dic, propuesta de Claude en `web/v2/`)**: la etapa 1 de Claude Code se veía básica y beige, así que se rehízo con bloques de color fuerte (noche morada en la portada, cintas amarilla y negra, carrusel que cambia al color de cada sabor, sección naranja "sin cuento", azul "cómo funciona", pie negro) y los **empaques reales** como protagonistas.
+  - Interacciones: lluvia de crispetas; tocar un empaque revienta crispetas; la de gorra morada saluda; tarjeta que se voltea de Papas Wapas a Macondo Snacks; carrusel de 5 sabores con inclinación 3D del empaque; "Arma tu combo" (eliges tamaño, llenas las casillas con mini empaques, botón "Llénalo surtido", celebración al llenarse); stickers que se voltean con los datos del paquete.
+  - **Deslizar para comprar**: botón "Desliza para armar tu combo" con flecha que rebota en la portada, y una barra fija abajo que guía ("Desliza y arma tu combo ↓") y, al elegir combo, se vuelve el resumen con el botón verde de WhatsApp. El mensaje sale escrito con combo, precio y sabores.
+  - Dulce de caramelo no tiene foto de empaque todavía: se muestra con ilustración hasta tenerla.
+  - El ahorro está apagado (`mostrarAhorro: false` en `web/v2/app.js`).
+  - Vista previa privada: https://claude.ai/artifact/ADRpYeyvz4ZALsP5E4aPnT. Pendiente: aprobación de Gabriella y publicación en Vercel.
 
 ## 2. Mapa de marcas y cuentas
 
@@ -330,6 +336,8 @@ Así se ve la cuadrícula cuando están las 9 (lo más nuevo queda arriba a la i
 - [x] Personajes: la pandilla de crispetas, una por sabor, con la de gorra morada como protagonista (decidido el 30 nov).
 - [ ] Elegir cuándo sumar las papas Wapas a la cuenta de ventas.
 - [x] Web: packs (Lunch 7, Parche 12, Fiesta 19), sí muestra precios, WhatsApp +57 311 889 7559.
+- [ ] Aprobar la web v2 (`web/v2/`).
+- [ ] Foto del empaque Dulce de caramelo para la web.
 - [ ] Web: dominio y publicación.
 - [ ] Decidir cuándo empezar con ads (sobre los posts de conversión "Pide en la web").
 
