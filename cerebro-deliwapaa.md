@@ -205,9 +205,9 @@ Así se ve la cuadrícula cuando están las 9 (lo más nuevo queda arriba a la i
 - **Historia con villano**: un personaje malo (el azúcar) contra el héroe. Versión Macondo: el villano es **"el cuento"** (lo artificial: colorantes, sabores artificiales) y lo vence la crispeta de verdad. Sin mencionar ni atacar marcas de la competencia.
 - Ojo: Paranice usa contornos gruesos oscuros; nuestro estilo no lleva contornos negros. Tomamos la idea, no el trazo.
 
-### Página web (v2 en revisión, 1 dic 2026)
+### Página web (publicada, 1 dic 2026)
 
-- **No existe nada todavía**: ni dominio ni página.
+- **Publicada el 1 dic 2026 en https://macondosnacks.pages.dev** (Cloudflare Pages, plan gratis, conectado al repositorio: cada cambio que se sube a `web/v2/` en main se publica solo). Se eligió Cloudflare y no Vercel porque el plan gratis de Vercel es solo para uso no comercial.
 - **Solo vende los 3 packs** de crispetas.
 - **Compra por WhatsApp**: cada pack tiene un botón de compra que abre WhatsApp con un mensaje ya escrito (el pack elegido). Sin carrito ni pago en línea.
 - **Tiene que ser súper interactiva, divertida y con datos chéveres**, muy acorde a la marca: estilo "Macondo mágico", la pandilla de crispetas y el concepto "Magia sí. Cuento no.".
@@ -224,7 +224,7 @@ Así se ve la cuadrícula cuando están las 9 (lo más nuevo queda arriba a la i
   - El ahorro está apagado (`mostrarAhorro: false` en `web/v2/app.js`).
   - **No se muestra el precio por unidad** de cada combo, solo el precio del combo (decidido el 1 dic).
   - Cuando se mencionan las papas Wapas se usa **el logo de Wapas** (`web/v2/img/logo-wapas.webp`), no un dibujo de papa.
-  - Vista previa privada: https://claude.ai/artifact/ADRpYeyvz4ZALsP5E4aPnT. Pendiente: aprobación de Gabriella y publicación en Vercel.
+  - Aprobada por Gabriella y publicada el 1 dic. Vista previa privada: https://claude.ai/artifact/ADRpYeyvz4ZALsP5E4aPnT.
 
 ## 2. Mapa de marcas y cuentas
 
@@ -338,9 +338,9 @@ Así se ve la cuadrícula cuando están las 9 (lo más nuevo queda arriba a la i
 - [x] Personajes: la pandilla de crispetas, una por sabor, con la de gorra morada como protagonista (decidido el 30 nov).
 - [ ] Elegir cuándo sumar las papas Wapas a la cuenta de ventas.
 - [x] Web: packs (Lunch 7, Parche 12, Fiesta 19), sí muestra precios, WhatsApp +57 311 889 7559.
-- [ ] Aprobar la web v2 (`web/v2/`).
+- [x] Aprobar y publicar la web v2 → https://macondosnacks.pages.dev (1 dic).
 - [ ] Foto del empaque Dulce de caramelo para la web.
-- [ ] Web: dominio y publicación.
+- [ ] Web: dominio propio (opcional, más adelante; se conecta al mismo proyecto de Cloudflare).
 - [ ] Decidir cuándo empezar con ads (sobre los posts de conversión "Pide en la web").
 
 ## 10. Historial: deliwapas (descartada)
