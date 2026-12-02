@@ -106,9 +106,6 @@ h2 em { display: inline-block; font-size: 1.08em; transform: rotate(-4deg); marg
 
 /* ---------- sabores ---------- */
 .sabores { background-color: var(--morado); background-image: radial-gradient(120% 60% at 50% 0%, rgba(255,255,255,.16), transparent 60%), linear-gradient(180deg, transparent 40%, rgba(0,0,0,.28)); color: var(--crema); padding: 76px 0 52px; transition: background-color .6s, color .6s; text-align: center; overflow: hidden; }
-.sabores[data-sabor="caramelo"] .sabores__titulo em { color: var(--rojo); }
-.sabores[data-sabor="caramelo"] .sabor__perso { color: var(--rojo); }
-.sabores[data-sabor="caramelo"] .sabor { background: rgba(255,255,255,.28); border-color: rgba(30,24,19,.25); }
 .sabores__titulo { padding: 0 18px; }
 .sabores__titulo em { color: var(--amarillo); }
 .sabores__ayuda { font: 600 13px/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; opacity: .8; margin: 16px 0 8px; }
@@ -284,3 +281,16 @@ h2 em { display: inline-block; font-size: 1.08em; transform: rotate(-4deg); marg
 .cinta--naranja { background: var(--negro); color: var(--amarillo); border-color: var(--negro); }
 html { scroll-behavior: auto; }
 .flip__logo { width: 180px; height: auto; transform: rotate(-4deg); filter: drop-shadow(0 6px 0 rgba(0,0,0,.12)); }
+
+/* portada: la protagonista al centro, delante, sin tapar empaques (2 dic) */
+.hero__empaques { height: 360px; }
+.emp--centro { bottom: 150px; width: 40%; }
+.emp--izq { left: 0; bottom: 60px; width: 27%; }
+.emp--der { right: 0; bottom: 60px; width: 36%; }
+.hero__personaje { left: 50%; bottom: -4px; width: 30%; transform: translateX(-50%); z-index: 4; }
+.hero__personaje + .sombra-perso { display: none; }
+@media (min-width: 860px) {
+  .hero__empaques { height: 440px; }
+  .emp--centro { bottom: 180px; }
+}
+@media (min-width: 860px) { .packs { grid-template-columns: repeat(2, 1fr); max-width: 680px; } }

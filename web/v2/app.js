@@ -8,9 +8,8 @@
     instagram: 'papaswapas', // cambiar a 'macondosnacks.co' el día que se renombre la cuenta
     mostrarAhorro: false, // encender solo si de verdad se venden crispetas sueltas a $3.500
     packs: [
-      { id: 'lunch', nombre: 'Lunch', n: 7, precio: 21900, para: 'La semana, la lonchera, la oficina' },
+      { id: 'snack', nombre: 'Snack', n: 8, precio: 24900, para: 'La lonchera, la oficina, el antojo de la semana' },
       { id: 'parche', nombre: 'Parche', n: 12, precio: 35900, para: 'El plan con amigos, la película' },
-      { id: 'fiesta', nombre: 'Fiesta', n: 19, precio: 53900, para: 'La reunión, la novena, la fiesta' },
     ],
     sabores: [
       { id: 'dulces', nombre: 'Dulces & Saladas', perso: 'la de gorra morada', color: '#7B3FA0', texto: '#FFF4E2', img: 'img/empaque-dulces-y-saladas.webp',
@@ -21,8 +20,6 @@
         linea: 'La clásica, con aceite de girasol y sal marina. Buena fuente de fibra.' },
       { id: 'pelicula', nombre: 'De película', perso: 'la cinéfila', color: '#1A1714', texto: '#FFF4E2', img: 'img/empaque-de-pelicula.webp',
         linea: 'Con sabor natural a mantequilla. La de las noches de película.' },
-      { id: 'caramelo', nombre: 'Dulce de caramelo', perso: 'la consentida', color: '#E0A81E', texto: '#1E1813', img: null,
-        linea: 'Para los antojos dulces: la del domingo en casa.' },
     ],
   };
 
