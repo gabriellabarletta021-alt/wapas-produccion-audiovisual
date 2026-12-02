@@ -38,6 +38,45 @@ function chip(x, y, k, giro, c) {
   [[-60, -36, 10], [46, -46, 8], [78, 34, 12], [-28, 58, 8], [-98, 2, 6]].forEach(([a, b, r]) => el('circle', { cx: a, cy: b, r, fill: c.tostado, opacity: .85 }, g));
   el('ellipse', { cx: -70, cy: -78, rx: 30, ry: 12, fill: '#FFF6D8', opacity: .9, transform: 'rotate(-20 -70 -78)' }, g);
 }
+const conLogo = new URLSearchParams(location.search).get('icono') === 'logo';
+if (conLogo) {
+  // el logo de Wapas como protagonista, con papa y batata pequeñas asomando detrás
+  chip(cx + 230, cy - 205, .7, 24, { borde: '#B4531A', cuerpo: '#EE8A3A', luz: '#F8AE66', onda: '#D9702A', tostado: '#B85A1E' });
+  chip(cx - 220, cy + 215, .78, -18, { borde: '#C9822E', cuerpo: '#F2C15E', luz: '#FBDA8C', onda: '#E0A64A', tostado: '#D38E36' });
+  const lw = 760, lh = lw * 693 / 2000;
+  if (noche) el('rect', { x: cx - lw / 2 - 10, y: cy - lh / 2 - 10, width: lw + 20, height: lh + 20, rx: 34, fill: '#FFF4E2', transform: `rotate(-5 ${cx} ${cy})` }, s);
+  el('image', { href: '../../kit-ilustracion/marca/wapas-logo.png', x: cx - lw / 2, y: cy - lh / 2, width: lw, height: lh,
+    transform: `rotate(-5 ${cx} ${cy})`, filter: 'url(#mk-sombra)' }, s);
+  [[cx - 300, cy - 230, 30], [cx + 320, cy + 220, 26], [cx + 40, cy - 300, 20]].forEach(([x, y, z]) => {
+    const t = el('text', { x, y, 'font-size': z * 2, fill: '#FFC93C', 'text-anchor': 'middle' }, s); t.textContent = '✦';
+  });
+} else {
+
+}
+</script>
+<script>
+MK.iniciar();
+const { el } = MK;
+const s = document.getElementById('s');
+const noche = new URLSearchParams(location.search).get('fondo') !== 'crema';
+const cx = 540, cy = 960;
+// fondo
+el('rect', { width: 1080, height: 1920, fill: noche ? '#2A1E44' : '#F2E9D9' }, s);
+el('circle', { cx, cy, r: 520, fill: 'url(#mk-brillo)', opacity: noche ? .55 : .9 }, s);
+if (noche) MK.estrellas(s, 0, 0, 1080, 1920, 90, 5);
+
+// chip ondulado (kettle) con 3 tonos, bordes tostados y un brillo
+function chip(x, y, k, giro, c) {
+  const g = el('g', { transform: `translate(${x} ${y}) rotate(${giro}) scale(${k})` }, s);
+  const d = 'M-150,-14 C-154,-88 -78,-128 4,-120 C86,-114 158,-74 154,-4 C150,62 100,112 16,116 C-72,120 -146,58 -150,-14 Z';
+  el('path', { d, fill: c.borde, transform: 'translate(12 16)' }, g);
+  el('path', { d, fill: c.cuerpo }, g);
+  el('path', { d: 'M-118,-58 C-60,-98 40,-100 110,-58 C60,-78 -40,-78 -118,-58 Z', fill: c.luz }, g);
+  el('path', { d: 'M-136,20 C-80,0 -20,28 40,8 C90,-8 120,16 146,8', stroke: c.onda, 'stroke-width': 12, fill: 'none', 'stroke-linecap': 'round' }, g);
+  el('path', { d: 'M-108,66 C-58,48 0,74 58,54', stroke: c.onda, 'stroke-width': 10, fill: 'none', 'stroke-linecap': 'round' }, g);
+  [[-60, -36, 10], [46, -46, 8], [78, 34, 12], [-28, 58, 8], [-98, 2, 6]].forEach(([a, b, r]) => el('circle', { cx: a, cy: b, r, fill: c.tostado, opacity: .85 }, g));
+  el('ellipse', { cx: -70, cy: -78, rx: 30, ry: 12, fill: '#FFF6D8', opacity: .9, transform: 'rotate(-20 -70 -78)' }, g);
+}
 // batata (naranja) detrás, papa (dorada) delante
 chip(cx + 150, cy - 110, 1.5, 18, { borde: '#B4531A', cuerpo: '#EE8A3A', luz: '#F8AE66', onda: '#D9702A', tostado: '#B85A1E' });
 chip(cx - 60, cy + 70, 1.8, -12, { borde: '#C9822E', cuerpo: '#F2C15E', luz: '#FBDA8C', onda: '#E0A64A', tostado: '#D38E36' });
