@@ -208,19 +208,20 @@ Así se ve la cuadrícula cuando están las 9 (lo más nuevo queda arriba a la i
 ### Página web (publicada, 1 dic 2026)
 
 - **Publicada el 1 dic 2026 en https://macondosnacks.pages.dev** (Cloudflare Pages, plan gratis, conectado al repositorio: cada cambio que se sube a `web/v2/` en main se publica solo). Se eligió Cloudflare y no Vercel porque el plan gratis de Vercel es solo para uso no comercial.
-- **Solo vende los 3 packs** de crispetas.
+- **Solo vende los 2 combos** de crispetas (Snack y Parche).
 - **Compra por WhatsApp**: cada pack tiene un botón de compra que abre WhatsApp con un mensaje ya escrito (el pack elegido). Sin carrito ni pago en línea.
 - **Tiene que ser súper interactiva, divertida y con datos chéveres**, muy acorde a la marca: estilo "Macondo mágico", la pandilla de crispetas y el concepto "Magia sí. Cuento no.".
 - Se hace a medida con Claude Code en el repositorio, y se publica con ayuda de Claude (dominio y hosting por definir).
 - Es el destino de toda la ruta de conversión: enlace del perfil → web → WhatsApp.
-- **Decidido el 1 dic**: los 3 packs son **Combo Lunch (7 crispetas), Combo Parche (12) y Combo Fiesta (19)**. **La web sí muestra precios** (las publicaciones de Instagram siguen sin precios). Precios definidos el 1 dic: **Lunch $21.900 · Parche $35.900 · Fiesta $53.900** (ver "Productos y precios").
+- **Decidido el 2 dic (reemplaza lo del 1 dic)**: solo 2 combos, **Combo Snack (8 crispetas) $24.900** y **Combo Parche (12) $35.900**. Se quitaron Lunch y Fiesta. **La web sí muestra precios** (las publicaciones de Instagram siguen sin precios).
+- **Dulce de caramelo sale por ahora** (2 dic): la web muestra 4 sabores (Dulces & Saladas, Queso cheddar, Sal marina, De película).
 - **WhatsApp de pedidos**: +57 311 889 7559 (enlace `wa.me/573118897559`). En la web se pueden elegir sabores (opcional) y se agregan al mensaje; si no, el pedido es surtido.
 - **Prioridad**: tener la web lista ya (etapa 1: portada, "¿Venías por las papas?" para los seguidores viejos, los 3 packs, sabores, datos "sin cuento", cómo funciona). La etapa 2 suma los mundos, el villano y el quiz. Brief en `web/brief.md`.
 - El post 3 ("Ya puedes pedir en nuestra web") se corre si la web no está lista a tiempo.
 - **Web v2 (1 dic, propuesta de Claude en `web/v2/`)**: la etapa 1 de Claude Code se veía básica y beige, así que se rehízo con bloques de color fuerte (noche morada en la portada, cintas amarilla y negra, carrusel que cambia al color de cada sabor, sección naranja "sin cuento", azul "cómo funciona", pie negro) y los **empaques reales** como protagonistas.
   - Interacciones: lluvia de crispetas; tocar un empaque revienta crispetas; la de gorra morada saluda; tarjeta que se voltea de Papas Wapas a Macondo Snacks; carrusel de 5 sabores con inclinación 3D del empaque; "Arma tu combo" (eliges tamaño, llenas las casillas con mini empaques, botón "Llénalo surtido", celebración al llenarse); stickers que se voltean con los datos del paquete.
   - **Deslizar para comprar**: botón "Desliza para armar tu combo" con flecha que rebota en la portada, y una barra fija abajo que guía ("Desliza y arma tu combo ↓") y, al elegir combo, se vuelve el resumen con el botón verde de WhatsApp. El mensaje sale escrito con combo, precio y sabores.
-  - Dulce de caramelo no tiene foto de empaque todavía: se muestra con ilustración hasta tenerla.
+  - En la portada, la de gorra morada va centrada delante de los 3 empaques, sin taparlos (2 dic).
   - El ahorro está apagado (`mostrarAhorro: false` en `web/v2/app.js`).
   - **No se muestra el precio por unidad** de cada combo, solo el precio del combo (decidido el 1 dic).
   - Cuando se mencionan las papas Wapas se usa **el logo de Wapas** (`web/v2/img/logo-wapas.webp`), no un dibujo de papa.
@@ -279,13 +280,14 @@ Así se ve la cuadrícula cuando están las 9 (lo más nuevo queda arriba a la i
 - Las produce la fábrica familiar; los pedidos se le hacen al hermano.
 - **Costo**: $1.200 por crispeta (precio del hermano).
 - **Precio máximo al consumidor final**: $3.500 por crispeta.
-- **Packs de Macondo (precios definidos el 1 dic 2026)** — sin envío, que se confirma por WhatsApp:
+- **Combos de Macondo (definidos el 2 dic 2026)** — sin envío, que se confirma por WhatsApp:
 
 | Pack | Precio | Sale a (por crispeta) | Si las comprara sueltas a $3.500 | Ahorro del cliente |
 |---|---|---|---|---|
-| Combo Lunch (7) | $21.900 | $3.129 | $24.500 | $2.600 |
+| Combo Snack (8) | $24.900 | $3.112 | $28.000 | $3.100 |
 | Combo Parche (12) | $35.900 | $2.992 | $42.000 | $6.100 |
-| Combo Fiesta (19) | $53.900 | $2.837 | $66.500 | $12.600 |
+
+- Lunch (7, $21.900) y Fiesta (19, $53.900) se quitaron el 2 dic.
 
 - El "ahorro" solo se muestra en la web si de verdad se venden crispetas sueltas a $3.500; si no, un precio de referencia que no existe se vería engañoso.
 - Venta por DM de Instagram (y página web en el plan original), con domicilio; envíos también a otras ciudades.
@@ -333,13 +335,13 @@ Así se ve la cuadrícula cuando están las 9 (lo más nuevo queda arriba a la i
 - [x] Aprobar el sistema de color.
 - [ ] Aprobar el plan de las primeras 9 publicaciones.
 - [ ] Definir el costo de envío / domicilio.
-- [x] Combos y precios: Lunch $21.900, Parche $35.900, Fiesta $53.900 (1 dic).
+- [x] Combos y precios: Snack (8) $24.900 y Parche (12) $35.900 (2 dic).
 - [ ] Confirmar si se venden crispetas sueltas a $3.500 (para mostrar o no el ahorro en la web).
 - [x] Personajes: la pandilla de crispetas, una por sabor, con la de gorra morada como protagonista (decidido el 30 nov).
 - [ ] Elegir cuándo sumar las papas Wapas a la cuenta de ventas.
-- [x] Web: packs (Lunch 7, Parche 12, Fiesta 19), sí muestra precios, WhatsApp +57 311 889 7559.
+- [x] Web: combos Snack 8 y Parche 12, sí muestra precios, WhatsApp +57 311 889 7559.
 - [x] Aprobar y publicar la web v2 → https://macondosnacks.pages.dev (1 dic).
-- [ ] Foto del empaque Dulce de caramelo para la web.
+- [ ] Decidir cuándo vuelve Dulce de caramelo (salió de la web el 2 dic).
 - [ ] Web: dominio propio (opcional, más adelante; se conecta al mismo proyecto de Cloudflare).
 - [ ] Decidir cuándo empezar con ads (sobre los posts de conversión "Pide en la web").
 
