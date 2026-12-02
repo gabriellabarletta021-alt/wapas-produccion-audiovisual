@@ -293,4 +293,4 @@ html { scroll-behavior: auto; }
   .hero__empaques { height: 440px; }
   .emp--centro { bottom: 180px; }
 }
-@media (min-width: 860px) { .packs { grid-template-columns: repeat(2, 1fr); max-width: 680px; } }
+
