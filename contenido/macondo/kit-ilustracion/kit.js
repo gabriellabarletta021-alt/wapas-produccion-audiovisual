@@ -194,6 +194,7 @@
     const attrs = { transform: `translate(${x} ${y}) rotate(${giro}) scale(${opc.espejo ? -1 : 1} 1)` };
     if (opc.opacidad != null) attrs.opacity = opc.opacidad;
     if (opc.filtro) attrs.filter = `url(#${opc.filtro})`;
+    attrs['data-crispeta'] = '1';
     const g = el('g', attrs, p);
     const L = v.lob.map(([lx, ly, lr]) => [lx * r, ly * r, lr * r]);
     const circ = (dx, dy, k, fill, dest) => L.forEach(([lx, ly, lr]) => el('circle', { cx: lx + dx, cy: ly + dy, r: lr * k, fill }, dest));

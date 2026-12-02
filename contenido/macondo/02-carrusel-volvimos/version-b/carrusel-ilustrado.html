@@ -199,6 +199,24 @@ MK.mariposa(frente, 5200, 720, 30, 18);
   .forEach(([x, y, r, g, v]) => MK.crispetaEn(frente, x, y, r, g, v, 'cerca'));
 MK.mariposa(frente, 6250, 900, 40, 22);
 
+/* ---------------- legibilidad: ninguna crispeta detrás o delante de las letras
+   Se quitan las crispetas (de cualquier capa) que se crucen con las líneas de texto, con un margen. */
+function despejarTextos(margen = 16) {
+  const cajas = [];
+  document.querySelectorAll('.c, .boton, .lema, .firma').forEach(e => {
+    const r = document.createRange(); r.selectNodeContents(e);
+    const rects = e.matches('.boton, .firma') ? [e.getBoundingClientRect()] : [...r.getClientRects()];
+    rects.forEach(b => b.width && cajas.push([b.left - margen, b.top - margen, b.right + margen, b.bottom + margen]));
+  });
+  let quitadas = 0;
+  document.querySelectorAll('[data-crispeta]').forEach(c => {
+    const b = c.getBoundingClientRect();
+    if (cajas.some(([x0, y0, x1, y1]) => b.right > x0 && b.left < x1 && b.bottom > y0 && b.top < y1)) { c.remove(); quitadas++; }
+  });
+  document.documentElement.dataset.despejadas = quitadas;
+}
+document.fonts.ready.then(() => despejarTextos());
+
 if (location.search.includes('guias')) for (let i = 1; i < 6; i++) {
   const c = document.createElement('div');
   c.style.cssText = `left:${i * 1080}px;top:0;bottom:0;border-left:2px dashed #0ff;z-index:99`;
