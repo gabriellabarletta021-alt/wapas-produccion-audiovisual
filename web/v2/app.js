@@ -5,7 +5,7 @@
   // ================= configuración (editar aquí) =================
   const CONFIG = {
     whatsapp: '573118897559',
-    instagram: 'macondosnacks.co',
+    instagram: 'papaswapas', // cambiar a 'macondosnacks.co' el día que se renombre la cuenta
     mostrarAhorro: false, // encender solo si de verdad se venden crispetas sueltas a $3.500
     packs: [
       { id: 'lunch', nombre: 'Lunch', n: 7, precio: 21900, para: 'La semana, la lonchera, la oficina' },
