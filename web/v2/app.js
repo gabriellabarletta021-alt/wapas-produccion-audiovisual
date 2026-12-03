@@ -296,4 +296,5 @@
   // ================= enlaces =================
   $('#lnkIg').href = `https://instagram.com/${CONFIG.instagram}`;
   $('#lnkWa').href = enlaceWa('Hola Macondo 👋 Quiero hacer un pedido.');
+  $$('.wa-directo').forEach(a => a.href = enlaceWa('Hola Macondo 👋 Quiero información sobre las crispetas y los combos.'));
 })();
