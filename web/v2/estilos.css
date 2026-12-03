@@ -311,3 +311,8 @@ html { scroll-behavior: auto; }
 .barra__wa { width: 62px; }
 html, body { overflow-x: clip; max-width: 100%; }
 .barra__inicio .barra__crisp { display: none; } .barra__inicio .barra__guia { padding-left: 16px; }
+/* logo real de WhatsApp (2 dic) */
+.ico-wa { width: 22px; height: 22px; flex: 0 0 auto; }
+.barra__wa .ico-wa { width: 32px; height: 32px; }
+.hero__wa .ico-wa { width: 20px; height: 20px; background: var(--wa); border-radius: 50%; padding: 3px; }
+.btn-wa--grande .ico-wa { width: 26px; height: 26px; }
