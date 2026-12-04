@@ -15,7 +15,7 @@
 | Tiempo | Imagen | La del parche dice | Subtítulo |
 |---|---|---|---|
 | 0–3 s | Primer plano de la del parche en la orilla del mar de cheddar, al atardecer, gafas en la cabeza. Le van apareciendo comentarios al lado, como en Instagram: *"¿Y ese naranja? 👀"*, *"¿Te pintas?"*, *"Eso es colorante 🙄"*. Ella los lee, levanta una ceja | *(suspira)* "¿Pintarme… yo?" | ¿Pintarme… yo? |
-| 3–7 s | Se baja las gafas de sol y mira a cámara, segura | "Mi amor, esto es cheddar rojo. De verdad." | Mi amor, / esto es cheddar rojo. / De verdad. |
+| 3–7 s | Se baja las gafas de sol y mira a cámara, segura | "Pues no: esto es cheddar rojo. De verdad." | Pues no: / esto es cheddar rojo. / De verdad. |
 | 7–10 s | Sonríe de lado y chasquea los dedos. Detrás de ella el mar se hincha y empieza a crecer la ola | "¿No me creen?" | ¿No me creen? |
 | 10–15 s | La ola se levanta completa, se enrosca y ella la surfea sobre una crispeta grande, por dentro del tubo, con gotas de cheddar alrededor | "Sin colorantes… sin sabores artificiales." | Sin colorantes… / sin sabores artificiales. |
 | 15–19 s | La ola rompe en la orilla; ella aterriza junto al empaque, se sacude unas gotas de cheddar, se pone las gafas | "Sabor natural… como yo." *(guiño)* | Sabor natural… / como yo. |
@@ -37,7 +37,7 @@ Voz sugerida: *Lina – Colombian Warm & Confident* (o *Valeri – Colombiana*).
 | Archivo | Texto |
 |---|---|
 | `p1.mp3` | ¿Pintarme… yo? |
-| `p2.mp3` | Mi amor, esto es cheddar rojo. De verdad. |
+| `p2.mp3` | Pues no: esto es cheddar rojo. De verdad. |
 | `p3.mp3` | ¿No me creen? |
 | `p4.mp3` | Sin colorantes… sin sabores artificiales. |
 | `p5.mp3` | Sabor natural… como yo. |

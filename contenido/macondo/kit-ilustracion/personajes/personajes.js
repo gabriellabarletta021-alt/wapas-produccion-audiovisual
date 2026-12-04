@@ -134,8 +134,9 @@
       el('ellipse', { cx: x, cy: y + 16 * k, rx: 7 * k, ry: 6 * k, fill: LENGUA }, g);
     }
   }
-  function cara(g, expresion, vista) {
+  function cara(g, expresion, vista, an = {}) {
     if (vista === 'espalda') return;
+    if (an.parpado || an.boca || an.ceja) return caraAnimada(g, expresion, vista, an);
     const P = vista === 'perfil';
     const ex = P ? [36, 80] : [-36, 36];         // posición de los ojos
     const ey = -16;
@@ -173,6 +174,28 @@
     }
   }
 
+  // cara con animación: parpado (true = ojos cerrados), boca ('abierta' | 'sonrisa' | 'ladeada' | 'o' | 'cerrada'), ceja (0–1: levanta la ceja derecha)
+  function caraAnimada(g, expresion, vista, an) {
+    const P = vista === 'perfil';
+    const ex = P ? [36, 80] : [-36, 36], ey = -16, k2 = P ? .72 : 1;
+    el('ellipse', { cx: P ? 52 : -56, cy: 22, rx: 17, ry: 10, fill: RUBOR, opacity: .75 }, g);
+    el('ellipse', { cx: P ? 96 : 56, cy: 22, rx: P ? 9 : 17, ry: 10, fill: RUBOR, opacity: .75 }, g);
+    const guino = expresion === 'guino';
+    if (an.parpado) { ojo(g, ex[0], ey, 1, 'cerrado'); ojo(g, ex[1], ey, 1, 'cerrado'); }
+    else if (expresion === 'emocionada') { ojo(g, ex[0], ey, 1, 'feliz'); ojo(g, ex[1], ey, 1, 'feliz'); }
+    else { ojo(g, ex[0], ey, 1, guino ? 'cerrado' : 'abierto', P ? .8 : 1); ojo(g, ex[1], ey, 1, 'abierto', P ? k2 : 1); }
+    if (expresion === 'segura' && !an.parpado) {
+      el('rect', { x: ex[0] - 19, y: ey - 26, width: 38, height: 14, rx: 6, fill: '#FFF1DA' }, g);
+      el('rect', { x: ex[1] - 19, y: ey - 26, width: 38, height: 14, rx: 6, fill: '#FFF1DA' }, g);
+    }
+    const c = an.ceja || 0;
+    ceja(g, ex[0], ey - 30, 4); ceja(g, ex[1], ey - 32 - 14 * c, -4 - 10 * c);
+    const mx = P ? 66 : 0, my = 26;
+    const tipo = an.boca || (guino || expresion === 'segura' ? 'ladeada' : 'sonrisa');
+    if (tipo === 'cerrada') el('path', { d: `M${mx - 14},${my + 4} Q${mx},${my + 10} ${mx + 14},${my + 4}`, stroke: BOCA, 'stroke-width': 7, fill: 'none', 'stroke-linecap': 'round' }, g);
+    else boca(g, tipo, mx, my);
+  }
+
   // ------------------------------------------------------------ accesorios
   function gorra(g, vista, C) {
     const { R, RS, RL, VISERA, BAJO } = C;
@@ -206,10 +229,11 @@
     el('path', { d: 'M-96,8 Q-40,-4 50,6', stroke: RL, 'stroke-width': 5, fill: 'none', 'stroke-linecap': 'round', opacity: .8 }, t);
   }
 
-  function gafas(g, vista) {
-    // gafas de sol naranjas subidas sobre la cabeza
+  function gafas(g, vista, bajada = 0) {
+    // gafas de sol naranjas subidas sobre la cabeza (bajada: 0 en la cabeza … 1 puestas sobre los ojos)
     const F = '#F07A1E', FS = '#C65E10', L = '#3A1E2A', LL = '#FFB25E';
-    const t = el('g', { transform: 'translate(6 -120) rotate(-5)' }, g);
+    const b = Math.max(0, Math.min(1, bajada));
+    const t = el('g', { transform: `translate(${6 - 6 * b} ${-120 + 104 * b}) rotate(${-5 + 5 * b})` }, g);
     if (vista === 'espalda') {
       el('path', { d: 'M-96,22 Q-60,4 0,2 Q60,4 96,22', stroke: F, 'stroke-width': 9, fill: 'none', 'stroke-linecap': 'round' }, t);
       el('path', { d: 'M-96,22 Q-104,40 -112,50 M96,22 Q104,40 112,50', stroke: FS, 'stroke-width': 8, fill: 'none', 'stroke-linecap': 'round' }, t);
@@ -237,6 +261,8 @@
   const BRAZOS = {                              // [codo, mano] relativos al hombro del lado izquierdo de pantalla (el derecho se refleja)
     abajo: [[-24, 46], [-26, 92]], saludo: [[-46, -16], [-52, -92]], arriba: [[-30, -48], [-22, -108]],
     cintura: [[-40, 34], [10, 60]], pulgar: [[-40, 34], [-20, -6]], mejilla: [[-14, 56], [66, -4]],
+    chasquido: [[-56, 0], [-40, -70]], senala: [[-40, 40], [-64, 110]], menton: [[-10, 60], [56, 20]], surf: [[-60, -6], [-118, -24]],
+    gafas: [[-20, 20], [70, -150]],
   };
   function brazo(g, S, lado, pose, vista) {
     const izq = lado === 'izq';
@@ -258,7 +284,11 @@
       el('rect', { x: -20, y: 4, width: 40, height: 14, rx: 7, fill: S.extremidadSombra, opacity: .55 }, hp);
       el('rect', { x: -7, y: -44, width: 15, height: 34, rx: 7.5, fill: S.extremidad }, hp);
       el('rect', { x: 1, y: -42, width: 6, height: 28, rx: 3, fill: S.extremidadSombra, opacity: .45 }, hp);
-    } else {
+    } else if (pose === 'senala') {
+      el('ellipse', { cx: 6, cy: 0, rx: 19, ry: 17, fill: S.extremidad }, h);
+      el('rect', { x: 10, y: -6, width: 34, height: 13, rx: 6.5, fill: S.extremidad }, h);
+      el('ellipse', { cx: 10, cy: 6, rx: 11, ry: 7, fill: S.extremidadSombra, opacity: .5 }, h);
+  } else {
       el('ellipse', { cx: 8, cy: 0, rx: 22, ry: 19, fill: S.extremidad }, h);
       el('ellipse', { cx: 12, cy: 6, rx: 13, ry: 9, fill: S.extremidadSombra, opacity: .5 }, h);
       el('ellipse', { cx: -2, cy: izq ? -15 : 15, rx: 10, ry: 7.5, fill: S.extremidad, transform: `rotate(${izq ? -35 : 35} -2 ${izq ? -15 : 15})` }, h);
@@ -308,8 +338,8 @@
     pierna(g, S, 'izq', vista, opc.piernas === 'paso');
     pierna(g, S, 'der', vista, opc.piernas === 'paso');
     cuerpo(g, S, vista);
-    cara(g, exp, vista);
-    if (S.accesorio === 'gorra') gorra(g, vista, S.gorra); else gafas(g, vista);
+    cara(g, exp, vista, { parpado: opc.parpado, boca: opc.boca, ceja: opc.ceja });
+    if (S.accesorio === 'gorra') gorra(g, vista, S.gorra); else gafas(g, vista, opc.gafas || 0);
     if (vista === 'frente') lados.forEach(([l, pz]) => brazo(g, S, l, pz, vista));
     if (vista === 'perfil') brazo(g, S, 'der', bd, vista);
     if (exp === 'emocionada' && opc.destellos !== false) {                                          // destellos de emoción

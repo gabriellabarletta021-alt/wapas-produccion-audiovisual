@@ -1,4 +1,5 @@
-// Exporta el reel a MP4 (1080 × 1920, 30 fps, H.264). Uso: node render-reel.js [archivo-voz.mp3]
+// Exporta el reel a MP4 (1080 × 1920, 30 fps, H.264). Uso: node render-reel.js [--v2] [archivo-voz.mp3]
+// --v2: guion "¿Te pintas?" (animacion-v2.html). Sin --v2: la primera versión con narrador.
 // Sin voz: el video lleva una pista de audio en silencio (Gabriella pone la música en Instagram).
 // Con voz: node render-reel.js voz/narracion.mp3  → mezcla la narración en el video.
 const { chromium } = require('playwright');
@@ -6,14 +7,17 @@ const path = require('path');
 const { spawn } = require('child_process');
 
 const FPS = 30;
-const voz = process.argv[2];
-const salida = path.join(__dirname, voz ? 'reel-queso-cheddar.mp4' : 'reel-queso-cheddar-sin-voz.mp4');
+const args = process.argv.slice(2);
+const v2 = args.includes('--v2');
+const voz = args.find(a => a !== '--v2');
+const pagina = v2 ? 'animacion-v2.html' : 'animacion.html';
+const salida = path.join(__dirname, (v2 ? 'reel-v2-te-pintas' : 'reel-queso-cheddar') + (voz ? '.mp4' : '-sin-voz.mp4'));
 
 (async () => {
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
   p.on('pageerror', e => console.log('ERROR', e.message));
-  await p.goto('file://' + path.join(__dirname, 'animacion.html') + '?t=0');
+  await p.goto('file://' + path.join(__dirname, pagina) + '?t=0');
   await p.waitForFunction(() => document.documentElement.dataset.listo === '1');
   const dur = await p.evaluate(() => DURACION);
   const n = Math.round(dur * FPS);

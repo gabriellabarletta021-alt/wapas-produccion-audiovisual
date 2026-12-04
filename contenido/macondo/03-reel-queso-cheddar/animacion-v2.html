@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Reel Queso cheddar v2 · ¿Te pintas?</title>
+<!--
+  Guion v2 "¿Te pintas?" (guion-v2.md). 1080 × 1920, ~24,5 s.
+  window.dibujar(t) pinta el segundo t. animacion-v2.html?t=8.5 muestra un instante; ?portada, la portada.
+  Los tiempos de cada frase están en LINEAS: cuando lleguen los audios de ElevenLabs se ajustan a su duración real.
+  Exportar: node render-reel.js --v2   (o node render-reel.js --v2 voz/mezcla.mp3)
+-->
+<link rel="stylesheet" href="../kit-ilustracion/kit.css">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+  #escena { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+  #mundo { position: absolute; inset: 0; transform-origin: 0 0; }
+  #mundo > svg, #telon { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+  #textos { position: absolute; inset: 0; z-index: 50; pointer-events: none; }
+  #telon { z-index: 60; }
+  /* subtítulos pequeños y limpios, estilo cuento animado */
+  .sub { position: absolute; left: 70px; right: 110px; top: 1300px; text-align: center; color: #fff; font: 700 58px/1.15 var(--mk-sans);
+         letter-spacing: -.01em; text-shadow: 0 3px 0 rgba(60, 20, 10, .55), 0 6px 22px rgba(30, 10, 30, .6); }
+  /* comentarios estilo Instagram */
+  .com { position: absolute; display: flex; align-items: center; gap: 18px; background: #fff; border-radius: 36px; padding: 18px 32px 18px 18px;
+         box-shadow: 0 14px 34px rgba(40, 12, 20, .32); font: 600 50px/1.15 var(--mk-sans); color: #1E1813; white-space: nowrap; transform-origin: 20% 100%; }
+  .com i { display: block; width: 64px; height: 64px; border-radius: 50%; flex: none; }
+  .com .emo { font-family: 'Noto Color Emoji'; font-size: 46px; }
+  .firma { position: absolute; width: 132px; left: 474px; top: 96px; }
+  .mk-grano { z-index: 70; opacity: .3; }
+</style>
+</head>
+<body>
+<div id="escena">
+  <div id="mundo">
+    <svg id="cielo" viewBox="0 0 1080 1920"></svg>
+    <svg id="mar" viewBox="0 0 1080 1920"></svg>
+    <svg id="ola" viewBox="0 0 1080 1920"></svg>
+    <svg id="medio" viewBox="0 0 1080 1920"></svg>
+    <svg id="frente" viewBox="0 0 1080 1920"></svg>
+  </div>
+  <div id="textos"></div>
+  <svg id="telon" viewBox="0 0 1080 1920"></svg>
+  <div class="mk-grano"></div>
+</div>
+
+<script src="../kit-ilustracion/kit.js"></script>
+<script src="../kit-ilustracion/personajes/personajes.js"></script>
+<script>
+MK.iniciar();
+const { el, azar, entre } = MK;
+const $ = i => document.getElementById(i);
+const W = 1080, H = 1920;
+</script>
+<script src="escena.js"></script>
+<script>
+/* ============================================================ LÍNEA DE TIEMPO (ajustable a los audios reales) */
+const DURACION = 24.5;
+// [inicio, fin, frase, bloques de subtítulo separados por " / "]
+const LINEAS = [
+  [1.5, 2.9, '¿Pintarme… yo?'],
+  [4.0, 6.7, 'Pues no: / esto es cheddar rojo. / De verdad.'],
+  [7.2, 8.0, '¿No me creen?'],
+  [11.0, 14.4, 'Sin colorantes… / sin sabores artificiales.'],
+  [16.6, 18.6, 'Sabor natural… / como yo.'],
+  [20.0, 21.8, 'En el enlace del perfil, / ¿o qué?'],
+  [22.3, 23.9, 'Magia sí. / Cuento no.'],
+];
+const COMENTARIOS = [   // [aparece, desaparece, x, y, texto, emoji, color del avatar]
+  [0.25, 3.0, 60, 300, '¿Y ese naranja?', '👀', '#8C449C'],
+  [0.75, 3.0, 330, 450, '¿Te pintas?', '', '#1F4FA8'],
+  [1.15, 3.0, 90, 600, 'Eso es colorante', '🙄', '#2E8B57'],
+  [19.1, 22.0, 90, 420, '¿Y dónde las consigo?', '😍', '#C2185B'],
+];
+
+/* ============================================================ utilidades */
+const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const tramo = (t, a, b) => clamp((t - a) / (b - a));
+const suave = x => x * x * (3 - 2 * x);
+const salida = x => 1 - Math.pow(1 - x, 3);
+const rebote = x => { const c = 1.70158; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const lerp = (a, b, x) => a + (b - a) * x;
+const hablando = t => LINEAS.some(([a, b]) => t >= a && t <= b);
+// boca al hablar: abre y cierra con un patrón irregular (sílabas)
+function bocaEn(t) {
+  const l = LINEAS.find(([a, b]) => t >= a && t <= b);
+  if (!l) return null;
+  const k = Math.floor((t - l[0]) / .095);
+  const patron = ['abierta', 'o', 'cerrada', 'abierta', 'abierta', 'cerrada', 'o', 'abierta', 'cerrada', 'abierta', 'o', 'abierta', 'cerrada'];
+  const frase = l[2];
+  const pos = Math.floor((t - l[0]) / (l[1] - l[0]) * frase.length);
+  if (/[….,:?¿]/.test(frase[pos] || '')) return 'cerrada';          // pausa en la puntuación
+  return patron[(k * 7 + 3) % patron.length];
+}
+const parpadea = t => (t % 2.9) < .11 || (t > 12 && (t % 3.7) < .1);
+
+/* ============================================================ LA OLA QUE SE FORMA (se deforma, no se desliza)
+   Fases: 0 mar plano · 1 loma · 2 cresta empinada · 3 labio lanzado hacia adelante. Después entra el tubo completo. */
+const FORMAS = [
+  [[1180,1470],[1100,1450],[1000,1430],[900,1418],[800,1412],[700,1414],[600,1420],[520,1430],[470,1440],[500,1444],[560,1448],[600,1452],[630,1460],[640,1470]],
+  [[1180,1470],[1110,1350],[1010,1200],[900,1080],[790,1010],[690,1000],[600,1030],[530,1090],[480,1170],[500,1200],[560,1230],[610,1290],[635,1380],[640,1470]],
+  [[1180,1465],[1120,1260],[1020,1000],[900,800],[760,680],[620,640],[500,680],[410,760],[360,860],[400,860],[480,880],[570,960],[630,1150],[640,1465]],
+  [[1180,1460],[1120,1120],[990,820],[820,620],[620,540],[440,560],[300,640],[230,760],[240,860],[330,820],[450,800],[560,880],[640,1100],[640,1460]],
+];
+function formaEn(f) {
+  const i = Math.min(2, Math.floor(f)), x = suave(f - i);
+  return FORMAS[i].map((p, k) => [lerp(p[0], FORMAS[i + 1][k][0], x), lerp(p[1], FORMAS[i + 1][k][1], x)]);
+}
+function curva(pts) {          // Catmull-Rom → Bézier
+  let d = `M${pts[0][0]},${pts[0][1]}`;
+  for (let i = 0; i < pts.length - 1; i++) {
+    const p0 = pts[Math.max(0, i - 1)], p1 = pts[i], p2 = pts[i + 1], p3 = pts[Math.min(pts.length - 1, i + 2)];
+    d += ` C${(p1[0] + (p2[0] - p0[0]) / 6).toFixed(1)},${(p1[1] + (p2[1] - p0[1]) / 6).toFixed(1)} ${(p2[0] - (p3[0] - p1[0]) / 6).toFixed(1)},${(p2[1] - (p3[1] - p1[1]) / 6).toFixed(1)} ${p2[0]},${p2[1]}`;
+  }
+  return d;
+}
+function olaFormandose(p, f, t, tf) {
+  const g = el('g', { transform: tf }, p);
+  const pts = formaEn(f).map(([x, y], k) => [x + Math.sin(t * 6 + k) * 3 * f, y + Math.cos(t * 5 + k * .7) * 3 * f]);
+  const d = curva(pts) + ' Z';
+  el('path', { d, fill: lineal(p, [[0, C.quesoLuz], [.3, C.quesoMedio], [.6, C.queso], [1, C.quesoOscuro]]) }, g);
+  // brillo que recorre la espalda de la ola
+  el('path', { d: curva(pts.slice(1, 7)), fill: 'none', stroke: C.quesoBrillo, 'stroke-width': 10 + f * 6, 'stroke-linecap': 'round', opacity: .9, transform: 'translate(-8 14)' }, g);
+  // cara de la ola, más oscura a medida que se empina
+  if (f > 1) el('path', { d: curva(pts.slice(8)) + ' L640,1470 Z', fill: C.quesoOscuro, opacity: .45 * (f - 1) / 2 }, g);
+  // espuma y rocío que se desprenden de la cresta (con retraso)
+  if (f > 1.6) {
+    const [cx, cy] = pts[5];
+    const r = azar(Math.floor(t * 12));
+    for (let i = 0; i < 18 * (f - 1.6); i++) {
+      const a = -Math.PI * (.2 + r() * .7), dd = 30 + r() * 140 * (f - 1.4);
+      burbujas(g, [[cx + Math.cos(a) * dd - 40, cy + Math.sin(a) * dd * .6, 4 + r() * 9]]);
+    }
+  }
+  // el mar alrededor sube con la ola
+  el('path', { d: `M-20,1480 Q300,${1470 - f * 18} 640,1470 L1180,1470 Q1250,${1470 - f * 12} 1300,1480 L1300,1560 L-20,1560 Z`, fill: C.queso, opacity: .9 }, g);
+  return g;
+}
+
+/* ============================================================ escenarios */
+function orillaMundo(t, opc = {}) {
+  cielo(1110, 540);
+  marLejano(1110, 540);
+  const m = $('mar');
+  [[1240, .9], [1300, .8]].forEach(([y, k]) => {
+    const yy = y + Math.sin(t * 1.5 + k * 3) * 6;
+    el('path', { d: `M0,${yy} C200,${yy - 18} 420,${yy + 14} 640,${yy - 6} C820,${yy - 20} 960,${yy + 8} 1080,${yy - 4} L1080,${yy + 40} L0,${yy + 40} Z`, fill: C.quesoLuz, opacity: .7 * k }, m);
+  });
+  boya(m, 150, 1235 + Math.sin(t * 1.6) * 5, 22, 2); boya(m, 930, 1205 + Math.sin(t * 1.4 + 1) * 5, 18, 5);
+  if (opc.ola != null) olaFormandose(m, opc.ola, t, 'translate(-30 60) scale(.92)');
+  if (opc.tuboLejos) tubo(m, `translate(${150 + opc.tuboLejos.dx} 520) scale(.55)`);
+  palma(m, 40, 1420, 460, 36 + Math.sin(t * .8) * 3, 3);
+  palma(m, 1050, 1420, 400, -30 + Math.sin(t * .9 + 1) * 3, 6);
+  const md = $('medio');
+  orilla(md, 1400);
+  el('ellipse', { cx: 290, cy: 1440, rx: 180, ry: 24, fill: '#7A2E0A', opacity: .35 }, md);
+  empaque(md, 290, 1155 + Math.sin(t * 1.8) * 3, 340, -5);
+}
+// la del parche con respiración y parpadeo
+function parche(p, x, y, esc, t, opc = {}) {
+  const resp = 1 + Math.sin(t * 2.6) * .012;
+  const g = el('g', { transform: `translate(${x} ${y}) rotate(${opc.giro || 0}) scale(${1 / resp * (opc.sx || 1)} ${resp * (opc.sy || 1)}) translate(${-x} ${-y})` }, p);
+  MKP.personaje(g, x, y, esc, { sabor: 'parche', expresion: opc.expresion || 'segura', brazos: opc.brazos || ['cintura', 'abajo'],
+    parpado: opc.parpado ?? (parpadea(t) && opc.expresion !== 'guino'), boca: opc.boca ?? (bocaEn(t) || 'cerrada'), ceja: opc.ceja || 0, gafas: opc.gafas || 0 });
+  return g;
+}
+function chispa(p, x, y, e) {
+  if (e <= 0 || e >= 1) return;
+  const r = 20 + e * 90;
+  for (let k = 0; k < 8; k++) {
+    const a = k * Math.PI / 4;
+    el('path', { d: `M${x + Math.cos(a) * r * .5},${y + Math.sin(a) * r * .5} L${x + Math.cos(a) * r},${y + Math.sin(a) * r}`, stroke: '#FFE38A', 'stroke-width': 8 * (1 - e), 'stroke-linecap': 'round' }, p);
+  }
+}
+// cortina de cheddar que cruza la pantalla (transición)
+function telon(t, a, b) {
+  const s = $('telon');
+  while (s.firstChild) s.removeChild(s.firstChild);
+  if (t < a || t > b) return;
+  const e = (t - a) / (b - a);                          // 0 → 1
+  const x = lerp(1300, -1500, suave(e));                // borde de ataque, de derecha a izquierda
+  const ancho = 1400;
+  let d = `M${x},-50`;
+  for (let y = -50; y <= 1970; y += 40) d += ` L${x + Math.sin(y / 120 + t * 8) * 40 + Math.sin(y / 47) * 14},${y}`;
+  d += ` L${x + ancho},1970 L${x + ancho},-50 Z`;
+  el('path', { d, fill: C.queso }, s);
+  let h = `M${x},-50`;
+  for (let y = -50; y <= 1970; y += 40) h += ` L${x + Math.sin(y / 120 + t * 8) * 40 + Math.sin(y / 47) * 14 + 26},${y}`;
+  el('path', { d: h, stroke: C.quesoBrillo, 'stroke-width': 22, fill: 'none', 'stroke-linecap': 'round', opacity: .9 }, s);
+  let h2 = `M${x + 70},-50`;
+  for (let y = -50; y <= 1970; y += 40) h2 += ` L${x + Math.sin(y / 90 + t * 6) * 30 + 90},${y}`;
+  el('path', { d: h2, stroke: C.quesoLuz, 'stroke-width': 40, fill: 'none', opacity: .6 }, s);
+  gotas(s, [[x - 30, 400, 14, -80], [x - 60, 900, 10, -70], [x - 20, 1400, 12, -90], [x - 80, 1700, 8, -60]]);
+}
+
+/* ============================================================ TEXTOS */
+function pintarTextos(t) {
+  const caja = $('textos');
+  caja.innerHTML = '';
+  COMENTARIOS.forEach(([a, b, x, y, txt, emo, col], i) => {
+    if (t < a || t > b) return;
+    const e = tramo(t, a, a + .3), s = 1 - tramo(t, b - .25, b);
+    const c = document.createElement('div');
+    c.className = 'com';
+    c.style.cssText = `left:${x}px;top:${y + Math.sin(t * 2 + i) * 4}px;opacity:${e * s};transform:scale(${lerp(.4, 1, rebote(e)) * lerp(.8, 1, s)})`;
+    c.innerHTML = `<i style="background:radial-gradient(circle at 35% 30%, #fff8 0 18%, ${col} 19%)"></i>${txt}${emo ? ` <span class="emo">${emo}</span>` : ''}`;
+    caja.appendChild(c);
+  });
+  LINEAS.forEach(([a, b, frase]) => {
+    if (t < a - .05 || t > b + .3) return;
+    const bloques = frase.split(' / ');
+    const pesos = bloques.map(x => x.length), total = pesos.reduce((x, y) => x + y, 0);
+    let acum = 0, idx = 0;
+    for (let k = 0; k < bloques.length; k++) { if (t >= a + (acum / total) * (b - a)) idx = k; acum += pesos[k]; }
+    const d = document.createElement('div');
+    d.className = 'sub';
+    d.textContent = bloques[idx];
+    d.style.opacity = tramo(t, a - .05, a + .08) * (1 - tramo(t, b + .1, b + .3));
+    caja.appendChild(d);
+  });
+  if (t >= 22.0) {
+    const f = document.createElement('img');
+    f.src = '../kit-ilustracion/marca/macondo-tropical-foods.png';
+    f.className = 'firma';
+    f.style.opacity = suave(tramo(t, 22.0, 22.5));
+    caja.appendChild(f);
+  }
+}
+
+/* ============================================================ ESCENA */
+const capas = ['cielo', 'mar', 'ola', 'medio', 'frente'];
+function limpiar() { capas.forEach(c => { const s = $(c); while (s.firstChild) s.removeChild(s.firstChild); }); }
+
+function dibujar(t) {
+  limpiar();
+  let cam = { s: 1, ox: 540, oy: 1450, dx: 0, dy: 0 };
+  const fr = $('frente');
+
+  if (t < 7.0) {
+    // 1–2 · Primer plano: lee los comentarios, levanta la ceja, se baja las gafas y responde
+    orillaMundo(t);
+    const gafas = suave(tramo(t, 3.15, 3.65));
+    const leyendo = t < 1.4;
+    parche($('medio'), 690, 1452, 1.0, t, {
+      expresion: t > 6.7 ? 'guino' : 'segura',
+      ceja: suave(tramo(t, .9, 1.3)) * (1 - tramo(t, 3.0, 3.3)),
+      brazos: t >= 3.0 && t < 3.75 ? ['cintura', 'gafas'] : leyendo ? ['menton', 'abajo'] : t > 4 ? ['cintura', 'pulgar'] : ['cintura', 'abajo'],
+      gafas, giro: leyendo ? -4 : 0,
+    });
+    // cámara: primer plano que se abre un poco al bajar las gafas
+    cam.s = lerp(1.75, 1.4, salida(tramo(t, 2.9, 4.2))); cam.ox = 640; cam.oy = 1420;
+  } else if (t < 10.3) {
+    // 3 · "¿No me creen?" — chasquea los dedos y detrás se forma la ola
+    const f = 3 * suave(tramo(t, 8.1, 9.45));
+    orillaMundo(t, { ola: f });
+    parche($('medio'), 740, 1452, 1.1, t, {
+      expresion: 'segura', gafas: 1,
+      brazos: t > 7.9 && t < 8.6 ? ['cintura', 'chasquido'] : ['cintura', 'abajo'],
+      giro: t > 8.2 ? lerp(0, -6, tramo(t, 8.2, 8.8)) : 0,
+    });
+    chispa(fr, 662, 1010, tramo(t, 8.05, 8.45));
+    cam.s = lerp(1.12, 1.0, salida(tramo(t, 7.0, 9.6))); cam.ox = 560; cam.oy = 1300;
+    if (t > 9.2) { const sh = 5 * tramo(t, 9.2, 10); cam.dx = Math.sin(t * 50) * sh; cam.dy = Math.cos(t * 41) * sh; }
+  } else if (t < 15.2) {
+    // 4 · Surfea dentro del tubo
+    cielo(1240, 600, 1312);
+    marLejano(1240, 600);
+    const o = $('ola');
+    const ondula = Math.sin(t * 1.6) * 10;
+    tubo(o, `translate(${-60 + ondula} ${30 + Math.cos(t * 1.3) * 8}) scale(1.12)`);
+    // gotas que caen del techo del tubo, en movimiento
+    const r = azar(3);
+    for (let i = 0; i < 14; i++) {
+      const x0 = 300 + r() * 420, ph = (t * (.6 + r() * .5) + r()) % 1;
+      gotas(o, [[x0, 980 + ph * 420, 6 + r() * 8]]);
+    }
+    rocio(o, 540, 620, 240, 22, 3 + Math.floor(t * 6) % 4);
+    const px = lerp(780, 470, suave(tramo(t, 10.3, 15.2))), py = 1270 + Math.sin(t * 3) * 14;
+    const md = $('medio');
+    el('ellipse', { cx: px + 40, cy: py + 34, rx: 220, ry: 26, fill: C.quesoBrillo, opacity: .55 }, md);
+    el('path', { d: `M${px + 150},${py + 30} C${px + 300},${py + 10} ${px + 420},${py + 40} ${px + 560},${py + 30}`, stroke: '#FFF0C8', 'stroke-width': 12, fill: 'none', 'stroke-linecap': 'round', opacity: .8 }, md);
+    const tb = el('g', { transform: `translate(${px} ${py}) rotate(${-6 + Math.sin(t * 3) * 4}) scale(1.7 .55)` }, md);
+    MK.crispeta(tb, 0, 0, 80, 0, 4);
+    parche(md, px, py - 6, .95, t, { expresion: t > 13.8 ? 'emocionada' : 'segura', gafas: 1, brazos: ['surf', 'surf'], giro: Math.sin(t * 3) * 5, destellos: false });
+    rocio(fr, px - 60, py + 30, 160, 12, 7 + Math.floor(t * 8) % 3, { a0: -Math.PI * .9, da: Math.PI * .5 });
+    cam.s = 1.15; cam.ox = px; cam.oy = 1180;
+  } else {
+    // 5–7 · Aterriza en la orilla, se sacude, guiño; último comentario; cierre
+    orillaMundo(t);
+    const e = tramo(t, 15.2, 15.75);
+    const x = lerp(1180, 700, e), y = lerp(1100, 1452, e) - Math.sin(e * Math.PI) * 280;
+    const aterrizo = e >= 1;
+    const sq = aterrizo ? 1 - .12 * Math.exp(-(t - 15.75) * 9) * Math.cos((t - 15.75) * 30) : 1;   // aplastado al caer
+    const sacude = t > 15.9 && t < 16.5 ? Math.sin((t - 15.9) * 60) * 7 : 0;
+    const gafas = 1 - suave(tramo(t, 17.3, 17.7));
+    const guino = t > 17.9 && t < 19.0;
+    parche($('medio'), x, y, 1.1, t, {
+      expresion: guino ? 'guino' : t > 22 ? 'segura' : 'segura',
+      gafas, giro: aterrizo ? sacude : (1 - e) * -200,
+      sx: 1 / sq, sy: sq,
+      brazos: !aterrizo ? ['arriba', 'arriba'] : t > 17.2 && t < 17.8 ? ['cintura', 'gafas'] : t > 19.9 && t < 22 ? ['cintura', 'senala'] : guino ? ['cintura', 'pulgar'] : ['cintura', 'abajo'],
+    });
+    if (t > 15.9 && t < 16.8) {        // gotas de cheddar que salen al sacudirse
+      const v = (t - 15.9) / .9;
+      const r = azar(8);
+      for (let i = 0; i < 12; i++) { const a = -Math.PI * r(), s = 120 + r() * 160; gotas(fr, [[700 + Math.cos(a) * s * v, 1220 + Math.sin(a) * s * v + 300 * v * v, 7 + r() * 5, a * 57]]); }
+    }
+    if (t < 15.6) rocio(fr, 1000, 1200, 300, 20, 5);
+    cam.s = lerp(1.35, 1.2, salida(tramo(t, 15.2, 17))); cam.ox = 560; cam.oy = 1420;
+    if (t > 19) { cam.s = lerp(1.2, 1.12, suave(tramo(t, 19, 22.2))); }
+  }
+
+  // transiciones de cheddar
+  telon(t, 9.85, 10.75);
+  telon(t, 14.75, 15.65);
+
+  $('mundo').style.transform = `translate(${cam.dx}px, ${cam.dy}px) translate(${cam.ox}px, ${cam.oy}px) scale(${cam.s}) translate(${-cam.ox}px, ${-cam.oy}px)`;
+  pintarTextos(t);
+}
+window.dibujar = dibujar;
+
+/* ============================================================ PORTADA (centro pensado para el recorte 3:4) */
+function portada() {
+  limpiar();
+  orillaMundo(0, { tuboLejos: { dx: 0 } });
+  parche($('medio'), 700, 1452, 1.05, 0, { expresion: 'guino', gafas: 0, brazos: ['cintura', 'pulgar'], boca: 'ladeada', parpado: false });
+  $('mundo').style.transform = 'translate(0px, 0px) translate(560px, 1300px) scale(1.12) translate(-560px, -1300px)';
+  $('textos').innerHTML = `<div style="position:absolute;top:330px;left:0;width:1080px;text-align:center;padding:0 90px">
+    <div class="mk-titular" style="font-size:104px;line-height:1;color:#FFF4E2;text-shadow:0 6px 30px rgba(20,8,40,.55)">La tarde que todo se volvió</div>
+    <div style="display:inline-block;margin-top:18px;background:#FFF4E2;padding:2px 44px 16px;border-radius:18px;transform:rotate(-3deg);box-shadow:0 16px 40px rgba(20,8,40,.4)">
+      <span class="mk-script" style="font-size:160px;line-height:1.15;color:#E1402B">naranja.</span></div></div>`;
+}
+
+const q = new URLSearchParams(location.search);
+document.fonts.ready.then(() => {
+  if (q.has('portada')) portada(); else dibujar(parseFloat(q.get('t') || '0'));
+  document.documentElement.dataset.listo = '1';
+});
+</script>
+</body>
+</html>
