@@ -19,14 +19,31 @@
   #textos { position: absolute; inset: 0; z-index: 50; pointer-events: none; }
   #telon { z-index: 60; }
   /* subtítulos pequeños y limpios, estilo cuento animado */
-  .sub { position: absolute; left: 70px; right: 110px; top: 1300px; text-align: center; color: #fff; font: 700 58px/1.15 var(--mk-sans);
-         letter-spacing: -.01em; text-shadow: 0 3px 0 rgba(60, 20, 10, .55), 0 6px 22px rgba(30, 10, 30, .6); }
+  /* subtítulos: 2–4 palabras, borde oscuro para leerse sobre cualquier color, la palabra que suena en amarillo */
+  .sub { position: absolute; left: 60px; right: 100px; top: 1290px; text-align: center; color: #fff; font: 700 68px/1.12 var(--mk-sans);
+         letter-spacing: -.015em; -webkit-text-stroke: 12px #3A1206; paint-order: stroke fill; text-shadow: 0 8px 20px rgba(30, 8, 20, .45); }
+  .sub span { display: inline-block; margin: 0 .12em; }
+  .sub .ya { color: #FFD24A; }
+  .lema { position: absolute; left: 0; right: 0; top: 260px; text-align: center; font-family: var(--mk-display); font-style: italic; font-weight: 600;
+          font-size: 104px; line-height: 1.02; color: #FFF4E2; letter-spacing: -.02em; font-variation-settings: "opsz" 144, "SOFT" 100, "WONK" 1;
+          text-shadow: 0 6px 30px rgba(20, 8, 40, .55); }
   /* comentarios estilo Instagram */
-  .com { position: absolute; display: flex; align-items: center; gap: 18px; background: #fff; border-radius: 36px; padding: 18px 32px 18px 18px;
-         box-shadow: 0 14px 34px rgba(40, 12, 20, .32); font: 600 50px/1.15 var(--mk-sans); color: #1E1813; white-space: nowrap; transform-origin: 20% 100%; }
-  .com i { display: block; width: 64px; height: 64px; border-radius: 50%; flex: none; }
-  .com .emo { font-family: 'Noto Color Emoji'; font-size: 46px; }
-  .firma { position: absolute; width: 132px; left: 474px; top: 96px; }
+  /* comentario de Instagram (modo claro) */
+  .com { position: absolute; width: 900px; display: grid; grid-template-columns: 76px 1fr 44px; column-gap: 22px; align-items: start;
+         background: #fff; border-radius: 28px; padding: 24px 26px 22px; box-shadow: 0 16px 40px rgba(40, 12, 20, .28);
+         font-family: -apple-system, 'Helvetica Neue', 'DM Sans', sans-serif; color: #0F0F0F; transform-origin: 10% 50%; }
+  .com .av { width: 76px; height: 76px; border-radius: 50%; display: grid; place-items: center; color: #fff; font: 700 36px/1 var(--mk-sans); }
+  .com .av.def { background: #DBDBDB; position: relative; overflow: hidden; }
+  .com .av.def::before { content: ''; position: absolute; width: 30px; height: 30px; border-radius: 50%; background: #fff; top: 15px; left: 23px; }
+  .com .av.def::after { content: ''; position: absolute; width: 58px; height: 40px; border-radius: 50% 50% 0 0; background: #fff; top: 50px; left: 9px; }
+  .com .u { font-size: 34px; font-weight: 700; letter-spacing: -.01em; }
+  .com .u span { font-weight: 400; color: #737373; margin-left: 10px; }
+  .com .tx { font-size: 40px; line-height: 1.22; margin-top: 4px; }
+  .com .tx .emo, .com .emo { font-family: 'Noto Color Emoji'; }
+  .com .pie { font-size: 28px; color: #737373; font-weight: 600; margin-top: 12px; }
+  .com .pie b { font-weight: 600; margin-right: 26px; }
+  .com .co { width: 40px; height: 40px; margin-top: 18px; }
+  .firma { position: absolute; width: 120px; left: 480px; top: 90px; }
   .mk-grano { z-index: 70; opacity: .3; }
 </style>
 </head>
@@ -58,19 +75,18 @@ const W = 1080, H = 1920;
 const DURACION = 24.5;
 // [inicio, fin, frase, bloques de subtítulo separados por " / "]
 const LINEAS = [
-  [1.5, 2.9, '¿Pintarme… yo?'],
-  [4.0, 6.7, 'Pues no: / esto es cheddar rojo. / De verdad.'],
-  [7.2, 8.0, '¿No me creen?'],
-  [11.0, 14.4, 'Sin colorantes… / sin sabores artificiales.'],
-  [16.6, 18.6, 'Sabor natural… / como yo.'],
-  [20.0, 21.8, 'En el enlace del perfil, / ¿o qué?'],
-  [22.3, 23.9, 'Magia sí. / Cuento no.'],
+  [1.45, 2.95, 'A ver… ¿que si me pinto?'],
+  [3.7, 6.5, 'Pues no. Este naranja es cheddar rojo, del de verdad.'],
+  [7.05, 7.95, '¿No me creen? Miren.'],
+  [11.0, 13.9, 'Ni colorantes, ni sabores artificiales.'],
+  [16.5, 17.9, 'Lo que ven es lo que hay.'],
+  [19.9, 21.9, '¿Que dónde las consiguen? En el link del perfil.'],
 ];
-const COMENTARIOS = [   // [aparece, desaparece, x, y, texto, emoji, color del avatar]
-  [0.25, 3.0, 60, 300, '¿Y ese naranja?', '👀', '#8C449C'],
-  [0.75, 3.0, 330, 450, '¿Te pintas?', '', '#1F4FA8'],
-  [1.15, 3.0, 90, 600, 'Eso es colorante', '🙄', '#2E8B57'],
-  [19.1, 22.0, 90, 420, '¿Y dónde las consigo?', '😍', '#C2185B'],
+const COMENTARIOS = [   // [aparece, desaparece, x, y, usuario, hace, texto, avatar (inicial, color) o null = avatar por defecto, me gusta]
+  [0.2, 3.1, 40, 150, 'valen_rr23', '2 min', '¿y ese naranja tan sospechoso? 👀', ['V', '#C0567A'], 14],
+  [0.7, 3.1, 40, 360, 'sebas.ospina_', '1 min', 'ese color es pintado, de una', null, 3],
+  [1.15, 3.1, 40, 570, 'mafe.cali', '45 s', 'jajaja eso es puro colorante 🙄', ['M', '#3E7CB1'], 27],
+  [19.0, 22.0, 40, 330, 'camilo_d.88', '1 min', 'ok me convenciste… ¿dónde las consigo? 😍', ['C', '#4E8F5A'], 8],
 ];
 
 /* ============================================================ utilidades */
@@ -194,28 +210,49 @@ function telon(t, a, b) {
 }
 
 /* ============================================================ TEXTOS */
+const CORAZON = '<svg class="co" viewBox="0 0 24 24"><path fill="none" stroke="#737373" stroke-width="2" d="M12 20.5s-7.5-4.6-9.3-9.2C1.4 8 3.4 4.5 7 4.5c2 0 3.6 1.2 5 3 1.4-1.8 3-3 5-3 3.6 0 5.6 3.5 4.3 6.8-1.8 4.6-9.3 9.2-9.3 9.2z"/></svg>';
+const emoji = txt => txt.replace(/(\p{Extended_Pictographic})/gu, '<span class="emo">$1</span>');
+// palabras de una frase con su momento de inicio (proporcional a su largo; las pausas en la puntuación pesan más)
+function palabrasEn(a, b, frase) {
+  const ps = frase.split(' ');
+  const peso = w => w.length + 2 + (/[….,?]$/.test(w) ? 5 : 0);
+  const total = ps.reduce((x, w) => x + peso(w), 0);
+  let acum = 0;
+  return ps.map(w => { const s0 = a + (acum / total) * (b - a); acum += peso(w); return [w, s0]; });
+}
 function pintarTextos(t) {
   const caja = $('textos');
   caja.innerHTML = '';
-  COMENTARIOS.forEach(([a, b, x, y, txt, emo, col], i) => {
+  COMENTARIOS.forEach(([a, b, x, y, usuario, hace, txt, av, megusta], i) => {
     if (t < a || t > b) return;
-    const e = tramo(t, a, a + .3), s = 1 - tramo(t, b - .25, b);
+    const e = tramo(t, a, a + .32), s = 1 - tramo(t, b - .3, b);
     const c = document.createElement('div');
     c.className = 'com';
-    c.style.cssText = `left:${x}px;top:${y + Math.sin(t * 2 + i) * 4}px;opacity:${e * s};transform:scale(${lerp(.4, 1, rebote(e)) * lerp(.8, 1, s)})`;
-    c.innerHTML = `<i style="background:radial-gradient(circle at 35% 30%, #fff8 0 18%, ${col} 19%)"></i>${txt}${emo ? ` <span class="emo">${emo}</span>` : ''}`;
+    c.style.cssText = `left:${x + (1 - salida(e)) * -120}px;top:${y}px;opacity:${e * s};transform:scale(${lerp(.92, 1, salida(e))})`;
+    const avatar = av ? `<div class="av" style="background:${av[1]}">${av[0]}</div>` : '<div class="av def"></div>';
+    c.innerHTML = `${avatar}<div><div class="u">${usuario}<span>${hace}</span></div><div class="tx">${emoji(txt)}</div>
+      <div class="pie"><b>${megusta} Me gusta</b><b>Responder</b></div></div>${CORAZON}`;
     caja.appendChild(c);
   });
   LINEAS.forEach(([a, b, frase]) => {
-    if (t < a - .05 || t > b + .3) return;
-    const bloques = frase.split(' / ');
-    const pesos = bloques.map(x => x.length), total = pesos.reduce((x, y) => x + y, 0);
-    let acum = 0, idx = 0;
-    for (let k = 0; k < bloques.length; k++) { if (t >= a + (acum / total) * (b - a)) idx = k; acum += pesos[k]; }
+    if (t < a - .05 || t > b + .35) return;
+    const ps = palabrasEn(a, b, frase);
+    // bloques de hasta 4 palabras, cortando después de la puntuación
+    const bloques = []; let cur = [];
+    ps.forEach((p, k) => { cur.push(k); if (cur.length === 4 || /[….,?:]$/.test(p[0])) { bloques.push(cur); cur = []; } });
+    if (cur.length) bloques.push(cur);
+    const actual = ps.reduce((m, p, k) => (t >= p[1] ? k : m), 0);
+    const bl = bloques.find(x => x.includes(actual));
     const d = document.createElement('div');
     d.className = 'sub';
-    d.textContent = bloques[idx];
-    d.style.opacity = tramo(t, a - .05, a + .08) * (1 - tramo(t, b + .1, b + .3));
+    d.innerHTML = bl.map(k => {
+      const e = k === actual ? tramo(t, ps[k][1], ps[k][1] + .14) : 1;      // el bloque completo se ve; la palabra que suena salta un poco
+      const st = `transform:scale(${k === actual ? lerp(1.12, 1.04, salida(e)) : 1})`;
+      return `<span class="${k === actual ? 'ya' : ''}" style="${st}">${ps[k][0]}</span>`;
+    }).join(' ');
+    const ini = ps[bl[0]][1], eb = tramo(t, ini - .05, ini + .1);
+    d.style.opacity = Math.min(eb, 1 - tramo(t, b + .15, b + .35));
+    d.style.transform = `translateY(${(1 - salida(eb)) * 16}px)`;
     caja.appendChild(d);
   });
   if (t >= 22.0) {
@@ -224,6 +261,12 @@ function pintarTextos(t) {
     f.className = 'firma';
     f.style.opacity = suave(tramo(t, 22.0, 22.5));
     caja.appendChild(f);
+    const l = document.createElement('div');
+    l.className = 'lema';
+    l.innerHTML = 'Magia sí.<br>Cuento no.';
+    const e = tramo(t, 22.3, 22.8);
+    l.style.cssText = `opacity:${e};transform:translateY(${(1 - salida(e)) * 30}px)`;
+    caja.appendChild(l);
   }
 }
 
@@ -240,7 +283,7 @@ function dibujar(t) {
     // 1–2 · Primer plano: lee los comentarios, levanta la ceja, se baja las gafas y responde
     orillaMundo(t);
     const gafas = suave(tramo(t, 3.15, 3.65));
-    const leyendo = t < 1.4;
+    const leyendo = t < 2.6;
     parche($('medio'), 690, 1452, 1.0, t, {
       expresion: t > 6.7 ? 'guino' : 'segura',
       ceja: suave(tramo(t, .9, 1.3)) * (1 - tramo(t, 3.0, 3.3)),
@@ -292,13 +335,13 @@ function dibujar(t) {
     const aterrizo = e >= 1;
     const sq = aterrizo ? 1 - .12 * Math.exp(-(t - 15.75) * 9) * Math.cos((t - 15.75) * 30) : 1;   // aplastado al caer
     const sacude = t > 15.9 && t < 16.5 ? Math.sin((t - 15.9) * 60) * 7 : 0;
-    const gafas = 1 - suave(tramo(t, 17.3, 17.7));
-    const guino = t > 17.9 && t < 19.0;
+    const gafas = 1 - suave(tramo(t, 15.95, 16.35));
+    const guino = t > 18.0 && t < 19.0;
     parche($('medio'), x, y, 1.1, t, {
       expresion: guino ? 'guino' : t > 22 ? 'segura' : 'segura',
       gafas, giro: aterrizo ? sacude : (1 - e) * -200,
       sx: 1 / sq, sy: sq,
-      brazos: !aterrizo ? ['arriba', 'arriba'] : t > 17.2 && t < 17.8 ? ['cintura', 'gafas'] : t > 19.9 && t < 22 ? ['cintura', 'senala'] : guino ? ['cintura', 'pulgar'] : ['cintura', 'abajo'],
+      brazos: !aterrizo ? ['arriba', 'arriba'] : t > 15.85 && t < 16.4 ? ['cintura', 'gafas'] : t > 19.9 && t < 22 ? ['cintura', 'senala'] : guino ? ['cintura', 'pulgar'] : ['cintura', 'abajo'],
     });
     if (t > 15.9 && t < 16.8) {        // gotas de cheddar que salen al sacudirse
       const v = (t - 15.9) / .9;

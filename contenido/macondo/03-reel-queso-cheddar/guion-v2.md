@@ -10,24 +10,26 @@
   - **El producto vive en la escena**: el empaque está en la orilla, ella lo tiene cerca, no aparece flotando como un anuncio.
 - **La ola se anima de verdad**: el mar se hincha, crece una loma, la cresta se levanta y el labio se enrosca; la espuma y las gotas reaccionan con un poco de retraso; al romper, todo se desordena.
 
-## Guion
+## Guion (versión 2, discurso más conversacional)
 
-| Tiempo | Imagen | La del parche dice | Subtítulo |
-|---|---|---|---|
-| 0–3 s | Primer plano de la del parche en la orilla del mar de cheddar, al atardecer, gafas en la cabeza. Le van apareciendo comentarios al lado, como en Instagram: *"¿Y ese naranja? 👀"*, *"¿Te pintas?"*, *"Eso es colorante 🙄"*. Ella los lee, levanta una ceja | *(suspira)* "¿Pintarme… yo?" | ¿Pintarme… yo? |
-| 3–7 s | Se baja las gafas de sol y mira a cámara, segura | "Pues no: esto es cheddar rojo. De verdad." | Pues no: / esto es cheddar rojo. / De verdad. |
-| 7–10 s | Sonríe de lado y chasquea los dedos. Detrás de ella el mar se hincha y empieza a crecer la ola | "¿No me creen?" | ¿No me creen? |
-| 10–15 s | La ola se levanta completa, se enrosca y ella la surfea sobre una crispeta grande, por dentro del tubo, con gotas de cheddar alrededor | "Sin colorantes… sin sabores artificiales." | Sin colorantes… / sin sabores artificiales. |
-| 15–19 s | La ola rompe en la orilla; ella aterriza junto al empaque, se sacude unas gotas de cheddar, se pone las gafas | "Sabor natural… como yo." *(guiño)* | Sabor natural… / como yo. |
-| 19–22 s | Aparece un último comentario: *"¿Y dónde las consigo? 😍"*. Ella señala hacia abajo | "En el enlace del perfil, ¿o qué?" | En el enlace del perfil |
-| 22–24 s | Plano final: ella y el empaque en la orilla. Firma pequeña de Macondo | "Magia sí. Cuento no." | Magia sí. Cuento no. |
+| Tiempo | Imagen | La del parche dice |
+|---|---|---|
+| 0–3 s | Primer plano en la orilla. Aparecen comentarios de Instagram (usuarios inventados): *"¿y ese naranja tan sospechoso? 👀"*, *"ese color es pintado, de una"*, *"jajaja eso es puro colorante 🙄"*. Ella los lee con la mano en la barbilla y levanta una ceja | "A ver… ¿que si me pinto?" |
+| 3–7 s | Se baja las gafas de sol y mira a cámara | "Pues no. Este naranja es cheddar rojo, del de verdad." |
+| 7–10 s | Chasquea los dedos; detrás de ella el mar se hincha y se forma la ola | "¿No me creen? Miren." |
+| 10–15 s | Surfea dentro del tubo | "Ni colorantes, ni sabores artificiales." |
+| 15–19 s | Aterriza junto al empaque, se sacude el cheddar, se sube las gafas y guiña | "Lo que ven es lo que hay." |
+| 19–22 s | Último comentario: *"ok me convenciste… ¿dónde las consigo? 😍"*. Ella señala hacia abajo | "¿Que dónde las consiguen? En el link del perfil." |
+| 22–24,5 s | Cierre con el empaque, la firma de Macondo y *Magia sí. Cuento no.* en pantalla (sin voz) | — |
+
+Subtítulos: de 2 a 4 palabras, blancos con borde oscuro, y la palabra que suena en amarillo.
 
 ## Por qué se siente más natural
 
 - Es una situación que existe en redes: alguien comenta "¿eso es pintado?" y la persona responde con actitud. La gente la reconoce y se ríe.
 - El dato de producto es su respuesta al comentario, no un anuncio: "esto es cheddar rojo, de verdad".
 - La magia (la ola) aparece como su forma de demostrarlo, no como decoración.
-- "Sabor natural" está en el sello del propio empaque, así que se puede decir.
+- "Lo que ven es lo que hay" es el concepto "sin cuento" de la marca dicho por ella.
 - Los comentarios en pantalla son de mentira y se notan como parte del chiste (sin nombres de usuario reales).
 
 ## Para ElevenLabs (una sola voz)
@@ -36,10 +38,9 @@ Voz sugerida: *Lina – Colombian Warm & Confident* (o *Valeri – Colombiana*).
 
 | Archivo | Texto |
 |---|---|
-| `p1.mp3` | ¿Pintarme… yo? |
-| `p2.mp3` | Pues no: esto es cheddar rojo. De verdad. |
-| `p3.mp3` | ¿No me creen? |
-| `p4.mp3` | Sin colorantes… sin sabores artificiales. |
-| `p5.mp3` | Sabor natural… como yo. |
-| `p6.mp3` | En el enlace del perfil, ¿o qué? |
-| `p7.mp3` | Magia sí. Cuento no. |
+| `p1.mp3` | A ver… ¿que si me pinto? |
+| `p2.mp3` | Pues no. Este naranja es cheddar rojo, del de verdad. |
+| `p3.mp3` | ¿No me creen? Miren. |
+| `p4.mp3` | Ni colorantes, ni sabores artificiales. |
+| `p5.mp3` | Lo que ven es lo que hay. |
+| `p6.mp3` | ¿Que dónde las consiguen? En el link del perfil. |
