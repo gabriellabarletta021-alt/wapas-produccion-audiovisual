@@ -8,9 +8,8 @@
     instagram: 'papaswapas', // cambiar a 'macondosnacks.co' el día que se renombre la cuenta
     mostrarAhorro: false, // encender solo si de verdad se venden crispetas sueltas a $3.500
     packs: [
-      { id: 'lunch', nombre: 'Lunch', n: 5, precio: 16900, para: 'La lonchera, la oficina, el antojo de la semana' },
-      { id: 'parche', nombre: 'Parche', n: 8, precio: 23900, para: 'El plan con amigos, la película' },
-      { id: 'fiesta', nombre: 'Fiesta', n: 12, precio: 33900, para: 'La reunión, la novena, la fiesta' },
+      { id: 'lunch', nombre: 'Lunch', n: 6, precio: 24500, para: 'La lonchera, la oficina, el antojo de la semana', envio: 'Envío gratis en Cali' },
+      { id: 'parche', nombre: 'Parche', n: 13, precio: 49900, para: 'La novena, la película, el plan con amigos', envio: 'Envío gratis a Cali, Bogotá, Medellín y Barranquilla' },
     ],
     sabores: [
       { id: 'dulces', nombre: 'Dulces & Saladas', perso: 'la de gorra morada', color: '#7B3FA0', texto: '#FFF4E2', img: 'img/empaque-dulces-y-saladas.webp',
@@ -163,6 +162,7 @@
       <span class="pack__para">${p.para}</span>
       <span class="pack__n"><span><b>${p.n}</b><small>crispetas</small></span></span>
       <span class="pack__precio">${pesos(p.precio)}</span>
+      <span class="pack__envio">🚚 ${p.envio}</span>
       ${CONFIG.mostrarAhorro ? `<span class="pack__tag">Ahorras ${pesos(ahorro)}</span>` : ''}`;
     b.addEventListener('click', () => elegirPack(p.id, b));
     contPacks.appendChild(b);
@@ -241,7 +241,7 @@
     let sab;
     if (!elegidos.length) sab = 'surtido';
     else sab = elegidos.join(', ') + (resto > 0 ? ` y ${resto} surtida${resto > 1 ? 's' : ''}` : '');
-    return `Hola Macondo 👋 Quiero el Combo ${p.nombre} (${p.n} crispetas) por ${pesos(p.precio)}.\nSabores: ${sab}.\n¿Me ayudan con el pedido?`;
+    return `Hola Macondo 👋 Quiero el Combo ${p.nombre} (${p.n} crispetas) por ${pesos(p.precio)}, con ${p.envio.charAt(0).toLowerCase() + p.envio.slice(1)}.\nSabores: ${sab}.\nMi ciudad y dirección son: `;
   }
   const enlaceWa = txt => `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(txt)}`;
 
@@ -274,7 +274,7 @@
     $('#cajaNota').textContent = resto === 0 ? '¡Lleno! Tu combo está listo para pedir.' : (total() === 0 ? 'Toca + para llenar tu combo. Si no eliges, te lo mandamos surtido.' : `Faltan ${resto}. Si no las eliges, van surtidas.`);
     // resumen y enlaces
     const msg = mensaje();
-    $('#resumen').innerHTML = `<b>Tu pedido:</b><br>${msg.replace('Hola Macondo 👋 ', '').replace(/\n/g, '<br>').replace('¿Me ayudan con el pedido?', '')}`;
+    $('#resumen').innerHTML = `<b>Tu pedido:</b><br>${msg.replace('Hola Macondo 👋 ', '').replace(/\n/g, '<br>').replace('Mi ciudad y dirección son: ', '')}`;
     $('#btnPedir').href = enlaceWa(msg);
     $('#btnPedirTxt').textContent = `Pedir mi Combo ${p.nombre} por WhatsApp`;
     $('#barraBtn').href = enlaceWa(msg);

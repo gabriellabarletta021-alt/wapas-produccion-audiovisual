@@ -316,3 +316,27 @@ html, body { overflow-x: clip; max-width: 100%; }
 .barra__wa .ico-wa { width: 32px; height: 32px; }
 .hero__wa .ico-wa { width: 20px; height: 20px; background: var(--wa); border-radius: 50%; padding: 3px; }
 .btn-wa--grande .ico-wa { width: 26px; height: 26px; }
+
+/* 2 combos con envío gratis y portada con 4 empaques (6 dic) */
+.pack__envio { grid-column: 1 / -1; margin-top: 10px; font-size: 13.5px; font-weight: 700; background: #E5F4E4; color: #14783F; border-radius: 12px; padding: 8px 10px; }
+.pack[aria-checked="true"] .pack__envio { background: #1F9D5533; color: #9BE7B5; }
+@media (min-width: 860px) { .packs { grid-template-columns: repeat(2, 1fr); max-width: 760px; } .pack__envio { grid-column: auto; } }
+.hero__empaques { height: 380px; }
+.emp--izq { left: -2%; bottom: 70px; width: 25%; z-index: 2; }
+.emp--centro { left: 36%; bottom: 175px; width: 34%; z-index: 1; }
+.emp--peli { position: absolute; left: 64%; bottom: 150px; width: 23%; z-index: 1; transform: rotate(9deg); animation: flota4 5.4s ease-in-out infinite; }
+.emp--der { right: -2%; bottom: 60px; width: 33%; z-index: 2; }
+.hero__personaje { width: 28%; }
+@keyframes flota4 { 0%,100% { transform: rotate(9deg) translateY(0); } 50% { transform: rotate(5deg) translateY(-11px); } }
+@media (min-width: 860px) { .hero__empaques { width: 620px; height: 460px; } .emp--centro { bottom: 210px; } .emp--peli { bottom: 185px; } }
+/* portada 4 empaques: abanico (6 dic, ajuste) */
+.hero__empaques { width: min(100%, 440px); height: 400px; margin-top: 18px; }
+.emp--izq { left: 1%; bottom: 95px; width: 27%; transform: rotate(-13deg); animation: flota2 5.2s ease-in-out infinite; }
+.emp--centro { left: 22%; bottom: 175px; width: 33%; transform: rotate(-4deg); animation: flota5 4.6s ease-in-out infinite; z-index: 1; }
+.emp--peli { left: 52%; bottom: 168px; width: 25%; z-index: 1; }
+.emp--der { right: 1%; bottom: 90px; width: 33%; transform: rotate(12deg); animation: flota3 5.8s ease-in-out infinite; }
+.hero__personaje { width: 30%; bottom: 0; }
+@keyframes flota5 { 0%,100% { transform: rotate(-4deg) translateY(0); } 50% { transform: rotate(-1deg) translateY(-12px); } }
+@media (min-width: 860px) { .hero__empaques { width: 640px; height: 500px; } .emp--centro { bottom: 215px; } .emp--peli { bottom: 205px; } .emp--izq, .emp--der { bottom: 110px; } }
+.emp--centro { left: 19%; width: 37%; bottom: 165px; }
+.emp--peli { left: 55%; width: 21%; bottom: 175px; }
