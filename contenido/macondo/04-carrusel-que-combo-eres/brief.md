@@ -1,4 +1,4 @@
-# Post 4 · Carrusel "¿Qué combo eres esta Navidad?"
+# Post 3 del feed · Carrusel "¿Qué combo eres esta Navidad?"
 
 Antes de empezar, lee `cerebro-deliwapaa.md` (raíz del repositorio). Este brief manda sobre el plan viejo de 9 posts.
 
