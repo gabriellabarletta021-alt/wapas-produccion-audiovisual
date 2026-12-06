@@ -1,6 +1,6 @@
 # Cerebro Deliwapaa — Wapas, Delipop y Macondo
 
-Actualizado: 2026-12-01 · Gabriella Barletta
+Actualizado: 2026-12-06 · Gabriella Barletta
 
 > Todo lo que hemos trabajado en este proyecto, en un solo lugar. Las decisiones más recientes van primero; el historial de lo descartado queda al final como referencia.
 
@@ -208,12 +208,13 @@ Así se ve la cuadrícula cuando están las 9 (lo más nuevo queda arriba a la i
 ### Página web (publicada, 1 dic 2026)
 
 - **Publicada el 1 dic 2026 en https://macondosnacks.pages.dev** (Cloudflare Pages, plan gratis, conectado al repositorio: cada cambio que se sube a `web/v2/` en main se publica solo). Se eligió Cloudflare y no Vercel porque el plan gratis de Vercel es solo para uso no comercial.
-- **Solo vende los 3 combos** de crispetas (Lunch, Parche y Fiesta).
+- **Solo vende 2 combos** de crispetas, con envío incluido (Lunch y Parche, desde el 6 dic).
 - **Compra por WhatsApp**: cada pack tiene un botón de compra que abre WhatsApp con un mensaje ya escrito (el pack elegido). Sin carrito ni pago en línea.
 - **Tiene que ser súper interactiva, divertida y con datos chéveres**, muy acorde a la marca: estilo "Macondo mágico", la pandilla de crispetas y el concepto "Magia sí. Cuento no.".
 - Se hace a medida con Claude Code en el repositorio, y se publica con ayuda de Claude (dominio y hosting por definir).
 - Es el destino de toda la ruta de conversión: enlace del perfil → web → WhatsApp.
-- **Decidido el 2 dic (versión final, reemplaza las anteriores)**: 3 combos, **Combo Lunch (5 crispetas) $16.900 · Combo Parche (8) $23.900 · Combo Fiesta (12) $33.900**. Regla: ninguna crispeta sale a más de $3.500, y entre más grande el combo, más barata la crispeta. Precios terminados en 900. **La web sí muestra precios** (las publicaciones de Instagram siguen sin precios).
+- **Decidido el 6 dic (reemplaza lo anterior)**: 2 combos con envío gratis. **Combo Lunch (6 crispetas) $24.500, envío gratis en Cali** · **Combo Parche (13) $49.900, envío gratis a Cali, Bogotá, Medellín y Barranquilla**. Fiesta sale. El envío nacional (Servientrega) del combo grande cuesta unos $23.000; Gabriella acepta ganar unos $2.000 por crispeta en el Parche después del envío (piso habitual: $2.200). Como el precio ya incluye el envío, la regla de "máximo $3.500 por crispeta" deja de aplicar a estos combos. **La web sí muestra precios** (las publicaciones de Instagram siguen sin precios).
+- El mensaje de WhatsApp sale con combo, precio, envío y sabores, y termina en "Mi ciudad y dirección son:" para que el cliente la complete.
 - **Dulce de caramelo sale por ahora** (2 dic): la web muestra 4 sabores (Dulces & Saladas, Queso cheddar, Sal marina, De película).
 - **WhatsApp de pedidos**: +57 311 889 7559 (enlace `wa.me/573118897559`). En la web se pueden elegir sabores (opcional) y se agregan al mensaje; si no, el pedido es surtido.
 - **Prioridad**: tener la web lista ya (etapa 1: portada, "¿Venías por las papas?" para los seguidores viejos, los 3 packs, sabores, datos "sin cuento", cómo funciona). La etapa 2 suma los mundos, el villano y el quiz. Brief en `web/brief.md`.
@@ -221,7 +222,7 @@ Así se ve la cuadrícula cuando están las 9 (lo más nuevo queda arriba a la i
 - **Web v2 (1 dic, propuesta de Claude en `web/v2/`)**: la etapa 1 de Claude Code se veía básica y beige, así que se rehízo con bloques de color fuerte (noche morada en la portada, cintas amarilla y negra, carrusel que cambia al color de cada sabor, sección naranja "sin cuento", azul "cómo funciona", pie negro) y los **empaques reales** como protagonistas.
   - Interacciones: lluvia de crispetas; tocar un empaque revienta crispetas; la de gorra morada saluda; tarjeta que se voltea de Papas Wapas a Macondo Snacks; carrusel de 5 sabores con inclinación 3D del empaque; "Arma tu combo" (eliges tamaño, llenas las casillas con mini empaques, botón "Llénalo surtido", celebración al llenarse); stickers que se voltean con los datos del paquete.
   - **Deslizar para comprar**: botón "Desliza para armar tu combo" con flecha que rebota en la portada, y una barra fija abajo que guía ("Desliza y arma tu combo ↓") y, al elegir combo, se vuelve el resumen con el botón verde de WhatsApp. El mensaje sale escrito con combo, precio y sabores.
-  - En la portada, la de gorra morada va centrada delante de los 3 empaques, sin taparlos (2 dic).
+  - En la portada aparecen los **4 empaques** en abanico (Queso cheddar, Dulces & Saladas, De película y Sal marina), con la de gorra morada centrada delante, sin taparlos (6 dic). El empaque De película usa una foto real nueva (`web/v2/img/empaque-de-pelicula.webp`).
   - **Botón directo a WhatsApp** para quien todavía no elige combo (2 dic): botón verde con el logo de WhatsApp al lado de la barra de abajo (todos los botones de WhatsApp usan el logo real, `web/v2/img/whatsapp.png`) y enlace "¿Tienes dudas? Escríbenos por WhatsApp" en la portada. Abre WhatsApp con "Hola Macondo 👋 Quiero información sobre las crispetas y los combos." Al elegir combo, la barra cambia al resumen del pedido.
   - El ahorro está apagado (`mostrarAhorro: false` en `web/v2/app.js`).
   - **No se muestra el precio por unidad** de cada combo, solo el precio del combo (decidido el 1 dic).
@@ -281,7 +282,14 @@ Así se ve la cuadrícula cuando están las 9 (lo más nuevo queda arriba a la i
 - Las produce la fábrica familiar; los pedidos se le hacen al hermano.
 - **Costo**: $1.200 por crispeta (precio del hermano).
 - **Precio máximo al consumidor final**: $3.500 por crispeta.
-- **Combos de Macondo (versión final del 2 dic 2026)** — sin envío, que se confirma por WhatsApp:
+- **Combos de Macondo (6 dic 2026)** — con envío incluido:
+
+| Combo | Precio | Envío gratis a | Por crispeta (cliente) | Te queda por crispeta después del envío |
+|---|---|---|---|---|
+| Lunch (6) | $24.500 | Cali | $4.083 | depende del domicilio en Cali (si cuesta $8.000: ($24.500 − $8.000) ÷ 6 = $2.750) |
+| Parche (13) | $49.900 | Cali, Bogotá, Medellín, Barranquilla | $3.838 | ($49.900 − $23.000) ÷ 13 = $2.069 |
+
+- Combos anteriores (2 dic, sin envío, ya no se usan):
 
 | Pack | Precio | Sale a (por crispeta) | Si las comprara sueltas a $3.500 | Ahorro del cliente |
 |---|---|---|---|---|
@@ -337,12 +345,13 @@ Así se ve la cuadrícula cuando están las 9 (lo más nuevo queda arriba a la i
 - [x] Color del empaque de Dulce de caramelo → amarillo mostaza (no existe empaque de Azúcar morena).
 - [x] Aprobar el sistema de color.
 - [ ] Aprobar el plan de las primeras 9 publicaciones.
-- [ ] Definir el costo de envío / domicilio.
-- [x] Combos y precios: Lunch (5) $16.900, Parche (8) $23.900, Fiesta (12) $33.900 (2 dic).
+- [x] Envío: Servientrega del combo grande ≈ $23.000; incluido en el precio de los combos (6 dic).
+- [ ] Confirmar cuánto cuesta un domicilio dentro de Cali (para saber el margen real del Lunch).
+- [x] Combos y precios con envío gratis: Lunch (6) $24.500 en Cali y Parche (13) $49.900 a Cali, Bogotá, Medellín y Barranquilla (6 dic).
 - [ ] Confirmar si se venden crispetas sueltas a $3.500 (para mostrar o no el ahorro en la web).
 - [x] Personajes: la pandilla de crispetas, una por sabor, con la de gorra morada como protagonista (decidido el 30 nov).
 - [ ] Elegir cuándo sumar las papas Wapas a la cuenta de ventas.
-- [x] Web: combos Lunch 5, Parche 8 y Fiesta 12, sí muestra precios, WhatsApp +57 311 889 7559.
+- [x] Web: combos Lunch 6 y Parche 13 con envío gratis, sí muestra precios, WhatsApp +57 311 889 7559.
 - [x] Aprobar y publicar la web v2 → https://macondosnacks.pages.dev (1 dic).
 - [ ] Decidir cuándo vuelve Dulce de caramelo (salió de la web el 2 dic).
 - [ ] Web: dominio propio (opcional, más adelante; se conecta al mismo proyecto de Cloudflare).
