@@ -234,7 +234,7 @@ Así se ve la cuadrícula cuando están las 9 (lo más nuevo queda arriba a la i
 - **Publicado en https://macondosnacks.pages.dev/tiendas/** (carpeta `web/v2/tiendas/`). Gabriella lo manda por WhatsApp a las tiendas de barrio donde deja muestras; ellos piden por ese mismo chat, así que la página **no tiene botón de pedido**.
 - Es una presentación de 8 pantallas con botones grandes de Atrás / Siguiente, pensada para tenderos mayores: bienvenida, historia (10 años, pioneros del dulce y sal, fuertes en Bogotá, ahora en Cali), qué las hace especiales, sabores, por qué le conviene a la tienda, test "¿quiénes compran en tu tienda?", precios y cierre.
 - **Solo paquetes grandes**: Dulces & Saladas 48 g, Queso cheddar 36 g, Sal marina 36 g, De película 36 g.
-- **Precio a tiendas**: $2.200 por paquete (10 dic: se retoma el precio original; antes se había puesto $2.800). **Precio de venta recomendado**: $3.800 a $4.500, validado en tiendas de Bogotá; en el mercado se venden desde $3.800 (autoservicios y tiendas de barrio) hasta $8.000 (tiendas exclusivas). El precio final lo decide el tendero.
+- **Precio a tiendas**: $2.200 por paquete (10 dic: se retoma el precio original; antes se había puesto $2.800). **Precio de venta recomendado**: $3.000 a $4.500 (10 dic; antes $3.800 a $4.500), validado en tiendas de Bogotá; en el mercado se venden desde $3.800 (autoservicios y tiendas de barrio) hasta $8.000 (tiendas exclusivas). El precio final lo decide el tendero.
 - Los precios se dicen con tranquilidad, sin calculadora ni énfasis: "no vernos hambrientos".
 
 ## 2. Mapa de marcas y cuentas
