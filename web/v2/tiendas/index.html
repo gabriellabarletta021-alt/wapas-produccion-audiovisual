@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catálogo Delipop para tiendas · Macondo Snacks</title>
+<meta name="claude:search" content="Catálogo interactivo para tenderos: cuenta la historia de las crispetas Delipop, sus beneficios, sabores y precios para tiendas. Se recorre pantalla por pantalla con botones grandes de Siguiente y Atrás, en los colores de los empaques. Es como un catálogo o presentación de ventas mayorista.">
+<meta name="description" content="Conoce las crispetas Delipop para tu tienda en Cali: su historia, sus sabores y los precios para tenderos.">
+<meta name="theme-color" content="#2A1747">
+<meta property="og:title" content="Crispetas Delipop para tu tienda">
+<meta property="og:description" content="Conoce la historia, los sabores y los precios para tiendas. Macondo Snacks · Cali">
+<meta property="og:image" content="https://macondosnacks.pages.dev/tiendas/og-tiendas.jpg">
+<meta property="og:url" content="https://macondosnacks.pages.dev/tiendas/">
+<meta property="og:type" content="website">
+<link rel="preload" href="../fuentes/Fraunces-macondo.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* VOICE: vendedor amable en el mostrador, claro y alegre; letra grande para todas las edades
+   IDEA: un catálogo que se pasa hoja por hoja, cada hoja del color de un empaque
+   PICTURE: los empaques reales y la crispeta de gorra morada, con crispetas que revientan al tocar
+   COLOUR and TYPE: morado noche, naranja, azul, negro y crema de los empaques; Fraunces + DM Sans + Pinyon Script
+   LAYOUT: una pantalla a la vez, título arriba, contenido al centro, barra fija abajo con Atrás / Siguiente */
+@font-face{font-family:'Fraunces';src:url('../fuentes/Fraunces-macondo.woff2') format('woff2');font-weight:400 700;font-display:swap}
+@font-face{font-family:'DM Sans';src:url('../fuentes/DMSans-macondo.woff2') format('woff2');font-weight:400 700;font-display:swap}
+@font-face{font-family:'Pinyon Script';src:url('../fuentes/PinyonScript-normal-400.woff2') format('woff2');font-display:swap}
+:root{color-scheme:light;--noche:#2A1747;--noche2:#170C2C;--morado:#7B3FA0;--naranja:#F07A1E;--azul:#2F5FBF;--negro:#141210;--amarillo:#FFC93C;--crema:#FFF4E2;--tinta:#1E1813;--rojo:#E1402B;--wa:#1F9D55;--display:'Fraunces',Georgia,serif;--script:'Pinyon Script',cursive;--sans:'DM Sans',system-ui,sans-serif;--barra:92px;--top:60px}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--noche);color:var(--tinta);font:19px/1.5 var(--sans);overflow-x:clip;-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:4px solid var(--amarillo);outline-offset:3px}
+h1,h2,h3{font-family:var(--display);line-height:1.05;margin:0;text-wrap:balance;font-weight:700}
+h2{font-size:clamp(34px,6vw,52px)}
+.sub{font-size:clamp(19px,2.4vw,22px);margin:.6em 0 0;max-width:36em}
+.pista{display:inline-flex;align-items:center;gap:.5em;font-weight:700;font-size:17px;background:rgba(255,255,255,.18);padding:.45em .9em;border-radius:99px;margin-top:14px}
+.pista::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--amarillo);animation:lat 1.4s infinite}
+@keyframes lat{50%{transform:scale(1.7);opacity:.4}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:fixed;inset:0 0 auto;height:var(--top);z-index:20;display:flex;align-items:center;gap:14px;padding:0 max(4vw,14px);background:rgba(23,12,44,.92);backdrop-filter:blur(8px);color:#fff}
+.top img{height:40px;width:auto}
+.top__paso{margin-left:auto;font-size:16px;text-align:right;line-height:1.2}
+.top__paso b{display:block;font-size:17px}
+.pant{display:none;min-height:100dvh;padding:calc(var(--top) + clamp(22px,4vw,48px)) max(5vw,16px) calc(var(--barra) + 32px);position:relative;overflow:hidden}
+.pant.activa{display:block;animation:entra .45s ease-out}
+@keyframes entra{from{opacity:0;transform:translateY(18px)}}
+.caja{max-width:1180px;margin:0 auto;position:relative;z-index:1}
+</style>
+<header class="top">
+  <img src="img/macondo-tropical-foods.webp" alt="Macondo Tropical Foods" width="320" height="278">
+  <div class="top__paso" aria-live="polite"><span id="pasoNum">Paso 1 de 8</span><b id="pasoTit">Bienvenida</b></div>
+</header>
+
+<main id="deck">
+
+<!-- 1 · portada -->
+<style>
+.p1{background:radial-gradient(120% 80% at 50% 100%,#5A2E86 0%,var(--noche) 55%,var(--noche2) 100%);color:#fff;text-align:center}
+.p1 .caja{z-index:2}.p1 .pre{font-weight:700;letter-spacing:.02em;color:var(--amarillo);margin:0 0 10px}
+.p1 h1{font-size:clamp(42px,8vw,76px)}
+.p1 h1 em{display:block;font-family:var(--script);font-weight:400;font-style:normal;color:var(--amarillo);font-size:1.25em;line-height:1.1}
+.p1 .sub{margin-inline:auto}
+.abanico{position:relative;height:clamp(260px,42vw,380px);max-width:640px;margin:18px auto 0}
+.emp{position:absolute;bottom:0;border:0;background:none;padding:0;transition:transform .25s}
+.emp img{display:block;width:100%;height:auto;filter:drop-shadow(0 16px 20px rgba(0,0,0,.4))}
+.emp:hover,.emp:active{transform:translateY(-10px) rotate(0)!important}
+.e1{left:3%;width:22%;transform:rotate(-14deg)}.e2{left:25%;width:19%;transform:rotate(-5deg);bottom:5%}
+.e3{right:25%;width:19%;transform:rotate(5deg);bottom:5%}.e4{right:3%;width:22%;transform:rotate(14deg)}
+.heroPj{position:absolute;left:50%;bottom:-6%;width:30%;transform:translateX(-50%);pointer-events:none;z-index:2;filter:drop-shadow(0 10px 14px rgba(0,0,0,.35))}
+@media(max-width:600px){.abanico{height:200px;margin-top:10px}.p1 .pista{margin-top:8px}.btnGrande{margin-top:14px!important}.p1 .sub{font-size:18px}}
+.btnGrande{display:inline-flex;align-items:center;gap:.5em;border:0;border-radius:99px;background:var(--amarillo);color:var(--tinta);font-weight:700;font-size:22px;padding:.75em 1.6em;margin-top:26px;box-shadow:0 10px 24px -8px rgba(0,0,0,.5)}
+.lluvia{position:absolute;inset:0;pointer-events:none;z-index:0}
+.lluvia svg{position:absolute;top:-80px;animation:cae linear infinite;opacity:.4}
+@keyframes cae{to{transform:translateY(115vh) rotate(260deg)}}
+</style>
+<section class="pant p1 activa" data-tit="Bienvenida" aria-label="Bienvenida">
+  <div class="lluvia" id="lluvia" aria-hidden="true"></div>
+  <div class="caja">
+    <p class="pre">Macondo Snacks · Cali</p>
+    <h1>Crispetas Delipop <em>para tu tienda</em></h1>
+    <p class="sub">Un antojo que tus clientes ya conocen, con buena ganancia para ti. Te lo contamos en pocos pasos.</p>
+    <div class="abanico">
+      <button class="emp e1" data-s="cheddar" aria-label="Queso cheddar"><img src="img/empaque-queso-cheddar.webp" alt="" width="418" height="640"></button>
+      <button class="emp e2" data-s="dulces" aria-label="Dulces y Saladas"><img src="img/empaque-dulces-y-saladas.webp" alt="" width="272" height="451"></button>
+      <button class="emp e3" data-s="sal" aria-label="Sal marina"><img src="img/empaque-sal-marina.webp" alt="" width="272" height="451"></button>
+      <button class="emp e4" data-s="pelicula" aria-label="De película"><img src="img/empaque-de-pelicula.webp" alt="" width="415" height="640"></button>
+      <svg class="heroPj" id="pj1" viewBox="-220 -520 440 560" aria-hidden="true"></svg>
+    </div>
+    <p class="pista">Toca un empaque</p><br>
+    <button class="btnGrande" data-ir="1">Empezar →</button>
+  </div>
+</section>
+
+<!-- 2 · historia -->
+<style>
+.p2{background:var(--crema)}
+.linea{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px;counter-reset:h}
+.hito{background:#fff;border-radius:24px;padding:24px;box-shadow:0 14px 30px -18px rgba(60,30,90,.45);opacity:0;transform:translateY(20px);transition:.5s}
+.p2.activa .hito{opacity:1;transform:none}
+.p2.activa .hito:nth-child(2){transition-delay:.25s}.p2.activa .hito:nth-child(3){transition-delay:.5s}
+.hito svg{width:74px;height:74px}
+.hito b{display:block;font-family:var(--display);font-size:30px;color:var(--morado);margin:6px 0}
+.hito p{margin:0}
+.hito--ya{background:var(--morado);color:#fff}.hito--ya b{color:var(--amarillo)}
+.cita{margin:28px 0 0;font-family:var(--display);font-size:clamp(22px,3vw,28px);color:var(--morado);max-width:30em}
+@media(max-width:760px){.linea{grid-template-columns:1fr}}
+</style>
+<section class="pant p2" data-tit="Nuestra historia" aria-label="Nuestra historia">
+  <div class="caja">
+    <h2>Una marca con 10 años de historia</h2>
+    <p class="sub">Delipop Gourmet hace crispetas listas para comer, y fue pionera en Colombia.</p>
+    <div class="linea">
+      <article class="hito"><svg data-c="2" viewBox="-60 -60 120 120" aria-hidden="true"></svg><b>Hace 10 años</b><p>Delipop fue la <strong>primera marca en Colombia</strong> con una receta de crispetas dulces y saladas.</p></article>
+      <article class="hito"><svg data-c="5" viewBox="-60 -60 120 120" aria-hidden="true"></svg><b>Hoy</b><p>Sus crispetas ya rotan en tiendas, sobre todo en <strong>Bogotá</strong>, donde la marca está más activa.</p></article>
+      <article class="hito hito--ya"><svg data-c="7" viewBox="-60 -60 120 120" aria-hidden="true"></svg><b>Ahora, en Cali</b><p><strong>Macondo Snacks</strong> las trae a las tiendas de Cali, y te atendemos directo por WhatsApp.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- 3 · por qué son especiales -->
+<style>
+.p3{background:var(--naranja);color:var(--tinta)}
+.cartas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:26px}
+.carta{border:0;padding:0;background:none;height:200px;perspective:900px;text-align:left}
+.carta__in{display:block;position:relative;height:100%;transition:transform .55s;transform-style:preserve-3d}
+.carta.vuelta .carta__in{transform:rotateY(180deg)}
+.cara{position:absolute;inset:0;border-radius:22px;padding:20px;backface-visibility:hidden;display:flex;flex-direction:column;justify-content:space-between}
+.cara--f{background:var(--crema)}
+.cara--f h3{font-size:26px;padding-right:64px}
+.cara--f small{font-weight:700;color:#B5520C;font-size:16px}
+.cara--a{background:var(--noche);color:#fff;transform:rotateY(180deg);justify-content:center;font-size:19px}
+.cara svg{position:absolute;right:12px;top:12px;width:58px;height:58px}
+@media(max-width:860px){.cartas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.cartas{grid-template-columns:1fr}.carta{height:170px}}
+</style>
+<section class="pant p3" data-tit="Lo que las hace especiales" aria-label="Lo que las hace especiales">
+  <div class="caja">
+    <h2>¿Qué hace especiales a las Delipop?</h2>
+    <p class="pista" style="background:rgba(0,0,0,.14)">Toca cada tarjeta para descubrirlo</p>
+    <div class="cartas" id="cartas"></div>
+  </div>
+</section>
+
+<!-- 4 · sabores -->
+<style>
+.p4{color:#fff;transition:background .4s}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.tab{display:flex;align-items:center;gap:10px;border:3px solid transparent;background:rgba(255,255,255,.16);border-radius:18px;padding:8px 16px 8px 8px;font-weight:700;font-size:18px;color:#fff}
+.tab img{width:46px;height:56px;object-fit:contain}
+.tab[aria-selected=true]{background:#fff;color:var(--tinta);border-color:var(--amarillo)}
+.ficha{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center;margin-top:26px}
+.ficha__emp{border:0;background:none;padding:0;position:relative}
+.ficha__emp img{width:100%;max-height:440px;object-fit:contain;filter:drop-shadow(0 24px 30px rgba(0,0,0,.45));animation:flota 4s ease-in-out infinite}
+@keyframes flota{50%{transform:translateY(-10px) rotate(2deg)}}
+.ficha h3{font-size:clamp(38px,6vw,58px)}
+.ficha .lema{font-family:var(--script);font-size:clamp(30px,4vw,42px);color:var(--amarillo);margin:2px 0 10px;line-height:1.2}
+.stickers{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0;padding:0;list-style:none}
+.stickers li{background:var(--crema);color:var(--tinta);font-weight:700;padding:.4em .9em;border-radius:12px;transform:rotate(-1.5deg);font-size:18px}
+.stickers li:nth-child(2n){transform:rotate(1.5deg)}
+.datoF{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;margin:0;font-size:18px}
+.datoF dt{font-weight:700;opacity:.8}.datoF dd{margin:0}
+@media(max-width:700px){.tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px}.tab{font-size:16px;padding:6px 8px;gap:6px;line-height:1.15}.tab img{width:34px;height:42px}.ficha{grid-template-columns:1fr;margin-top:16px}.ficha__emp img{max-height:210px}}
+</style>
+<section class="pant p4" id="p4" data-tit="Los sabores" aria-label="Los sabores">
+  <div class="caja">
+    <h2>Cuatro sabores, un antojo para cada cliente</h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="ficha" id="ficha" role="tabpanel"></div>
+  </div>
+</section>
+
+<!-- 5 · por qué le conviene a tu tienda -->
+<style>
+.p5{background:var(--azul);color:#fff}
+.razones{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:26px 0 0;padding:0;list-style:none}
+.razones li{display:flex;gap:16px;align-items:flex-start;background:rgba(255,255,255,.12);border-radius:20px;padding:18px}
+.razones svg{flex:none;width:56px;height:56px}
+.razones b{display:block;font-family:var(--display);font-size:24px;line-height:1.15;margin-bottom:4px}
+@media(max-width:760px){.razones{grid-template-columns:1fr}}
+</style>
+<section class="pant p5" data-tit="Por qué le conviene a tu tienda" aria-label="Por qué le conviene a tu tienda">
+  <div class="caja">
+    <h2>¿Por qué le conviene a tu tienda?</h2>
+    <ul class="razones" id="razones"></ul>
+  </div>
+</section>
+
+<!-- 6 · qué sabores pedir -->
+<style>
+.p6{background:var(--crema)}
+.chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.chip{border:3px solid var(--morado);background:#fff;border-radius:99px;padding:.55em 1.1em;font-weight:700;font-size:19px;color:var(--morado)}
+.chip[aria-pressed=true]{background:var(--morado);color:#fff}
+.chip[aria-pressed=true]::before{content:"✓ "}
+.reco{margin-top:28px;display:grid;gap:12px}
+.reco__f{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:14px;align-items:center;background:#fff;border-radius:18px;padding:10px 16px}
+.reco__f img{width:64px;height:72px;object-fit:contain}
+.reco__barra{height:14px;border-radius:9px;background:#EFE3CF;margin-top:6px;overflow:hidden}
+.reco__barra i{display:block;height:100%;border-radius:9px;transition:width .5s}
+.reco__f b{font-size:20px}
+.reco__tag{font-weight:700;font-size:15px;background:var(--amarillo);padding:.3em .7em;border-radius:99px;white-space:nowrap}
+.vacio{background:#fff;border-radius:18px;padding:22px;font-size:20px;color:#6b5a48}
+</style>
+<section class="pant p6" data-tit="¿Qué sabores pedir?" aria-label="Qué sabores pedir">
+  <div class="caja">
+    <h2>¿Quiénes compran en tu tienda?</h2>
+    <p class="sub">Toca todas las opciones que describan a tus clientes y te decimos qué sabores pedir primero.</p>
+    <div class="chips" id="chips"></div>
+    <div class="reco" id="reco" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- 7 · precios -->
+<style>
+.p7{background:var(--amarillo)}
+.precios{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:24px}
+.precio{border-radius:24px;padding:22px 24px;background:#fff}
+.precio--n{background:var(--noche);color:#fff}
+.precio small{display:block;font-size:18px;opacity:.85}
+.precio strong{display:block;font-family:var(--display);font-size:clamp(32px,8vw,54px);line-height:1.1;margin-top:4px}
+.precio strong span{white-space:nowrap}
+.ruta{background:#fff;border-radius:24px;padding:22px 24px;margin-top:16px}
+.ruta__mapa{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:10px;margin:10px 0 16px}
+.ciudad{display:flex;flex-direction:column;align-items:center;gap:6px;font-weight:700;font-size:19px;text-align:center}
+.pin{width:58px;height:58px;border-radius:50% 50% 50% 4px;transform:rotate(-45deg);display:grid;place-items:center;background:var(--morado)}
+.pin span{transform:rotate(45deg);color:#fff;font-weight:700;font-size:24px}
+.ciudad--cali .pin{background:var(--naranja)}
+.ciudad small{font-weight:400;font-size:15px;opacity:.75}
+.camino{position:relative;height:6px;border-top:5px dashed var(--morado);opacity:.8}
+.camino svg{position:absolute;top:-34px;width:54px;height:54px;left:0;animation:viaja 3.5s ease-in-out infinite alternate}
+@keyframes viaja{to{left:calc(100% - 54px)}}
+.ruta p{margin:0;font-size:19px}
+.decides{margin:16px 0 0;font-size:18px}
+@media(max-width:600px){.precios{grid-template-columns:1fr}.pin{width:48px;height:48px}.ciudad{font-size:17px}}
+</style>
+<section class="pant p7" data-tit="Precios" aria-label="Precios">
+  <div class="caja">
+    <h2>Los precios, claros y sencillos</h2>
+    <div class="precios">
+      <div class="precio precio--n"><small>Nosotros te la vendemos a</small><strong>$2.800</strong></div>
+      <div class="precio"><small>Tú la puedes vender entre</small><strong><span>$3.800</span> y <span>$4.500</span></strong></div>
+    </div>
+    <div class="ruta">
+      <div class="ruta__mapa" aria-hidden="true">
+        <div class="ciudad"><span class="pin"><span>✓</span></span>Bogotá<small>ya funciona</small></div>
+        <div class="camino"><svg viewBox="-60 -60 120 120" data-c="3"></svg></div>
+        <div class="ciudad ciudad--cali"><span class="pin"><span>→</span></span>Cali<small>ahora</small></div>
+      </div>
+      <p>Ese precio de venta no es inventado: <strong>ya está validado en diferentes tiendas de Bogotá</strong>, donde funciona hoy. Ahora queremos lograr lo mismo aquí en Cali, contigo.</p>
+      <p class="decides">El precio final lo decides tú, según tus clientes.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 8 · cierre -->
+<style>
+.p8{background:radial-gradient(120% 80% at 50% 100%,#5A2E86 0%,var(--noche) 55%,var(--noche2) 100%);color:#fff;text-align:center}
+.p8 .sub{margin-inline:auto}
+#pj8{width:min(320px,70vw);height:auto;display:block;margin:18px auto 0}
+.firma{font-family:var(--script);font-size:clamp(44px,9vw,68px);color:var(--amarillo);line-height:1.15;margin:6px 0 0}
+.aviso{display:inline-block;margin-top:18px;background:rgba(255,255,255,.12);border-radius:20px;padding:16px 22px;font-size:19px;max-width:30em}
+.mini{display:flex;justify-content:center;align-items:flex-end;gap:8px;margin-top:22px}
+.mini img{height:clamp(96px,26vw,140px);width:auto;object-fit:contain;filter:drop-shadow(0 10px 12px rgba(0,0,0,.4))}
+</style>
+<section class="pant p8" data-tit="¡Gracias!" aria-label="Gracias">
+  <div class="caja">
+    <h2>¿Te gustaría tenerlas en tu tienda?</h2>
+    <p class="aviso">Respóndenos por este mismo chat de WhatsApp y te contamos cómo hacer tu pedido.</p>
+    <div class="mini"><img src="img/empaque-queso-cheddar.webp" alt=""><img src="img/empaque-dulces-y-saladas.webp" alt=""><img src="img/empaque-sal-marina.webp" alt=""><img src="img/empaque-de-pelicula.webp" alt=""></div>
+    <svg id="pj8" viewBox="-220 -520 440 560" aria-hidden="true"></svg>
+    <p class="firma">Magia sí. Cuento no.</p>
+    <p class="sub">Macondo Snacks · Crispetas Delipop en Cali</p>
+  </div>
+</section>
+</main>
+
+<style>
+.barra{position:fixed;inset:auto 0 0;height:var(--barra);z-index:20;display:flex;align-items:center;gap:12px;padding:0 max(4vw,12px);background:#fff;box-shadow:0 -8px 24px rgba(0,0,0,.18)}
+.barra button.nav{min-height:60px;border-radius:99px;border:3px solid var(--noche);background:#fff;font-weight:700;font-size:20px;padding:0 22px;white-space:nowrap}
+#sig{background:var(--noche);color:#fff;margin-left:auto}
+.barra button.nav:disabled{opacity:.3;cursor:default}
+.puntos{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;flex:1}
+.puntos button{width:18px;height:18px;border-radius:50%;border:0;background:#D8CCE3;padding:0}
+.puntos button[aria-current=true]{background:var(--morado);transform:scale(1.35)}
+@media(max-width:520px){.puntos{display:none}.barra button.nav{flex:1;font-size:19px;padding:0 10px}}
+.pop{position:fixed;pointer-events:none;z-index:30}
+</style>
+<nav class="barra" aria-label="Navegación de la presentación">
+  <button class="nav" id="ant">← Atrás</button>
+  <div class="puntos" id="puntos"></div>
+  <button class="nav" id="sig">Siguiente →</button>
+</nav>
+
+<script src="../js/kit.js"></script>
+<script src="../js/personajes.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const plata=n=>'$'+Math.round(n).toLocaleString('es-CO');
+const SAB={
+  dulces:{n:'Dulces & Saladas',c:'#7B3FA0',img:'empaque-dulces-y-saladas.webp',lema:'La original de dulce y sal',
+    t:'Crispetas cubiertas con caramelo y sal marina: el equilibrio perfecto entre dulce y sal. Es la receta con la que Delipop fue pionera en Colombia.',
+    st:['Receta pionera hace 10 años','Con azúcar morena','5 meses de vida útil'],pres:'Paquete de 48&nbsp;g (2 porciones)',ideal:'Quien quiere algo dulce y salado a la vez'},
+  cheddar:{n:'Queso cheddar',c:'#B4500A',img:'empaque-queso-cheddar.webp',lema:'Queso de verdad',
+    t:'Preparadas con queso cheddar rojo, sin colorantes ni sabores artificiales.',
+    st:['Sin tartrazina','Sin glutamato monosódico','5 meses de vida útil'],pres:'Paquete de 36&nbsp;g (2 porciones)',ideal:'Los fanáticos del queso y de lo salado'},
+  sal:{n:'Sal marina',c:'#2F5FBF',img:'empaque-sal-marina.webp',lema:'La clásica, sin enredos',
+    t:'Solo cuatro ingredientes: maíz pira, aceite de girasol, sal marina y cloruro de potasio.',
+    st:['0 g de azúcares añadidos','0 mg de grasa trans','5 meses de vida útil'],pres:'Paquete de 36&nbsp;g (2 porciones)',ideal:'Quien busca la crispeta de siempre, sencilla'},
+  pelicula:{n:'De película',c:'#141210',img:'empaque-de-pelicula.webp',lema:'Como en el cine',
+    t:'Palomitas con sabor a mantequilla, preparadas con mantequilla de verdad y sin ingredientes artificiales: un sabor suave y cremoso.',
+    st:['Mantequilla de verdad','0 mg de grasa trans','5 meses de vida útil'],pres:'Paquete de 36&nbsp;g (1 porción)',ideal:'La noche de película en casa'},
+};
+const ORDEN=['dulces','cheddar','sal','pelicula'];
+
+MK.iniciar();
+const crisp=(svg,v=0,g=0)=>MK.crispeta(svg,0,0,46,g,v);
+MK.iniciar();$$('svg[data-c]').forEach(s=>crisp(s,+s.dataset.c,-8));
+MKP.personaje($('#pj1'),0,0,1,{sabor:'protagonista',expresion:'feliz',brazos:['saludo','abajo']});
+MKP.personaje($('#pj8'),0,0,1,{sabor:'protagonista',expresion:'guino',brazos:['saludo','pulgar']});
+
+// lluvia de crispetas en la portada
+const ll=$('#lluvia');
+for(let i=0;i<16;i++){const s=MK.el('svg',{viewBox:'-60 -60 120 120',width:26+Math.random()*30},ll);crisp(s,i%10,Math.random()*360);
+  s.style.left=(Math.random()*100)+'%';s.style.animationDuration=(9+Math.random()*9)+'s';s.style.animationDelay=(-Math.random()*16)+'s';}
+
+// crispetas que revientan
+function reventar(x,y,n=10){
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  for(let i=0;i<n;i++){const s=MK.el('svg',{viewBox:'-60 -60 120 120',width:34,height:34,class:'pop'},document.body);crisp(s,i%10,Math.random()*360);
+    s.style.left=(x-17)+'px';s.style.top=(y-17)+'px';const a=Math.random()*Math.PI*2,d=90+Math.random()*120;
+    s.animate([{transform:'translate(0,0) scale(.4)',opacity:1},{transform:`translate(${Math.cos(a)*d}px,${Math.sin(a)*d-60}px) scale(1) rotate(${Math.random()*400}deg)`,opacity:0}],{duration:900+Math.random()*400,easing:'cubic-bezier(.2,.7,.3,1)'}).onfinish=()=>s.remove();}
+}
+const centro=e=>{const r=e.getBoundingClientRect();return[r.left+r.width/2,r.top+r.height/2]};
+$$('.emp').forEach(b=>b.addEventListener('click',()=>reventar(...centro(b))));
+
+// tarjetas que se voltean
+const CARTAS=[
+  ['Hechas en ollas pequeñas','Cocción artesanal: el maíz se prepara en ollas pequeñas y curadas.'],
+  ['Recetas tradicionales','Crispetas elaboradas con recetas tradicionales, con 10 años de experiencia.'],
+  ['Ingredientes de verdad','Ingredientes de origen natural, mínimamente procesados.'],
+  ['Queso y mantequilla reales','El Queso cheddar lleva queso cheddar rojo y De película, mantequilla de verdad. Sin colorantes ni sabores artificiales.'],
+  ['Sin tartrazina ni glutamato','El sabor Queso cheddar es libre de tartrazina y de glutamato monosódico.'],
+  ['5 meses de vida útil','Tienes tiempo de sobra para venderlas sin que se te venzan.'],
+];
+$('#cartas').innerHTML=CARTAS.map(([a,b],i)=>`<button class="carta" aria-expanded="false"><span class="carta__in"><span class="cara cara--f"><svg viewBox="-60 -60 120 120" data-v="${i}" aria-hidden="true"></svg><h3>${a}</h3><small>Toca para ver →</small></span><span class="cara cara--a">${b}</span></span></button>`).join('');
+$$('.carta svg').forEach(s=>crisp(s,+s.dataset.v+2,10));
+$$('.carta').forEach(c=>c.addEventListener('click',()=>{const v=c.classList.toggle('vuelta');c.setAttribute('aria-expanded',v)}));
+
+// sabores
+$('#tabs').innerHTML=ORDEN.map(k=>`<button class="tab" role="tab" data-k="${k}" aria-selected="false"><img src="img/${SAB[k].img}" alt="">${SAB[k].n}</button>`).join('');
+function sabor(k){
+  const s=SAB[k];$('#p4').style.background=s.c;
+  $$('.tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.k===k));
+  $('#ficha').innerHTML=`<button class="ficha__emp" aria-label="Toca el empaque"><img src="img/${s.img}" alt="Empaque Delipop ${s.n}"></button>
+    <div><h3>${s.n}</h3><p class="lema">${s.lema}</p><p style="margin:0">${s.t}</p>
+    <ul class="stickers">${s.st.map(x=>`<li>${x}</li>`).join('')}</ul>
+    <dl class="datoF"><dt>Presentación</dt><dd>${s.pres}</dd><dt>Ideal para</dt><dd>${s.ideal}</dd></dl></div>`;
+  const e=$('.ficha__emp');e.addEventListener('click',()=>reventar(...centro(e),14));
+}
+$$('.tab').forEach(t=>t.addEventListener('click',()=>{sabor(t.dataset.k);reventar(...centro(t),6)}));
+sabor('dulces');
+
+// razones
+const RAZ=[
+  ['Una marca que ya conocen','10 años en el mercado y pioneros del dulce y sal en Colombia.'],
+  ['Se venden solas en el mostrador','Empaques de colores que llaman la atención desde lejos.'],
+  ['Perfectas para el antojo','Porción personal, fácil de llevar para el bus, la oficina o el colegio.'],
+  ['No se te vencen rápido','5 meses de vida útil: menos pérdidas para tu negocio.'],
+  ['Hay para todos los gustos','Dulce y sal, queso, sal marina y mantequilla.'],
+  ['Buen margen para ti','Al final te mostramos los precios.'],
+];
+$('#razones').innerHTML=RAZ.map(([a,b],i)=>`<li><svg viewBox="-60 -60 120 120" data-v="${i}" aria-hidden="true"></svg><span><b>${a}</b>${b}</span></li>`).join('');
+$$('#razones svg').forEach(s=>crisp(s,+s.dataset.v,0));
+
+// quiz de clientes
+const CLI=[
+  ['est','Niños y estudiantes',{dulces:2,cheddar:2}],['tra','Gente que va al trabajo',{sal:2,cheddar:1,dulces:1}],
+  ['cin','Familias que ven películas',{pelicula:2,dulces:1}],['sen','Gente que busca algo sencillo',{sal:2}],
+  ['dul','Los que aman el dulce',{dulces:3}],['sal','Los que aman lo salado',{cheddar:2,sal:1,pelicula:1}],
+];
+const elegidos=new Set();
+$('#chips').innerHTML=CLI.map(([id,t])=>`<button class="chip" data-id="${id}" aria-pressed="false">${t}</button>`).join('');
+function reco(){
+  if(!elegidos.size){$('#reco').innerHTML='<p class="vacio">Toca al menos una opción de arriba para ver la recomendación.</p>';return}
+  const p={dulces:0,cheddar:0,sal:0,pelicula:0};
+  CLI.filter(c=>elegidos.has(c[0])).forEach(c=>Object.entries(c[2]).forEach(([k,v])=>p[k]+=v));
+  const max=Math.max(...Object.values(p))||1;
+  $('#reco').innerHTML=ORDEN.slice().sort((a,b)=>p[b]-p[a]).map((k,i)=>`<div class="reco__f"><img src="img/${SAB[k].img}" alt=""><div><b>${SAB[k].n}</b><div class="reco__barra"><i style="width:${Math.max(6,p[k]/max*100)}%;background:${SAB[k].c}"></i></div></div>${i===0?'<span class="reco__tag">Pide más de esta</span>':''}</div>`).join('');
+}
+$$('.chip').forEach(c=>c.addEventListener('click',()=>{const id=c.dataset.id;elegidos.has(id)?elegidos.delete(id):elegidos.add(id);c.setAttribute('aria-pressed',elegidos.has(id));reco()}));
+reco();
+
+// navegación por pasos
+const P=$$('.pant');let i=0;
+$('#puntos').innerHTML=P.map((p,n)=>`<button aria-label="Ir al paso ${n+1}: ${p.dataset.tit}"></button>`).join('');
+function ir(n){
+  i=Math.max(0,Math.min(P.length-1,n));
+  P.forEach((p,k)=>p.classList.toggle('activa',k===i));
+  $$('#puntos button').forEach((b,k)=>b.setAttribute('aria-current',k===i));
+  $('#pasoNum').textContent=`Paso ${i+1} de ${P.length}`;$('#pasoTit').textContent=P[i].dataset.tit;
+  $('#ant').disabled=i===0;$('#sig').textContent=i===P.length-1?'Volver al inicio':'Siguiente →';
+  window.scrollTo({top:0});
+}
+$('#ant').addEventListener('click',()=>ir(i-1));
+$('#sig').addEventListener('click',()=>ir(i===P.length-1?0:i+1));
+$$('#puntos button').forEach((b,k)=>b.addEventListener('click',()=>ir(k)));
+$$('[data-ir]').forEach(b=>b.addEventListener('click',()=>ir(+b.dataset.ir)));
+addEventListener('keydown',e=>{if(e.target.matches('input'))return;if(e.key==='ArrowRight')ir(i+1);if(e.key==='ArrowLeft')ir(i-1)});
+let x0=null,y0=0;
+addEventListener('touchstart',e=>{if(e.target.closest('input,.regla')){x0=null;return}x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
+addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;if(Math.abs(dx)>70&&Math.abs(dx)>Math.abs(dy)*1.5)ir(i+(dx<0?1:-1));x0=null});
+ir(0);
+}
+</script>
+</body>
+</html>
