@@ -21,6 +21,7 @@ Uso: python3 pintar.py base.png mascara.png textos.png salida.png semilla [pinta
   animado  la base ya trae volumen (filtro del HTML); aquí solo luz, grano y papel
   limpia   pasada sin volumen de donde salen los empaques y logos (si no se da, se usan los de base)
 """
+import os
 import sys
 import numpy as np
 from PIL import Image
@@ -102,5 +103,7 @@ ry, rx = (yy / H - .5) * 2, (xx / W - .5) * 2
 img *= (1 - K['vineta'] * np.clip(np.hypot(rx, ry * .9) - .35, 0, None) ** 1.6)[..., None]
 img = np.clip(img, 0, 1)
 
-out = Image.fromarray((img * 255 + .5).astype(np.uint8)).resize((W // 2, H // 2), Image.LANCZOS)
-out.save(sal_p, optimize=True)
+grande = Image.fromarray((img * 255 + .5).astype(np.uint8))
+if os.environ.get('HD_SALIDA'):                      # copia en alta resolución (2160 × 2700), si se pide
+    grande.save(os.environ['HD_SALIDA'], optimize=True)
+grande.resize((W // 2, H // 2), Image.LANCZOS).save(sal_p, optimize=True)

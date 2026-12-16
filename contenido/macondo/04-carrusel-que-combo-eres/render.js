@@ -7,6 +7,7 @@
 //      node render.js --solo 3        → solo la lámina 3 (para revisar mientras se trabaja)
 //      --acabado mixto|animado|pintado  acabado de la ilustración (por defecto: mixto = animado con trazo a mano)
 //      --salida carpeta               dónde guardar (por defecto: esta carpeta)
+//      node render.js --final         además deja la entrega para Instagram en final/ (ver exportar-instagram.py)
 const { chromium } = require('playwright');
 const path = require('path');
 const fs = require('fs');
@@ -20,6 +21,9 @@ const laminas = iSolo > 0 ? [+process.argv[iSolo + 1]] : [1, 2, 3, 4, 5, 6];
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
 const acabado = arg('--acabado', 'mixto');
 const salida = path.resolve(arg('--salida', aqui));
+const final = process.argv.includes('--final');                 // además exporta final/instagram/
+const hd = path.join(aqui, 'final', 'alta-resolucion');
+if (final) fs.mkdirSync(hd, { recursive: true });
 const TEXTOS = '.t, .p, .pill, .paso, .url, .firma, .nombre, .marquesina';
 
 (async () => {
@@ -54,7 +58,8 @@ const TEXTOS = '.t, .p, .pill, .paso, .url, .firma, .nombre, .marquesina';
 
   for (const n of laminas) {
     execFileSync('python3', [path.join(aqui, 'pintar.py'), ...['base', 'mascara', 'textos'].map(k => path.join(tmp, `${k}-${n}.png`)),
-      path.join(salida, `0${n}.png`), String(100 + n), acabado], { stdio: 'inherit' });
+      path.join(salida, `0${n}.png`), String(100 + n), acabado], { stdio: 'inherit',
+      env: { ...process.env, ...(final ? { HD_SALIDA: path.join(hd, `macondo-que-combo-eres-${n}-2160x2700.png`) } : {}) } });
     console.log(`0${n}.png listo`);
   }
   if (laminas.length === 6) {
@@ -72,6 +77,9 @@ for i in range(6):
 hoja.save(os.path.join(aqui, 'revision.png'), optimize=True)
 `]);
     console.log('revision.png listo');
+  }
+  if (final && laminas.length === 6) {
+    execFileSync('python3', [path.join(aqui, 'exportar-instagram.py')], { stdio: 'inherit' });
   }
   fs.rmSync(tmp, { recursive: true, force: true });
 })();
