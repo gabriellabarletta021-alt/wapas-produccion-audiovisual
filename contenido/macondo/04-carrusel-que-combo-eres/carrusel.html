@@ -1,0 +1,618 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Macondo · Post 3 · ¿Qué combo eres esta Navidad?</title>
+<!--
+  Carrusel de 6 láminas de 1080 × 1350 (brief.md de esta carpeta). Estilo "Macondo mágico" con el kit de
+  contenido/macondo/kit-ilustracion/. Lienzo de 6480 × 1350 que se corta en 6 láminas.
+  Exportar: node render.js   → 01.png … 06.png y revision.png
+
+  Empaques: copias exactas de web/v2/img/ en assets/ (solo se les quitó el margen transparente; los sellos
+  quedan intactos). El de Dulces & Saladas es el mismo arte en alta resolución del kit (productos/).
+
+  Capas (de atrás hacia adelante):
+    #fondo   paredes, luz, rayos, mapa, cine
+    #escena  muebles, mesa, velitas, crispetas lejanas y medias
+    textos   (nada se dibuja encima de las letras)
+    #frente  empaques, sellos, la de gorra morada, crispetas cercanas
+-->
+<link rel="stylesheet" href="../kit-ilustracion/kit.css">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #222; }
+  :root { --tinta: #2A1E44; --suave: #5A4A6E; }
+  .lienzo { position: relative; width: 6480px; height: 1350px; overflow: hidden; background: var(--mk-crema); }
+  .lienzo > * { position: absolute; }
+  svg.capa { left: 0; top: 0; width: 6480px; height: 1350px; }
+  .t { color: var(--tinta); z-index: 40; line-height: .98; }
+  .t .s { font-family: var(--mk-script); font-weight: 400; letter-spacing: 0; color: var(--mk-rojo);
+          font-size: 1.36em; line-height: 0; -webkit-text-stroke: 2.5px var(--mk-rojo); padding: 0 .04em; }
+  .p { z-index: 40; font-family: var(--mk-sans); font-size: 37px; line-height: 1.32; color: var(--suave); font-weight: 450; }
+  .p b { font-weight: 700; color: var(--tinta); }
+  .oscuro { color: var(--mk-crema) !important; }
+  .oscuro .s { color: var(--mk-amarillo); -webkit-text-stroke: 2.5px var(--mk-amarillo); }
+  .pill { z-index: 40; display: flex; align-items: center; gap: 14px; padding: 0 30px; height: 70px; border-radius: 35px;
+          background: var(--tinta); color: var(--mk-crema); font: 600 34px/1 var(--mk-sans); box-shadow: 0 12px 28px rgba(42, 30, 68, .25); }
+  .pill i { font-style: normal; font-size: 40px; color: var(--mk-amarillo); }
+  .paso { z-index: 40; display: flex; gap: 18px; align-items: flex-start; font-family: var(--mk-sans); font-size: 37px; line-height: 1.24; color: var(--tinta); font-weight: 500; }
+  .paso b { flex: none; width: 58px; height: 58px; border-radius: 50%; background: var(--mk-rojo); color: var(--mk-crema);
+            display: flex; align-items: center; justify-content: center; font: 700 30px/1 var(--mk-sans); margin-top: -6px; }
+  .url { z-index: 40; width: 1080px; text-align: center; font-family: var(--mk-display); font-weight: 640; font-size: 78px; letter-spacing: -.02em;
+         font-variation-settings: "opsz" 144, "SOFT" 100, "WONK" 0; color: var(--tinta); }
+  .url u { text-decoration: none; background: linear-gradient(transparent 70%, rgba(255, 201, 60, .75) 70%, rgba(255, 201, 60, .75) 92%, transparent 92%); padding: 0 8px; }
+  .firma { z-index: 40; width: 1080px; display: flex; align-items: center; justify-content: center; gap: 20px;
+           font-family: var(--mk-display); font-style: italic; font-weight: 450; font-size: 40px; color: var(--suave);
+           font-variation-settings: "opsz" 48, "SOFT" 100; }
+  .firma img { height: 84px; }
+  .nombre { z-index: 45; font: 700 27px/1 var(--mk-sans); color: #17407E; letter-spacing: .01em; }
+  .nombre.cali { color: var(--mk-rojo); font-size: 30px; }
+  .marquesina { z-index: 40; width: 1080px; text-align: center; font: 600 30px/1 var(--mk-sans); letter-spacing: .04em; color: #FFE7A6; }
+</style>
+</head>
+<body>
+<div class="lienzo" id="lienzo">
+  <svg class="capa" id="fondo" style="z-index:1" viewBox="0 0 6480 1350"></svg>
+  <svg class="capa" id="escena" style="z-index:10" viewBox="0 0 6480 1350"></svg>
+
+  <!-- 1 -->
+  <div class="t mk-titular" style="left:0;top:136px;width:1080px;text-align:center;font-size:128px;line-height:.94">¿Qué <span class="s">combo</span><br>eres esta<br>Navidad?</div>
+  <div class="pill" style="left:322px;top:532px">Desliza y encuéntrate <i>→</i></div>
+  <!-- 2 -->
+  <div class="t mk-titular" style="left:1150px;top:150px;width:940px;font-size:112px">El que dice “solo una” y se come <span class="s">seis.</span></div>
+  <div class="p" style="left:1150px;top:500px;width:900px"><b>Combo Lunch</b> · 6 crispetas · Envío gratis en Cali. Para la oficina, la lonchera o el sofá.</div>
+  <!-- 3 -->
+  <div class="t mk-titular" style="left:2230px;top:150px;width:940px;font-size:112px">El que siempre llega a la <span class="s">novena</span> con algo.</div>
+  <div class="p" style="left:2230px;top:500px;width:920px"><b>Combo Parche</b> · 13 crispetas · Envío gratis a Cali, Bogotá, Medellín y Barranquilla.</div>
+  <!-- 4 -->
+  <div class="t mk-titular" style="left:3310px;top:150px;width:940px;font-size:112px">El que está <span class="s">lejos</span> y manda antojo a casa.</div>
+  <div class="p" style="left:3310px;top:400px;width:900px"><b>Combo Parche</b> con envío gratis a Bogotá, Medellín y Barranquilla. Un regalo que sí se comen.</div>
+  <div class="nombre cali" id="n-cali">Cali</div>
+  <div class="nombre" id="n-bogota">Bogotá</div>
+  <div class="nombre" id="n-medellin">Medellín</div>
+  <div class="nombre" id="n-barranquilla">Barranquilla</div>
+  <!-- 5 -->
+  <div class="t mk-titular oscuro" style="left:4320px;top:150px;width:1080px;text-align:center;font-size:120px">Y los sabores…<br>los <span class="s">escoges tú.</span></div>
+  <div class="marquesina" style="left:4320px;top:993px">Dulces &amp; Saladas · Queso cheddar · Sal marina · De película</div>
+  <!-- 6 -->
+  <div class="t mk-titular" style="left:5400px;top:150px;width:1080px;text-align:center;font-size:120px">Arma tu combo en<br><span class="s">1 minuto.</span></div>
+  <div class="paso" style="left:5460px;top:500px;width:560px"><b>1.</b><span>Entra al link del perfil</span></div>
+  <div class="paso" style="left:5460px;top:600px;width:560px"><b>2.</b><span>Elige tu combo y tus sabores</span></div>
+  <div class="paso" style="left:5460px;top:700px;width:470px"><b>3.</b><span>Te lleva a WhatsApp con tu pedido listo.</span></div>
+  <div class="url" style="left:5400px;top:1110px"><u>macondosnacks.pages.dev</u></div>
+  <div class="firma" style="left:5400px;top:1236px"><img src="../kit-ilustracion/marca/macondo-tropical-foods.png" alt="Macondo Tropical Foods">Magia sí. Cuento no.</div>
+
+  <svg class="capa" id="frente" style="z-index:50" viewBox="0 0 6480 1350"></svg>
+  <div class="mk-grano"></div>
+</div>
+
+<script src="../kit-ilustracion/kit.js"></script>
+<script src="../kit-ilustracion/personajes/personajes.js"></script>
+<script>
+MK.iniciar();
+const { el, P, azar, entre } = MK;
+const $ = id => document.getElementById(id);
+const W = 6480, H = 1350;
+const fondo = $('fondo'), escena = $('escena'), frente = $('frente');
+const lam = (capa, i) => {
+  const id = `c-lam-${capa.id}-${i}`;
+  if (!document.getElementById(id)) { const c = el('clipPath', { id }, capa); el('rect', { x: 0, y: 0, width: 1080, height: 1350 }, c); }
+  return el('g', { transform: `translate(${i * 1080} 0)`, 'clip-path': `url(#${id})` }, capa);
+};
+
+const C = {
+  tinta: '#2A1E44',
+  naranja: '#F07A1E', naranjaOsc: '#C65E10', naranjaClaro: '#FBD0A0', naranjaPalido: '#FDE3C4',
+  morado: '#8C449C', moradoOsc: '#6A2F7A', moradoClaro: '#D8B8E2', moradoPalido: '#EEDDF1',
+  azul: '#1E5FC0', azulOsc: '#17407E', azulClaro: '#BFD5F3', azulPalido: '#DCE8F8',
+  negro: '#17121F', mantequilla: '#FFD66B',
+};
+
+/* ---------------- definiciones propias: luz cálida sobre crema y sombras tibias */
+const defs = el('defs', {}, fondo);
+function radial(id, paradas) {
+  const g = el('radialGradient', { id }, defs);
+  paradas.forEach(([o, c, a]) => el('stop', { offset: o, 'stop-color': c, 'stop-opacity': a }, g));
+}
+radial('calida', [[0, '#FFC96B', .55], [.5, '#FFD58A', .22], [1, '#FFE6B8', 0]]);
+radial('calidaFuerte', [[0, '#FFE6A8', .95], [.35, '#FFC96B', .5], [1, '#FFC96B', 0]]);
+radial('llama', [[0, '#FFF1B8', 1], [.3, '#FFC96B', .6], [1, '#FF9A3C', 0]]);
+radial('desvanece', [[0, '#fff', 1], [.62, '#fff', .9], [1, '#fff', 0]]);
+radial('pantalla', [[0, '#E8FFF1', .9], [.5, '#B9F2CF', .35], [1, '#B9F2CF', 0]]);
+const fd = el('defs', {}, frente);
+function sombra(id, dx, dy, sd, op, color = '#5A3318') {
+  const f = el('filter', { id, x: '-40%', y: '-40%', width: '180%', height: '190%' }, fd);
+  el('feDropShadow', { dx, dy, stdDeviation: sd, 'flood-color': color, 'flood-opacity': op }, f);
+}
+sombra('s-empaque', 10, 18, 16, .34);
+sombra('s-suave', 4, 8, 7, .26);
+sombra('s-noche', 0, 14, 18, .55, '#000');
+
+/* ---------------- piezas comunes */
+const EMP = {   // [archivo, ancho/alto]
+  cheddar: ['assets/queso-cheddar.png', 418 / 640],
+  dulces: ['assets/dulces-y-saladas.png', 819 / 1354],
+  sal: ['assets/sal-marina.png', 272 / 451],
+  pelicula: ['assets/de-pelicula.png', 415 / 640],
+};
+// empaque real: (cx, cy) centro, h alto; nunca se tapa ni se recorta
+function empaque(p, cual, cx, cy, h, giro = 0, filtro = 's-empaque') {
+  const [src, r] = EMP[cual], w = h * r;
+  return el('image', { href: src, x: cx - w / 2, y: cy - h / 2, width: w, height: h, preserveAspectRatio: 'none',
+    transform: `rotate(${giro} ${cx} ${cy})`, filter: `url(#${filtro})`, 'data-empaque': cual, 'data-w': w, 'data-h': h, 'data-giro': giro }, p);
+}
+function destello(p, x, y, r, color = '#FFC93C', op = 1) {
+  const k = r * .24;
+  el('path', { d: `M${x},${y - r} Q${x + k},${y - k} ${x + r},${y} Q${x + k},${y + k} ${x},${y + r} Q${x - k},${y + k} ${x - r},${y} Q${x - k},${y - k} ${x},${y - r} Z`, fill: color, opacity: op }, p);
+}
+// sello dentado con un número grande
+function sello(p, x, y, r, numero, color, oscuro, giro = -8, texto = 'crispetas') {
+  const g = el('g', { transform: `translate(${x} ${y}) rotate(${giro})`, filter: 'url(#s-suave)' }, p);
+  const n = 28, pts = [];
+  for (let i = 0; i < n * 2; i++) {
+    const a = i * Math.PI / n, rr = i % 2 ? r * .92 : r;
+    pts.push(`${(Math.cos(a) * rr).toFixed(1)},${(Math.sin(a) * rr).toFixed(1)}`);
+  }
+  el('polygon', { points: pts.join(' '), fill: color }, g);
+  el('circle', { r: r * .8, fill: 'none', stroke: '#FFF4E2', 'stroke-width': 3, 'stroke-dasharray': '2 9', 'stroke-linecap': 'round', opacity: .9 }, g);
+  el('circle', { cx: -r * .05, cy: -r * .08, r: r * .7, fill: '#fff', opacity: .08 }, g);
+  const t = el('text', { x: 0, y: r * .3, 'text-anchor': 'middle', fill: '#FFF4E2',
+    style: `font-family:Fraunces;font-weight:700;font-size:${r * (String(numero).length > 1 ? 1.02 : 1.2)}px;letter-spacing:-.04em;font-variation-settings:"opsz" 144,"SOFT" 100,"WONK" 1` }, g);
+  t.textContent = numero;
+  const s = el('text', { x: 0, y: r * .6, 'text-anchor': 'middle', fill: '#FFF4E2',
+    style: `font-family:'DM Sans';font-weight:700;font-size:${r * .17}px;letter-spacing:.14em` }, g);
+  s.textContent = texto.toUpperCase();
+  return g;
+}
+// alas de mariposa amarilla (las del kit, en grande) para el empaque que vuela
+function alas(p, x, y, tam, giro, abre = 1) {
+  // ala anterior en punta y ala posterior redonda, con borde más oscuro, venas y pintas crema
+  const g = el('g', { transform: `translate(${x} ${y}) rotate(${giro}) scale(${tam / 100})`, filter: 'url(#s-suave)' }, p);
+  const alta = 'M0,0 C-14,-30 -60,-84 -112,-90 C-150,-94 -156,-58 -132,-30 C-104,0 -46,8 0,0 Z';
+  const baja = 'M0,4 C-34,12 -92,30 -100,70 C-106,102 -70,112 -44,90 C-22,70 -8,36 0,4 Z';
+  [-1, 1].forEach(lado => {
+    const l = el('g', { transform: `scale(${lado * abre} 1) rotate(${lado < 0 ? 4 : 0})` }, g);
+    const base = lado < 0 ? '#F2AE1C' : '#FCC32E', luz = lado < 0 ? '#FFCC4A' : '#FFD95E';
+    el('path', { d: baja, fill: '#D9930E' }, l);
+    el('path', { d: baja, fill: base, transform: 'translate(-6 4) scale(.84)' }, l);
+    el('path', { d: alta, fill: '#D9930E' }, l);
+    el('path', { d: alta, fill: base, transform: 'translate(-8 -2) scale(.86)' }, l);
+    el('path', { d: 'M-4,-4 C-40,-30 -80,-56 -106,-70 M-6,-2 C-50,-14 -96,-30 -126,-40 M-4,8 C-30,30 -56,52 -74,80', stroke: luz, 'stroke-width': 3.5, fill: 'none', 'stroke-linecap': 'round', opacity: .9 }, l);
+    [[-126, -66, 6], [-140, -50, 4.5], [-110, -84, 4.5], [-86, 92, 5], [-98, 72, 4]].forEach(([cx, cy, r]) => el('circle', { cx, cy, r, fill: '#FFF4E2', opacity: .9 }, l));
+  });
+  return g;
+}
+function suavizar(pts, cerrado = true) {    // Catmull-Rom → curvas
+  const n = pts.length, q = i => pts[(i + n) % n];
+  let d = `M${pts[0][0].toFixed(1)},${pts[0][1].toFixed(1)}`;
+  for (let i = 0; i < (cerrado ? n : n - 1); i++) {
+    const p0 = q(i - 1), p1 = q(i), p2 = q(i + 1), p3 = q(i + 2);
+    const c1 = [p1[0] + (p2[0] - p0[0]) / 6, p1[1] + (p2[1] - p0[1]) / 6], c2 = [p2[0] - (p3[0] - p1[0]) / 6, p2[1] - (p3[1] - p1[1]) / 6];
+    d += ` C${c1[0].toFixed(1)},${c1[1].toFixed(1)} ${c2[0].toFixed(1)},${c2[1].toFixed(1)} ${p2[0].toFixed(1)},${p2[1].toFixed(1)}`;
+  }
+  return d + (cerrado ? ' Z' : '');
+}
+// crispetas sueltas: [x, y, r, giro, variante, plano]
+const crispetas = (p, lista) => lista.forEach(([x, y, r, g, v, pl = 'cerca']) => MK.crispetaEn(p, x, y, r, g, v, pl));
+function polvo(p, x0, y0, x1, y1, n, semilla, colores = ['#FFC93C', '#FFFFFF', '#FFE38A']) {
+  const r = azar(semilla);
+  for (let i = 0; i < n; i++) destello(p, entre(r, x0, x1), entre(r, y0, y1), entre(r, 5, 14), colores[i % colores.length], entre(r, .5, 1));
+}
+
+/* ---------------- guirnalda que une las 6 láminas */
+(() => {
+  const g = el('g', {}, escena);
+  const pts = [];
+  for (let x = -60; x <= W + 60; x += 360) pts.push([x, 26 + (Math.round(x / 360) % 2) * 14]);
+  MK.guirnalda(g, pts, 60, { postes: false, paso: 34, cable: '#4A3A5E' });
+})();
+
+/* =====================================================================
+   1 · ¿Qué combo eres esta Navidad?
+   ===================================================================== */
+(() => {
+  const f = lam(fondo, 0), e = lam(escena, 0), fr = lam(frente, 0);
+  // rayos en los 4 colores de los empaques, con la luz del producto al centro
+  const px = 560, py = 1480;
+  const m = el('mask', { id: 'm-rayos' }, defs);
+  el('circle', { cx: px, cy: py, r: 1150, fill: 'url(#desvanece)' }, m);
+  const rayos = el('g', { mask: 'url(#m-rayos)', opacity: .7 }, f);
+  const cols = [C.naranjaClaro, C.moradoClaro, C.azulClaro, '#FFE29A'];
+  for (let i = 0, a = -86; a < 86; a += 10.75, i++) {
+    const a0 = (a - 90) * Math.PI / 180, a1 = (a + 5.4 - 90) * Math.PI / 180, R = 1300;
+    el('path', { d: `M${px},${py} L${px + Math.cos(a0) * R},${py + Math.sin(a0) * R} L${px + Math.cos(a1) * R},${py + Math.sin(a1) * R} Z`, fill: cols[i % 4] }, rayos);
+  }
+  el('ellipse', { cx: px, cy: 980, rx: 620, ry: 520, fill: 'url(#calida)' }, f);
+  el('ellipse', { cx: px, cy: 1000, rx: 380, ry: 340, fill: 'url(#calidaFuerte)', opacity: .7 }, f);
+  // crispetas lejanas y medias
+  const r = azar(11);
+  for (let k = 0; k < 26; k++) MK.crispetaEn(e, entre(r, 0, 1080), entre(r, 120, 1300), entre(r, 5, 10), entre(r, 0, 360), k, 'lejos');
+  crispetas(e, [[90, 560, 22, 20, 3, 'medio'], [990, 520, 26, -30, 6, 'medio'], [60, 870, 18, 10, 8, 'medio'], [1030, 790, 20, 60, 1, 'medio'],
+    [250, 720, 16, 0, 4, 'medio'], [860, 700, 18, 40, 9, 'medio']]);
+  // abanico: Película, Sal marina, Dulces & Saladas, Queso cheddar (cada uno sobre el anterior; los sellos quedan a la vista)
+  const R = 560, hh = 420;
+  [['pelicula', -30], ['sal', -10], ['dulces', 10], ['cheddar', 30]].forEach(([c, a]) => {
+    const t = a * Math.PI / 180;
+    empaque(fr, c, px + R * Math.sin(t), py - 30 - R * Math.cos(t), hh, a);
+  });
+  // crispetas cercanas alrededor del abanico
+  crispetas(fr, [[110, 700, 44, 20, 0], [990, 690, 48, -20, 2], [560, 668, 30, 50, 5], [250, 640, 24, 10, 7], [860, 630, 26, -40, 1],
+    [40, 1060, 40, 30, 9], [1050, 1010, 46, -10, 4]]);
+  MK.monton(fr, -20, 1100, 1370, 1.1, 21);
+  crispetas(fr, [[120, 1300, 70, 14, 6], [980, 1300, 80, -18, 3], [700, 1320, 54, 30, 8]]);
+  polvo(fr, 60, 620, 1020, 760, 12, 5);
+  // la de gorra morada al frente, señalando hacia la derecha (hacia el resto del carrusel)
+  MKP.personaje(fr, 250, 1330, .74, { expresion: 'guino', brazos: ['cintura', 'apunta'], piernas: 'paso' });
+})();
+
+/* =====================================================================
+   2 · El que dice "solo una" y se come seis  (naranja · Queso cheddar)
+   ===================================================================== */
+(() => {
+  const f = lam(fondo, 1), e = lam(escena, 1), fr = lam(frente, 1);
+  // pared de oficina: ventana grande con la tarde de Cali, y luz de lámpara
+  el('rect', { x: 0, y: 640, width: 1080, height: 710, fill: '#FBEBD3' }, f);
+  el('rect', { x: 0, y: 636, width: 1080, height: 8, fill: '#F1D9B8' }, f);
+  const vx = 560, vy = 660, vw = 460, vh = 330;
+  el('rect', { x: vx - 14, y: vy - 14, width: vw + 28, height: vh + 28, rx: 22, fill: '#F1D3AE' }, f);
+  const cv = el('clipPath', { id: 'c-ventana' }, defs);
+  el('rect', { x: 1080 + vx, y: vy, width: vw, height: vh, rx: 12 }, cv);
+  const ven = el('g', { 'clip-path': 'url(#c-ventana)', transform: 'translate(-1080 0)' }, f);
+  const vg = el('g', { transform: 'translate(1080 0)' }, ven);
+  el('rect', { x: vx, y: vy, width: vw, height: vh, fill: C.naranjaPalido }, vg);
+  el('circle', { cx: vx + 330, cy: vy + 120, r: 60, fill: '#FFC96B' }, vg);
+  el('circle', { cx: vx + 330, cy: vy + 120, r: 140, fill: 'url(#calida)' }, vg);
+  MK.relieve(vg, MK.perfil(vy + 230, [[vx + 80, 90, 220], [vx + 300, 70, 260]], 6, 4), vx, vx + vw, vy + vh, ['#F2B57E', '#F6C493', '#E9A56C']);
+  MK.cristoRey(vg, vx + 112, vy + 150, .5);
+  const rb = azar(3);
+  for (let x = vx; x < vx + vw;) { const w = entre(rb, 30, 60); MK.edificio(vg, x, w, vy + vh - entre(rb, 40, 110), vy + vh, { color: '#E59A5F', sombra: '#D98A4F', cornisa: '#EBAA73', apagada: '#E59A5F', azar: rb, ventanas: { w: 4, h: 6, gx: 9, gy: 11, prop: .25 } }); x += w + 4; }
+  el('rect', { x: vx + vw / 2 - 5, y: vy, width: 10, height: vh, fill: '#F1D3AE' }, f);
+  el('rect', { x: vx, y: vy + vh / 2 - 5, width: vw, height: 10, fill: '#F1D3AE' }, f);
+  el('ellipse', { cx: 430, cy: 930, rx: 560, ry: 360, fill: 'url(#calida)' }, f);
+  // cuadro en la pared
+  el('rect', { x: 92, y: 690, width: 170, height: 130, rx: 8, fill: '#E9C9A0' }, f);
+  el('rect', { x: 104, y: 702, width: 146, height: 106, rx: 4, fill: C.naranjaClaro }, f);
+  el('circle', { cx: 210, cy: 735, r: 18, fill: '#FFF4E2', opacity: .8 }, f);
+  el('path', { d: 'M104,808 L150,752 L184,790 L208,770 L250,808 Z', fill: '#F0A25E' }, f);
+
+  // escritorio
+  const top = 1084;
+  el('rect', { x: -10, y: top + 30, width: 1100, height: 260, fill: '#B86A33' }, e);
+  el('rect', { x: -10, y: top + 30, width: 1100, height: 16, fill: '#9E5626', opacity: .7 }, e);
+  [[60, 420], [620, 420]].forEach(([x, w]) => {
+    el('rect', { x, y: top + 80, width: w, height: 110, rx: 10, fill: '#C77A40' }, e);
+    el('rect', { x: x + w / 2 - 40, y: top + 126, width: 80, height: 14, rx: 7, fill: '#8A4A1E' }, e);
+  });
+  for (let k = 0; k < 9; k++) el('path', { d: `M-10,${top + 70 + k * 30} q270,${k % 2 ? 10 : -10} 540,0 t560,0`, stroke: '#A95F2C', 'stroke-width': 3, fill: 'none', opacity: .35 }, e);
+  el('rect', { x: -10, y: top, width: 1100, height: 34, rx: 6, fill: '#D98C4E' }, e);
+  el('rect', { x: -10, y: top, width: 1100, height: 8, rx: 4, fill: '#E9A86A' }, e);
+  // monitor con planilla
+  el('rect', { x: 170, y: top - 30, width: 140, height: 16, rx: 6, fill: '#3E3352' }, e);
+  el('rect', { x: 225, y: top - 110, width: 30, height: 90, fill: '#4A3E5E' }, e);
+  el('rect', { x: 50, y: top - 390, width: 380, height: 290, rx: 18, fill: '#3E3352' }, e);
+  el('rect', { x: 66, y: top - 374, width: 348, height: 250, rx: 8, fill: '#FFF8EE' }, e);
+  for (let i = 0; i < 7; i++) {
+    el('rect', { x: 86, y: top - 350 + i * 32, width: 120 - (i % 3) * 20, height: 12, rx: 6, fill: i === 0 ? C.naranja : '#E8DCCB' }, e);
+    el('rect', { x: 236, y: top - 350 + i * 32, width: 150, height: 12, rx: 6, fill: '#F1E7D9' }, e);
+  }
+  el('rect', { x: 236, y: top - 254, width: 96, height: 12, rx: 6, fill: C.naranjaClaro }, e);
+  // seis crispetas en fila que desaparecen una por una
+  const fila = [[250, 1], [345, .9], [440, .66], [535, .42], [630, .2], [722, 0]];
+  fila.forEach(([x, op], i) => {
+    const y = top - 34, r = 38;
+    el('ellipse', { cx: x, cy: top + 4, rx: 38 * (op * .7 + .3), ry: 7, fill: '#8A4A1E', opacity: .22 * op + .05 }, fr);
+    if (op > 0) MK.crispeta(fr, x, y, r, i * 41, [2, 5, 7, 0, 9, 3][i], { opacidad: op, filtro: 's-suave' });
+    if (op < 1) {
+      const rr = azar(30 + i), n = Math.round((1 - op) * 9) + 2;
+      for (let k = 0; k < n; k++) destello(fr, x + entre(rr, -46, 46), y - entre(rr, 10, 150) * (1.1 - op * .4), entre(rr, 5, 12), k % 2 ? '#FFC93C' : C.naranja, entre(rr, .45, .95));
+    }
+    if (op === 0) el('circle', { cx: x, cy: y, r: 36, fill: 'none', stroke: C.naranja, 'stroke-width': 3.5, 'stroke-dasharray': '3 10', 'stroke-linecap': 'round', opacity: .8 }, fr);
+  });
+  el('ellipse', { cx: 480, cy: top - 30, rx: 360, ry: 120, fill: 'url(#calida)' }, e);
+
+  // empaque y sello
+  el('ellipse', { cx: 905, cy: top + 6, rx: 150, ry: 16, fill: '#7A3E14', opacity: .22 }, fr);
+  empaque(fr, 'cheddar', 900, top - 216, 432, 4);
+  sello(fr, 640, 700, 98, '6', C.naranja, C.naranjaOsc, -10);
+  crispetas(fr, [[1040, 1020, 30, 20, 4], [820, 1060, 26, -10, 8]]);
+  polvo(fr, 700, 600, 1060, 1000, 8, 12, ['#FFC93C', '#FFFFFF']);
+  // la de gorra morada: sorprendida, con la mano en la mejilla, mirando la fila
+  MKP.personaje(fr, 112, top + 6, .5, { expresion: 'sorprendida', brazos: ['abajo', 'mejilla'] });
+})();
+
+/* =====================================================================
+   3 · El que siempre llega a la novena con algo  (morado · Dulces & Saladas)
+   ===================================================================== */
+(() => {
+  const f = lam(fondo, 2), e = lam(escena, 2), fr = lam(frente, 2);
+  // pared de sala, ventana de noche y luces navideñas
+  el('rect', { x: 0, y: 640, width: 1080, height: 710, fill: '#F7E6EE' }, f);
+  el('rect', { x: 0, y: 636, width: 1080, height: 8, fill: '#E8CFDD' }, f);
+  const vx = 80, vy = 690, vw = 300, vh = 300;
+  el('rect', { x: vx - 14, y: vy - 14, width: vw + 28, height: vh + 28, rx: 150, fill: '#E3C3D6' }, f);
+  el('path', { d: `M${vx},${vy + 150} A150,150 0 0 1 ${vx + vw},${vy + 150} L${vx + vw},${vy + vh} L${vx},${vy + vh} Z`, fill: '#3A2A62' }, f);
+  const cv = el('g', {}, f);
+  MK.estrellas(cv, vx + 20, vy + 20, vx + vw - 20, vy + vh - 60, 40, 8);
+  MK.luna(cv, vx + 210, vy + 90, 26);
+  el('path', { d: `M${vx},${vy + vh - 50} Q${vx + 90},${vy + vh - 90} ${vx + 170},${vy + vh - 60} T${vx + vw},${vy + vh - 70} L${vx + vw},${vy + vh} L${vx},${vy + vh} Z`, fill: '#2C2146' }, f);
+  for (let i = 0; i < 26; i++) el('rect', { x: vx + 8 + i * 11, y: vy + vh - 40 + (i * 7) % 26, width: 4, height: 4, fill: P.ventana, opacity: .8 }, f);
+  el('rect', { x: vx + vw / 2 - 5, y: vy, width: 10, height: vh, fill: '#E3C3D6' }, f);
+  el('ellipse', { cx: 600, cy: 960, rx: 620, ry: 380, fill: 'url(#calida)' }, f);
+  // estrella de papel morada en la pared
+  const est = el('g', { transform: 'translate(500 770) rotate(8) scale(.8)', filter: 'url(#s-suave)' }, f);
+  el('rect', { x: -1.5, y: -130, width: 3, height: 70, fill: '#6A2F7A' }, est);
+  const ptsE = []; for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, rr = i % 2 ? 26 : 62; ptsE.push(`${Math.cos(a) * rr},${Math.sin(a) * rr}`); }
+  el('polygon', { points: ptsE.join(' '), fill: C.morado }, est);
+  el('polygon', { points: ptsE.join(' '), fill: '#A963BA', transform: 'scale(.55) translate(-6 -6)' }, est);
+  el('circle', { r: 90, fill: 'url(#mk-luz)', opacity: .6 }, est);
+  // luces navideñas colgadas en la pared
+  MK.guirnalda(e, [[-20, 690], [540, 676], [1100, 700]], 90, { postes: false, paso: 30, cable: '#6A2F7A' });
+
+  // mesa de novena con mantel morado
+  const top = 1110;
+  el('path', { d: `M-20,${top} L1100,${top} L1100,1350 L-20,1350 Z`, fill: C.morado }, e);
+  el('rect', { x: -20, y: top, width: 1120, height: 16, fill: '#A963BA' }, e);
+  const fleco = []; for (let x = -20; x <= 1100; x += 40) fleco.push(`M${x},1290 q20,26 40,0`);
+  el('path', { d: `M-20,1290 ${fleco.map(s => s.replace(/^M[^ ]+ /, '')).join(' ')}`, fill: 'none' }, e);
+  for (let x = -20; x < 1100; x += 40) {
+    el('path', { d: `M${x},1270 q20,30 40,0`, fill: '#FFF4E2', opacity: .9 }, e);
+    el('circle', { cx: x + 20, cy: 1294, r: 5, fill: '#FFF4E2' }, e);
+  }
+  for (let x = 10; x < 1100; x += 80) for (let y = top + 50; y < 1260; y += 60) el('circle', { cx: x + ((y / 60) % 2) * 40, cy: y, r: 4, fill: '#A963BA', opacity: .8 }, e);
+  el('rect', { x: -20, y: top + 16, width: 1120, height: 20, fill: C.moradoOsc, opacity: .45 }, e);
+
+  // velitas (de alturas distintas) con su llama
+  [[430, 120, '#FFF4E2'], [468, 84, '#E1402B'], [502, 150, '#FFC93C'], [540, 96, '#FFF4E2'], [44, 110, '#FFC93C'], [80, 76, '#FFF4E2']].forEach(([x, h, c]) => {
+    el('rect', { x: x - 13, y: top - h, width: 26, height: h, rx: 5, fill: c }, e);
+    el('rect', { x: x + 3, y: top - h, width: 10, height: h, rx: 4, fill: '#000', opacity: .08 }, e);
+    el('path', { d: `M${x},${top - h - 2} l0,-8`, stroke: '#3A2A1C', 'stroke-width': 3 }, e);
+    el('circle', { cx: x, cy: top - h - 26, r: 70, fill: 'url(#llama)', opacity: .55 }, e);
+    el('path', { d: `M${x},${top - h - 46} C${x + 14},${top - h - 26} ${x + 12},${top - h - 8} ${x},${top - h - 6} C${x - 12},${top - h - 8} ${x - 14},${top - h - 26} ${x},${top - h - 46} Z`, fill: '#FFB43C' }, e);
+    el('path', { d: `M${x},${top - h - 32} C${x + 7},${top - h - 20} ${x + 6},${top - h - 10} ${x},${top - h - 9} C${x - 6},${top - h - 10} ${x - 7},${top - h - 20} ${x},${top - h - 32} Z`, fill: '#FFF1B8' }, e);
+  });
+  // plato de buñuelos y natilla
+  el('ellipse', { cx: 250, cy: top + 2, rx: 130, ry: 26, fill: '#E9DCEB' }, e);
+  el('ellipse', { cx: 250, cy: top - 4, rx: 118, ry: 20, fill: '#FFFFFF' }, e);
+  [[200, -30, 30], [256, -34, 32], [310, -28, 28], [228, -62, 28], [284, -64, 29], [256, -92, 26]].forEach(([x, dy, r]) => {
+    el('circle', { cx: x + 3, cy: top + dy + 4, r, fill: '#B8742E' }, e);
+    el('circle', { cx: x, cy: top + dy, r, fill: '#E0A04E' }, e);
+    el('circle', { cx: x - r * .3, cy: top + dy - r * .35, r: r * .32, fill: '#F2C27A' }, e);
+  });
+  [[150, 0], [350, 0]].forEach(([x]) => { el('rect', { x: x - 22, y: top - 28, width: 44, height: 22, rx: 4, fill: '#8A5A2E' }, e); el('rect', { x: x - 22, y: top - 28, width: 44, height: 7, rx: 3, fill: '#A87444' }, e); });
+
+  // crispetas flotando sobre la mesa (lo mágico)
+  el('ellipse', { cx: 700, cy: 860, rx: 420, ry: 220, fill: 'url(#calida)' }, e);
+  crispetas(e, [[600, 840, 22, 10, 1, 'medio'], [940, 900, 20, 40, 4, 'medio'], [380, 860, 18, -20, 6, 'medio'], [180, 820, 16, 0, 8, 'medio']]);
+  crispetas(fr, [[470, 880, 40, 16, 0], [700, 800, 46, -24, 3], [600, 960, 30, 50, 7], [330, 960, 34, 0, 9], [1030, 880, 26, 30, 5], [210, 930, 28, -40, 2]]);
+  polvo(fr, 150, 760, 1050, 1000, 16, 23);
+  // empaque y sello
+  el('ellipse', { cx: 740, cy: top + 4, rx: 130, ry: 14, fill: '#3E1A48', opacity: .3 }, fr);
+  empaque(fr, 'dulces', 740, top - 214, 440, -5);
+  sello(fr, 940, 690, 92, '13', C.morado, C.moradoOsc, 8);
+  // la de gorra morada llegando a la novena, con los brazos arriba
+  MKP.personaje(fr, 960, top + 4, .5, { expresion: 'emocionada', brazos: ['arriba', 'arriba'] });
+})();
+
+/* =====================================================================
+   4 · El que está lejos y manda antojo a casa  (azul · Sal marina)
+   ===================================================================== */
+(() => {
+  const f = lam(fondo, 3), e = lam(escena, 3), fr = lam(frente, 3);
+  const OX = 3240;
+  // mapa de Colombia: [lon, lat]
+  const borde = [[-77.37, 8.67], [-77.05, 8.2], [-76.88, 7.95], [-76.72, 8.15], [-76.45, 8.85], [-75.85, 9.4], [-75.6, 10.0], [-75.5, 10.45],
+    [-75.2, 10.8], [-74.85, 11.05], [-74.3, 11.0], [-74.15, 11.3], [-73.6, 11.27], [-72.9, 11.55], [-72.4, 11.85], [-71.95, 12.25], [-71.65, 12.45],
+    [-71.15, 12.1], [-71.32, 11.82], [-72.2, 11.1], [-72.5, 10.5], [-72.95, 9.85], [-73.05, 9.25], [-72.75, 8.7], [-72.45, 8.0], [-72.45, 7.45],
+    [-72.0, 7.05], [-71.2, 6.98], [-70.1, 6.95], [-69.4, 6.1], [-67.85, 6.3], [-67.45, 6.15], [-67.65, 5.4], [-67.85, 4.55], [-67.35, 3.5],
+    [-67.85, 2.8], [-67.2, 2.2], [-66.87, 1.22], [-67.6, 1.95], [-68.2, 1.75], [-69.4, 1.75], [-69.85, 1.15], [-69.4, 0.6], [-70.05, -0.15],
+    [-69.6, -1.1], [-69.4, -2.0], [-69.95, -4.2], [-70.3, -3.8], [-70.75, -3.8], [-71.7, -2.3], [-72.9, -2.45], [-73.6, -1.3], [-74.8, -0.2],
+    [-75.3, -0.1], [-76.4, 0.4], [-77.4, 0.82], [-78.1, 1.2], [-78.85, 1.45], [-78.6, 1.9], [-78.5, 2.55], [-77.9, 2.85], [-77.5, 3.4],
+    [-77.2, 3.9], [-77.45, 4.4], [-77.35, 5.5], [-77.5, 6.4], [-77.9, 7.2], [-77.75, 7.7], [-77.45, 8.1]];
+  const k = 43, mx = 70, my = 520;
+  const pr = ([lon, lat]) => [mx + (lon + 79) * k, my + (12.6 - lat) * k];
+  const xy = borde.map(pr);
+  const ciudades = { cali: [-76.53, 3.45], bogota: [-74.07, 4.71], medellin: [-75.57, 6.25], barranquilla: [-74.8, 10.96] };
+  const c = {}; for (const n in ciudades) c[n] = pr(ciudades[n]);
+  // mar: olitas azules alrededor del mapa
+  el('ellipse', { cx: 420, cy: 900, rx: 560, ry: 480, fill: 'url(#calida)', opacity: .7 }, f);
+  const ro = azar(4);
+  for (let i = 0; i < 26; i++) {
+    let x = entre(ro, 20, 1060), y = entre(ro, 560, 1330);
+    if (x > 120 && x < 700 && y > 580) { x = entre(ro, 0, 1) < .5 ? entre(ro, 10, 90) : entre(ro, 720, 1060); }
+    el('path', { d: `M${x},${y} q12,-10 24,0 t24,0`, stroke: C.azulClaro, 'stroke-width': 4, fill: 'none', 'stroke-linecap': 'round' }, f);
+  }
+  // tierra con relieve
+  const d = suavizar(xy);
+  el('path', { d, fill: '#9DBCE8', transform: 'translate(10 14)' }, f);
+  el('path', { d, fill: C.azulPalido }, f);
+  const cl = el('clipPath', { id: 'c-colombia' }, defs);
+  el('path', { d, transform: `translate(${OX} 0)` }, cl);
+  const tierra = el('g', { 'clip-path': 'url(#c-colombia)', transform: `translate(${-OX} 0)` }, f);
+  const tg = el('g', { transform: `translate(${OX} 0)` }, tierra);
+  // llanos y selva un poco más claros/oscuros
+  el('ellipse', { cx: pr([-70.5, 4.5])[0], cy: pr([-70.5, 4.5])[1], rx: 180, ry: 120, fill: '#E7EFFA' }, tg);
+  el('ellipse', { cx: pr([-71.5, -0.5])[0], cy: pr([-71.5, -0.5])[1], rx: 200, ry: 150, fill: '#CADDF5' }, tg);
+  // las tres cordilleras y la Sierra Nevada
+  const cordillera = (desde, hasta, n, tam, sem) => {
+    const r = azar(sem);
+    for (let i = 0; i <= n; i++) {
+      const t = i / n, [x, y] = pr([desde[0] + (hasta[0] - desde[0]) * t, desde[1] + (hasta[1] - desde[1]) * t]);
+      const s = tam * entre(r, .7, 1.15), xx = x + entre(r, -6, 6);
+      el('path', { d: `M${xx - s},${y + s * .5} L${xx},${y - s * .8} L${xx + s},${y + s * .5} Z`, fill: '#9DBCE8' }, tg);
+      el('path', { d: `M${xx},${y - s * .8} L${xx + s},${y + s * .5} L${xx + s * .2},${y + s * .5} Z`, fill: '#7FA6DD' }, tg);
+      el('path', { d: `M${xx},${y - s * .8} L${xx - s * .28},${y - s * .36} L${xx + s * .1},${y - s * .44} L${xx + s * .3},${y - s * .34} Z`, fill: '#FFFFFF', opacity: .85 }, tg);
+    }
+  };
+  cordillera([-77.6, 1.2], [-76.2, 7.2], 9, 15, 1);
+  cordillera([-76.7, 1.6], [-75.4, 7.6], 9, 17, 2);
+  cordillera([-76.2, 2.2], [-73.4, 6.8], 10, 16, 3);
+  cordillera([-73.4, 7.4], [-72.9, 9.7], 4, 13, 4);
+  cordillera([-74.0, 10.75], [-73.4, 10.95], 2, 15, 5);
+  // líneas punteadas desde Cali
+  const ruta = (a, b, curva) => {
+    const mxp = (a[0] + b[0]) / 2, myp = (a[1] + b[1]) / 2, dx = b[0] - a[0], dy = b[1] - a[1];
+    const q = [mxp - dy * curva, myp + dx * curva];
+    el('path', { d: `M${a[0]},${a[1]} Q${q[0]},${q[1]} ${b[0]},${b[1]}`, stroke: C.azul, 'stroke-width': 6, fill: 'none', 'stroke-dasharray': '2 14', 'stroke-linecap': 'round' }, e);
+  };
+  ruta(c.cali, c.bogota, -.35); ruta(c.cali, c.medellin, .3); ruta(c.cali, c.barranquilla, .22);
+  // pines: casita en cada destino, crispeta en Cali
+  const casita = (x, y) => {
+    const g = el('g', { transform: `translate(${x} ${y})`, filter: 'url(#s-suave)' }, fr);
+    el('path', { d: 'M0,26 C-16,6 -28,-6 -28,-24 A28,28 0 0 1 28,-24 C28,-6 16,6 0,26 Z', fill: C.azul, transform: 'translate(0 -30)' }, g);
+    el('path', { d: 'M-13,-50 L0,-62 L13,-50 L13,-38 L-13,-38 Z', fill: '#FFF4E2' }, g);
+    el('rect', { x: -4, y: -47, width: 8, height: 9, fill: C.azul }, g);
+    el('ellipse', { cx: 0, cy: 0, rx: 10, ry: 4, fill: '#17407E', opacity: .3 }, g);
+  };
+  casita(...c.bogota); casita(...c.medellin); casita(...c.barranquilla);
+  el('circle', { cx: c.cali[0], cy: c.cali[1], r: 46, fill: 'url(#calidaFuerte)' }, e);
+  el('circle', { cx: c.cali[0], cy: c.cali[1], r: 16, fill: C.tinta }, fr);
+  el('circle', { cx: c.cali[0], cy: c.cali[1], r: 7, fill: '#FFC93C' }, fr);
+  // nombres de las ciudades (HTML, para que la letra sea la de la marca)
+  const nombre = (id, [x, y], dx, dy) => { const n = $(id); n.style.left = (OX + x + dx) + 'px'; n.style.top = (y + dy) + 'px'; };
+  nombre('n-cali', c.cali, -88, -14); nombre('n-bogota', c.bogota, 22, -16); nombre('n-medellin', c.medellin, -150, -46); nombre('n-barranquilla', c.barranquilla, 26, -40);
+
+  // empaque de Sal marina volando con alas de mariposa amarilla
+  const ex = 830, ey = 850;
+  el('circle', { cx: ex, cy: ey, r: 300, fill: 'url(#calida)' }, e);
+  alas(fr, ex + 8, ey - 40, 140, 14, 1);
+  empaque(fr, 'sal', ex, ey, 350, 14);
+  polvo(fr, 620, 600, 1060, 1080, 12, 33, ['#FFC93C', '#FFFFFF', C.azulClaro]);
+  crispetas(fr, [[660, 1080, 30, 10, 2], [1030, 1000, 26, -30, 6], [1010, 600, 22, 40, 8, 'medio']]);
+  // la de gorra morada despide el antojo con un guiño
+  MKP.personaje(fr, 900, 1340, .48, { expresion: 'guino', brazos: ['saludo', 'cintura'] });
+  crispetas(fr, [[40, 1300, 40, 30, 4], [700, 1320, 50, -10, 1]]);
+})();
+
+/* =====================================================================
+   5 · Y los sabores… los escoges tú  (negro + mantequilla · De película)
+   ===================================================================== */
+(() => {
+  const f = lam(fondo, 4), e = lam(escena, 4), fr = lam(frente, 4);
+  const g = el('linearGradient', { id: 'g-cine', x1: 0, y1: 0, x2: 0, y2: 1 }, defs);
+  [[0, '#2A1E3A'], [.55, '#1C1528'], [1, '#120D1A']].forEach(([o, col]) => el('stop', { offset: o, 'stop-color': col }, g));
+  el('rect', { x: 0, y: 0, width: 1080, height: 1350, fill: 'url(#g-cine)' }, f);
+  // telón rojo a los lados
+  [[0, 1], [1080, -1]].forEach(([x, s]) => {
+    const t = el('g', { transform: `translate(${x} 0) scale(${s} 1)` }, f);
+    el('path', { d: 'M0,0 L120,0 Q90,400 140,700 Q70,1000 110,1350 L0,1350 Z', fill: '#8E1F2A' }, t);
+    for (let i = 0; i < 4; i++) el('path', { d: `M${18 + i * 26},0 Q${8 + i * 22},500 ${30 + i * 24},1350`, stroke: '#6E1520', 'stroke-width': 8, fill: 'none', opacity: .7 }, t);
+    el('path', { d: 'M0,0 L120,0 Q90,400 140,700', stroke: '#B8323C', 'stroke-width': 6, fill: 'none', opacity: .6 }, t);
+  });
+  el('ellipse', { cx: 540, cy: 790, rx: 620, ry: 460, fill: 'url(#calida)', opacity: .5 }, f);
+  // marquesina con bombillos
+  const bx = 70, by = 540, bw = 940, bh = 540;
+  el('rect', { x: bx - 18, y: by - 18, width: bw + 36, height: bh + 36, rx: 30, fill: '#0C0912' }, e);
+  el('rect', { x: bx, y: by, width: bw, height: bh, rx: 18, fill: '#1A1424' }, e);
+  const foco = (x, y, k) => {
+    el('circle', { cx: x, cy: y, r: 22, fill: 'url(#mk-luz)' }, e);
+    el('circle', { cx: x, cy: y, r: 7.5, fill: k % 3 === 0 ? '#FFFFFF' : C.mantequilla }, e);
+  };
+  let kk = 0;
+  for (let x = bx + 8; x <= bx + bw - 8; x += 34) { foco(x, by - 9, kk++); foco(x, by + bh + 9, kk++); }
+  for (let y = by + 26; y <= by + bh - 20; y += 34) { foco(bx - 9, y, kk++); foco(bx + bw + 9, y, kk++); }
+  // cartelera: 4 afiches iluminados
+  const orden = ['dulces', 'cheddar', 'sal', 'pelicula'];
+  const fw = 206, fh = 386, gap = (bw - 40 - fw * 4) / 3;
+  orden.forEach((c, i) => {
+    const x = bx + 20 + i * (fw + gap), y = by + 26;
+    el('rect', { x: x - 6, y: y - 6, width: fw + 12, height: fh + 12, rx: 10, fill: '#3A2C1C' }, e);
+    el('rect', { x, y, width: fw, height: fh, rx: 6, fill: '#FFF1CF' }, e);
+    el('ellipse', { cx: x + fw / 2, cy: y + fh / 2, rx: fw * .62, ry: fh * .55, fill: 'url(#calidaFuerte)' }, e);
+    empaque(fr, c, x + fw / 2, y + fh / 2 + 4, 350, 0, 's-suave');
+  });
+  // franja de texto de la marquesina
+  el('rect', { x: bx + 20, y: by + bh - 104, width: bw - 40, height: 64, rx: 10, fill: '#0F0B16' }, e);
+  // lo mágico: crispetas que saltan con la luz del cine
+  el('ellipse', { cx: 540, cy: 1250, rx: 520, ry: 180, fill: 'url(#calida)', opacity: .7 }, e);
+  MK.monton(fr, 140, 420, 1372, 1.1, 51);
+  MK.monton(fr, 660, 960, 1372, 1.1, 52);
+  crispetas(fr, [[160, 1170, 40, 10, 3], [920, 1160, 44, -20, 6], [310, 1200, 28, 40, 9], [780, 1210, 30, 0, 1], [60, 1260, 54, 20, 7], [1030, 1250, 58, -14, 0]]);
+  polvo(fr, 120, 1130, 960, 1280, 12, 44, ['#FFD66B', '#FFFFFF']);
+  // la de gorra morada, feliz con el chasquido de "tú escoges"
+  MKP.personaje(fr, 540, 1350, .5, { expresion: 'guino', brazos: ['cintura', 'chasquido'] });
+})();
+
+/* =====================================================================
+   6 · Arma tu combo en 1 minuto  (crema · celular con WhatsApp)
+   ===================================================================== */
+(() => {
+  const f = lam(fondo, 5), e = lam(escena, 5), fr = lam(frente, 5);
+  el('ellipse', { cx: 800, cy: 760, rx: 420, ry: 420, fill: 'url(#calida)' }, f);
+  // celular ilustrado
+  const cx = 800, cy = 760, pw = 330, ph = 640, giro = 6;
+  const tel = el('g', { transform: `rotate(${giro} ${cx} ${cy})` }, fr);
+  el('rect', { x: cx - pw / 2, y: cy - ph / 2, width: pw, height: ph, rx: 46, fill: '#2A1E44', filter: 'url(#s-empaque)' }, tel);
+  el('rect', { x: cx - pw / 2 + 4, y: cy - ph / 2 + 4, width: pw - 8, height: ph - 8, rx: 43, fill: 'none', stroke: '#4A3A6E', 'stroke-width': 3 }, tel);
+  const sx = cx - pw / 2 + 14, sy = cy - ph / 2 + 14, sw = pw - 28, sh = ph - 28;
+  el('rect', { x: sx, y: sy, width: sw, height: sh, rx: 34, fill: '#FFF8EE' }, tel);
+  el('rect', { x: cx - 44, y: sy + 10, width: 88, height: 22, rx: 11, fill: '#2A1E44' }, tel);
+  // pantalla: logo, combos, sabores y el botón verde
+  el('image', { href: '../kit-ilustracion/marca/macondo-tropical-foods.png', x: cx - 44, y: sy + 46, width: 88, height: 77 }, tel);
+  const tarjeta = (y, n, col) => {
+    el('rect', { x: sx + 18, y, width: sw - 36, height: 84, rx: 16, fill: '#FFFFFF', stroke: col, 'stroke-width': 3 }, tel);
+    const r = azar(n);
+    const fila = n > 7 ? 7 : n, dy = n > 7 ? 30 : 0;
+    for (let i = 0; i < n; i++) MK.crispeta(tel, sx + 46 + (i % fila) * 29, y + 42 - dy / 2 + Math.floor(i / fila) * dy, 13, entre(r, 0, 360), i);
+    el('circle', { cx: sx + sw - 44, cy: y + 42, r: 16, fill: col }, tel);
+    el('path', { d: `M${sx + sw - 52},${y + 42} l6,7 l11,-13`, stroke: '#fff', 'stroke-width': 4, fill: 'none', 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }, tel);
+  };
+  tarjeta(sy + 140, 6, C.naranja);
+  tarjeta(sy + 240, 13, C.morado);
+  [C.morado, C.naranja, C.azul, '#17121F'].forEach((col, i) => {
+    el('circle', { cx: sx + 58 + i * 64, cy: sy + 380, r: 22, fill: col }, tel);
+    if (i === 3) el('circle', { cx: sx + 58 + i * 64, cy: sy + 380, r: 9, fill: C.mantequilla }, tel);
+  });
+  el('rect', { x: sx + 18, y: sy + 418, width: sw - 36, height: 12, rx: 6, fill: '#EFE3D2' }, tel);
+  el('rect', { x: sx + 18, y: sy + 440, width: sw - 110, height: 12, rx: 6, fill: '#EFE3D2' }, tel);
+  // botón verde de WhatsApp (logo real)
+  el('ellipse', { cx, cy: sy + 520, rx: 190, ry: 90, fill: 'url(#pantalla)' }, tel);
+  el('rect', { x: sx + 18, y: sy + 480, width: sw - 36, height: 88, rx: 44, fill: '#25D366', filter: 'url(#s-suave)' }, tel);
+  el('image', { href: 'assets/whatsapp.png', x: cx - 30, y: sy + 494, width: 60, height: 60 }, tel);
+  // destellos: el pedido sale listo
+  polvo(fr, 600, 360, 1060, 1120, 14, 61, ['#FFC93C', '#25D366', '#FFFFFF']);
+  crispetas(fr, [[1010, 470, 40, 20, 2], [1030, 1040, 46, -20, 5], [610, 420, 26, 40, 8, 'medio'], [990, 760, 24, 0, 3, 'medio']]);
+  crispetas(fr, [[60, 1050, 44, 10, 6], [40, 880, 26, -30, 9, 'medio']]);
+  // la de gorra morada con el pulgar arriba al lado del celular
+  MKP.personaje(fr, 470, 1086, .56, { expresion: 'guino', brazos: ['cintura', 'pulgar'], piernas: 'paso' });
+})();
+
+/* ---------------- legibilidad: ninguna crispeta se cruza con las letras */
+function despejarTextos(margen = 14) {
+  const cajas = [];
+  document.querySelectorAll('.t, .p, .pill, .paso, .url, .firma, .nombre, .marquesina').forEach(n => {
+    const r = document.createRange(); r.selectNodeContents(n);
+    const rects = n.matches('.pill, .firma, .nombre') ? [n.getBoundingClientRect()] : [...r.getClientRects()];
+    rects.forEach(b => b.width && cajas.push([b.left - margen, b.top - margen, b.right + margen, b.bottom + margen]));
+  });
+  let quitadas = 0;
+  document.querySelectorAll('[data-crispeta]').forEach(c => {
+    if (c.closest('g[transform^="rotate(6"]')) return;     // las del celular son parte de la pantalla
+    const b = c.getBoundingClientRect();
+    if (cajas.some(([x0, y0, x1, y1]) => b.right > x0 && b.left < x1 && b.bottom > y0 && b.top < y1)) { c.remove(); quitadas++; }
+  });
+  // ninguna crispeta del frente se pone encima de un empaque (sellos y logo siempre a la vista)
+  const emp = [...document.querySelectorAll('[data-empaque]')].map(im => {
+    const b = im.getBoundingClientRect();
+    return { cx: b.left + b.width / 2, cy: b.top + b.height / 2, w: +im.dataset.w, h: +im.dataset.h, a: -im.dataset.giro * Math.PI / 180, nodo: im };
+  });
+  frente.querySelectorAll('[data-crispeta]').forEach(c => {
+    if (c.closest('g[transform^="rotate(6"]')) return;
+    const b = c.getBoundingClientRect(), x = b.left + b.width / 2, y = b.top + b.height / 2, rr = b.width * .4;
+    if (emp.some(e => {
+      if (!(e.nodo.compareDocumentPosition(c) & Node.DOCUMENT_POSITION_FOLLOWING)) return false;   // solo las que van encima
+      const dx = x - e.cx, dy = y - e.cy, u = dx * Math.cos(e.a) - dy * Math.sin(e.a), v = dx * Math.sin(e.a) + dy * Math.cos(e.a);
+      return Math.abs(u) < e.w / 2 + rr && Math.abs(v) < e.h / 2 + rr;
+    })) { c.remove(); quitadas++; }
+  });
+  document.documentElement.dataset.despejadas = quitadas;
+}
+document.fonts.ready.then(() => despejarTextos());
+
+if (location.search.includes('guias')) for (let i = 1; i < 6; i++) {
+  const c = document.createElement('div');
+  c.style.cssText = `left:${i * 1080}px;top:0;bottom:0;border-left:2px dashed #0ff;z-index:99`;
+  $('lienzo').appendChild(c);
+}
+</script>
+</body>
+</html>

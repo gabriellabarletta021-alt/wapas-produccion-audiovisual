@@ -12,7 +12,7 @@
        sabor: 'protagonista' | 'parche',
        vista: 'frente' | 'perfil' | 'espalda',
        expresion: 'feliz' | 'emocionada' | 'guino' | 'sorprendida' | 'segura',
-       brazos: ['abajo' | 'saludo' | 'arriba' | 'cintura' | 'pulgar' | 'mejilla', ...],   // [izquierdo, derecho] del personaje en pantalla
+       brazos: ['abajo' | 'saludo' | 'arriba' | 'cintura' | 'pulgar' | 'mejilla' | 'senala' | 'apunta' | ...],   // [izquierdo, derecho] del personaje en pantalla
        piernas: 'quieta' | 'paso',
      });
    (x, y) es el punto entre los pies, sobre el suelo. A escala 1 mide ≈ 420 px de alto.
@@ -262,7 +262,7 @@
     abajo: [[-24, 46], [-26, 92]], saludo: [[-46, -16], [-52, -92]], arriba: [[-30, -48], [-22, -108]],
     cintura: [[-40, 34], [10, 60]], pulgar: [[-40, 34], [-20, -6]], mejilla: [[-14, 56], [66, -4]],
     chasquido: [[-56, 0], [-40, -70]], senala: [[-40, 40], [-64, 110]], menton: [[-10, 60], [56, 20]], surf: [[-60, -6], [-118, -24]],
-    gafas: [[-20, 20], [70, -150]],
+    gafas: [[-20, 20], [70, -150]], apunta: [[-62, 8], [-124, -4]],   // apunta: brazo estirado hacia afuera, índice extendido
   };
   function brazo(g, S, lado, pose, vista) {
     const izq = lado === 'izq';
@@ -284,7 +284,7 @@
       el('rect', { x: -20, y: 4, width: 40, height: 14, rx: 7, fill: S.extremidadSombra, opacity: .55 }, hp);
       el('rect', { x: -7, y: -44, width: 15, height: 34, rx: 7.5, fill: S.extremidad }, hp);
       el('rect', { x: 1, y: -42, width: 6, height: 28, rx: 3, fill: S.extremidadSombra, opacity: .45 }, hp);
-    } else if (pose === 'senala') {
+    } else if (pose === 'senala' || pose === 'apunta') {
       el('ellipse', { cx: 6, cy: 0, rx: 19, ry: 17, fill: S.extremidad }, h);
       el('rect', { x: 10, y: -6, width: 34, height: 13, rx: 6.5, fill: S.extremidad }, h);
       el('ellipse', { cx: 10, cy: 6, rx: 11, ry: 7, fill: S.extremidadSombra, opacity: .5 }, h);
