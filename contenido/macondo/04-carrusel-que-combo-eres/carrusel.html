@@ -125,6 +125,11 @@ function sombra(id, dx, dy, sd, op, color = '#5A3318') {
   el('feDropShadow', { dx, dy, stdDeviation: sd, 'flood-color': color, 'flood-opacity': op }, f);
 }
 sombra('s-empaque', 10, 18, 16, .34);
+(() => {
+  const f = el('filter', { id: 'mascara', x: 0, y: 0, width: 1, height: 1 }, fd);
+  el('feFlood', { 'flood-color': '#FF00FF', result: 'm' }, f);
+  el('feComposite', { in: 'm', in2: 'SourceAlpha', operator: 'in' }, f);
+})();
 sombra('s-suave', 4, 8, 7, .26);
 sombra('s-noche', 0, 14, 18, .55, '#000');
 
@@ -142,8 +147,8 @@ function empaque(p, cual, cx, cy, h, giro = 0, filtro = 's-empaque') {
     transform: `rotate(${giro} ${cx} ${cy})`, filter: `url(#${filtro})`, 'data-empaque': cual, 'data-w': w, 'data-h': h, 'data-giro': giro }, p);
 }
 function destello(p, x, y, r, color = '#FFC93C', op = 1) {
-  const k = r * .24;
-  el('path', { d: `M${x},${y - r} Q${x + k},${y - k} ${x + r},${y} Q${x + k},${y + k} ${x},${y + r} Q${x - k},${y + k} ${x - r},${y} Q${x - k},${y - k} ${x},${y - r} Z`, fill: color, opacity: op }, p);
+  el('circle', { cx: x, cy: y, r: r * 1.9, fill: 'url(#mk-luz)', opacity: op * .7 }, p);
+  el('circle', { cx: x, cy: y, r: r * .38, fill: color, opacity: op * .85 }, p);
 }
 // sello dentado con un número grande
 function sello(p, x, y, r, numero, color, oscuro, giro = -8, texto = 'crispetas') {
@@ -196,7 +201,8 @@ function suavizar(pts, cerrado = true) {    // Catmull-Rom → curvas
 const crispetas = (p, lista) => lista.forEach(([x, y, r, g, v, pl = 'cerca']) => MK.crispetaEn(p, x, y, r, g, v, pl));
 function polvo(p, x0, y0, x1, y1, n, semilla, colores = ['#FFC93C', '#FFFFFF', '#FFE38A']) {
   const r = azar(semilla);
-  for (let i = 0; i < n; i++) destello(p, entre(r, x0, x1), entre(r, y0, y1), entre(r, 5, 14), colores[i % colores.length], entre(r, .5, 1));
+  const m = Math.ceil(n * .6);
+  for (let i = 0; i < m; i++) destello(p, entre(r, x0, x1), entre(r, y0, y1), entre(r, 4, 13) * (r() < .2 ? 1.8 : 1), colores[i % colores.length], entre(r, .35, .9));
 }
 
 /* ---------------- guirnalda que une las 6 láminas */
@@ -296,6 +302,16 @@ function polvo(p, x0, y0, x1, y1, n, semilla, colores = ['#FFC93C', '#FFFFFF', '
     el('rect', { x: 236, y: top - 350 + i * 32, width: 150, height: 12, rx: 6, fill: '#F1E7D9' }, e);
   }
   el('rect', { x: 236, y: top - 254, width: 96, height: 12, rx: 6, fill: C.naranjaClaro }, e);
+  // post-its pegados al monitor, vaso de lápices y una matica
+  [[392, top - 384, 8, '#FFE27A'], [404, top - 330, -6, '#FFB3C7'], [36, top - 372, -10, '#B8E3D2']].forEach(([x, y, g, col]) => {
+    const n = el('g', { transform: `rotate(${g} ${x + 26} ${y + 26})`, filter: 'url(#s-suave)' }, e);
+    el('rect', { x, y, width: 54, height: 52, rx: 2, fill: col }, n);
+    el('path', { d: `M${x + 8},${y + 18} q10,-4 20,0 t18,0 M${x + 8},${y + 30} q8,-3 16,0`, stroke: '#6A5A7E', 'stroke-width': 2.2, fill: 'none', opacity: .6, 'stroke-linecap': 'round' }, n);
+  });
+  const lap = el('g', {}, e);
+  [[-12, '#E1402B'], [6, '#2A1E44'], [16, '#FFC93C']].forEach(([g, col], i) => el('rect', { x: 460 + i * 10, y: top - 150, width: 9, height: 100, rx: 3, fill: col, transform: `rotate(${g} ${464 + i * 10} ${top - 60})` }, lap));
+  el('path', { d: `M448,${top - 74} L500,${top - 74} L496,${top - 2} L452,${top - 2} Z`, fill: '#5B8FD8' }, lap);
+  el('path', { d: `M448,${top - 74} L500,${top - 74} L499,${top - 62} L449,${top - 62} Z`, fill: '#7FAAE6' }, lap);
   // seis crispetas en fila que desaparecen una por una
   const fila = [[250, 1], [345, .9], [440, .66], [535, .42], [630, .2], [722, 0]];
   fila.forEach(([x, op], i) => {
@@ -304,7 +320,11 @@ function polvo(p, x0, y0, x1, y1, n, semilla, colores = ['#FFC93C', '#FFFFFF', '
     if (op > 0) MK.crispeta(fr, x, y, r, i * 41, [2, 5, 7, 0, 9, 3][i], { opacidad: op, filtro: 's-suave' });
     if (op < 1) {
       const rr = azar(30 + i), n = Math.round((1 - op) * 9) + 2;
-      for (let k = 0; k < n; k++) destello(fr, x + entre(rr, -46, 46), y - entre(rr, 10, 150) * (1.1 - op * .4), entre(rr, 5, 12), k % 2 ? '#FFC93C' : C.naranja, entre(rr, .45, .95));
+      for (let k = 0; k < n; k++) {
+        const mx = x + entre(rr, -40, 40), my = y - entre(rr, 6, 130) * (1.1 - op * .4), mr = entre(rr, 3, 7.5);
+        if (k % 3 === 0) destello(fr, mx, my, mr * 1.4, '#FFE7A6', entre(rr, .5, .9));
+        else { el('circle', { cx: mx + mr * .2, cy: my + mr * .25, r: mr, fill: P.caramelo, opacity: entre(rr, .5, .9) }, fr); el('circle', { cx: mx, cy: my, r: mr * .9, fill: P.crema, opacity: entre(rr, .55, .95) }, fr); }
+      }
     }
     if (op === 0) el('circle', { cx: x, cy: y, r: 36, fill: 'none', stroke: C.naranja, 'stroke-width': 3.5, 'stroke-dasharray': '3 10', 'stroke-linecap': 'round', opacity: .8 }, fr);
   });
@@ -423,15 +443,15 @@ function polvo(p, x0, y0, x1, y1, n, semilla, colores = ['#FFC93C', '#FFFFFF', '
   }
   // tierra con relieve
   const d = suavizar(xy);
-  el('path', { d, fill: '#9DBCE8', transform: 'translate(10 14)' }, f);
-  el('path', { d, fill: C.azulPalido }, f);
+  el('path', { d, fill: '#86A9E0', transform: 'translate(10 14)' }, f);
+  el('path', { d, fill: '#C4D9F5' }, f);
   const cl = el('clipPath', { id: 'c-colombia' }, defs);
   el('path', { d, transform: `translate(${OX} 0)` }, cl);
   const tierra = el('g', { 'clip-path': 'url(#c-colombia)', transform: `translate(${-OX} 0)` }, f);
   const tg = el('g', { transform: `translate(${OX} 0)` }, tierra);
   // llanos y selva un poco más claros/oscuros
-  el('ellipse', { cx: pr([-70.5, 4.5])[0], cy: pr([-70.5, 4.5])[1], rx: 180, ry: 120, fill: '#E7EFFA' }, tg);
-  el('ellipse', { cx: pr([-71.5, -0.5])[0], cy: pr([-71.5, -0.5])[1], rx: 200, ry: 150, fill: '#CADDF5' }, tg);
+  el('ellipse', { cx: pr([-70.5, 4.5])[0], cy: pr([-70.5, 4.5])[1], rx: 180, ry: 120, fill: '#B9D1F2' }, tg);
+  el('ellipse', { cx: pr([-71.5, -0.5])[0], cy: pr([-71.5, -0.5])[1], rx: 200, ry: 150, fill: '#ADC8EF' }, tg);
   // las tres cordilleras y la Sierra Nevada
   const cordillera = (desde, hasta, n, tam, sem) => {
     const r = azar(sem);
@@ -547,7 +567,7 @@ function polvo(p, x0, y0, x1, y1, n, semilla, colores = ['#FFC93C', '#FFFFFF', '
   el('rect', { x: sx, y: sy, width: sw, height: sh, rx: 34, fill: '#FFF8EE' }, tel);
   el('rect', { x: cx - 44, y: sy + 10, width: 88, height: 22, rx: 11, fill: '#2A1E44' }, tel);
   // pantalla: logo, combos, sabores y el botón verde
-  el('image', { href: '../kit-ilustracion/marca/macondo-tropical-foods.png', x: cx - 44, y: sy + 46, width: 88, height: 77 }, tel);
+  el('image', { href: '../kit-ilustracion/marca/macondo-tropical-foods.png', x: cx - 44, y: sy + 46, width: 88, height: 77, 'data-nitido': 1 }, tel);
   const tarjeta = (y, n, col) => {
     el('rect', { x: sx + 18, y, width: sw - 36, height: 84, rx: 16, fill: '#FFFFFF', stroke: col, 'stroke-width': 3 }, tel);
     const r = azar(n);
@@ -567,7 +587,7 @@ function polvo(p, x0, y0, x1, y1, n, semilla, colores = ['#FFC93C', '#FFFFFF', '
   // botón verde de WhatsApp (logo real)
   el('ellipse', { cx, cy: sy + 520, rx: 190, ry: 90, fill: 'url(#pantalla)' }, tel);
   el('rect', { x: sx + 18, y: sy + 480, width: sw - 36, height: 88, rx: 44, fill: '#25D366', filter: 'url(#s-suave)' }, tel);
-  el('image', { href: 'assets/whatsapp.png', x: cx - 30, y: sy + 494, width: 60, height: 60 }, tel);
+  el('image', { href: 'assets/whatsapp.png', x: cx - 30, y: sy + 494, width: 60, height: 60, 'data-nitido': 1 }, tel);
   // destellos: el pedido sale listo
   polvo(fr, 600, 360, 1060, 1120, 14, 61, ['#FFC93C', '#25D366', '#FFFFFF']);
   crispetas(fr, [[1010, 470, 40, 20, 2], [1030, 1040, 46, -20, 5], [610, 420, 26, 40, 8, 'medio'], [990, 760, 24, 0, 3, 'medio']]);
@@ -575,6 +595,34 @@ function polvo(p, x0, y0, x1, y1, n, semilla, colores = ['#FFC93C', '#FFFFFF', '
   // la de gorra morada con el pulgar arriba al lado del celular
   MKP.personaje(fr, 470, 1086, .56, { expresion: 'guino', brazos: ['cintura', 'pulgar'], piernas: 'paso' });
 })();
+
+/* ---------------- acabado "animado": cada objeto toma volumen con la misma luz (arriba a la izquierda)
+   Se activa con ?acabado=animado. Los empaques, logos, brillos y fondos completos no se tocan. */
+function acabadoAnimado() {
+  const f = el('filter', { id: 'volumen', x: '-8%', y: '-8%', width: '116%', height: '116%', 'color-interpolation-filters': 'sRGB' }, fd);
+  el('feGaussianBlur', { in: 'SourceAlpha', stdDeviation: 7, result: 'alto' }, f);
+  const d = el('feDiffuseLighting', { in: 'alto', surfaceScale: 5, diffuseConstant: 1, 'lighting-color': '#FFF6E8', result: 'luz' }, f);
+  el('feDistantLight', { azimuth: 228, elevation: 58 }, d);
+  el('feComposite', { in: 'SourceGraphic', in2: 'luz', operator: 'arithmetic', k1: 1.18, k2: 0, k3: 0, k4: 0, result: 'sombreado' }, f);
+  const sp = el('feSpecularLighting', { in: 'alto', surfaceScale: 5, specularConstant: .55, specularExponent: 60, 'lighting-color': '#FFFFFF', result: 'brillo' }, f);
+  el('feDistantLight', { azimuth: 228, elevation: 58 }, sp);
+  el('feComposite', { in: 'brillo', in2: 'SourceAlpha', operator: 'in', result: 'brilloIn' }, f);
+  el('feComposite', { in: 'sombreado', in2: 'brilloIn', operator: 'arithmetic', k1: 0, k2: 1, k3: .3, k4: 0, result: 'v' }, f);
+  el('feComposite', { in: 'v', in2: 'SourceAlpha', operator: 'in' }, f);
+  let n = 0;
+  [fondo, escena, frente].forEach(capa => capa.querySelectorAll(':scope > g[clip-path] > *').forEach(c => {
+    if (['defs', 'clipPath', 'mask', 'image', 'text', 'filter'].includes(c.tagName) || c.dataset.empaque || c.querySelector('image')) return;
+    if ((c.getAttribute('fill') || '').startsWith('url(') || c.getAttribute('mask')) return;
+    const b = c.getBBox();
+    if (b.width * b.height > .45 * 1080 * 1350 || b.width < 6 || b.height < 6) return;
+    if (c.getAttribute('filter') || /scale\(-/.test(c.getAttribute('transform') || '')) { const w = el('g', { filter: 'url(#volumen)' }); c.parentNode.insertBefore(w, c); w.appendChild(c); }
+    else c.setAttribute('filter', 'url(#volumen)');
+    n++;
+  }));
+  document.documentElement.dataset.volumen = n;
+}
+const acabado = new URLSearchParams(location.search).get('acabado');
+if (acabado === 'animado' || acabado === 'mixto') acabadoAnimado();
 
 /* ---------------- legibilidad: ninguna crispeta se cruza con las letras */
 function despejarTextos(margen = 14) {
