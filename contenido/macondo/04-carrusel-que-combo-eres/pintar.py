@@ -32,7 +32,7 @@ modo = sys.argv[6] if len(sys.argv) > 6 else 'pintado'
 limpia_p = sys.argv[7] if len(sys.argv) > 7 else None
 K = {   # intensidades de cada paso según el acabado
     'pintado': dict(pulso=1.5, linea=.17, manchas=(.012, .010, .012), pincel=.012, pigmento=.004, brillo=.22, sombra=.045, calido=.016, papel=(.009, .006, .004), vineta=.05),
-    'mixto': dict(pulso=1.0, linea=.11, manchas=(.008, .007, .010), pincel=.008, pigmento=.003, brillo=.26, sombra=.05, calido=.018, papel=(.008, .005, .003), vineta=.05),
+    'mixto': dict(pulso=.25, linea=.07, manchas=(.008, .007, .010), pincel=.008, pigmento=.003, brillo=.26, sombra=.05, calido=.018, papel=(.008, .005, .003), vineta=.05),
     'animado': dict(pulso=0, linea=.05, manchas=(.005, .004, .008), pincel=0, pigmento=.002, brillo=.28, sombra=.05, calido=.02, papel=(.007, .004, .003), vineta=.05),
 }[modo]
 rng = np.random.default_rng(int(semilla))

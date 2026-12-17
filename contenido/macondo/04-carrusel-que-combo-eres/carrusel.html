@@ -65,15 +65,15 @@
   <div class="t mk-titular" style="left:2230px;top:150px;width:940px;font-size:112px">El que siempre llega a la <span class="s">novena</span> con algo.</div>
   <div class="p" style="left:2230px;top:500px;width:920px"><b>Combo Parche</b> · 13 crispetas · Envío gratis a Cali, Bogotá, Medellín y Barranquilla.</div>
   <!-- 4 -->
-  <div class="t mk-titular" style="left:3310px;top:150px;width:940px;font-size:112px">El que está <span class="s">lejos</span> y manda antojo a casa.</div>
-  <div class="p" style="left:3310px;top:400px;width:900px"><b>Combo Parche</b> con envío gratis a Bogotá, Medellín y Barranquilla. Un regalo que sí se comen.</div>
+  <div class="t mk-titular" style="left:3310px;top:140px;width:940px;font-size:112px;line-height:1.1">El que está <span class="s" style="font-size:1.24em">lejos</span> y manda antojo a casa.</div>
+  <div class="p" style="left:3310px;top:410px;width:930px"><b>Combo Parche</b> con envío gratis a Bogotá, Medellín y Barranquilla. Para que en Navidad se sientan más cerca.</div>
   <div class="nombre cali" id="n-cali">Cali</div>
   <div class="nombre" id="n-bogota">Bogotá</div>
   <div class="nombre" id="n-medellin">Medellín</div>
   <div class="nombre" id="n-barranquilla">Barranquilla</div>
   <!-- 5 -->
   <div class="t mk-titular oscuro" style="left:4320px;top:150px;width:1080px;text-align:center;font-size:120px">Y los sabores…<br>los <span class="s">escoges tú.</span></div>
-  <div class="marquesina" style="left:4320px;top:993px">Dulces &amp; Saladas · Queso cheddar · Sal marina · De película</div>
+  <div class="marquesina" style="left:4320px;top:993px">Dulces &amp; Saladas · Sal marina · De película</div>
   <!-- 6 -->
   <div class="t mk-titular" style="left:5400px;top:150px;width:1080px;text-align:center;font-size:120px">Arma tu combo en<br><span class="s">1 minuto.</span></div>
   <div class="paso" style="left:5460px;top:500px;width:560px"><b>1.</b><span>Entra al link del perfil</span></div>
@@ -135,7 +135,6 @@ sombra('s-noche', 0, 14, 18, .55, '#000');
 
 /* ---------------- piezas comunes */
 const EMP = {   // [archivo, ancho/alto]
-  cheddar: ['assets/queso-cheddar.png', 418 / 640],
   dulces: ['assets/dulces-y-saladas.png', 819 / 1354],
   sal: ['assets/sal-marina.png', 272 / 451],
   pelicula: ['assets/de-pelicula.png', 415 / 640],
@@ -161,7 +160,7 @@ function sello(p, x, y, r, numero, color, oscuro, giro = -8, texto = 'crispetas'
   el('polygon', { points: pts.join(' '), fill: color }, g);
   el('circle', { r: r * .8, fill: 'none', stroke: '#FFF4E2', 'stroke-width': 3, 'stroke-dasharray': '2 9', 'stroke-linecap': 'round', opacity: .9 }, g);
   el('circle', { cx: -r * .05, cy: -r * .08, r: r * .7, fill: '#fff', opacity: .08 }, g);
-  const t = el('text', { x: 0, y: r * .3, 'text-anchor': 'middle', fill: '#FFF4E2',
+  const t = el('text', { x: 0, y: r * .3, 'text-anchor': 'middle', fill: oscuro || '#FFF4E2',
     style: `font-family:Fraunces;font-weight:700;font-size:${r * (String(numero).length > 1 ? 1.02 : 1.2)}px;letter-spacing:-.04em;font-variation-settings:"opsz" 144,"SOFT" 100,"WONK" 1` }, g);
   t.textContent = numero;
   const s = el('text', { x: 0, y: r * .6, 'text-anchor': 'middle', fill: '#FFF4E2',
@@ -219,14 +218,14 @@ function polvo(p, x0, y0, x1, y1, n, semilla, colores = ['#FFC93C', '#FFFFFF', '
 (() => {
   const f = lam(fondo, 0), e = lam(escena, 0), fr = lam(frente, 0);
   // rayos en los 4 colores de los empaques, con la luz del producto al centro
-  const px = 560, py = 1480;
+  const px = 600, py = 1480;
   const m = el('mask', { id: 'm-rayos' }, defs);
   el('circle', { cx: px, cy: py, r: 1150, fill: 'url(#desvanece)' }, m);
   const rayos = el('g', { mask: 'url(#m-rayos)', opacity: .7 }, f);
-  const cols = [C.naranjaClaro, C.moradoClaro, C.azulClaro, '#FFE29A'];
+  const cols = [C.moradoClaro, C.azulClaro, '#FFE29A'];
   for (let i = 0, a = -86; a < 86; a += 10.75, i++) {
     const a0 = (a - 90) * Math.PI / 180, a1 = (a + 5.4 - 90) * Math.PI / 180, R = 1300;
-    el('path', { d: `M${px},${py} L${px + Math.cos(a0) * R},${py + Math.sin(a0) * R} L${px + Math.cos(a1) * R},${py + Math.sin(a1) * R} Z`, fill: cols[i % 4] }, rayos);
+    el('path', { d: `M${px},${py} L${px + Math.cos(a0) * R},${py + Math.sin(a0) * R} L${px + Math.cos(a1) * R},${py + Math.sin(a1) * R} Z`, fill: cols[i % 3] }, rayos);
   }
   el('ellipse', { cx: px, cy: 980, rx: 620, ry: 520, fill: 'url(#calida)' }, f);
   el('ellipse', { cx: px, cy: 1000, rx: 380, ry: 340, fill: 'url(#calidaFuerte)', opacity: .7 }, f);
@@ -235,9 +234,9 @@ function polvo(p, x0, y0, x1, y1, n, semilla, colores = ['#FFC93C', '#FFFFFF', '
   for (let k = 0; k < 26; k++) MK.crispetaEn(e, entre(r, 0, 1080), entre(r, 120, 1300), entre(r, 5, 10), entre(r, 0, 360), k, 'lejos');
   crispetas(e, [[90, 560, 22, 20, 3, 'medio'], [990, 520, 26, -30, 6, 'medio'], [60, 870, 18, 10, 8, 'medio'], [1030, 790, 20, 60, 1, 'medio'],
     [250, 720, 16, 0, 4, 'medio'], [860, 700, 18, 40, 9, 'medio']]);
-  // abanico: Película, Sal marina, Dulces & Saladas, Queso cheddar (cada uno sobre el anterior; los sellos quedan a la vista)
-  const R = 560, hh = 420;
-  [['pelicula', -30], ['sal', -10], ['dulces', 10], ['cheddar', 30]].forEach(([c, a]) => {
+  // abanico: Película, Sal marina, Dulces & Saladas (cada uno sobre el anterior; los sellos quedan a la vista)
+  const R = 560, hh = 440;
+  [['pelicula', -22], ['sal', 0], ['dulces', 22]].forEach(([c, a]) => {
     const t = a * Math.PI / 180;
     empaque(fr, c, px + R * Math.sin(t), py - 30 - R * Math.cos(t), hh, a);
   });
@@ -252,7 +251,7 @@ function polvo(p, x0, y0, x1, y1, n, semilla, colores = ['#FFC93C', '#FFFFFF', '
 })();
 
 /* =====================================================================
-   2 · El que dice "solo una" y se come seis  (naranja · Queso cheddar)
+   2 · El que dice "solo una" y se come seis  (negro + mantequilla · De película)
    ===================================================================== */
 (() => {
   const f = lam(fondo, 1), e = lam(escena, 1), fr = lam(frente, 1);
@@ -298,7 +297,7 @@ function polvo(p, x0, y0, x1, y1, n, semilla, colores = ['#FFC93C', '#FFFFFF', '
   el('rect', { x: 50, y: top - 390, width: 380, height: 290, rx: 18, fill: '#3E3352' }, e);
   el('rect', { x: 66, y: top - 374, width: 348, height: 250, rx: 8, fill: '#FFF8EE' }, e);
   for (let i = 0; i < 7; i++) {
-    el('rect', { x: 86, y: top - 350 + i * 32, width: 120 - (i % 3) * 20, height: 12, rx: 6, fill: i === 0 ? C.naranja : '#E8DCCB' }, e);
+    el('rect', { x: 86, y: top - 350 + i * 32, width: 120 - (i % 3) * 20, height: 12, rx: 6, fill: i === 0 ? '#E0A92E' : '#E8DCCB' }, e);
     el('rect', { x: 236, y: top - 350 + i * 32, width: 150, height: 12, rx: 6, fill: '#F1E7D9' }, e);
   }
   el('rect', { x: 236, y: top - 254, width: 96, height: 12, rx: 6, fill: C.naranjaClaro }, e);
@@ -326,14 +325,14 @@ function polvo(p, x0, y0, x1, y1, n, semilla, colores = ['#FFC93C', '#FFFFFF', '
         else { el('circle', { cx: mx + mr * .2, cy: my + mr * .25, r: mr, fill: P.caramelo, opacity: entre(rr, .5, .9) }, fr); el('circle', { cx: mx, cy: my, r: mr * .9, fill: P.crema, opacity: entre(rr, .55, .95) }, fr); }
       }
     }
-    if (op === 0) el('circle', { cx: x, cy: y, r: 36, fill: 'none', stroke: C.naranja, 'stroke-width': 3.5, 'stroke-dasharray': '3 10', 'stroke-linecap': 'round', opacity: .8 }, fr);
+    if (op === 0) el('circle', { cx: x, cy: y, r: 36, fill: 'none', stroke: '#C9962A', 'stroke-width': 3.5, 'stroke-dasharray': '3 10', 'stroke-linecap': 'round', opacity: .8 }, fr);
   });
   el('ellipse', { cx: 480, cy: top - 30, rx: 360, ry: 120, fill: 'url(#calida)' }, e);
 
   // empaque y sello
   el('ellipse', { cx: 905, cy: top + 6, rx: 150, ry: 16, fill: '#7A3E14', opacity: .22 }, fr);
-  empaque(fr, 'cheddar', 900, top - 216, 432, 4);
-  sello(fr, 640, 700, 98, '6', C.naranja, C.naranjaOsc, -10);
+  empaque(fr, 'pelicula', 900, top - 216, 432, 4);
+  sello(fr, 640, 700, 98, '6', '#1E1828', C.mantequilla, -10);
   crispetas(fr, [[1040, 1020, 30, 20, 4], [820, 1060, 26, -10, 8]]);
   polvo(fr, 700, 600, 1060, 1000, 8, 12, ['#FFC93C', '#FFFFFF']);
   // la de gorra morada: sorprendida, con la mano en la mejilla, mirando la fila
@@ -408,7 +407,7 @@ function polvo(p, x0, y0, x1, y1, n, semilla, colores = ['#FFC93C', '#FFFFFF', '
   // empaque y sello
   el('ellipse', { cx: 740, cy: top + 4, rx: 130, ry: 14, fill: '#3E1A48', opacity: .3 }, fr);
   empaque(fr, 'dulces', 740, top - 214, 440, -5);
-  sello(fr, 940, 690, 92, '13', C.morado, C.moradoOsc, 8);
+  sello(fr, 940, 690, 92, '13', C.morado, '#FFF4E2', 8);
   // la de gorra morada llegando a la novena, con los brazos arriba
   MKP.personaje(fr, 960, top + 4, .5, { expresion: 'emocionada', brazos: ['arriba', 'arriba'] });
 })();
@@ -428,7 +427,7 @@ function polvo(p, x0, y0, x1, y1, n, semilla, colores = ['#FFC93C', '#FFFFFF', '
     [-69.6, -1.1], [-69.4, -2.0], [-69.95, -4.2], [-70.3, -3.8], [-70.75, -3.8], [-71.7, -2.3], [-72.9, -2.45], [-73.6, -1.3], [-74.8, -0.2],
     [-75.3, -0.1], [-76.4, 0.4], [-77.4, 0.82], [-78.1, 1.2], [-78.85, 1.45], [-78.6, 1.9], [-78.5, 2.55], [-77.9, 2.85], [-77.5, 3.4],
     [-77.2, 3.9], [-77.45, 4.4], [-77.35, 5.5], [-77.5, 6.4], [-77.9, 7.2], [-77.75, 7.7], [-77.45, 8.1]];
-  const k = 43, mx = 70, my = 520;
+  const k = 43, mx = 70, my = 548;
   const pr = ([lon, lat]) => [mx + (lon + 79) * k, my + (12.6 - lat) * k];
   const xy = borde.map(pr);
   const ciudades = { cali: [-76.53, 3.45], bogota: [-74.07, 4.71], medellin: [-75.57, 6.25], barranquilla: [-74.8, 10.96] };
@@ -530,9 +529,9 @@ function polvo(p, x0, y0, x1, y1, n, semilla, colores = ['#FFC93C', '#FFFFFF', '
   let kk = 0;
   for (let x = bx + 8; x <= bx + bw - 8; x += 34) { foco(x, by - 9, kk++); foco(x, by + bh + 9, kk++); }
   for (let y = by + 26; y <= by + bh - 20; y += 34) { foco(bx - 9, y, kk++); foco(bx + bw + 9, y, kk++); }
-  // cartelera: 4 afiches iluminados
-  const orden = ['dulces', 'cheddar', 'sal', 'pelicula'];
-  const fw = 206, fh = 386, gap = (bw - 40 - fw * 4) / 3;
+  // cartelera: 3 afiches iluminados
+  const orden = ['dulces', 'sal', 'pelicula'];
+  const fw = 256, fh = 386, gap = (bw - 40 - fw * orden.length) / (orden.length - 1);
   orden.forEach((c, i) => {
     const x = bx + 20 + i * (fw + gap), y = by + 26;
     el('rect', { x: x - 6, y: y - 6, width: fw + 12, height: fh + 12, rx: 10, fill: '#3A2C1C' }, e);
@@ -576,11 +575,11 @@ function polvo(p, x0, y0, x1, y1, n, semilla, colores = ['#FFC93C', '#FFFFFF', '
     el('circle', { cx: sx + sw - 44, cy: y + 42, r: 16, fill: col }, tel);
     el('path', { d: `M${sx + sw - 52},${y + 42} l6,7 l11,-13`, stroke: '#fff', 'stroke-width': 4, fill: 'none', 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }, tel);
   };
-  tarjeta(sy + 140, 6, C.naranja);
+  tarjeta(sy + 140, 6, '#E1402B');
   tarjeta(sy + 240, 13, C.morado);
-  [C.morado, C.naranja, C.azul, '#17121F'].forEach((col, i) => {
-    el('circle', { cx: sx + 58 + i * 64, cy: sy + 380, r: 22, fill: col }, tel);
-    if (i === 3) el('circle', { cx: sx + 58 + i * 64, cy: sy + 380, r: 9, fill: C.mantequilla }, tel);
+  [C.morado, C.azul, '#17121F'].forEach((col, i) => {
+    el('circle', { cx: sx + 90 + i * 64, cy: sy + 380, r: 22, fill: col }, tel);
+    if (i === 2) el('circle', { cx: sx + 90 + i * 64, cy: sy + 380, r: 9, fill: C.mantequilla }, tel);
   });
   el('rect', { x: sx + 18, y: sy + 418, width: sw - 36, height: 12, rx: 6, fill: '#EFE3D2' }, tel);
   el('rect', { x: sx + 18, y: sy + 440, width: sw - 110, height: 12, rx: 6, fill: '#EFE3D2' }, tel);
@@ -601,10 +600,10 @@ function polvo(p, x0, y0, x1, y1, n, semilla, colores = ['#FFC93C', '#FFFFFF', '
 function acabadoAnimado() {
   const f = el('filter', { id: 'volumen', x: '-8%', y: '-8%', width: '116%', height: '116%', 'color-interpolation-filters': 'sRGB' }, fd);
   el('feGaussianBlur', { in: 'SourceAlpha', stdDeviation: 7, result: 'alto' }, f);
-  const d = el('feDiffuseLighting', { in: 'alto', surfaceScale: 5, diffuseConstant: 1, 'lighting-color': '#FFF6E8', result: 'luz' }, f);
+  const d = el('feDiffuseLighting', { in: 'alto', surfaceScale: 3.4, diffuseConstant: 1, 'lighting-color': '#FFF6E8', result: 'luz' }, f);
   el('feDistantLight', { azimuth: 228, elevation: 58 }, d);
   el('feComposite', { in: 'SourceGraphic', in2: 'luz', operator: 'arithmetic', k1: 1.18, k2: 0, k3: 0, k4: 0, result: 'sombreado' }, f);
-  const sp = el('feSpecularLighting', { in: 'alto', surfaceScale: 5, specularConstant: .55, specularExponent: 60, 'lighting-color': '#FFFFFF', result: 'brillo' }, f);
+  const sp = el('feSpecularLighting', { in: 'alto', surfaceScale: 3.4, specularConstant: .45, specularExponent: 60, 'lighting-color': '#FFFFFF', result: 'brillo' }, f);
   el('feDistantLight', { azimuth: 228, elevation: 58 }, sp);
   el('feComposite', { in: 'brillo', in2: 'SourceAlpha', operator: 'in', result: 'brilloIn' }, f);
   el('feComposite', { in: 'sombreado', in2: 'brilloIn', operator: 'arithmetic', k1: 0, k2: 1, k3: .3, k4: 0, result: 'v' }, f);
