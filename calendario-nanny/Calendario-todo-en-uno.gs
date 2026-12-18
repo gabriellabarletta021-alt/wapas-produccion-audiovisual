@@ -252,35 +252,45 @@ const PAGE_HTML = `<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Calendario</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #f6f5f2;
-    --surface: #ffffff;
-    --ink: #1f2328;
-    --muted: #6b6f76;
-    --line: #e4e2dd;
-    --family: #2f6fb3;
-    --family-soft: #e3eefa;
-    --nanny: #c2410c;
-    --nanny-soft: #fdeadf;
-    --focus: #1f2328;
+    --bg: #f4ead9;
+    --surface: #fffaf1;
+    --ink: #3b2416;
+    --muted: #7a5c47;
+    --line: #e8d6bb;
+    --family: #b23a26;
+    --family-soft: #f8ddd3;
+    --family-ink: #7a2213;
+    --nanny: #c58a1a;
+    --nanny-soft: #f9e8c2;
+    --nanny-ink: #6b4506;
+    --brown: #6b3e22;
+    --focus: #3b2416;
     --radius: 12px;
     --shadow: 0 1px 2px rgba(0,0,0,.06), 0 4px 16px rgba(0,0,0,.06);
   }
   * { box-sizing: border-box; }
   html, body { margin: 0; padding: 0; }
   body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    background: var(--bg); color: var(--ink); font-size: 16px; line-height: 1.4;
+    font-family: Nunito, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%237a4a2a' stroke-opacity='.09' stroke-width='2'%3E%3Cpath d='M48 14 L82 48 L48 82 L14 48 Z'/%3E%3Cpath d='M48 30 L66 48 L48 66 L30 48 Z'/%3E%3C/g%3E%3Cg fill='%23b23a26' fill-opacity='.07'%3E%3Cpath d='M48 42 L54 48 L48 54 L42 48 Z'/%3E%3Cpath d='M0 0 L8 0 L0 8 Z'/%3E%3Cpath d='M96 0 L96 8 L88 0 Z'/%3E%3Cpath d='M0 96 L0 88 L8 96 Z'/%3E%3Cpath d='M96 96 L88 96 L96 88 Z'/%3E%3C/g%3E%3C/svg%3E") repeat; color: var(--ink); font-size: 16px; line-height: 1.4;
     -webkit-font-smoothing: antialiased;
   }
   button, input, textarea, select { font: inherit; color: inherit; }
   button { cursor: pointer; }
   :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
-  .wrap { max-width: 960px; margin: 0 auto; padding: 16px 16px 96px; }
+  .band { height: 16px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='16' viewBox='0 0 48 16'%3E%3Crect width='48' height='16' fill='%236b3e22'/%3E%3Cpath d='M0 16 L8 4 L16 16 Z' fill='%23b23a26'/%3E%3Cpath d='M16 16 L24 4 L32 16 Z' fill='%23d9a23a'/%3E%3Cpath d='M32 16 L40 4 L48 16 Z' fill='%23b23a26'/%3E%3Cpath d='M20 16 L24 10 L28 16 Z' fill='%236b3e22'/%3E%3Cpath d='M4 16 L8 10 L12 16 Z' fill='%23f3e3c8'/%3E%3Cpath d='M36 16 L40 10 L44 16 Z' fill='%23f3e3c8'/%3E%3C/svg%3E") repeat-x; background-size: 48px 16px; }
+  .band.bottom { position: fixed; left: 0; right: 0; bottom: 0; height: 8px; background-size: 24px 8px; z-index: 5; }
+  .babies { display: flex; gap: 4px; align-items: flex-end; flex: none; }
+  .babies svg { display: block; }
+  .title-row { display: flex; align-items: center; gap: 10px; flex: 1 1 auto; min-width: 0; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 18px 16px 104px; }
 
   header { display: flex; align-items: center; gap: 8px; margin-bottom: 16px; flex-wrap: wrap; }
-  header h1 { font-size: 20px; margin: 0; flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  header .title-row h1 { font-size: 24px; font-weight: 800; letter-spacing: -.01em; margin: 0; flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .chip {
     display: inline-flex; align-items: center; gap: 6px; height: 36px; padding: 0 12px;
     border: 1px solid var(--line); background: var(--surface); border-radius: 999px; font-size: 14px;
@@ -292,8 +302,9 @@ const PAGE_HTML = `<!DOCTYPE html>
   .layout { display: grid; gap: 16px; }
   @media (min-width: 860px) { .layout { grid-template-columns: 1.4fr 1fr; align-items: start; } }
 
-  .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
+  .card { background: var(--surface); border: 1px solid var(--line); overflow: hidden; border-radius: var(--radius); box-shadow: var(--shadow); }
 
+  .card.cal::before { content: ""; display: block; height: 6px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='16' viewBox='0 0 48 16'%3E%3Crect width='48' height='16' fill='%236b3e22'/%3E%3Cpath d='M0 16 L8 4 L16 16 Z' fill='%23b23a26'/%3E%3Cpath d='M16 16 L24 4 L32 16 Z' fill='%23d9a23a'/%3E%3Cpath d='M32 16 L40 4 L48 16 Z' fill='%23b23a26'/%3E%3Cpath d='M20 16 L24 10 L28 16 Z' fill='%236b3e22'/%3E%3Cpath d='M4 16 L8 10 L12 16 Z' fill='%23f3e3c8'/%3E%3Cpath d='M36 16 L40 10 L44 16 Z' fill='%23f3e3c8'/%3E%3C/svg%3E") repeat-x; background-size: 18px 6px; }
   .month-head { display: flex; align-items: center; gap: 8px; padding: 12px 12px 8px; }
   .month-head h2 { margin: 0; font-size: 18px; flex: 1; }
   .icon-btn {
@@ -312,9 +323,9 @@ const PAGE_HTML = `<!DOCTYPE html>
     display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center; min-width: 0;
   }
   .day .num { font-size: 15px; width: 30px; height: 30px; display: grid; place-items: center; border-radius: 50%; }
-  .day.other .num { color: #b5b7bb; }
-  .day.today .num { background: var(--ink); color: #fff; font-weight: 600; }
-  .day.selected { background: #efede8; }
+  .day.other .num { color: #c4ad93; }
+  .day.today .num { background: var(--family); color: #fff; font-weight: 600; }
+  .day.selected { background: #f1e0c4; }
   .day .marks { display: flex; gap: 3px; flex-wrap: wrap; justify-content: center; min-height: 8px; }
   .day .marks .dot { width: 7px; height: 7px; }
   .day .pills { display: none; width: 100%; flex-direction: column; gap: 2px; }
@@ -324,8 +335,8 @@ const PAGE_HTML = `<!DOCTYPE html>
     .day .marks { display: none; }
     .day .pills { display: flex; }
     .pill { font-size: 11px; line-height: 1.3; padding: 2px 4px; border-radius: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-align: left; }
-    .pill.family { background: var(--family-soft); color: #1d4a7a; }
-    .pill.nanny { background: var(--nanny-soft); color: #8a2e08; }
+    .pill.family { background: var(--family-soft); color: var(--family-ink); }
+    .pill.nanny { background: var(--nanny-soft); color: var(--nanny-ink); }
     .more { font-size: 11px; color: var(--muted); }
   }
 
@@ -337,7 +348,7 @@ const PAGE_HTML = `<!DOCTYPE html>
     width: 100%; display: flex; gap: 10px; text-align: left; border: 0; background: transparent;
     padding: 10px 8px; border-radius: 10px; align-items: flex-start;
   }
-  .ev:hover { background: #f4f3ef; }
+  .ev:hover { background: #f7ead6; }
   .ev .bar { width: 4px; align-self: stretch; border-radius: 4px; flex: none; }
   .ev .bar.family { background: var(--family); }
   .ev .bar.nanny { background: var(--nanny); }
@@ -346,19 +357,19 @@ const PAGE_HTML = `<!DOCTYPE html>
   .ev .meta { font-size: 13px; color: var(--muted); }
   .ev .notes { font-size: 13px; color: var(--muted); margin-top: 2px; white-space: pre-wrap; word-wrap: break-word; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
   .tag { display: inline-block; font-size: 12px; padding: 1px 8px; border-radius: 999px; margin-top: 4px; }
-  .tag.family { background: var(--family-soft); color: #1d4a7a; }
-  .tag.nanny { background: var(--nanny-soft); color: #8a2e08; }
-  .empty { padding: 8px 16px 16px; color: var(--muted); font-size: 14px; }
+  .tag.family { background: var(--family-soft); color: var(--family-ink); }
+  .tag.nanny { background: var(--nanny-soft); color: var(--nanny-ink); }
+  .empty { display: flex; align-items: center; gap: 10px; padding: 8px 16px 16px; color: var(--muted); font-size: 14px; }
   .empty button { margin-top: 8px; }
 
   .fab {
-    position: fixed; right: 20px; bottom: calc(20px + env(safe-area-inset-bottom)); height: 56px; padding: 0 22px;
-    border-radius: 28px; border: 0; background: var(--ink); color: #fff; font-weight: 600; font-size: 16px;
+    position: fixed; right: 20px; bottom: calc(24px + env(safe-area-inset-bottom)); height: 56px; padding: 0 22px;
+    border-radius: 28px; border: 0; background: var(--brown); color: #fff; font-weight: 600; font-size: 16px;
     box-shadow: 0 6px 20px rgba(0,0,0,.2); display: inline-flex; align-items: center; gap: 8px;
   }
   .fab span { font-size: 22px; line-height: 1; }
 
-  .primary { height: 44px; padding: 0 18px; border-radius: 10px; border: 0; background: var(--ink); color: #fff; font-weight: 600; }
+  .primary { height: 44px; padding: 0 18px; border-radius: 10px; border: 0; background: var(--brown); color: #fff; font-weight: 600; }
   .danger { height: 44px; padding: 0 16px; border-radius: 10px; border: 1px solid #e7c2c2; background: #fff; color: #a11d1d; font-weight: 600; }
   .ghost { height: 44px; padding: 0 16px; border-radius: 10px; border: 1px solid var(--line); background: #fff; }
 
@@ -372,7 +383,8 @@ const PAGE_HTML = `<!DOCTYPE html>
     animation: up .18s ease-out;
   }
   @media (min-width: 640px) { .sheet { border-radius: 16px; } }
-  .sheet h2 { margin: 0 0 16px; font-size: 20px; }
+  .sheet h2 { margin: 0 0 16px; font-size: 22px; font-weight: 800; }
+  .sheet .hero-baby { display: flex; justify-content: center; margin: -4px 0 10px; }
   .sheet p.hint { margin: -8px 0 16px; color: var(--muted); font-size: 14px; }
   @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
   @keyframes up { from { transform: translateY(16px); opacity: .6; } to { transform: none; opacity: 1; } }
@@ -392,12 +404,12 @@ const PAGE_HTML = `<!DOCTYPE html>
   .check input { width: 20px; height: 20px; }
   .seg { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
   .seg button {
-    height: 48px; border-radius: 10px; border: 1px solid #cfccc5; background: #fff; display: inline-flex;
-    align-items: center; justify-content: center; gap: 8px; font-weight: 600; padding: 0 8px; min-width: 0;
+    height: 48px; border-radius: 10px; border: 1px solid #cfccc5; background: var(--surface); display: inline-flex;
+    align-items: center; justify-content: center; gap: 8px; font-weight: 700; padding: 0 8px; min-width: 0;
   }
   .seg button span.name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .seg button[aria-pressed=true].family { border-color: var(--family); background: var(--family-soft); color: #1d4a7a; }
-  .seg button[aria-pressed=true].nanny { border-color: var(--nanny); background: var(--nanny-soft); color: #8a2e08; }
+  .seg button[aria-pressed=true].family { border-color: var(--family); background: var(--family-soft); color: var(--family-ink); }
+  .seg button[aria-pressed=true].nanny { border-color: var(--nanny); background: var(--nanny-soft); color: var(--nanny-ink); }
   .actions { display: flex; gap: 10px; margin-top: 18px; flex-wrap: wrap; }
   .actions .spacer { flex: 1; }
   .stack { display: grid; gap: 10px; }
@@ -409,17 +421,22 @@ const PAGE_HTML = `<!DOCTYPE html>
     display: none; max-width: calc(100% - 32px);
   }
   .toast.show { display: block; }
-  .banner { background: #fff7d6; border: 1px solid #efdf9c; color: #5c4a00; padding: 8px 12px; border-radius: 10px; font-size: 13px; margin-bottom: 12px; }
+  .banner { background: #fdf1d2; border: 1px solid #ecd49a; color: #5c4306; padding: 8px 12px; border-radius: 10px; font-size: 13px; margin-bottom: 12px; }
   .loading { padding: 40px 16px; text-align: center; color: var(--muted); }
   .sync { font-size: 12px; color: var(--muted); text-align: right; padding: 0 12px 10px; }
   .hidden { display: none !important; }
 </style>
 </head>
 <body>
+<div class="band" aria-hidden="true"></div>
+<div class="band bottom" aria-hidden="true"></div>
 <div class="wrap">
   <div id="demoBanner" class="banner hidden" data-t="demo"></div>
   <header>
-    <h1 id="appTitle"></h1>
+    <div class="title-row">
+      <span class="babies" aria-hidden="true"><svg width="40" height="37" viewBox="0 0 48 44" aria-hidden="true"><circle cx="11" cy="11" r="8" fill="#8a5432"/><circle cx="37" cy="11" r="8" fill="#8a5432"/><circle cx="11" cy="11" r="4" fill="#e9b98f"/><circle cx="37" cy="11" r="4" fill="#e9b98f"/><circle cx="24" cy="25" r="17" fill="#a0653d"/><ellipse cx="24" cy="31" rx="8" ry="6.5" fill="#f1cfa8"/><circle cx="18" cy="22" r="2" fill="#3b2416"/><circle cx="30" cy="22" r="2" fill="#3b2416"/><ellipse cx="24" cy="28.5" rx="2.6" ry="2" fill="#3b2416"/><path d="M21.5 33 Q24 35 26.5 33" stroke="#3b2416" stroke-width="1.4" fill="none" stroke-linecap="round"/><circle cx="14" cy="29" r="2.4" fill="#e7967f" opacity=".6"/><circle cx="34" cy="29" r="2.4" fill="#e7967f" opacity=".6"/></svg><svg width="20" height="29" viewBox="0 0 30 44" aria-hidden="true"><circle cx="15" cy="12" r="11" fill="#d9a23a"/><path d="M4.5 9 H25.5 M4 15 H26" stroke="#b23a26" stroke-width="2.6"/><circle cx="15" cy="12" r="11" fill="none" stroke="#6b3e22" stroke-width="1.5"/><rect x="12.5" y="22" width="5" height="12" rx="2.5" fill="#b23a26"/><circle cx="15" cy="38" r="4.5" fill="none" stroke="#6b3e22" stroke-width="2.4"/></svg><svg width="16" height="29" viewBox="0 0 24 44" aria-hidden="true"><path d="M9 3 Q12 -1 15 3 L15 7 L9 7 Z" fill="#e7a98f"/><rect x="5" y="7" width="14" height="5" rx="1.5" fill="#b23a26"/><rect x="4" y="12" width="16" height="29" rx="5" fill="#fff7e8" stroke="#6b3e22" stroke-width="1.6"/><rect x="5.5" y="25" width="13" height="14.5" rx="3.5" fill="#f3dca7"/><path d="M14 17 H18 M14 22 H18 M14 27 H18" stroke="#6b3e22" stroke-width="1.4" stroke-linecap="round"/></svg></span>
+      <h1 id="appTitle"></h1>
+    </div>
     <button class="chip" id="langBtn" type="button" aria-label="Language / Idioma"></button>
     <button class="chip" id="meBtn" type="button"><span class="dot" id="meDot"></span><span id="meName"></span></button>
   </header>
@@ -427,7 +444,7 @@ const PAGE_HTML = `<!DOCTYPE html>
   <div id="loading" class="loading" data-t="loading"></div>
 
   <div id="app" class="layout hidden">
-    <section class="card" aria-labelledby="monthTitle">
+    <section class="card cal" aria-labelledby="monthTitle">
       <div class="month-head">
         <button class="icon-btn" id="prevBtn" type="button" aria-label="‹">‹</button>
         <h2 id="monthTitle"></h2>
@@ -528,6 +545,7 @@ const PAGE_HTML = `<!DOCTYPE html>
 <!-- ¿Quién eres? -->
 <div class="overlay" id="meOverlay" role="dialog" aria-modal="true" aria-labelledby="meTitle">
   <div class="sheet">
+    <div class="hero-baby" aria-hidden="true"><svg width="72" height="66" viewBox="0 0 48 44" aria-hidden="true"><circle cx="11" cy="11" r="8" fill="#8a5432"/><circle cx="37" cy="11" r="8" fill="#8a5432"/><circle cx="11" cy="11" r="4" fill="#e9b98f"/><circle cx="37" cy="11" r="4" fill="#e9b98f"/><circle cx="24" cy="25" r="17" fill="#a0653d"/><ellipse cx="24" cy="31" rx="8" ry="6.5" fill="#f1cfa8"/><circle cx="18" cy="22" r="2" fill="#3b2416"/><circle cx="30" cy="22" r="2" fill="#3b2416"/><ellipse cx="24" cy="28.5" rx="2.6" ry="2" fill="#3b2416"/><path d="M21.5 33 Q24 35 26.5 33" stroke="#3b2416" stroke-width="1.4" fill="none" stroke-linecap="round"/><circle cx="14" cy="29" r="2.4" fill="#e7967f" opacity=".6"/><circle cx="34" cy="29" r="2.4" fill="#e7967f" opacity=".6"/></svg></div>
     <h2 id="meTitle" data-t="whoAreYou"></h2>
     <p class="hint" data-t="whoHint"></p>
     <div class="seg" id="meSeg">
@@ -592,6 +610,8 @@ const PAGE_HTML = `<!DOCTYPE html>
       demo: 'Test mode: events are saved on this device only. Once published on Google, everyone shares them.'
     }
   };
+
+  var EMPTY_ICON = '<svg width="18" height="26" viewBox="0 0 30 44" aria-hidden="true"><circle cx="15" cy="12" r="11" fill="#d9a23a"/><path d="M4.5 9 H25.5 M4 15 H26" stroke="#b23a26" stroke-width="2.6"/><circle cx="15" cy="12" r="11" fill="none" stroke="#6b3e22" stroke-width="1.5"/><rect x="12.5" y="22" width="5" height="12" rx="2.5" fill="#b23a26"/><circle cx="15" cy="38" r="4.5" fill="none" stroke="#6b3e22" stroke-width="2.4"/></svg>';
 
   // ---------- Almacenamiento local seguro ----------
   var store = {
@@ -751,7 +771,7 @@ const PAGE_HTML = `<!DOCTYPE html>
       list.slice(0, 4).forEach(function (e) { marks.appendChild(el('span', 'dot ' + e.who)); });
       b.appendChild(marks);
       var pills = el('span', 'pills');
-      list.slice(0, 3).forEach(function (e) { pills.appendChild(el('span', 'pill ' + e.who, (e.start ? fmtTime(e.start) + ' ' : '') + e.title)); });
+      list.slice(0, 3).forEach(function (e) { pills.appendChild(el('span', 'pill ' + e.who, e.title)); });
       if (list.length > 3) pills.appendChild(el('span', 'more', '+' + (list.length - 3)));
       b.appendChild(pills);
       grid.appendChild(b);
@@ -773,7 +793,7 @@ const PAGE_HTML = `<!DOCTYPE html>
 
   function fillList(ul, list, showDate, emptyText) {
     ul.textContent = '';
-    if (!list.length) { ul.appendChild(el('li', 'empty', emptyText)); return; }
+    if (!list.length) { var li0 = el('li', 'empty'); li0.innerHTML = EMPTY_ICON; li0.appendChild(el('span', null, emptyText)); ul.appendChild(li0); return; }
     list.forEach(function (e) {
       var li = el('li');
       var b = el('button', 'ev'); b.type = 'button'; b.dataset.id = e.id;
