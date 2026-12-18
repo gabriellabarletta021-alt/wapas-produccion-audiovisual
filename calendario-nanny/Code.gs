@@ -134,8 +134,25 @@ function checkPin_(pin) {
   if (expected && String(pin || '').trim() !== expected) throw new Error('PIN');
 }
 
+/**
+ * La hoja donde se guardan los eventos. Si el código está dentro de una hoja de
+ * Google, usa esa hoja; si no, crea una ("Calendario - datos") la primera vez.
+ */
+function spreadsheet_() {
+  const bound = SpreadsheetApp.getActiveSpreadsheet();
+  if (bound) return bound;
+  const props = PropertiesService.getScriptProperties();
+  const id = props.getProperty('SPREADSHEET_ID');
+  if (id) {
+    try { return SpreadsheetApp.openById(id); } catch (e) { /* se creará otra */ }
+  }
+  const ss = SpreadsheetApp.create(CONFIG.APP_TITLE + ' - datos');
+  props.setProperty('SPREADSHEET_ID', ss.getId());
+  return ss;
+}
+
 function sheet_() {
-  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const ss = spreadsheet_();
   let sh = ss.getSheetByName(SHEET_NAME);
   if (!sh) {
     sh = ss.insertSheet(SHEET_NAME);

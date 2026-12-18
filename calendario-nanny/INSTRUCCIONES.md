@@ -11,6 +11,8 @@ Una página web sencilla donde la familia y la niñera agregan sus eventos en un
 
 Instalarla toma unos 10 minutos y **es mejor hacerlo desde un computador**.
 
+> **Camino más fácil:** usa el archivo `Calendario-todo-en-uno.gs`, que trae todo en un solo archivo. Abre **https://script.google.com/create**, pega ese código reemplazando el que hay, guarda y sigue desde el **Paso 3**. No necesitas crear la hoja de Google: los datos se guardan en una hoja "… - datos" que se crea sola en tu Drive.
+
 ---
 
 ## Paso 1: Crear la hoja de Google
