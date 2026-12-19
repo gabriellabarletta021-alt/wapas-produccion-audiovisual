@@ -28,7 +28,7 @@ Gabriella admira los feeds de @haciendalaveguita y @kamochipsoficial. **No copia
 4. **Hablan de lo que pasa en la vida de su público**: temporada, fechas, conversación del momento.
 5. **Información útil con gracia**: dónde comprar, cómo usarlo, datos, todo contado de forma entretenida.
 
-Nuestra forma propia de cumplir esos principios es **el formato de revista** (punto 5).
+Nuestra forma propia de cumplir esos principios es pensar el contenido como una revista, sin decirlo (punto 5).
 
 ### 2. Posicionamiento (la frase que guía todo)
 
@@ -64,27 +64,24 @@ Edad útil: de 20 a 45. Por encima de 45 está bien si llegan, pero no escribimo
 | Palabras de aquí, naturales (parche, antojo, novena) | Jerga forzada que nadie de la marca usaría |
 | Un emoji que suma | Una fila de emojis |
 
-### 5. El feed como revista: los formatos fijos
+### 5. Se disfruta como una revista, sin decirlo: los formatos que se repiten
 
-La gran idea de Macondo: **el feed es literalmente una revista.** Cada mes es una edición, y cada post usa un formato clásico de revista con nuestro humor y nuestros productos. Eso es lo que lo vuelve original, hace que se vea pensado por una persona y nos da ideas infinitas.
+**Corrección del 18 dic (Gabriella): la revista es la forma de pensar el contenido, no algo que se dice.** Nada de "bienvenidos a la revista", portadas, números de edición, índices ni sellos de revista en los posts. El público nunca lee la palabra "revista": solo nota que cada post trae algo distinto, curioso y bien hecho, y que dan ganas de ver el siguiente. Los formatos no se anuncian como "secciones": simplemente aparecen.
 
-**El sello de la revista (va en todos los posts):** una franja pequeña arriba, como el encabezado de una página de revista: **"MACONDO · la revista del antojo"** a la izquierda y **"Edición N.º X · Sección"** a la derecha, en DM Sans pequeño. Es lo que une todo el feed y hace que se lea como una publicación.
-
-| Formato | Qué es | Textura | Frecuencia |
+| Formato | Cómo es | Ejemplo | Frecuencia |
 |---|---|---|---|
-| **Portada** | Abre cada edición mensual: el nombre MACONDO grande, el número de edición, una imagen fuerte y 3 o 4 titulares que anuncian lo que viene ese mes ("Entrevista exclusiva con la clásica", "Horóscopo del antojo"…). Los posts del mes cumplen esos titulares. | Ilustración + letras | 1 al mes (primer post) |
-| **Entrevista exclusiva** | Una crispeta de la pandilla responde preguntas, como en una entrevista de revista: preguntas en negrita, respuestas con su personalidad. Así se presenta cada sabor. | Carrusel editorial o reel | 1 al mes |
-| **Consultorio "Querida pandilla"** | Dilemas reales del público ("mi suegra viene a la novena, ¿qué llevo?") que salen de la caja de preguntas de las historias, y la de gorra morada responde. Nunca se inventan preguntas de personas reales. | Reel o carrusel | 2 al mes |
-| **Clasificados** | Avisos clasificados de mentiras, al estilo del periódico: "SE BUSCA: alguien que lleve algo a la novena. Recompensa: un Combo Parche." | Pieza tipográfica tipo periódico | 1 al mes |
-| **Horóscopo del antojo** | Cada signo recibe su sabor y su plan del mes, con humor fino. Es para mandárselo a alguien. | Carrusel ilustrado | 1 al mes |
-| **Guía Macondo** | Guías prácticas de temporada: la Feria, la novena, el paseo, el regreso a clases. Información real y útil, con el combo como parte del plan. | Carrusel | 1–2 al mes |
-| **Anatomía / Sin cuento** | Infografía tipo revista de ciencia: "Anatomía de una crispeta Delipop", "Cómo leer un empaque en 10 segundos". Solo datos reales del empaque y del catálogo. | Infografía ilustrada | 1 al mes |
-| **Top / Ranking** | "Top 5 planes que una crispeta salva", "Los 4 sabores según tu tipo de película". | Carrusel o reel | 1 al mes |
-| **Pasatiempos** | Sopa de letras, encuentra las diferencias, test "¿qué sabor eres?". Se guardan y se comentan. | Pieza tipográfica o ilustrada | 1 al mes |
-| **Fe de erratas** | Corrección en broma de un post anterior: "En la edición pasada dijimos 'solo una'. Fe de erratas: eran seis." Conecta los posts entre sí. | Pieza tipográfica | Cuando haya un buen chiste |
-| **Carta de la editora** | La de gorra morada cierra o abre el mes con una nota corta y cálida: qué pasó, qué viene. Sin vender. | Ilustración + texto | 1 al mes (último post) |
-| **Cómo llega a tu casa** | Cómo pedir, a qué ciudades llega gratis, las tiendas donde se consigue (cuando haya tiendas aliadas que quieran salir). | Foto de producto o carrusel | 1 al mes |
-| **La pandilla responde** | Reel donde un personaje contesta comentarios reales o típicos (formato del reel del cheddar). | Reel ilustrado | 1 al mes |
+| **Clasificados** | Avisos de mentiras al estilo del periódico | "SE BUSCA: alguien que lleve algo a la novena. Recompensa: un Combo Parche." | 1 al mes |
+| **Horóscopo del antojo** | Cada signo recibe su sabor y su plan | "Leo: este mes te toca ser el anfitrión. Dulces & Saladas." | 1 al mes |
+| **Entrevista con la pandilla** | Una crispeta responde preguntas con su personalidad; así se presenta cada sabor | "Entrevista con la clásica" | 1 al mes |
+| **Querida pandilla** | Dilemas reales de la caja de preguntas de las historias; responde la de gorra morada. Nunca se inventan preguntas de personas reales | "Mi suegra viene a la novena, ¿qué llevo?" | 2 al mes |
+| **Guía práctica** | Guía útil de temporada con el combo como parte del plan | "Guía para la Feria de Cali" | 1–2 al mes |
+| **Anatomía / Sin cuento** | Infografía con datos reales del empaque | "Anatomía de una crispeta Delipop" | 1 al mes |
+| **Top 5** | Lista con humor | "5 planes que una crispeta salva" | 1 al mes |
+| **Pasatiempos** | Sopa de letras, encuentra las diferencias, test | "¿Qué sabor eres?" | 1 al mes |
+| **Fe de erratas** | Corrección en broma de un post anterior | "La semana pasada dijimos 'solo una'. Corrección: eran seis." | Cuando haya un buen chiste |
+| **Nota de la pandilla** | Mensaje corto y cálido de la de gorra morada en fechas especiales, sin vender | Navidad, fin de año | En fechas clave |
+| **Cómo llega a tu casa** | Cómo pedir, ciudades con envío gratis, tiendas aliadas | "Del caldero a tu puerta en Bogotá" | 1 al mes |
+| **La pandilla responde** | Reel donde un personaje contesta comentarios (formato del reel del cheddar) | "¿Ese naranja es colorante?" | 1 al mes |
 
 ### 6. Cómo se ve el feed
 
@@ -100,8 +97,8 @@ Lo que delata a un contenido hecho con IA es que es **vago, perfecto y sin conte
 
 1. **Detalles concretos, nunca generalidades.** Nombres de lugares y eventos reales de Cali (el Salsódromo, la calle quinta, el Carnaval de Cali Viejo), datos reales del empaque (48 g, 36 g, sin tartrazina), números reales ("esta semana llegaron combos a Bogotá"). Todo dato se verifica antes de publicarse.
 2. **Insumos reales del público.** Las preguntas del consultorio, las encuestas y los comentarios salen de las historias y de WhatsApp (siempre sin nombres ni capturas que identifiquen a nadie, y con permiso).
-3. **Continuidad entre posts.** La portada anuncia lo que viene, la fe de erratas recuerda lo anterior, los personajes aparecen como un elenco fijo, con chistes que se repiten. Un feed conectado se siente hecho por personas.
-4. **Firma de oficio.** El sello de la revista en cada post, el grano, las letras con acento manuscrito, la misma grilla. Se nota una mano editorial.
+3. **Continuidad entre posts.** La fe de erratas recuerda lo anterior, los personajes aparecen como un elenco fijo, con chistes que se repiten. Un feed conectado se siente hecho por personas.
+4. **Firma de oficio.** El grano, las letras con acento manuscrito, la misma grilla y los mismos personajes en todos los posts. Se nota una mano editorial.
 5. **Material real cuando se pueda.** Fotos y videos reales del producto y del proceso (punto 8), aunque sean sin personas.
 6. **Revisión de "señales de IA" antes de publicar:** texto deformado o con letras raras, brillos plásticos, simetría perfecta, escenas de banco de imágenes, composiciones que se repiten, empaques deformados o con logos alterados. Si aparece algo así, se corrige.
 7. **Punto de vista.** Cada post opina o cuenta algo ("la novena sin crispetas es solo rezar"), en vez de describir. Frases vacías como "el mejor sabor" o "calidad premium" no entran.
@@ -132,8 +129,8 @@ No usamos personajes, logos, películas, canciones ni imágenes protegidas por d
 |---|---|---|
 | **Entretener y que lo compartan** | 40 % | Horóscopo, Clasificados, Consultorio, Pasatiempos, Top, Fe de erratas |
 | **Mostrar el producto y su valor** | 30 % | Entrevista exclusiva, Anatomía / Sin cuento, La pandilla responde |
-| **Vender directo** | 20 % | Guía Macondo con combo, Cómo llega a tu casa |
-| **Marca y comunidad** | 10 % | Portada, Carta de la editora |
+| **Vender directo** | 20 % | Guía práctica con combo, Cómo llega a tu casa |
+| **Cercanía** | 10 % | Nota de la pandilla |
 
 Todas las descripciones terminan con la ruta: **link del perfil → arma tu combo → WhatsApp**.
 
@@ -150,21 +147,22 @@ Todas las descripciones terminan con la ruta: **link del perfil → arma tu comb
 | Septiembre | Amor y amistad |
 | Octubre | Halloween |
 
-### 12. Plan editorial: Edición N.º 1 "Diciembre" y arranque de la N.º 2 (19 dic 2026 – 2 ene 2027)
+### 12. Plan de publicaciones (19 dic 2026 – 2 ene 2027)
 
-| Fecha | Formato | Idea | Persona | Textura |
-|---|---|---|---|---|
-| Sáb 19 dic | **Portada · Edición N.º 1** | "MACONDO · Edición N.º 1 · Diciembre". Titulares: "Clasificados de Navidad", "Querida pandilla: ¿qué llevo a la novena?", "Guía Macondo para la Feria", "Horóscopo del antojo 2027". | Todas | Ilustración + letras |
-| Lun 21 dic | **Clasificados de Navidad** | Avisos: "SE BUSCA alguien que lleve algo a la novena", "SE OFRECE crispeta seria para amigo secreto", "SE ARRIENDA sofá con vista a película"… Cierra con los dos combos y la fecha límite de pedidos. | El del detalle, la del plan | Tipográfica tipo periódico |
-| Mar 22 dic | **Consultorio "Querida pandilla"** (reel) | La de gorra morada responde 3 preguntas reales de la caja de preguntas sobre novenas y regalos. | La del plan | Reel ilustrado |
-| Jue 24 dic | **Carta de la editora** | Nota corta y cálida de Navidad. Sin vender. | Todas | Ilustración + texto |
-| Sáb 26 dic | **Guía Macondo: la Feria** | Qué hay, por día, en la Feria (datos oficiales verificados), y el "kit" para ir o para verla desde la casa. | La del plan | Carrusel |
-| Dom 27 dic | **Entrevista exclusiva con la clásica** (reel) | Debut de la crispeta de Sal marina, en formato entrevista. | El del antojo | Reel ilustrado |
-| Mié 30 dic | **Horóscopo del antojo 2027** | Un sabor y un plan para cada signo. | Todas | Carrusel ilustrado |
-| Sáb 2 ene | **Fe de erratas: propósitos 2027** | "Fe de erratas: el año pasado prometimos comer menos crispetas. Error de imprenta." Abre la Edición N.º 2. | El del antojo | Tipográfica |
+| Fecha | Formato | Idea | Persona |
+|---|---|---|---|
+| Sáb 19 dic | Clasificados de Navidad | "SE BUSCA alguien que lleve algo a la novena", "SE OFRECE crispeta seria para amigo secreto", "SE ARRIENDA sofá con vista a película". Cierra con los dos combos y la fecha límite de pedidos. | El del detalle, la del plan |
+| Lun 21 dic | Querida pandilla (reel) | La de gorra morada responde 3 preguntas reales sobre novenas y regalos. | La del plan |
+| Mié 23 dic | Top 5 | "5 momentos de la novena que una crispeta salva." | La del plan |
+| Jue 24 dic | Nota de la pandilla | Mensaje cálido de Navidad. Sin vender. | Todos |
+| Sáb 26 dic | Guía práctica: la Feria de Cali | Qué hay en la Feria (25 al 30 de diciembre, datos oficiales) y el "kit" para ir o verla desde la casa. | La del plan |
+| Dom 27 dic | Entrevista con la clásica (reel) | Debut de la crispeta de Sal marina, en formato entrevista. | El del antojo |
+| Mié 30 dic | Horóscopo del antojo 2027 | Un sabor y un plan para cada signo. | Todos |
+| Sáb 2 ene | Fe de erratas | "El año pasado prometimos comer menos crispetas. Corrección: error de imprenta." | El del antojo |
 
-- **Historias todos los días**: caja de preguntas (alimenta el consultorio), encuestas ("¿dulce o salada?") y recordatorio de cómo pedir.
-- **Por confirmar con Gabriella**: la fecha límite de pedidos para que lleguen antes del 24, y si Queso cheddar hay en existencia (el post 3 salió sin cheddar).
+- **Historias todos los días**: caja de preguntas (alimenta "Querida pandilla"), encuestas y recordatorio de cómo pedir.
+- **Por confirmar con Gabriella**: la fecha límite de pedidos para que lleguen antes del 24, y si hay Queso cheddar en existencia.
+- **Documento para el papá de Gabriella** (18 dic): https://claude.ai/artifact/36kdGqrQCbnASQuEYxqZC7 (síntesis de la estrategia, con los mensajes de Gabriella y las decisiones que dependen de la fábrica).
 
 ### 13. Banco de ideas (tomar de aquí cuando falte inspiración)
 
@@ -177,7 +175,7 @@ Todas las descripciones terminan con la ruta: **link del perfil → arma tu comb
 7. Top 5: "planes que una crispeta salva", "excusas para abrir el segundo paquete".
 8. Pasatiempos: sopa de letras de sabores, encuentra las 5 diferencias entre dos novenas.
 9. "Los 4 sabores según tu tipo de película" (géneros, sin películas reales).
-10. Guía Macondo: la Feria, el paseo de enero, el regreso a clases, el puente festivo.
+10. Guías prácticas: la Feria, el paseo de enero, el regreso a clases, el puente festivo.
 11. Fe de erratas que recuerdan posts anteriores.
 12. "10 años en 10 imágenes": la historia de Delipop, con material real del hermano.
 13. "Detrás de la olla" con los clips del hermano (sin caras).
@@ -186,7 +184,7 @@ Todas las descripciones terminan con la ruta: **link del perfil → arma tu comb
 
 ### 14. Revisión antes de publicar
 
-- [ ] ¿Qué formato de la revista es y lleva el sello de la revista?
+- [ ] ¿Qué formato es (sin anunciarlo como revista ni sección)?
 - [ ] ¿Detiene el scroll en el primer segundo?
 - [ ] ¿Tiene una sola idea y un detalle concreto (no genérico)?
 - [ ] ¿Le habla a una de nuestras personas?
