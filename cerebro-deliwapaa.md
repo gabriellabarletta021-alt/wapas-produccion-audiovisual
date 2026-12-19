@@ -1,6 +1,6 @@
 # Cerebro Deliwapaa — Wapas, Delipop y Macondo
 
-Actualizado: 2026-12-10 · Gabriella Barletta
+Actualizado: 2026-12-18 · Gabriella Barletta
 
 > Todo lo que hemos trabajado en este proyecto, en un solo lugar. Las decisiones más recientes van primero; el historial de lo descartado queda al final como referencia.
 
@@ -13,6 +13,159 @@ Actualizado: 2026-12-10 · Gabriella Barletta
 - **deliwapas ya no existe**: se descartó en octubre 2026.
 - **WhatsApp Business de Macondo Snacks**: canal de venta a clientes revendedores (p. ej. Crisp Petas).
 - **Las papas Wapas todavía no se venden**: no hay producto. Aunque la cuenta cambie de nombre, por ahora solo se venden crispetas Delipop.
+
+## Línea editorial: Macondo Snacks, "la revista del antojo" (18 dic 2026)
+
+> **Manda sobre todo lo demás en contenido.** Si algo de este cerebro choca con esta sección, gana esta sección. Se escribió tomando las riendas como estrategia de marca, a partir de lo que Gabriella quiere sentir al ver el feed: una revista de entretenimiento de la marca, divertida, cercana, original, elocuente, al día con lo que pasa, sin verse forzada, sin ruido y sin vulgaridad.
+
+### 1. Qué aprendimos de los referentes (@haciendalaveguita y @kamochipsoficial)
+
+Lo que hacen bien y vamos a hacer a nuestra manera:
+
+- **Paleta corta repetida, bien repartida.** Usan 4 o 5 colores que se repiten (crema, naranja, terracota, azul, un acento), no colores nuevos en cada post. El color fuerte nunca se amontona: se reparte como un tablero de ajedrez.
+- **Mezclan texturas, no estilos.** En una misma fila hay una foto de producto en estudio, una pieza tipográfica o ilustrada y un video con persona o con manos. Cambia el formato, pero se siente la misma marca.
+- **Cada post tiene un tema propio.** Puntos de venta ("Llegamos a Farmatodo", "¿Dónde encontrar Kamochips?"), datos con humor ("Tu año en crunch", al estilo del resumen anual de Spotify), temporada ("Una velita por los momentos que compartimos"), recetas y usos, el origen (la granja, la batata, los fundadores) y frases con gancho ("No son papas, no son postre…").
+- **Se suben a lo que pasa sin perder su estilo.** Toman la tendencia (el resumen del año, "itssss timeeee") y la dibujan con su paleta y su tipografía. Se nota que la eligieron, no que la copiaron.
+- **Muestran gente real con naturalidad.** Fundadores, equipo, clientes. Eso les da confianza y cercanía.
+
+### 2. Posicionamiento (la frase que guía todo)
+
+**Para la gente de 20 a 45 años que arma planes, le gusta quedar bien con detalles y regalar cositas, Macondo Snacks es la forma más fácil y divertida de llevar crispetas Delipop de verdad a cualquier plan: con la gracia de una revista y cero cuento.**
+
+- **Delipop es el producto héroe** (10 años, pioneros del dulce y sal, ingredientes de verdad). **Macondo es la voz**: la revista que lo cuenta.
+- La promesa tiene tres partes y cada post cumple al menos una: **antojo** (se ve delicioso), **plan** (sé en qué momento usarlo) y **verdad** (sé por qué es mejor).
+
+### 3. A quién le hablamos
+
+| Persona | Quién es | Qué quiere sentir | Qué le mostramos | Combo / producto |
+|---|---|---|---|---|
+| **La que arma el plan** | 22–35 años, Cali, organiza la novena, la película o la reunión | Que queda bien sin esfuerzo | Planes, humor de situaciones, "llévalo y quedas bien" | Combo Parche |
+| **El del detalle** | 25–45 años, regala cositas a amigos, pareja, compañeros (amigo secreto, cumpleaños, "pensé en ti") | Que su regalo sorprende y es original | El combo como regalo, empaques bonitos, envío a otras ciudades | Combo Parche con envío a Bogotá, Medellín y Barranquilla |
+| **El del antojo diario** | 20–40 años, oficina, universidad, lonchera, sofá | Darse un gusto que no es "cualquier cosa" | Producto héroe, sabores, "tu antojo de la semana" | Combo Lunch |
+| **El tendero de mente abierta** | Dueño de tienda, café o minimercado que se arriesga con marcas nuevas | Que no pierde plata y que sus clientes lo prefieren | Historia de la marca, rotación, precio recomendado, otros tenderos que ya venden | Paquetes para tiendas (catálogo `/tiendas/`) |
+
+Edad útil: de 20 a 45. Por encima de 45 está bien si llegan, pero no escribimos para ellos.
+
+### 4. La voz: cómo hablamos
+
+**Somos:** divertidos, cercanos, chéveres, ingeniosos, elocuentes, bien informados, actuales y respetuosos.
+
+**Nunca somos:** ruidosos (gritos, mayúsculas por todos lados, "¡¡¡OFERTA!!!"), vulgares, groseros, burlones con nadie, humillantes, forzados ("cringe"), "muy milenial", ni vendedores desesperados.
+
+**Prueba antes de publicar:** *¿Lo diría una amiga con buen gusto y buen humor, en voz normal, en una novena?* Si suena a volante, a meme viejo o a alguien intentando ser joven, no sale.
+
+| Sí | No |
+|---|---|
+| "El que dice 'solo una' y se come seis." | "¡¡Las mejores crispetas del universo!! 🔥🔥🔥" |
+| "Ni colorantes, ni sabores artificiales: lo que ves es lo que hay." | "Las otras marcas te engañan." |
+| Humor con situaciones que todos vivimos | Humor que se burla de una persona, un grupo o un físico |
+| Palabras de aquí, naturales (parche, antojo, novena) | Jerga forzada o de moda que nadie de la marca usaría |
+| Un emoji que suma | Una fila de emojis |
+
+### 5. Las secciones fijas de la revista (para nunca quedarnos sin ideas)
+
+El feed funciona como una revista con **secciones que se repiten**. Cada post pertenece a una sección. Así siempre sabemos qué toca, la gente aprende a esperar la siguiente entrega y nunca empezamos de cero.
+
+| Sección | Qué es | Formato típico | Frecuencia |
+|---|---|---|---|
+| **El antojo** | Un sabor como estrella: el empaque y la crispeta en grande, apetitosos, con una frase con gancho | Foto de producto o ilustración "Macondo mágico" | 1 cada semana |
+| **Planes Macondo** | Guías de planes: novena, película, oficina, paseo, regalo, mesa de picadas | Carrusel | 2 al mes |
+| **La pandilla responde** | Los personajes contestan comentarios reales o típicos (como el reel del cheddar) | Reel ilustrado | 2 al mes |
+| **Sin cuento** | Un dato de verdad: ingrediente, sello, mito vs. realidad, cómo leer la etiqueta | Carrusel editorial o pieza tipográfica | 2 al mes |
+| **Detrás de la olla** | Cómo se hacen, 10 años de historia, la fábrica, las ollas pequeñas | Reel o carrusel (foto real) | 1 al mes |
+| **¿Dónde nos encuentras?** | Tiendas aliadas, ciudades con envío, cómo pedir por la web | Foto o carrusel | 1 al mes |
+| **Al día** | Lo que está pasando (tendencia, fecha, conversación del momento) contado con crispetas | Lo que pida la tendencia | Cuando pase el filtro (punto 7) |
+| **Comunidad** | Clientes y tenderos reales, con permiso; nunca reseñas inventadas | Historias y foto | Historias cada semana; al feed cuando haya algo bueno |
+| **Edición especial** | La campaña del mes o de la temporada: una portada fuerte que abre la época | Carrusel o reel con más producción | 1 al mes |
+
+### 6. Cómo se ve el feed
+
+- **Paleta fija**: los 4 colores de empaque (morado Dulces & Saladas, naranja Queso cheddar, azul Sal marina, negro con mantequilla De película), más **crema** (#FFF4E2) como respiro, **tinta** oscura para los textos y **amarillo** (#FFC93C) como acento de marca. No se agregan colores nuevos por temporada: la Navidad se cuenta con luces, velas y escenas, no con rojo y verde.
+- **Tablero de ajedrez**: nunca dos colores fuertes iguales juntos (ni al lado, ni arriba o abajo). En cada fila, como máximo dos colores fuertes y uno crema o claro.
+- **Tres texturas que rotan en cada fila:**
+  1. **Ilustración "Macondo mágico"**: la pandilla, los mundos de cada sabor.
+  2. **Producto real**: el empaque y la crispeta, en foto o en composición limpia con luz cálida.
+  3. **Pieza tipográfica o editorial**: una frase con gancho, un dato, una lista, con la tipografía de la marca.
+- **Una fila = 1 reel (siempre en la columna del centro) + 2 piezas de texturas distintas.**
+- **Tipografía siempre igual**: Fraunces para titulares, Pinyon Script para la palabra de acento, DM Sans para textos pequeños. El cambio está en el tema y en la textura, nunca en la letra.
+
+### 7. Tendencias sin "cringe"
+
+Una tendencia entra al feed solo si responde **sí** a las cuatro preguntas:
+
+1. **¿La entiende alguien de 20 a 45 sin explicación?**
+2. **¿La crispeta tiene un papel natural?** No vale meter el producto a la fuerza.
+3. **¿La podemos hacer con nuestro estilo** (paleta, tipografía, pandilla) y publicarla en menos de 48 horas? Una tendencia vieja ya no sirve.
+4. **¿Es respetuosa?** Nada de tragedias, política, religión como chiste, burlas a personas reales ni marcas de otros.
+
+Además: no usamos personajes, logos, películas, canciones ni imágenes protegidas por derechos de autor. Tomamos la idea o el formato, no el material de otro.
+
+### 8. El equilibrio del mes
+
+| Objetivo | Porcentaje | Secciones |
+|---|---|---|
+| **Entretener y que lo compartan** | 40 % | La pandilla responde, Planes Macondo, Al día, Edición especial |
+| **Mostrar el producto y su valor** | 30 % | El antojo, Sin cuento, Detrás de la olla |
+| **Vender directo** | 20 % | Planes con combo, ¿Dónde nos encuentras?, posts de la web |
+| **Tiendas y comunidad** | 10 % | ¿Dónde nos encuentras? para tenderos, Comunidad |
+
+Todas las descripciones, sin importar la sección, terminan con la ruta: **link del perfil → arma tu combo → WhatsApp**.
+
+### 9. Calendario de temas (para planear con tiempo)
+
+| Época | Tema | Sección |
+|---|---|---|
+| Diciembre | Novenas, amigo secreto, regalos a otras ciudades, "tu año en crispetas" | Edición especial, Planes, Al día |
+| 25–30 dic | **Feria de Cali** | Al día, Planes |
+| Fin de año / enero | Propósitos que sí vamos a cumplir, vacaciones, paseo | Al día, Planes |
+| Enero–febrero | Regreso a clases y a la oficina: la lonchera | El antojo, Combo Lunch |
+| Febrero | San Valentín (sin forzar: "plan de película para dos") | Planes |
+| Todo el año | Estrenos de cine (sin imágenes de películas), partidos (sin logos oficiales), puentes festivos | Al día, De película |
+| Septiembre | Amor y amistad: el regalo que sí se comen | Edición especial |
+| Octubre | Halloween | Edición especial |
+
+### 10. Banco de ideas (tomar de aquí cuando falte inspiración)
+
+1. **"Tu año en crispetas"**: el resumen del año al estilo Spotify (sabor más pedido, planes del año).
+2. **"El kit del que sale a la Feria"**: qué llevar, con el Combo Parche.
+3. **"Propósitos 2027 que sí vamos a cumplir"**: el primero, dejar de comer cuento.
+4. **"La lonchera que no vuelve sin abrir"**: regreso a clases.
+5. **"¿Qué sabor eres?"**: personalidad de cada sabor de la pandilla.
+6. **"Mito o verdad"**: sobre crispetas y sellos, contado con humor y datos reales.
+7. **"Una película para cada sabor"**: géneros (terror, comedia, romance), sin títulos ni imágenes de películas reales.
+8. **"La mesa de picadas que te hace ver como anfitriona profesional"**.
+9. **"La pandilla reacciona"**: a comentarios de la semana.
+10. **"10 años en 10 segundos"**: la historia de Delipop.
+11. **"Lo que dice la gente en la oficina cuando llegas con un Combo Parche"**.
+12. **"Antes y después de la novena"**: la mesa llena y la mesa vacía.
+13. **"Encuesta de la semana"**: ¿dulce o salada? El resultado sale en un post.
+14. **"Unboxing del Combo Parche"**: qué llega y cómo llega.
+15. **"Tenderos que se arriesgaron"**: tiendas aliadas reales, con permiso.
+16. **"El plan del puente"**: cada festivo, un plan.
+17. **"Cómo leer un empaque en 10 segundos"**: Sin cuento.
+18. **"La ola de cheddar"** y los otros mundos de cada sabor como serie.
+
+### 11. Revisión antes de publicar
+
+- [ ] ¿A qué sección pertenece?
+- [ ] ¿Detiene el scroll en el primer segundo (imagen o frase)?
+- [ ] ¿Tiene una sola idea?
+- [ ] ¿Le habla a una de nuestras personas?
+- [ ] ¿Respeta el tablero de colores con sus vecinos?
+- [ ] ¿Pasa la prueba de la voz (amiga con buen gusto, voz normal)?
+- [ ] ¿Tiene llamado a la acción claro y sin precio?
+- [ ] ¿Los sellos de los empaques están intactos?
+- [ ] ¿Alguien de 20 a 45 lo mandaría a un amigo?
+
+### 12. Cómo sabemos si funciona
+
+- **Lo que más importa**: envíos (compartidos por mensaje), guardados, visitas al perfil, clics al link y pedidos por WhatsApp.
+- **Los "me gusta" importan menos**: un post con pocos "me gusta" pero muchos envíos va bien.
+- Cada dos semanas se revisan los 3 posts con más envíos y guardados, y se hace más de esa sección.
+
+### 13. Propuesta pendiente de aprobación: personas reales
+
+Los referentes ganan cercanía mostrando gente real. **Propuesta**: abrir personas reales solo en dos secciones, **Detrás de la olla** (familia, fábrica, manos haciendo las crispetas) y **¿Dónde nos encuentras?** (tenderos aliados, con su permiso). El resto sigue ilustrado. **Hasta que Gabriella diga que sí, sigue vigente la regla de no mostrar personas reales** (CLAUDE.md).
 
 ## Concepto y estrategia de la cuenta (29 nov 2026)
 
@@ -265,7 +418,7 @@ Así se ve la cuadrícula cuando están las 9 (lo más nuevo queda arriba a la i
 ## 4. Estrategia de contenido de Macondo
 
 **Feed**
-- Estética **neutra**.
+- **Reemplazado el 18 dic**: el feed sigue la paleta fija, el tablero de colores y las tres texturas de la Línea editorial (arriba).
 - **Máximo 1 video/reel por fila**; el resto, fotos o carruseles.
 - Los posts que se pautarán con ads son los de conversión ("Pide en la web"), en cualquier formato; ver "Tipos de post" y "Ritmo del feed".
 
@@ -280,9 +433,8 @@ Así se ve la cuadrícula cuando están las 9 (lo más nuevo queda arriba a la i
 
 ## 5. Tono de marca
 
-- Divertida pero a la vez **muy formal**; espontánea y un poco relajada.
-- **Evitar copys que suenen "muy milenial".**
-- No resaltar la historia de la fábrica familiar: la entrada es como distribuidores de unas crispetas que ya tienen recordación en Cali.
+- **Reemplazado el 18 dic** por "La voz: cómo hablamos" en la Línea editorial (arriba). Resumen: divertida, cercana, ingeniosa, elocuente, actual y respetuosa; nunca ruidosa, vulgar, burlona ni forzada.
+- Se mantiene: evitar copys que suenen "muy milenial" y no decir "distribuidores".
 
 ## 6. Productos y precios
 
@@ -363,6 +515,7 @@ Así se ve la cuadrícula cuando están las 9 (lo más nuevo queda arriba a la i
 - [x] Aprobar y publicar la web v2 → https://macondosnacks.pages.dev (1 dic).
 - [ ] Decidir cuándo vuelve Dulce de caramelo (salió de la web el 2 dic).
 - [ ] Web: dominio propio (opcional, más adelante; se conecta al mismo proyecto de Cloudflare).
+- [ ] Aprobar o no la propuesta de personas reales en "Detrás de la olla" y "¿Dónde nos encuentras?" (Línea editorial, punto 13).
 - [ ] Decidir cuándo empezar con ads (sobre los posts de conversión "Pide en la web").
 
 ## 10. Historial: deliwapas (descartada)
