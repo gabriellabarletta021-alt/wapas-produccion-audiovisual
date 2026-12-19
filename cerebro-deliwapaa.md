@@ -89,7 +89,7 @@ Edad útil: de 20 a 45. Por encima de 45 está bien si llegan, pero no escribimo
 - **Tablero de ajedrez**: nunca dos colores fuertes iguales juntos (ni al lado, ni arriba o abajo). En cada fila, como máximo dos colores fuertes y uno crema o claro.
 - **Tres texturas que rotan en cada fila:** (1) ilustración "Macondo mágico", (2) producto real (las fotos reales de los empaques y, cuando lleguen, fotos o videos reales del producto), (3) pieza tipográfica o editorial (clasificados, horóscopo, fe de erratas, titulares).
 - **Una fila = 1 reel (columna del centro) + 2 piezas de texturas distintas.**
-- **Tipografía siempre igual**: Fraunces para titulares, Pinyon Script para la palabra de acento, DM Sans para textos pequeños y el sello de la revista.
+- **Tipografía siempre igual**: Fraunces para titulares, Pinyon Script para la palabra de acento, DM Sans para textos pequeños.
 
 ### 7. Cómo evitar que se vea genérico o hecho con IA
 
