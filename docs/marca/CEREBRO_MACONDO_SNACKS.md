@@ -615,7 +615,7 @@ El plan del 19 dic al 2 ene (Clasificados de Navidad, Querida pandilla, Top 5 de
   - «Existe un momento exacto en toda película en el que alguien pregunta qué acaba de pasar».
   - «Los colombianos han desarrollado una extraordinaria capacidad para convertir cualquier reunión de veinte minutos en un evento de seis horas».
 - **Relación con la pandilla**: él describe; la crispeta desmiente o confirma con la cara. En la prueba, ella reacciona después del remate.
-- **La voz**: se busca conservar la misma en futuras producciones, con derechos claros. Candidata: Carlos, Colombian Spanish Narrator (ElevenLabs; requiere plan de pago). Alternativa: una persona que grabe con permiso escrito. **Sin elegir** (G1).
+- **La voz**: se busca conservar la misma en futuras producciones, con derechos claros. En el reel 06 Gabriella usó a **Juan Carlos** (ElevenLabs, Expressive & Friendly). Alternativa colombiana: Carlos, Colombian Spanish Narrator. También puede grabar una persona, con permiso escrito. Si Juan Carlos será la voz fija del narrador está **por decidir** (G1).
 
 ## D7 · Identidad sonora (propuesta, 22 dic 2026)
 
@@ -723,7 +723,7 @@ Chips de papa premium en bolsas de 100 g, cinco sabores: Sal de los Andes y BBQ 
 | Equipo creativo | Material de fábrica (5 clips y 10 fotos sin caras) | Trabajar con activos aprobados |
 | Dirección | Presupuesto y costo aceptable por pedido para pauta | Sin inversión |
 | Gabriella | Aprobar o corregir el carrusel (05) y el reel (06 v2); si se publica uno o los dos | No publicar |
-| Gabriella | Voces definitivas del reel: plan de pago de ElevenLabs, grabaciones propias con permiso escrito o mezcla | Las guías solo sirven para montar |
+| Gabriella | Que las voces entregadas para el reel (22 dic) se generaron con un plan de pago de ElevenLabs, que da la licencia comercial | No publicar el reel con esas voces |
 | Gabriella | Narrador (D6), firma sonora (D7) y serie (D8): ¿pasan de propuesta a decisión? | Se usan solo como prueba |
 
 ## G2 · Contradicciones detectadas sin resolver
@@ -793,7 +793,7 @@ Sin entradas todavía. Aquí van también las frases que la comunidad aporte par
 | Una situación familiar reconocible genera más envíos que una pieza de producto | Carrusel 05 y reel 06, al publicarse | 7 días | Envíos ÷ alcance | Sin publicar | Comparar con P01–P03 si se consiguen sus cifras |
 | Preguntar por la frase de tu familia trae respuestas que se pueden usar | Carrusel 05 y reel 06 | 7 días | Comentarios con una frase propia | Sin publicar | Llevar las frases a H4 |
 | Un loop sin corte aumenta las repeticiones | Reel 06 v2 | 7 días | Reproducciones ÷ cuentas alcanzadas | Sin publicar | Otro reel sin loop de duración parecida |
-| 43 s se sostienen si hay un remate cada 7 a 10 s | Reel 06 v2 | 7 días | Retención y porcentaje de finalización | Sin publicar | Versión corta con menos entradas |
+| 52 s se sostienen si hay un remate cada 7 a 10 s | Reel 06 v2 | 7 días | Retención y porcentaje de finalización | Sin publicar | Versión corta con menos entradas |
 | El narrador serio mejora el humor frente a la versión solo con música | Reel 06 v2 | 7 días | Sin comparación directa si solo se publica una versión | Sin publicar | Dos reels parecidos, con y sin narrador |
 
 **Aprendizajes de producción** (observados al trabajar; no dicen nada del desempeño con el público)
@@ -803,6 +803,7 @@ Sin entradas todavía. Aquí van también las frases que la comunidad aporte par
 | 22 dic 2026 | La voz manda sobre los tiempos; una sola fuente para sonido e imagen | B | C17 |
 | 22 dic 2026 | Un guion de 29 s puede durar 43 s hablado con naturalidad | B | C17 |
 | 22 dic 2026 | Callar la música antes del remate y reaccionar después | B | C17, D7 |
+| 22 dic 2026 | Cerrar con la marca como una página más de la historia, después de la pregunta y sobre la firma sonora | C | D8 |
 | 22 dic 2026 | Con mover solo los ojos la crispeta ya cuenta un chiste | B | A7 |
 | 22 dic 2026 | El resaltador amarillo sobre la palabra clave agranda el remate y es un gesto propio de diccionario | C | D8 |
 | 22 dic 2026 | El plan gratuito de ElevenLabs no permite por API las voces de biblioteca ni publicar con fines comerciales | B | D7, G1 |

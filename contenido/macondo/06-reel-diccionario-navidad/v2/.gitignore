@@ -6,3 +6,6 @@ sonido/pistas/voces.wav
 sonido/mezcla.wav
 sonido/mezcla-sin-voces.wav
 __pycache__/
+# Tomas definitivas y video final: no van al repositorio público mientras no conste la licencia comercial de las voces
+voz/definitivas/
+*-FINAL.mp4

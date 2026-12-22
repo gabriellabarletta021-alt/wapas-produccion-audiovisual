@@ -38,7 +38,7 @@ def cargar(l):
     else:
         w = l['texto'].split(); L = np.cumsum([0] + [len(k) + 2 for k in w]) / sum(len(k) + 2 for k in w) * (b - a) / SR + a / SR; pal = [[k, L[i], L[i + 1]] for i, k in enumerate(w)]
     # recorta silencios internos demasiado largos (la pausa cómica antes del golpe se respeta hasta 0,5 s)
-    tope = .5 if l.get('golpe') else .2; trozos, corte = [], []; k = a; bajo = e < max(e) * .022
+    tope = l.get('tope', .5 if l.get('golpe') else .2); trozos, corte = [], []; k = a; bajo = e < max(e) * .022
     i = a
     while i < b:
         if bajo[i]:
@@ -49,15 +49,16 @@ def cargar(l):
         else: i += 240
     trozos.append((k, b)); y = np.concatenate([x[p:q] for p, q in trozos]); fade = 240; y[:fade] *= np.linspace(0, 1, fade); y[-1400:] *= np.linspace(1, 0, 1400)
     mover = lambda s: s - a / SR - sum(c[2] for c in corte if s > c[0] + .1)
-    r = l.get('ritmo', G.get('ritmo_guia', 1) if tipo == 'guia' else 1)
+    r = l.get('ritmo', G.get('ritmo_guia', 1) if tipo == 'guia' else G['voces'][l['voz']].get('ritmo', 1))
     if r != 1:
         d = tempfile.mkdtemp(); wavfile.write(d + '/a.wav', SR, y.astype(np.float32)); y = np.frombuffer(subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', d + '/a.wav', '-af', f'atempo={r}', '-f', 'f32le', '-ac', '1', '-'], capture_output=True).stdout, np.float32).astype(np.float64)
+    ev = np.sqrt(signal.fftconvolve(y ** 2, np.ones(5760) / 5760, 'same').clip(0)); ref = np.percentile(ev, 80); y = y * np.clip((ev / ref + .02) ** -.45, .8, 2.2)     # nivela: las sílabas finales no se pierden
     act = np.sqrt(signal.fftconvolve(y ** 2, np.ones(4800) / 4800, 'same').clip(0)); y = y / np.sqrt((y[act > act.max() * .25] ** 2).mean()) * db(-19)
     return dict(l, tipo=tipo, y=y, dur=len(y) / SR, pal=[[w, max(0, mover(p)) / r, min(len(y) / SR, mover(q) / r)] for w, p, q in pal])
 
 L = [cargar(l) for l in G['lineas']]
 limpia = lambda w: re.sub(r'[^\wáéíóúñ]', '', w.lower())
-ENTRA = [.25, .3, .3, .3, .3, .3]; SALE = [.2, .75, 1.3, .35, .55, 1.4]                 # aire antes y después de las voces de cada escena
+ENTRA = [.25, .3, .3, .3, .3, .3]; SALE = [.05, .45, 1.15, .15, .4, .85]; MARCA = 5                 # aire antes y después de las voces de cada escena
 esc, t = [], 0
 for n in range(6):
     esc.append(t); u = t + ENTRA[n]
@@ -67,12 +68,13 @@ for n in range(6):
             w = next(p for p in l['pal'] if limpia(p[0]) == l['golpe']); g = u + w[1]; u += np.ceil(g / COR - 1e-6) * COR - g; l['tg'] = round(u + w[1], 3)
         l['t'] = u; u += l['dur']
     t = float(np.ceil((u + SALE[n]) / (2 * NEGRA) - .12) * 2 * NEGRA)
+esc.append(t); t += MARCA * 2 * NEGRA                                                # última página: la marca, en medios compases
 D = round(t * G['fps']) / G['fps']; N = int(round(D * SR)); X = {l['id'][:2] if l['id'][:2] != '09' else l['id'][:3]: l for l in L}
 
 # ================================================================ 2 · acciones (las leen la animación y los efectos)
 q = lambda s: float(np.round(s / COR) * COR)
 Q = dict(fps=G['fps'], bpm=G['bpm'], duracion=D, escenas=esc, pagina=.8)
-Q['asoma'] = .3; Q['tocan'] = X['02']['t'] - .3
+Q['asoma'] = .3; Q['luces'] = X['01']['t'] + next(p for p in X['01']['pal'] if limpia(p[0]) == 'diciembre')[1]; Q['tocan'] = X['02']['t'] - .3
 Q['traduccion'] = X['03']['t']; Q['regalo'] = X['03']['tg']; Q['puerta'] = X['03']['t'] + .12
 Q['nota'] = X['04']['t']; Q['llaves'] = X['05']['tg']; Q['grito'] = X['06']['t']; Q['descubre'] = q(X['06']['t'] + X['06']['dur'] + .3); Q['salta'] = Q['descubre'] + .45
 Q['flash'] = q(X['07']['t'] + X['07']['dur'] + .22); Q['reloj'] = X['08']['tg']; Q['relojfin'] = X['09c']['t'] + X['09c']['dur'] + .15
@@ -81,6 +83,7 @@ bo, b, paso = [], Q['agarra'] + .5, .5
 while b < Q['flexible'] - .5: bo.append(round(b, 3)); b += paso; paso = max(.105, paso * .875)
 Q['bocados'] = bo
 Q['escribe'] = X['13']['t'] - .1; Q['para'] = X['13']['t'] + X['13']['dur'] + .1; Q['mira'] = X['14']['t'] + X['14']['pal'][next(i for i, p in enumerate(X['14']['pal']) if limpia(p[0]) == 'y')][1]; Q['ceja'] = X['14']['t'] + X['14']['dur'] + .12
+Q['marca'] = esc[6] + COR; Q['marcatxt'] = Q['marca'] + .4
 Q['lineas'] = {l['id']: dict(t=round(l['t'], 3), dur=round(l['dur'], 3), voz=l['voz'], tipo=l['tipo'], texto=l['texto'], subtitulo=l.get('subtitulo'), globo=l.get('globo'), palabras=[[w, round(l['t'] + a, 3), round(l['t'] + z, 3)] for w, a, z in l['pal']]) for l in L}
 json.dump(json.loads(json.dumps(Q), parse_float=lambda s: round(float(s), 4)), open(V2 + '/tiempos.json', 'w'), ensure_ascii=False, indent=1)
 
@@ -127,6 +130,8 @@ ESC = [
     dict(ac='C G D7 G C Cm G D7', mel=['E5 G5 . E5', 'D5 G5 B5 .', 'A5 . F#5 D5', 'G5 . D5 B4', 'E5 G5 C6 .', 'D#5 G5 C6 .', 'B5 . G5 D5', 'A5 F#5 D5 .'], toca='marimba clarinete campanas', con='piano pizz', ritmo=1.15),
     dict(ac='Em C Am B7 Em A7 D7 D7', mel=['E4 . B4 .', 'C5 . G4 .', 'A4 . E5 .', 'D#5 . B4 .', 'E5 . B4 .', 'C#5 . E5 .', 'D5 . F#5 .', 'A5 . . .'], toca='pizz marimba', con='pizz', ritmo=.7),
     dict(ac='C G Am D7 C Bm Am D7', mel=['E5 - - G5', 'D5 - - .', 'C5 - E5 A5', 'F#5 - - .', 'G5 - E5 -', 'D5 - F#5 -', 'E5 - C5 -', 'D5 - - .'], toca='clarinete celesta', con='piano', ritmo=.75),
+    # la marca: después de la firma, «Jingle Bells» (J. Pierpont, 1857, dominio público) a ritmo de cumbia
+    dict(ac='G G C G G', mel=['. . . .', 'B4 B4 B4 -', 'B4 B4 B4 -', 'B4 D5 G4 A4', 'B4 - - -'], toca='marimba', con='piano pizz', ritmo=1.2, junto='campanas clarinete'),
 ]
 CAN = dict(marimba=marimba, clarinete=clarinete, pizz=pizz, piano=piano, campanas=campanas, celesta=celesta)
 fin = lambda l, w: X[l]['t'] + next(p for p in X[l]['pal'] if limpia(p[0]) == w)[2]
@@ -137,8 +142,7 @@ esc2 = esc + [D]
 for n, E in enumerate(ESC):
     ac = E['ac'].split(); toca = E['toca'].split(); con = E['con'].split(); H = 2 * NEGRA; m = int(round((esc2[n + 1] - esc[n]) / H))
     for h in range(m):
-        s0 = esc[n] + h * H; c = ac[h % 8] if h < m - 1 or n == 5 else 'D7'
-        if h == m - 1 and n == 5: c = 'D7'
+        s0 = esc[n] + h * H; c = ac[h % len(ac)] if h < m - 1 or n == 6 else 'D7'
         V = AC[c].split(); r1, r2 = RA[c].split()
         for s, no, v, d in [(0, r1, 96, 1.4 * COR), (3 * COR if h % 2 else 2 * COR, r2, 80, .8 * COR)]:
             if libre(s0 + s): mas(bajo, s0 + s, d, no, v)
@@ -149,12 +153,13 @@ for n, E in enumerate(ESC):
                 for i, no in enumerate(V):
                     for w in con: mas(CAN[w], s + i * .009, .2, no, 62 if w == 'piano' else 66)
             z = E['ritmo']
+            mas(perc, s, .2, 83, int((40 if k % 2 else 58) * min(1, z + .15)))                       # cascabel: la Navidad se oye en todas las páginas
             if z > .65: mas(perc, s, .1, 70, int((44 if k % 2 else 30) * z)); mas(perc, s + COR / 2, .1, 70, int(22 * z))
             if k % 2 == 0: mas(perc, s, .3, 74, int(48 * z))
             else: mas(perc, s, .1, 73, int(42 * z)); mas(perc, s + COR / 2, .1, 73, int(34 * z))
             if z > .85 and k in (1, 3): mas(perc, s, .2, 64 if k == 3 else 63, int(56 * z))
             if z >= 1 and k == 0: mas(perc, s, .3, 41, int(54 * z))
-        ce = E['mel'][h % 8].split()
+        ce = E['mel'][h % len(E['mel'])].split()
         for k, no in enumerate(ce):
             if no in '.-': continue
             lar = 1
@@ -164,19 +169,20 @@ for n, E in enumerate(ESC):
             w = toca[(h // 2) % len(toca)]; v = 84 if k % 2 == 0 else 74
             mas(CAN[w], s, lar * COR * (.95 if w == 'clarinete' else .7), no, v)
             if w == 'clarinete' and k == 0: mas(clarinete, s - .06, .06, midi(no) - 1, 54)       # apoyatura con picardía
+            for w2 in E.get('junto', '').split(): mas(CAN[w2], s, lar * COR * .85, midi(no) + 12 * (w2 == 'campanas'), v - 8)
             if n == 3 and h >= m // 2: mas(campanas, s, .4, midi(no) + 12, 52); mas(marimba, s + COR / 2, .15, midi(no), 58)     # la despedida se va enredando
 # firma sonora de Macondo: pop de crispeta, tres notas de marimba y un destello
 def firma(s, notas, v=96, destello=True):
     for i, no in enumerate(notas.split()): mas(marimba, s + .1 + i * COR / 2, .3, no, v); mas(celesta, s + .1 + i * COR / 2, .3, midi(no) + 12, v - 34)
     FIRMAS.append((s, s + .1 + 3 * COR / 2, destello, v / 96))
 FIRMAS = []
-firma(.04, 'D5 G5 B5', 104)
+firma(.04, 'D5 G5 B5', 104); firma(Q['marca'], 'D5 G5 B5', 112)
 for s, a, no in [(Q['regalo'], 'G', 'D5 G5 B5'), (Q['llaves'], 'G', 'B4 D5 G5'), (Q['reloj'], 'C', 'E5 G5 C6'), (Q['flexible'], 'D7', 'F#4 C5 D5')]:
     for i, x in enumerate(AC[a].split()): mas(pizz, s, .4, x, 100); mas(piano, s, .5, x, 84)
     mas(bajo, s, .7, RA[a].split()[0], 108); firma(s, no, 84, s == Q['regalo'])
 for i, x in enumerate(['G5', 'F#5', 'E5', 'D5']): mas(pizz, Q['salta'] + i * COR / 2, .2, x, 80)
 for i, s in enumerate(bo): mas(pizz, s, .1, 64 + min(i, 14), 66); mas(marimba, s, .1, 52 + min(i, 14), 60)              # cada bocado sube medio tono
-for i, no in enumerate(['A4', 'C5', 'D5', 'F#5', 'A5', 'C6']): mas(celesta, D - 6 * COR / 2 + i * COR / 2, .3, no, 62 + i * 3)                # sube y resuelve en el primer compás
+for i, no in enumerate(['B4', 'D5', 'G5', 'A5', 'B5', 'D6']): mas(celesta, D - 6 * COR / 2 + i * COR / 2, .3, no, 62 + i * 3)                # sube y resuelve en el primer compás
 
 def tocar(nombre):
     prog, vol, pan, rev, notas = PIS[nombre]; r = np.random.default_rng(sum(map(ord, nombre))); ca = 9 if prog < 0 else 0; ev = []
@@ -226,6 +232,7 @@ for e in esc[1:] + [D - .4]: bib('props-page-turn', e - .3, .5)                 
 for a, z, des, v in FIRMAS:
     bib('pop-medium-bubble', a, .42 * v)
     if des: bib('shimmer-medium-soft', z, .24 * v)
+bib('mechanical-latch-heavy', Q['luces'] - .02, .16, -.3, 1.5)                          # se prende el alumbrado
 for i in range(6): bib('pop-small-bubble', .22 + i * .13, .1, (i % 3 - 1) * .4, .85 + i * .06)
 bib('pop-medium-bubble', Q['asoma'], .2, -.2, .8)
 for k in (0, .19): bib('foley-wood-touch', Q['tocan'] - .32 + k, .5, .2, .8)
@@ -246,7 +253,7 @@ poner(fx, nb(.3), Q['flexible'] + .5, .16, .1)
 w = BIB['writing-pencil-write']
 s = Q['escribe']
 while s < Q['para'] - .25: d = min(.5, Q['para'] - s); x = w[:int(d * SR)] / abs(w).max(); x = x * np.minimum(1, np.minimum(np.arange(len(x)), np.arange(len(x))[::-1]) / 900)[:, None]; poner(fx, x, s, .3, .25); s += d + .12
-bib('writing-pencil-tick', Q['para'], .4, .25); bib('pop-small-bubble', Q['ceja'], .26, -.2, 1.15)
+bib('foley-wood-touch', Q['marca'] + .9, .2, .1, .8); bib('writing-pencil-tick', Q['para'], .4, .25); bib('pop-small-bubble', Q['ceja'], .26, -.2, 1.15)
 fx = fx + sala(fx) * .1
 
 # ================================================================ 4 · mezcla: la voz manda

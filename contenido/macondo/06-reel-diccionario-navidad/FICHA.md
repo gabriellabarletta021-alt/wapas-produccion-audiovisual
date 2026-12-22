@@ -4,7 +4,7 @@ Episodio piloto. Cubre el carrusel (05) y el reel (06, versiones 1 y 2). Índice
 
 | Campo | Estado al 22 dic 2026 |
 |---|---|
-| **Producción** | En desarrollo. Faltan las voces definitivas del reel v2 |
+| **Producción** | Reel v2 terminado con las voces que entregó Gabriella (22 dic). Falta su visto bueno |
 | **Aprobación** | Concepto seleccionado (21 dic). Carrusel, reel v1 y reel v2: pendientes. Gabriella dijo que le gusta la dirección visual del reel v1; eso no aprueba la pieza |
 | **Publicación** | No publicado |
 | **Resultados** | Sin dato |
@@ -26,7 +26,8 @@ Episodio piloto. Cubre el carrusel (05) y el reel (06, versiones 1 y 2). Índice
 |---|---|---|
 | Carrusel | 6 láminas ilustradas | `../05-carrusel-diccionario-navidad/` (`final/`, `revision.png`) |
 | Reel v1 | 30 s, música y efectos, sin voces | Esta carpeta: `reel-diccionario-navidad.mp4` |
-| Reel v2 | 43,4 s, narrador, voces, música nueva, subtítulos y loop | `v2/`. En el repositorio está la versión sin voces. La prueba con voces guía se entregó por chat, porque esas voces no tienen licencia comercial |
+| Reel v2, prueba | 43,4 s, narrador, voces guía, música nueva, subtítulos y loop | `v2/reel-diccionario-navidad-v2-sin-voces.mp4` (misma prueba, sin voces) |
+| **Reel v2, final** | 51,7 s, voces definitivas, cascabeles, cita de «Jingle Bells» y última página con la marca y el logo | Se rehace con `v2/`. El MP4 y las tomas de voz se entregaron por chat: no se suben a este repositorio público hasta confirmar su licencia comercial |
 
 ## Guion
 
@@ -41,7 +42,7 @@ Episodio piloto. Cubre el carrusel (05) y el reel (06, versiones 1 y 2). Índice
 | «Dame una crispeta» | Déjame la bolsa acá un momentico. |
 | Nos faltó una. | ¿Qué frase de tu familia debería estar en este diccionario? |
 
-**Actualizado** (reel v2; fuente exacta en `v2/guion.json`). Los tiempos son los del montaje con voces guía y cambiarán con las definitivas.
+**Actualizado** (reel v2; fuente exacta en `v2/guion.json`). Los tiempos son los de la prueba con voces guía; los finales están en `v2/tiempos.json`. En la versión final el primo dice «¡Mamá, ¿usted vio las llaves?!» y se suma una última página: logo, «Macondo Snacks» y «Magia sí. Cuento no.».
 
 | Entra | Voz | Qué pasa |
 |---|---|---|
@@ -80,6 +81,9 @@ Cumbia instrumental original con marimba, clarinete, pizzicato, contrabajo, pian
 | La foto tapaba la traducción y los globos tapaban el contador | Revisar cada texto en el momento en que entra algo nuevo, no solo en el fotograma bonito |
 | Al alargar la escena de la bolsa, la cámara retrocedió y aparecieron franjas vacías | El movimiento de cámara ahora depende de la duración real de cada escena |
 | El video se movió de lugar antes de terminar de exportarse | `render.js` ahora entrega el archivo solo cuando está completo |
+| Las luces de la portada no se encendían desde la prueba: faltaba su tiempo en `tiempos.json` y nada avisaba | Corregido: se prenden en «diciembre». Revisar la portada en tamaño real, no solo en miniatura |
+| Las tomas llegaron en un solo audio y en otro orden | Se transcribieron por dentro, se cortaron y cada línea volvió a su escena (`v2/voz/cortar.py`) |
+| Con las voces reales el reel pasó a 56 s | Narrador 8 % más ágil y menos aire entre escenas: 51,7 s |
 | Las pausas antes de «llaves» y «siete» faltaban, y los crujidos quedaron muy bajos | Medir el nivel de cada remate, no solo el volumen general |
 
 ## Las siete preguntas (hipótesis, no resultados)

@@ -9,9 +9,9 @@ Un investigador muy serio documenta lo que dicen las familias colombianas en dic
 | Animación, textos, subtítulos, loop | Listo para revisar |
 | Música y firma sonora | Original, compuesta en `sonido/montar.py`. Muestras FluidR3 GM (licencia MIT) |
 | Efectos | Biblioteca CC0 (`sonido/biblioteca/`, SFX Kit by Wyzowl) y síntesis propia. Bolsa, crujidos, llaves y bisagra son sintéticos: conviene grabarlos (`sonido/foley/LEEME.md`) |
-| **Voces** | **Provisionales. Faltan las definitivas**: `voz/GUION-Y-PROMPTS.md` |
+| **Voces** | Definitivas, entregadas por Gabriella (22 dic 2026). No están en el repositorio: `python3 voz/cortar.py apertura.mp3 resto.mp3` las corta y las pone en su sitio |
 
-`reel-diccionario-navidad-v2-sin-voces.mp4` lleva música, efectos y textos, sin ninguna voz.
+`reel-diccionario-navidad-v2-sin-voces.mp4` lleva música, efectos y textos, sin ninguna voz. Es de la prueba anterior (43 s), sin la página de la marca.
 
 ## Cómo está armado
 
@@ -35,7 +35,8 @@ Cada capítulo repite la forma y cambia las frases. Quien ya vio uno reconoce el
 2. **Entradas** (tres o cuatro): alguien de la familia dice la frase, en serio. Silencio de la música. El narrador traduce y la palabra clave cae en el pulso, con resaltador amarillo. La crispeta reacciona **después** del remate.
 3. **La entrada de Delipop**: el producto causa la situación, no la patrocina.
 4. **Cierre**: el diccionario queda abierto, el lápiz espera, se pregunta una sola cosa.
-5. **Loop**: la última hoja cae sobre la primera página. El fotograma final es igual al inicial y la cola de la música suena bajo el comienzo.
+5. **La marca**: última página en crema con el logo original, el nombre y el lema, sobre la firma sonora.
+6. **Loop**: la última hoja cae sobre la primera página. El fotograma final es igual al inicial y la cola de la música suena bajo el comienzo.
 
 **Firma sonora de Macondo**: pop de crispeta, tres notas de marimba (re, sol, si) y destello. Abre el capítulo y vuelve, variada, en cada remate. Función `firma()`.
 

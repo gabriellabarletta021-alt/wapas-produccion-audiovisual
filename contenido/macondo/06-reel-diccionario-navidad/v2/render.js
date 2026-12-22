@@ -41,6 +41,6 @@ const foto = async (p, t, o) => { await p.evaluate(t => window.dibujar(t), t); r
   }));
   const lista = path.join(tmp, 'lista.txt'); fs.writeFileSync(lista, fs.readdirSync(tmp).filter(f => f.endsWith('.mkv')).sort().map(f => `file '${path.join(tmp, f)}'`).join('\n'));
   const sal = path.join(__dirname, arg('--video', 'reel-diccionario-navidad-v2.mp4'));
-  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', lista, '-i', path.join(__dirname, 'sonido', arg('--sonido', 'mezcla.wav')), '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p', '-profile:v', 'high', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:a', 'aac', '-b:a', '256k', '-t', String(Q.duracion), '-movflags', '+faststart', path.join(tmp, 'final.mp4')], { stdio: 'inherit' }); fs.copyFileSync(path.join(tmp, 'final.mp4'), sal);
+  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', lista, '-i', path.join(__dirname, 'sonido', arg('--sonido', 'mezcla.wav')), '-c:v', 'libx264', '-preset', 'slow', '-crf', arg('--crf', '16'), '-maxrate', '20M', '-bufsize', '40M', '-pix_fmt', 'yuv420p', '-profile:v', 'high', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:a', 'aac', '-b:a', '320k', '-ar', '48000', '-t', String(Q.duracion), '-movflags', '+faststart', path.join(tmp, 'final.mp4')], { stdio: 'inherit' }); fs.copyFileSync(path.join(tmp, 'final.mp4'), sal);
   fs.rmSync(tmp, { recursive: true, force: true }); console.log('listo:', sal);
 })();

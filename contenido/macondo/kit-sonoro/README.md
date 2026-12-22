@@ -21,7 +21,7 @@ Hay un `.mid` de cada una para tocarla con otros instrumentos. En el reel 06 v2 
 | Pieza | Origen y derechos | Archivos |
 |---|---|---|
 | Cumbia del reel 06 v1 (sol mayor, 100 ppm) | Original del proyecto. Muestras FluidR3 GM (licencia MIT) | `../06-reel-diccionario-navidad/sonido/` |
-| Cumbia cinematográfica del reel 06 v2 (sol mayor, 116 ppm) | Original del proyecto. Muestras FluidR3 GM (licencia MIT) | `../06-reel-diccionario-navidad/v2/sonido/` (`pistas/musica.wav`, `midi/`) |
+| Cumbia cinematográfica del reel 06 v2 (sol mayor, 116 ppm) | Original del proyecto. Muestras FluidR3 GM (licencia MIT). La página final cita «Jingle Bells» (J. Pierpont, 1857), de dominio público, en arreglo propio | `../06-reel-diccionario-navidad/v2/sonido/` (`pistas/musica.wav`, `midi/`) |
 
 ## Efectos
 
@@ -39,6 +39,7 @@ Sin entradas todavía.
 | Voz | Papel | Derechos | Estado |
 |---|---|---|---|
 | Guías del reel 06 v2 | Todos los papeles | Plan gratuito de ElevenLabs: **sin uso comercial** | Solo para montar. No se guardan aquí ni se publican |
+| Tomas del reel 06 v2 (Juan Carlos, narrador; Claudia Isabel, tía; Marcela, prima; las demás, por anotar) | Todos | ElevenLabs. **Confirmar que se generaron con un plan de pago** antes de publicar | Montadas en la versión final. No se guardan aquí |
 | Carlos, Colombian Spanish Narrator | Candidata a narrador (D6) | Requiere plan de pago de ElevenLabs | Sin elegir |
 | Grabaciones propias | Familia | Requieren permiso escrito. El permiso no se sube a este repositorio | Sin grabar |
 

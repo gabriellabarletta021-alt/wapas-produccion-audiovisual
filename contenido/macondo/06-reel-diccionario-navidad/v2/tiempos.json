@@ -1,70 +1,70 @@
 {
  "fps": 30,
  "bpm": 116,
- "duracion": 43.4333,
+ "duracion": 51.7333,
  "escenas": [
   0,
   4.1379,
-  9.3103,
-  16.5517,
-  25.8621,
-  36.2069
+  10.3448,
+  18.6207,
+  30.0,
+  40.3448,
+  46.5517
  ],
  "pagina": 0.8,
  "asoma": 0.3,
+ "luces": 1.2661,
  "tocan": 4.1379,
- "traduccion": 6.5763,
- "regalo": 7.759,
- "puerta": 6.6963,
- "nota": 9.6103,
- "llaves": 12.414,
- "grito": 13.0823,
- "descubre": 15.0,
- "salta": 15.45,
- "flash": 19.1379,
- "reloj": 21.983,
- "relojfin": 25.7318,
- "da": 27.396,
- "agarra": 28.116,
- "flexible": 33.621,
- "mas": 34.75,
+ "traduccion": 7.1257,
+ "regalo": 8.534,
+ "puerta": 7.2457,
+ "nota": 10.6448,
+ "llaves": 13.707,
+ "grito": 14.3696,
+ "descubre": 16.8103,
+ "salta": 17.2603,
+ "flash": 21.9828,
+ "reloj": 24.828,
+ "relojfin": 29.6823,
+ "da": 31.6955,
+ "agarra": 32.4155,
+ "flexible": 37.5,
+ "mas": 39.0669,
  "bocados": [
-  28.616,
-  29.116,
-  29.554,
-  29.936,
-  30.271,
-  30.564,
-  30.821,
-  31.045,
-  31.242,
-  31.413,
-  31.564,
-  31.695,
-  31.81,
-  31.915,
-  32.02,
-  32.125,
-  32.23,
-  32.335,
-  32.44,
-  32.545,
-  32.65,
-  32.755,
-  32.86,
-  32.965,
-  33.07
+  32.915,
+  33.415,
+  33.853,
+  34.236,
+  34.571,
+  34.864,
+  35.12,
+  35.345,
+  35.541,
+  35.713,
+  35.863,
+  35.995,
+  36.11,
+  36.215,
+  36.32,
+  36.425,
+  36.53,
+  36.635,
+  36.74,
+  36.845,
+  36.95
  ],
- "escribe": 36.5069,
- "para": 38.731,
- "mira": 40.009,
- "ceja": 41.6379,
+ "escribe": 40.6448,
+ "para": 42.7748,
+ "mira": 44.2184,
+ "ceja": 45.9235,
+ "marca": 46.8103,
+ "marcatxt": 47.2103,
  "lineas": {
   "01-narrador": {
    "t": 0.25,
-   "dur": 3.62,
+   "dur": 3.684,
    "voz": "narrador",
-   "tipo": "guia",
+   "tipo": "definitiva",
    "texto": "En Colombia, en diciembre, las palabras cambian de significado.",
    "subtitulo": [
     "En Colombia, en diciembre,",
@@ -74,467 +74,467 @@
    "palabras": [
     [
      "En",
-     0.324,
-     0.339
+     0.266,
+     0.396
     ],
     [
      "Colombia,",
-     0.393,
-     1.105
+     0.396,
+     1.137
     ],
     [
      "en",
-     1.128,
-     1.174
+     1.137,
+     1.266
     ],
     [
-     "diciembre…",
-     1.23,
-     1.8
+     "diciembre,",
+     1.266,
+     2.065
     ],
     [
      "las",
-     1.957,
-     2.129
+     2.241,
+     2.37
     ],
     [
      "palabras",
-     2.183,
-     2.616
+     2.37,
+     2.833
     ],
     [
      "cambian",
-     2.658,
-     2.895
+     2.833,
+     3.148
     ],
     [
      "de",
-     2.941,
-     3.034
+     3.148,
+     3.241
     ],
     [
      "significado.",
-     3.08,
-     3.869
+     3.241,
+     3.907
     ]
    ]
   },
   "02-tia": {
    "t": 4.438,
-   "dur": 1.871,
+   "dur": 2.328,
    "voz": "tia",
-   "tipo": "guia",
+   "tipo": "definitiva",
    "texto": "Ay, mi amor, no traigas nada.",
    "subtitulo": null,
    "globo": null,
    "palabras": [
     [
      "Ay,",
-     4.599,
-     4.703
+     4.446,
+     4.831
     ],
     [
      "mi",
-     4.726,
-     4.773
+     4.846,
+     5.006
     ],
     [
      "amor,",
-     4.856,
-     5.329
+     5.006,
+     5.581
     ],
     [
      "no",
-     5.375,
-     5.468
+     5.696,
+     5.846
     ],
     [
      "traigas",
-     5.503,
-     5.816
+     5.846,
+     6.226
     ],
     [
      "nada.",
-     5.9,
-     6.303
+     6.226,
+     6.766
     ]
    ]
   },
   "03-narrador": {
-   "t": 6.576,
-   "dur": 1.838,
+   "t": 7.126,
+   "dur": 2.427,
    "voz": "narrador",
-   "tipo": "guia",
+   "tipo": "definitiva",
    "texto": "Traducción… trae algo.",
    "subtitulo": null,
    "globo": null,
    "palabras": [
     [
      "Traducción…",
-     6.697,
-     7.164
+     7.146,
+     8.104
     ],
     [
      "trae",
-     7.759,
-     7.929
+     8.534,
+     8.877
     ],
     [
      "algo.",
-     7.999,
-     8.414
+     8.877,
+     9.409
     ]
    ]
   },
   "04-prima": {
-   "t": 9.61,
-   "dur": 1.342,
+   "t": 10.645,
+   "dur": 1.75,
    "voz": "prima",
-   "tipo": "guia",
+   "tipo": "definitiva",
    "texto": "Sí, sí, ya vamos llegando.",
    "subtitulo": null,
    "globo": null,
    "palabras": [
     [
      "Sí,",
-     9.616,
-     9.836
+     10.705,
+     11.005
     ],
     [
      "sí,",
-     9.882,
-     10.045
+     11.005,
+     11.385
     ],
     [
      "ya",
-     10.091,
-     10.184
+     11.385,
+     11.545
     ],
     [
      "vamos",
-     10.218,
-     10.392
+     11.545,
+     11.785
     ],
     [
      "llegando.",
-     10.434,
-     10.949
+     11.785,
+     12.325
     ]
    ]
   },
   "05-narrador": {
-   "t": 11.168,
-   "dur": 1.765,
+   "t": 12.647,
+   "dur": 1.572,
    "voz": "narrador",
-   "tipo": "guia",
+   "tipo": "definitiva",
    "texto": "Todavía están buscando las llaves.",
    "subtitulo": null,
    "globo": null,
    "palabras": [
     [
      "Todavía",
-     11.234,
-     11.533
+     12.67,
+     12.985
     ],
     [
      "están",
-     11.579,
-     11.811
+     12.985,
+     13.188
     ],
     [
      "buscando",
-     11.853,
-     12.229
+     13.188,
+     13.559
     ],
     [
      "las",
-     12.263,
-     12.368
+     13.559,
+     13.707
     ],
     [
      "llaves.",
-     12.414,
-     12.924
+     13.707,
+     14.17
     ]
    ]
   },
   "06-primo": {
-   "t": 13.082,
-   "dur": 1.702,
+   "t": 14.37,
+   "dur": 2.2,
    "voz": "primo",
-   "tipo": "guia",
-   "texto": "¡Maaaa, ¿usted vio las llaves?!",
+   "tipo": "definitiva",
+   "texto": "¡Mamá, ¿usted vio las llaves?!",
    "subtitulo": null,
-   "globo": "¡Maaaa!\n¿Usted vio las llaves?",
+   "globo": "¡Mamá!\n¿Usted vio las llaves?",
    "palabras": [
     [
-     "¡Maaaa!",
-     13.129,
-     13.625
+     "¡Mamá,",
+     14.387,
+     15.057
     ],
     [
-     "¿Usted",
-     13.695,
-     13.973
+     "¿usted",
+     15.267,
+     15.547
     ],
     [
      "vio",
-     14.008,
-     14.112
+     15.547,
+     15.727
     ],
     [
      "las",
-     14.129,
-     14.181
+     15.727,
+     15.907
     ],
     [
-     "llaves?",
-     14.228,
-     14.784
+     "llaves?!",
+     15.907,
+     16.467
     ]
    ]
   },
   "07-tia": {
-   "t": 16.852,
-   "dur": 2.153,
+   "t": 18.921,
+   "dur": 2.767,
    "voz": "tia",
-   "tipo": "guia",
+   "tipo": "definitiva",
    "texto": "Bueno, nos tomamos la fotico y nos vamos.",
    "subtitulo": null,
    "globo": null,
    "palabras": [
     [
      "Bueno,",
-     17.019,
-     17.186
+     18.927,
+     19.437
     ],
     [
      "nos",
-     17.238,
-     17.395
+     19.437,
+     19.587
     ],
     [
      "tomamos",
-     17.447,
-     17.812
+     19.587,
+     19.967
     ],
     [
      "la",
-     17.836,
-     17.882
+     19.967,
+     20.087
     ],
     [
      "fotico",
-     17.934,
-     18.299
+     20.087,
+     20.627
     ],
     [
      "y",
-     18.334,
-     18.369
+     20.627,
+     20.822
     ],
     [
      "nos",
-     18.404,
-     18.508
+     20.907,
+     21.087
     ],
     [
      "vamos.",
-     18.589,
-     18.995
+     21.087,
+     21.567
     ]
    ]
   },
   "08-narrador": {
-   "t": 20.161,
-   "dur": 2.878,
+   "t": 22.893,
+   "dur": 3.434,
    "voz": "narrador",
-   "tipo": "guia",
+   "tipo": "definitiva",
    "texto": "Aquí comienza la primera de siete despedidas.",
    "subtitulo": null,
    "globo": null,
    "palabras": [
     [
      "Aquí",
-     20.282,
-     20.383
+     22.911,
+     23.142
     ],
     [
      "comienza",
-     20.418,
-     20.8
+     23.142,
+     23.513
     ],
     [
      "la",
-     20.846,
-     20.939
+     23.513,
+     23.642
     ],
     [
-     "primera…",
-     21.0,
-     21.67
+     "primera",
+     23.642,
+     24.068
     ],
     [
      "de",
-     21.751,
-     21.913
+     24.068,
+     24.337
     ],
     [
      "siete",
-     21.983,
-     22.191
+     24.828,
+     25.328
     ],
     [
      "despedidas.",
-     22.261,
-     23.026
+     25.328,
+     26.244
     ]
    ]
   },
   "09a-despedida": {
-   "t": 23.088,
-   "dur": 1.136,
+   "t": 26.376,
+   "dur": 1.313,
    "voz": "tia",
-   "tipo": "guia",
+   "tipo": "definitiva",
    "texto": "¡Me saludas a tu mamá!",
    "subtitulo": null,
    "globo": "¡Me saludas\na tu mamá!",
    "palabras": [
     [
      "¡Me",
-     23.101,
-     23.116
+     26.389,
+     26.519
     ],
     [
      "saludas",
-     23.185,
-     23.603
+     26.519,
+     26.899
     ],
     [
      "a",
-     23.637,
-     23.672
+     26.899,
+     26.979
     ],
     [
      "tu",
-     23.696,
-     23.742
+     26.979,
+     27.099
     ],
     [
      "mamá!",
-     23.777,
-     24.224
+     27.099,
+     27.629
     ]
    ]
   },
   "09b-despedida": {
-   "t": 23.424,
-   "dur": 1.241,
+   "t": 26.889,
+   "dur": 1.146,
    "voz": "primo",
-   "tipo": "guia",
+   "tipo": "definitiva",
    "texto": "Avisan cuando lleguen.",
    "subtitulo": null,
    "globo": "Avisan\ncuando lleguen.",
    "palabras": [
     [
      "Avisan",
-     23.44,
-     23.796
+     26.9,
+     27.27
     ],
     [
      "cuando",
-     23.826,
-     24.005
+     27.27,
+     27.47
     ],
     [
      "lleguen.",
-     24.061,
-     24.665
+     27.47,
+     27.97
     ]
    ]
   },
   "09c-despedida": {
-   "t": 23.865,
-   "dur": 1.716,
+   "t": 27.235,
+   "dur": 2.297,
    "voz": "prima",
-   "tipo": "guia",
+   "tipo": "definitiva",
    "texto": "Ay, espera, que falta la del abuelo.",
    "subtitulo": null,
    "globo": "Espera, falta\nla del abuelo.",
    "palabras": [
     [
-     "¡Ay,",
-     23.865,
-     24.191
+     "Ay,",
+     27.249,
+     27.529
     ],
     [
      "espera,",
-     24.221,
-     24.598
+     27.529,
+     27.949
     ],
     [
      "que",
-     24.616,
-     24.668
+     27.949,
+     28.209
     ],
     [
      "falta",
-     24.714,
-     24.946
+     28.209,
+     28.529
     ],
     [
      "la",
-     24.97,
-     25.016
+     28.529,
+     28.709
     ],
     [
      "del",
-     25.051,
-     25.155
+     28.709,
+     28.869
     ],
     [
-     "abuelo!",
-     25.201,
-     25.572
+     "abuelo.",
+     28.869,
+     29.489
     ]
    ]
   },
   "10-crispeta": {
-   "t": 26.162,
-   "dur": 1.134,
+   "t": 30.3,
+   "dur": 1.295,
    "voz": "crispeta",
-   "tipo": "guia",
+   "tipo": "definitiva",
    "texto": "¿Me das una crispeta?",
    "subtitulo": null,
    "globo": null,
    "palabras": [
     [
      "¿Me",
-     26.162,
-     26.178
+     30.314,
+     30.474
     ],
     [
      "das",
-     26.247,
-     26.456
+     30.474,
+     30.634
     ],
     [
      "una",
-     26.508,
-     26.665
+     30.634,
+     30.834
     ],
     [
      "crispeta?",
-     26.723,
-     27.291
+     30.834,
+     31.514
     ]
    ]
   },
   "11-narrador": {
-   "t": 28.772,
-   "dur": 5.178,
+   "t": 32.858,
+   "dur": 5.409,
    "voz": "narrador",
-   "tipo": "guia",
+   "tipo": "definitiva",
    "texto": "En Colombia, la palabra una es una unidad de medida bastante… flexible.",
    "subtitulo": [
     "En Colombia, la palabra «una»",
@@ -545,92 +545,92 @@
    "palabras": [
     [
      "En",
-     28.841,
-     28.857
+     32.87,
+     32.972
     ],
     [
      "Colombia,",
-     28.911,
-     29.622
+     32.972,
+     33.509
     ],
     [
      "la",
-     29.646,
-     29.692
+     33.509,
+     33.694
     ],
     [
      "palabra",
-     29.735,
-     30.04
-    ],
-    [
-     "«una»…",
-     30.144,
-     30.875
-    ],
-    [
-     "es",
-     30.921,
-     31.014
+     33.694,
+     34.065
     ],
     [
      "una",
-     31.048,
-     31.153
+     34.065,
+     34.333
+    ],
+    [
+     "es",
+     34.333,
+     34.602
+    ],
+    [
+     "una",
+     35.046,
+     35.287
     ],
     [
      "unidad",
-     31.202,
-     31.501
+     35.287,
+     35.602
     ],
     [
      "de",
-     31.524,
-     31.57
+     35.602,
+     35.75
     ],
     [
      "medida",
-     31.62,
-     31.918
+     35.75,
+     36.194
     ],
     [
      "bastante…",
-     31.995,
-     32.683
+     36.194,
+     37.079
     ],
     [
      "flexible.",
-     33.621,
-     33.945
+     37.5,
+     38.176
     ]
    ]
   },
   "12-crispeta": {
-   "t": 34.75,
-   "dur": 0.731,
+   "t": 39.067,
+   "dur": 0.711,
    "voz": "crispeta",
-   "tipo": "guia",
+   "tipo": "definitiva",
    "texto": "¿Hay más?",
    "subtitulo": null,
    "globo": "¿Hay más?",
    "palabras": [
     [
      "¿Hay",
-     34.75,
-     34.871
+     39.078,
+     39.268
     ],
     [
      "más?",
-     34.976,
-     35.481
+     39.268,
+     39.658
     ]
    ]
   },
   "13-narrador": {
-   "t": 36.607,
-   "dur": 2.024,
+   "t": 40.745,
+   "dur": 1.93,
    "voz": "narrador",
-   "tipo": "guia",
+   "tipo": "definitiva",
    "texto": "Este diccionario sigue en construcción…",
    "subtitulo": [
     "Este diccionario",
@@ -640,79 +640,79 @@
    "palabras": [
     [
      "Este",
-     36.661,
-     36.745
+     40.757,
+     40.951
     ],
     [
      "diccionario",
-     36.797,
-     37.44
+     40.951,
+     41.525
     ],
     [
      "sigue",
-     37.498,
-     37.788
+     41.525,
+     41.822
     ],
     [
      "en",
-     37.811,
-     37.858
+     41.822,
+     41.97
     ],
     [
      "construcción…",
-     37.898,
-     38.623
+     41.97,
+     42.618
     ]
    ]
   },
   "14-narrador": {
-   "t": 38.881,
-   "dur": 2.637,
+   "t": 42.925,
+   "dur": 2.879,
    "voz": "narrador",
-   "tipo": "guia",
+   "tipo": "definitiva",
    "texto": "¿Qué dice tu familia, y qué significa realmente?",
    "subtitulo": null,
    "globo": null,
    "palabras": [
     [
      "¿Qué",
-     38.881,
-     38.938
+     42.931,
+     43.042
     ],
     [
      "dice",
-     38.98,
-     39.147
+     43.042,
+     43.228
     ],
     [
      "tu",
-     39.193,
-     39.286
+     43.228,
+     43.339
     ],
     [
-     "familia…",
-     39.347,
-     39.974
+     "familia,",
+     43.339,
+     44.135
     ],
     [
      "y",
-     40.009,
-     40.044
+     44.218,
+     44.357
     ],
     [
      "qué",
-     40.079,
-     40.183
+     44.357,
+     44.542
     ],
     [
      "significa",
-     40.246,
-     40.809
+     44.542,
+     45.079
     ],
     [
      "realmente?",
-     40.872,
-     41.505
+     45.079,
+     45.792
     ]
    ]
   }

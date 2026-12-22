@@ -1,4 +1,4 @@
-/* Las seis páginas del reel. Cada una prepara sus capas una vez y se pinta en función del segundo t. */
+/* Las siete páginas del reel. Cada una prepara sus capas una vez y se pinta en función del segundo t. */
 let Q;                                                                // tiempos.json
 const CREMA = '#FFF4E2', TINTA = '#2A1E44', NOCHE = [[0, '#0D0E2E'], [.22, '#0F1236'], [.44, '#161E52'], [.62, '#222B6E'], [.74, '#2A3380'], [1, '#1A1B4E']];
 const cieloAlto = (g, n, s) => { const f = grupo(g, { transform: 'translate(-90 -240)' }); MK.cielo(f, 1260, 2000, { paradas: NOCHE }); MK.estrellas(g, -90, -240, 1170, 900, n, s); };
@@ -332,6 +332,30 @@ ESC[5] = {
     c.save(); c.translate(0, BAJA); textos(c, 5, t); c.restore(); if (t < LINEA('14-narrador').t) tira(c, '13-narrador', t, 520, 540, 1.4);
   },
 };
+/* =============================================================== 7 · La marca */
+ESC[6] = {
+  async prep(s) {
+    s.fondo = await capa(g => { el('rect', { x: -90, y: -240, width: 1260, height: 2000, fill: CREMA }, g); const r = azar(15); for (let i = 0; i < 12; i++) el('ellipse', { cx: entre(r, 0, 1080), cy: entre(r, 0, 1500), rx: entre(r, 90, 220), ry: entre(r, 40, 90), fill: '#F6DFB8', opacity: .3, filter: 'url(#suave)' }, g); el('ellipse', { cx: 540, cy: 560, rx: 620, ry: 560, fill: 'url(#calida)', opacity: .8 }, g); });
+    s.flI = await capa(g => vol(MK.buganvilia(grupo(g), [[-20, 1660, 84], [0, 1520, 88], [-10, 1380, 66], [10, 1270, 40]], 78, 21, { tam: .98 }))); s.flD = await capa(g => vol(MK.buganvilia(grupo(g), [[1100, 1660, 84], [1076, 1520, 88], [1092, 1380, 66], [1066, 1270, 40]], 78, 37, { tam: .98 })));
+    s.lema = await capa(g => { const x = el('text', { x: 540, y: 1056, 'text-anchor': 'middle', fill: '#6B2C82', stroke: '#6B2C82', 'stroke-width': 2, style: "font-family:'Pinyon Script';font-size:122px" }, g); x.textContent = 'Magia sí. Cuento no.'; }, { caja: [20, 900, 1040, 240], extra: fuente.css, mano: 1 });
+    s.raya = await capa(g => MK.pincelada(g, 236, 1096, 610, 14, P.amarillo, 4, 12), { mano: 1 });
+    const i = new Image(); i.src = '../../kit-ilustracion/marca/macondo-tropical-foods.png'; await i.decode(); s.logo = await createImageBitmap(i, { resizeWidth: 600, resizeQuality: 'high' });
+  },
+  async pinta(c, s, t) {
+    const m = { semilla: 81, zoom: .02 + .03 * suave(avance(t, 6)), foco: [540, 700] }, u = t - Q.marca;
+    await plano(c, t, .4, m, async c => pon(c, s.fondo));
+    await plano(c, t, .7, m, async c => guirnalda(c, [[-100, 20], [250, 50], [830, 40], [1190, 10]], [80, 110, 80], t));
+    await plano(c, t, 1, m, async c => {                               // se asoma, mira la marca y nos pica el ojo
+      const sube = resorte(u - .55, 1.7, 5.2), g = u > 1.75 && u < 2.75, ola = Math.sin(u * 13) * 9;
+      if (sube > .01) await pandilla(c, 540, 1590, 1.02, { expresion: g ? 'guino' : 'feliz', ...(g ? {} : { ojos: 'abierto', boca: 'sonrisa', mira: u < 1.55 ? [0, -1] : [0, 0], parpado: parpadea(u, 1.2, 3.2) }), brazos: [[[-46, -16], [-52 + ola, -92]], 'cintura'] }, { y: (1 - sube) * 520, giro: pendulo(u - .6, 5, 1.6, 3), ky: 1 + vaiven(t, 2, .5) * .01 });
+    });
+    await plano(c, t, 1.4, m, async c => { pon(c, s.flD, { piv: [1100, 1700], giro: vaiven(t, 8, .26) * .7 }); pon(c, s.flI, { piv: [-20, 1700], giro: vaiven(t, 5, .28) * .7 });
+      [[96, 260, 38, 1], [990, 330, 42, 2], [70, 700, 30, 3], [1012, 760, 32, 4], [190, 1230, 34, 5], [900, 1220, 36, 0]].forEach(([x, y, r, i], j) => { const k = resorte(u - .08 - j * .05, 1.4, 4.5); cris(c, i, mez(540, x, k) + vaiven(t, j, .13) * 12, mez(520, y, k) + vaiven(t, j + 5, .16) * 14, r * lim(k), j * 60 + t * (j % 2 ? 12 : -14), lim(k * 2)); }); });
+    c.save(); c.translate(0, BAJA); textos(c, 6, t); trazado(c, s.lema, suave(tramo(u, .75, 1.35))); trazado(c, s.raya, sale(tramo(u, 1.3, 1.6))); c.restore();
+  },
+  // el logo va después del acabado: colores y bordes originales, solo crece y se asienta
+  encima(c, s, t) { const u = t - Q.marca, r = resorte(u + .06, 1.7, 6), w = 560 * r, h = w * s.logo.height / s.logo.width; if (r <= .01) return; c.save(); c.imageSmoothingQuality = 'high'; c.globalAlpha = lim(r * 3); c.drawImage(s.logo, 540 - w / 2, BAJA + 520 - h / 2, w, h); c.restore(); },
+};
 // la guirnalda baja y se acuesta sobre la página escrita
 const camino = document.createElementNS(NS, 'path'); camino.setAttribute('d', 'M-110,470 Q-70,846 86,984 C140,1040 190,1000 250,1040 C312,1084 342,1036 400,1098');
 function guirnaldaLibre(c, t) { const p = new Path2D(camino.getAttribute('d')); c.strokeStyle = '#A9762F'; c.lineWidth = 4; c.stroke(p); const L = camino.getTotalLength(); for (let s = 24, i = 0; s < L; s += 47, i++) { const q = camino.getPointAtLength(s); bombillo(c, q.x, q.y, i, t, 1, s < 500 ? vaiven(t, i, .4) * .12 : .5 * Math.sin(i * 2)); } }
@@ -349,18 +373,18 @@ function notaDeVoz(c, t) {
 const A = nuevo(), B = nuevo();
 async function pagina(i, t, donde) {
   const c = donde.getContext('2d'); c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.clearRect(0, 0, W, H); c.save();
-  const quieto = await ESC[i].pinta(c, ESC[i], t); c.restore(); acabado(c, quieto || null, i === 1 || i === 3);
+  const quieto = await ESC[i].pinta(c, ESC[i], t); c.restore(); acabado(c, quieto || null, i === 1 || i === 3 || i === 6); ESC[i].encima?.(c, ESC[i], t);
 }
 // La última página cae justo en t = duración y deja ver la primera: el fotograma final empata con el fotograma 0 (loop).
 window.dibujar = async t => {
   T = t; const D = Q.duracion, i = Math.max(0, Q.escenas.findLastIndex(e => t >= e - Q.pagina / 2)), k = i ? (t - Q.escenas[i] + Q.pagina / 2) / Q.pagina : 1, f = (t - D + Q.pagina) / Q.pagina;
-  if (f > 0) { await pagina(5, t, A); T = t - D; await pagina(0, t - D, B); pasarPagina(cx0, A, B, f); }
+  if (f > 0) { await pagina(6, t, A); T = t - D; await pagina(0, t - D, B); pasarPagina(cx0, A, B, f); }
   else if (k < 1) { await pagina(i - 1, t, A); await pagina(i, t, B); pasarPagina(cx0, A, B, k); } else { await pagina(i, t, A); cx0.drawImage(A, 0, 0); }
 };
 (async () => {
   Q = await (await fetch('tiempos.json')).json(); await cargarFuentes(); await Promise.all(["600 40px Fraunces", "560 40px 'DM Sans'", "40px 'Pinyon Script'"].map(f => document.fonts.load(f))); await document.fonts.ready;
   hacerPapel(); for (let i = 0; i < 6; i++) crispetas.push(await capa(g => MK.crispeta(g, 0, 0, 40, 0, i), { caja: CAJA(70), mano: 1 }));
-  TEXTO.push(...await palabras([CREMA, TINTA, CREMA, TINTA, CREMA, CREMA])); await sincronizar();
+  TEXTO.push(...await palabras([CREMA, TINTA, CREMA, TINTA, CREMA, CREMA, TINTA])); await sincronizar();
   for (const e of ESC) await e.prep(e);
   await dibujar(+new URLSearchParams(location.search).get('t') || 0); document.documentElement.dataset.listo = '1';
 })();
