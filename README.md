@@ -22,24 +22,25 @@ Crispetas con sabor dulce y saladito, ya conocidas en Cali.
 
 Instagram: [@delipopgourmet](https://www.instagram.com/delipopgourmet/)
 
-### Macondo Tropical Foods
-Marca sombrilla de la venta directa en Cali de los productos de la fábrica Macondo Tropical Foods SAS. Aparece solo como firma pequeña: los protagonistas son los productos.
+### Macondo Snacks
+La voz y la cuenta de venta directa de los productos de la fábrica Macondo Tropical Foods S.A.S., en Cali. Hoy vende crispetas Delipop; las papas Wapas se suman cuando haya producto.
 
-- **Instagram**: la cuenta @papaswapas se renombra a **@macondosnacks.co**. Lanzamiento planeado para el **1 de diciembre de 2026**.
-- **Por ahora solo se venden crispetas Delipop.** Las papas Wapas llegan cuando haya producto.
-- **Pedidos**: enlace del perfil → página web → botón de WhatsApp.
-- Entregas a domicilio en Cali y envíos a otras ciudades.
-- Atención a revendedores por WhatsApp Business.
+- Web: https://macondosnacks.pages.dev · Catálogo para tiendas: https://macondosnacks.pages.dev/tiendas/
+- Concepto público: "Magia sí. Cuento no."
 
-## Identidad
+## Cerebro de marca
 
-- **Tono**: divertido y espontáneo, pero siempre formal y cuidado.
-- **Concepto**: "Magia sí. Cuento no."
-- **Estética**: todo el contenido es ilustrado; letras grandes y contundentes; alineado con la imagen de Delipop.
-- **Sin precios** en ningún post.
+La guía completa y oficial de marca, contenido, operación y memoria está en [`docs/marca/CEREBRO_MACONDO_SNACKS.md`](docs/marca/CEREBRO_MACONDO_SNACKS.md). Si algo de este README lo contradice, manda el cerebro.
 
-La guía completa de marca y contenido está en [`cerebro-deliwapaa.md`](cerebro-deliwapaa.md).
+## Cómo está organizado
 
-## Contenido de este repositorio
+| Carpeta | Qué hay |
+|---|---|
+| `docs/marca/` | **El cerebro maestro**: todo lo que sabemos y decidimos de la marca. Se lee antes de cualquier tarea |
+| `contenido/macondo/kit-ilustracion/` | El kit de dibujo "Macondo mágico": elementos, personajes, logos, tipografías |
+| `contenido/macondo/02-…`, `03-…`, `04-…` | Una carpeta por publicación, con su brief, archivos fuente y versión final |
+| `contenido/macondo/perfil/` | Portadas de las historias destacadas |
+| `contenido/macondo/_archivo/` | Material viejo que no se usa para crear (solo historia) |
+| `web/v2/` | La página web publicada y el catálogo para tiendas |
 
-Aquí reuniremos el material audiovisual y de marca: piezas para redes, guiones, logos y recursos gráficos.
+Cada publicación nueva lleva su propia carpeta numerada en `contenido/macondo/`.
