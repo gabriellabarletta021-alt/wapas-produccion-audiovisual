@@ -262,7 +262,7 @@
     abajo: [[-24, 46], [-26, 92]], saludo: [[-46, -16], [-52, -92]], arriba: [[-30, -48], [-22, -108]],
     cintura: [[-40, 34], [10, 60]], pulgar: [[-40, 34], [-20, -6]], mejilla: [[-14, 56], [66, -4]],
     chasquido: [[-56, 0], [-40, -70]], senala: [[-40, 40], [-64, 110]], menton: [[-10, 60], [56, 20]], surf: [[-60, -6], [-118, -24]],
-    gafas: [[-20, 20], [70, -150]], apunta: [[-62, 8], [-124, -4]],   // apunta: brazo estirado hacia afuera, índice extendido
+    gafas: [[-20, 20], [70, -150]], apunta: [[-62, 8], [-124, -4]], abraza: [[-34, 22], [-58, 4]],   // apunta: brazo estirado hacia afuera, índice extendido
   };
   function brazo(g, S, lado, pose, vista) {
     const izq = lado === 'izq';

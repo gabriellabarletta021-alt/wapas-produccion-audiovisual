@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Macondo · Post 4 · El diccionario no oficial de la Navidad colombiana</title>
+<!--
+  Carrusel de 6 láminas de 1080 × 1350 (brief.md de esta carpeta). Estilo "Macondo mágico" con el kit.
+  Lienzo de 6480 × 1350 que se corta en 6 láminas.
+  Exportar: node render.js   → final/instagram/, final/alta-resolucion/ y revision.png
+
+  GUIRNALDA: es un solo recorrido dibujado de corrido sobre las 6 láminas (ver GUIRNALDA en el código), así que
+  sale de una y entra en la otra a la misma altura. Altura del cable en cada corte (y, en px de la lámina de 1350):
+    lámina 1|2: 744   ·   2|3: 683   ·   3|4: 709   ·   4|5: 643   ·   5|6: 865
+
+  Empaque de la lámina 5: assets/empaque-dulces-y-saladas.png es web/v2/img/empaque-dulces-y-saladas.webp sin el
+  margen transparente y ampliado sin retoques. No se edita, no se tapa y el acabado pintado no lo toca.
+
+  Capas: #fondo · #escena · #luces (guirnalda) · #frente (objetos protagonistas) · textos (siempre delante de todo)
+-->
+<link rel="stylesheet" href="../kit-ilustracion/kit.css">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #222; }
+  :root { --tinta: #2A1E44; }
+  .lienzo { position: relative; width: 6480px; height: 1350px; overflow: hidden; background: var(--mk-crema); }
+  .lienzo > * { position: absolute; }
+  svg.capa { left: 0; top: 0; width: 6480px; height: 1350px; }
+  .t { color: var(--tinta); z-index: 60; line-height: .98; white-space: nowrap; }
+  .t .s { font-family: var(--mk-script); font-weight: 400; letter-spacing: 0; color: var(--mk-amarillo); line-height: 0; -webkit-text-stroke: 4px var(--mk-amarillo); }
+  .p { z-index: 60; font-family: var(--mk-sans); font-size: 50px; line-height: 1.22; letter-spacing: -.01em; color: var(--tinta); font-weight: 560; white-space: nowrap; }
+  .oscuro { color: var(--mk-crema); }
+</style>
+</head>
+<body>
+<div class="lienzo" id="lienzo">
+  <svg class="capa" id="fondo" style="z-index:1" viewBox="0 0 6480 1350"></svg>
+  <svg class="capa" id="escena" style="z-index:10" viewBox="0 0 6480 1350"></svg>
+  <svg class="capa" id="luces" style="z-index:30" viewBox="0 0 6480 1350"></svg>
+  <svg class="capa" id="frente" style="z-index:50" viewBox="0 0 6480 1350"></svg>
+
+  <!-- 1 -->
+  <div class="t mk-titular oscuro" style="left:0;top:74px;width:1080px;text-align:center;font-size:106px">El diccionario<br>no oficial de la<br><span style="font-size:214px;line-height:.86;font-weight:700">Navidad</span></div>
+  <div class="t oscuro" style="left:0;top:530px;width:1080px;text-align:center;font-size:196px;line-height:0"><span class="s">colombiana</span></div>
+  <!-- 2 -->
+  <div class="t mk-titular" style="left:1156px;top:92px;font-size:156px">«No traigas<br>nada»</div>
+  <div class="p" style="left:1168px;top:428px">Traducción: trae algo.</div>
+  <!-- 3 -->
+  <div class="t mk-titular oscuro" style="left:2236px;top:92px;font-size:156px">«Ya vamos<br>llegando»</div>
+  <div class="p oscuro" style="left:2248px;top:450px">Todavía estamos buscando las llaves.</div>
+  <!-- 4 -->
+  <div class="t mk-titular" style="left:3316px;top:84px;font-size:134px">«Nos tomamos<br>la fotico y<br>nos vamos»</div>
+  <div class="p" style="left:3326px;top:508px;font-size:46px">Falta una hora de despedida en la puerta.</div>
+  <!-- 5 -->
+  <div class="t mk-titular oscuro" style="left:4396px;top:92px;font-size:156px">«Dame una<br>crispeta»</div>
+  <div class="p oscuro" style="left:4408px;top:450px">Déjame la bolsa acá un momentico.</div>
+  <!-- 6 -->
+  <div class="t mk-titular oscuro" style="left:5476px;top:92px;font-size:168px">Nos faltó</div>
+  <div class="t oscuro" style="left:5486px;top:322px;font-size:320px;line-height:0"><span class="s">una</span><span class="mk-titular" style="font-size:168px;color:var(--mk-amarillo);margin-left:.06em">.</span></div>
+  <div class="p oscuro" style="left:5488px;top:492px;font-size:56px">¿Qué frase de tu familia<br>debería estar en este<br>diccionario?</div>
+</div>
+
+<script src="../kit-ilustracion/kit.js"></script>
+<script src="../kit-ilustracion/objetos.js"></script>
+<script src="../kit-ilustracion/personajes/personajes.js"></script>
+<script>
+MK.iniciar();
+const { el, P, O, azar, entre, poli, linea } = MK;
+const $ = id => document.getElementById(id);
+const fondo = $('fondo'), escena = $('escena'), luces = $('luces'), frente = $('frente');
+const lam = (capa, i) => {
+  const id = `c-lam-${capa.id}-${i}`;
+  if (!$(id)) { const c = el('clipPath', { id }, capa); el('rect', { x: 0, y: 0, width: 1080, height: 1350 }, c); }
+  return el('g', { transform: `translate(${i * 1080} 0)`, 'clip-path': `url(#${id})` }, capa);
+};
+const luz = { style: 'mix-blend-mode:screen' };                 // los resplandores suman luz, no ensucian el color
+const vol = g => (g.dataset.vol = 1, g);                       // recibe el volumen suave del acabado del post 3
+const grupo = (p, m = {}) => el('g', m, p);
+
+/* ---------------- definiciones propias */
+const defs = el('defs', {}, fondo);
+function radial(id, paradas) { const g = el('radialGradient', { id }, defs); paradas.forEach(([o, c, a]) => el('stop', { offset: o, 'stop-color': c, 'stop-opacity': a }, g)); }
+function lineal(id, paradas, m = {}) { const g = el('linearGradient', { id, x1: 0, y1: 0, x2: 0, y2: 1, ...m }, defs); paradas.forEach(([o, c, a = 1]) => el('stop', { offset: o, 'stop-color': c, 'stop-opacity': a }, g)); }
+radial('calida', [[0, '#FFC96B', .6], [.5, '#FFB95E', .22], [1, '#FFB95E', 0]]);
+radial('calidaFuerte', [[0, '#FFE9B0', .95], [.35, '#FFC96B', .5], [1, '#FFC96B', 0]]);
+lineal('nocheV', [[0, '#101540'], [.5, '#222A70'], [1, '#4A4596']]);
+radial('vela', [[0, '#C07BE0', .55], [.5, '#8C449C', .3], [1, '#8C449C', 0]]);
+function filtro(id, f) { const x = el('filter', { id, x: '-40%', y: '-40%', width: '180%', height: '190%' }, defs); f(x); }
+const sombra = (id, dx, dy, sd, op, c) => filtro(id, f => el('feDropShadow', { dx, dy, stdDeviation: sd, 'flood-color': c, 'flood-opacity': op }, f));
+sombra('s-noche', 6, 16, 16, .5, '#05051C');
+sombra('s-tibia', 12, 20, 16, .3, '#5A3318');
+sombra('s-empaque', 12, 20, 18, .5, '#1C0828');
+filtro('sombraHoja', f => el('feGaussianBlur', { stdDeviation: 3.5 }, f));
+filtro('suave', f => el('feGaussianBlur', { stdDeviation: 9 }, f));
+(() => { const f = el('filter', { id: 'mascara', x: 0, y: 0, width: 1, height: 1 }, defs); el('feFlood', { 'flood-color': '#FF00FF', result: 'm' }, f); el('feComposite', { in: 'm', in2: 'SourceAlpha', operator: 'in' }, f); })();
+
+const NOCHE = [[0, '#0D0E2E'], [.3, '#141A4A'], [.55, '#1E2767'], [.75, '#2A3380'], [1, '#262C70']];   // azul medianoche
+const brillo = (g, x, y, r, n = 8, k = 1, color = P.amarillo, a0 = 0) => { for (let i = 0; i < n; i++) { const a = a0 + i / n * 6.283, l = (i % 2 ? .13 : .2) * r * k; linea(g, [[x + Math.cos(a) * r, y + Math.sin(a) * r], [x + Math.cos(a) * (r + l), y + Math.sin(a) * (r + l)]], color, 7); } };
+const destello = (g, x, y, r, c = '#FFF3C9') => el('path', { d: `M${x},${y - r} Q${x + r * .1},${y - r * .1} ${x + r},${y} Q${x + r * .1},${y + r * .1} ${x},${y + r} Q${x - r * .1},${y + r * .1} ${x - r},${y} Q${x - r * .1},${y - r * .1} ${x},${y - r} Z`, fill: c }, g);
+
+/* =============================================================== GUIRNALDA: un solo recorrido en las 6 láminas
+   Los amarres quedan dentro de cada lámina y los cortes caen a mitad de la caída, para que no haya quiebres. */
+const AMARRES = [[118, 742], [958, 716], [1396, 640], [2128, 652], [2340, 700], [3172, 690], [3322, 640], [4272, 618], [4548, 634], [5322, 596]];
+const CAIDAS = [120, 84, 96, 66, 116, 60, 92, 70, 110];
+const LUZ = { cable: '#A9762F', grosor: 4, paso: 47, radio: 8.5, colores: ['#FFC93C', '#FFF4E2', '#FFB45C'], casquillo: '#7A5222', postes: false };
+MK.guirnalda(luces, AMARRES, CAIDAS, LUZ);
+// final: baja de la lámina 5, entra en la 6 y se acuesta sobre el libro
+MK.guirnalda(luces, 'M5322,596 Q5352,846 5486,984 C5540,1040 5590,1000 5650,1040 C5712,1084 5742,1036 5800,1098', 0, LUZ);
+const alturas = [];
+luces.querySelectorAll('path').forEach(q => { const L = q.getTotalLength(); for (let i = 1; i < 6; i++) { let a = q.getPointAtLength(0); for (let s = 1; s <= L; s++) { const b = q.getPointAtLength(s); if (a.x < i * 1080 && b.x >= i * 1080) alturas[i - 1] = Math.round(b.y); a = b; } } });
+document.documentElement.dataset.alturas = alturas.join(',');
+const clavo = (g, x, y) => { el('circle', { cx: x + 2, cy: y + 3, r: 9, fill: '#5B3520', opacity: .45 }, g); el('circle', { cx: x, cy: y, r: 8, fill: O.oro }, g); el('circle', { cx: x - 2, cy: y - 2, r: 3, fill: O.oroBrillo }, g); };
+
+/* =============================================================== 1 · Cali brota del libro */
+(() => {
+  const f = lam(fondo, 0), e = lam(escena, 0), fr = lam(frente, 0);
+  MK.cielo(f, 1080, 1350, { paradas: NOCHE });
+  MK.estrellas(f, 0, 0, 1080, 900, 130, 4);
+  el('ellipse', { cx: 540, cy: 960, rx: 700, ry: 420, fill: 'url(#calida)', opacity: .75 }, f);
+  MK.pincelada(f, 330, 628, 520, 15, P.amarillo, 3, 12);
+  // los cerros nacen de una página y se acuestan en la otra
+  const cord = MK.perfil(1010, [[330, 210, 210], [640, 190, 240], [830, 130, 150], [170, 100, 100]], 10, 3);
+  MK.relieve(e, cord, 40, 1050, 1040, ['#6A4A94', '#8560A8', '#5B3F86']);
+  const cerro = MK.perfil(1010, [[690, 238, 150], [400, 150, 170], [880, 110, 110], [200, 74, 100]], 6, 9);
+  MK.relieve(e, cerro, 60, 1040, 1040, ['#46357A', '#624C96', '#392B68']);
+  MK.tresCruces(e, 690, cerro(690) + 6, .72);
+  const r = azar(12);
+  for (let i = 0; i < 46; i++) { const x = entre(r, 180, 930), y = entre(r, cerro(x) + 26, 960); el('circle', { cx: x, cy: y, r: entre(r, 1.6, 3), fill: P.ventana, opacity: entre(r, .5, .95) }, e); }
+  // torres del centro, a distintas alturas
+  [[196, 50, 874], [250, 40, 846], [296, 56, 890], [520, 44, 852], [570, 56, 826], [632, 40, 868], [912, 44, 880]].forEach(([x, w, t], i) =>
+    MK.edificio(e, x, w, t, 1010, { color: P.ciudad[i % 3], ventanas: { w: 6, h: 8, gx: 5, gy: 7, prop: .6 }, antena: i % 3 === 1 ? 24 : 0 }));
+  const casa = (x, b, w, h, k, m) => MK.casaColonial(grupo(e, { transform: `translate(${x} ${b}) scale(${k})` }), 0, 0, w, h, { muro: P.muros[m], azar: azar(x) });
+  MK.palma(e, 612, 1010, 190, 14, 8);
+  casa(560, 960, 180, 110, .62, 3); casa(880, 962, 150, 104, .66, 1); casa(196, 958, 170, 112, .62, 2);
+  MK.capillaSanAntonio(grupo(e, { transform: 'translate(800 1000) scale(.62)' }), 0, 0);
+  casa(142, 1004, 190, 116, .72, 0); casa(610, 1006, 200, 116, .7, 0); casa(868, 1004, 170, 120, .72, 3);
+  MK.palma(e, 112, 1040, 300, 6, 5); MK.palma(e, 966, 1040, 318, -8, 11);
+  MK.farol(e, 588, 1000, 74); MK.farol(e, 742, 1002, 70);
+  el('ellipse', { cx: 540, cy: 985, rx: 470, ry: 64, fill: 'url(#calida)', opacity: .9 }, e);
+  // la de gorra morada se asoma por encima
+  vol(MKP.personaje(fr, 400, 1108, .86, { expresion: 'emocionada', brazos: ['cintura', 'cintura'], destellos: false }));
+  const libro = vol(MK.libro(fr, 540, 1016, { w: 484, fondo: 176, alza: 62, grosor: 50 }));
+  // resplandor que sale de las páginas
+  el('ellipse', { cx: 540, cy: 1030, rx: 330, ry: 60, fill: 'url(#calidaFuerte)', opacity: .5 }, fr);
+  [[286, -10], [505, 12]].forEach(([x, a]) => { const m = vol(grupo(fr, { transform: `translate(${x} ${x < 400 ? 972 : 982}) rotate(${a})` })); el('ellipse', { cx: 4, cy: 7, rx: 30, ry: 21, fill: '#B98A4E', opacity: .5 }, m); el('ellipse', { rx: 29, ry: 23, fill: '#E2BD86' }, m); el('ellipse', { cx: 6, cy: 7, rx: 18, ry: 11, fill: '#C99D62', opacity: .5 }, m); [-9, 4].forEach(d => linea(m, [[d, 7], [d + 1, 18]], '#C99D62', 4)); });
+  vol(MK.buganvilia(fr, [[0, 1130, 56], [44, 1010, 66], [66, 920, 48], [122, 868, 24]], 48, 21, { tam: .8 }));
+  vol(MK.buganvilia(fr, [[1080, 1150, 60], [1040, 1030, 62], [1012, 950, 44], [958, 906, 20]], 44, 37, { tam: .8 }));
+  // crispetas como estrellas
+  [[92, 300, 40, 20, 1], [992, 372, 44, -24, 6], [70, 590, 27, 50, 8], [968, 118, 28, 10, 3], [156, 96, 24, 70, 4], [1016, 640, 25, 200, 0], [250, 700, 21, 120, 5], [846, 664, 19, 80, 9]].forEach(a => MK.crispetaEn(fr, ...a, 'cerca'));
+})();
+
+/* =============================================================== 2 · No traigas nada */
+(() => {
+  const f = lam(fondo, 1), e = lam(escena, 1), fr = lam(frente, 1);
+  el('rect', { width: 1080, height: 1350, fill: '#FFF4E2' }, f);
+  // pared encalada: manchas suaves y descascarados
+  const r = azar(5);
+  for (let i = 0; i < 9; i++) el('ellipse', { cx: entre(r, 0, 1080), cy: entre(r, 560, 1150), rx: entre(r, 90, 220), ry: entre(r, 40, 90), fill: '#F6DFB8', opacity: .3, filter: 'url(#suave)' }, f);
+  el('ellipse', { cx: 700, cy: 950, rx: 560, ry: 520, fill: 'url(#calida)', opacity: .6 }, f);
+  MK.pincelada(f, 1168 - 1080, 402, 372, 18, P.amarillo, 6, 9);
+  // zócalo y andén
+  el('rect', { y: 1128, width: 1080, height: 140, fill: '#F3CE8D' }, f); el('rect', { y: 1122, width: 1080, height: 12, fill: '#FFE6B8' }, f); el('rect', { y: 1134, width: 1080, height: 5, fill: '#D9A968' }, f);
+  MK.embaldosado(f, 0, 1080, 1262, 1350, 700, 980, 150, ['#C66A48', '#B85C3E', '#D27B55', '#C66A48'], '#8E4430');
+  el('path', { d: 'M500,1262 L900,1262 L1040,1350 L360,1350 Z', fill: '#FFD27A', opacity: .4 }, f);
+  // portón abierto: por dentro es noche
+  vol(MK.porton(e, 700, 1268, 420, 690, g => {
+    const c = grupo(g, { transform: 'translate(480 570)' });
+    el('rect', { width: 440, height: 710, fill: 'url(#nocheV)' }, c);
+    MK.estrellas(c, 0, 40, 440, 420, 46, 8);
+    MK.saman(c, 356, 640, 250, 300, 6, { luces: 16 });
+    MK.casaColonial(grupo(c, { transform: 'translate(-34 652)' }), 0, 0, 230, 150, { muro: '#D8BDBB', azar: azar(3) });
+    MK.farol(c, 262, 668, 150);
+    poli(c, [[0, 652], [440, 652], [440, 710], [0, 710]], '#4A3A6E'); poli(c, [[150, 652], [300, 652], [400, 710], [40, 710]], '#8A6470');
+    el('ellipse', { cx: 222, cy: 690, rx: 200, ry: 26, fill: 'url(#calida)' }, c);
+  }));
+  // el regalo flota hacia afuera
+  el('ellipse', { cx: 700, cy: 1306, rx: 150, ry: 17, fill: '#5B2A28', opacity: .42 }, fr);
+  el('circle', { cx: 700, cy: 985, r: 330, fill: 'url(#calidaFuerte)', opacity: .6, ...luz }, e);
+  const re = grupo(fr, { filter: 'url(#s-noche)' }); vol(MK.regalo(grupo(re), 698, 1000, .98, -11));
+  [[498, 812, 26], [906, 850, 20], [896, 1128, 24], [512, 1140, 15]].forEach(a => destello(fr, ...a));
+  vol(MK.matera(fr, 178, 1316, 1.02));
+  vol(MK.buganvilia(fr, [[930, -10, 40], [1010, 90, 66], [1046, 230, 62], [1040, 380, 48], [1066, 520, 34], [1050, 600, 16]], 92, 14));
+  clavo(fr, 316, 640); clavo(fr, 1048, 652);
+})();
+
+/* =============================================================== 3 · Ya vamos llegando: calle de San Antonio vista desde un balcón */
+(() => {
+  const f = lam(fondo, 2), e = lam(escena, 2), fr = lam(frente, 2);
+  MK.cielo(f, 1080, 1350, { paradas: NOCHE });
+  MK.estrellas(f, 0, 0, 1080, 780, 120, 17);
+  MK.pincelada(f, 88, 404, 590, 17, P.amarillo, 21, 9);
+  const VX = 470, VY = 872, F = 640, S = -3.7;                                  // punto de fuga, focal y suelo
+  const q = (X, Y, Z) => [VX + X * F / Z, VY - Y * F / Z];
+  const cer = MK.perfil(900, [[180, 120, 260], [820, 160, 230], [520, 60, 160]], 10, 31);
+  MK.relieve(f, cer, 0, 1080, 1100, ['#3E3478', '#584A94', '#332A66']);
+  const r = azar(44);
+  for (let i = 0; i < 60; i++) { const x = entre(r, 0, 1080), y = entre(r, cer(x) + 30, 940); el('circle', { cx: x, cy: y, r: entre(r, 1.5, 3), fill: P.ventana, opacity: entre(r, .4, .95) }, f); }
+  el('ellipse', { cx: VX, cy: 950, rx: 420, ry: 190, fill: 'url(#calida)' }, f);
+  // calle empedrada con charcos de luz
+  poli(e, [q(-3, S, 1.2), q(3, S, 1.2), q(3, S, 30), q(-3, S, 30)], '#4B3A66');
+  for (let z = 3.6, j = 0; z < 24; z *= 1.075, j++) for (let i = 0; i < 9; i++) { const X = -2.7 + (i + (j % 2) * .5) * .62; if (X > 2.7) continue; const a = z * .035, c = ['#5C4A78', '#6A5684', '#544270', '#75608A'][Math.floor(r() * 4)]; const [x, y] = q(X, S, z), w = .26 * F / z; el('ellipse', { cx: x, cy: y, rx: w * entre(r, .85, 1.08), ry: Math.max(1.5, w * .3 * 5 / z + 2), fill: c }, e); }
+  [[-1.7, 5.2], [1.5, 7.4], [-1, 11], [1, 16]].forEach(([X, z]) => { const [x, y] = q(X, S, z); el('ellipse', { cx: x, cy: y, rx: 2.3 * F / z, ry: .85 * F / z, fill: 'url(#calida)', opacity: .95 }, e); });
+  const cuad = (g, s, z0, z1, y0, y1, c, X = 3) => poli(g, [q(s * X, y0, z0), q(s * X, y0, z1), q(s * X, y1, z1), q(s * X, y1, z0)], c);
+  function casa(s, z0, z1, alto, muro, lado, opc = {}) {
+    const g = vol(grupo(e)), Y = S + alto;
+    // muro que mira hacia nosotros y muro de la calle
+    poli(g, [q(s * 3, S, z0), q(s * 3, Y, z0), q(s * 5.6, Y + 1.15, z0), q(s * 8.2, Y, z0), q(s * 8.2, S, z0)], lado);
+    cuad(g, s, z0, z1, S, Y, muro); cuad(g, s, z0, z1, S, S + .55, opc.zocalo || '#8C5E86');
+    const L = z1 - z0;
+    (opc.vanos || []).forEach(([t, an, tipo]) => {
+      const a = z0 + L * t, b = a + an;
+      if (tipo === 'puerta') { cuad(g, s, a - .1, b + .1, S, S + 2.25, '#F0D9BE'); cuad(g, s, a, b, S, S + 2.15, opc.puerta || O.azul); cuad(g, s, a + an * .15, a + an * .45, S + .3, S + 1.9, O.azulOsc); cuad(g, s, a + an * .55, a + an * .85, S + .3, S + 1.9, O.azulOsc); return; }
+      const y0 = tipo === 'alta' ? Y - 1.55 : S + .95, y1 = y0 + 1.25;
+      const [lx, ly] = q(s * 3, (y0 + y1) / 2, (a + b) / 2); 
+      cuad(g, s, a - .12, b + .12, y0 - .12, y1 + .12, '#6E3F2E'); cuad(g, s, a, b, y0, y1, P.ventana); cuad(g, s, a + an * .1, a + an * .45, y0 + .1, y1 - .15, '#FFE2A0');
+      for (let i = 1; i < 5; i++) linea(g, [q(s * 3, y0, a + an * i / 5), q(s * 3, y1, a + an * i / 5)], '#5B3520', Math.max(1.5, .035 * F / a));
+      linea(g, [q(s * 3, (y0 + y1) / 2, a), q(s * 3, (y0 + y1) / 2, b)], '#5B3520', Math.max(1.5, .035 * F / a));
+      el('circle', { cx: lx, cy: ly, r: 1.5 * F / a, fill: 'url(#mk-luz)', opacity: .7 }, e);
+      if (tipo === 'alta') {                                                    // balcón de madera
+        const c = '#6E3F2E', X2 = 2.35, a2 = a - .35, b2 = b + .35, p0 = y0 - .22;
+        poli(g, [q(s * 3, p0, a2), q(s * X2, p0, a2), q(s * X2, p0, b2), q(s * 3, p0, b2)], '#4A2A2A');
+        poli(g, [q(s * X2, p0, a2), q(s * X2, p0 - .16, a2), q(s * X2, p0 - .16, b2), q(s * X2, p0, b2)], '#8A5238');
+        for (let i = 0; i <= 9; i++) { const z = a2 + (b2 - a2) * i / 9; linea(g, [q(s * X2, p0, z), q(s * X2, p0 + .72, z)], c, .055 * F / z); }
+        linea(g, [q(s * X2, p0 + .72, a2), q(s * X2, p0 + .72, b2)], '#8A5238', .09 * F / a2); linea(g, [q(s * 3, p0 + .72, a2), q(s * X2, p0 + .72, a2)], '#8A5238', .08 * F / a2);
+      }
+    });
+    // techo de teja de barro
+    const n = Math.round(L / .3);
+    const X0 = 2.45, X1 = 5.6, y0 = Y - .12, y1 = Y + 1.15;
+    cuad(g, s, z0 - .1, z1, Y - .26, Y - .06, '#5E2A2A', X0 + .04);
+    poli(g, [q(s * X0, y0, z0 - .12), q(s * X1, y1, z0 - .12), q(s * X1, y1, z1), q(s * X0, y0, z1)], P.tejaSombra);
+    for (let i = n - 1; i >= 0; i--) {
+      const a = z0 - .12 + (L + .12) * i / n, b = a + (L + .12) / n * .66;
+      for (let k = 5; k >= 0; k--) { const u0 = k / 6, u1 = (k + 1.12) / 6, c = ['#C4603F', '#B9553A', '#CF6E49', '#AE4C35'][Math.floor(r() * 4)]; const h = (u, z) => q(s * (X0 + (X1 - X0) * u), y0 + (y1 - y0) * u + .05, z); poli(g, [h(u0, a), h(Math.min(1, u1), a), h(Math.min(1, u1), b), h(u0, b)], c); }
+      const [cx, cy] = q(s * X0, y0 + .02, (a + b) / 2); el('ellipse', { cx, cy, rx: Math.max(2, .1 * F / a), ry: Math.max(2, .1 * F / a), fill: '#E08A5E' }, g);
+    }
+    linea(g, [q(s * X1, y1 + .06, z0 - .12), q(s * X1, y1 + .06, z1)], '#E08A5E', Math.max(3, .16 * F / z0));
+    return g;
+  }
+  const M = ['#E7C9B4', '#D9B2B4', '#F0D8B6', '#CDA9BC', '#E9C59A'], D = ['#A98BA6', '#9A7A9E', '#B493A2', '#8F6F98', '#A98BA6'];
+  // al fondo de la calle
+  MK.palma(e, 300, 1000, 250, -20, 3); MK.palma(e, 640, 990, 200, 16, 7);
+  MK.casaColonial(grupo(e, { transform: 'translate(392 1000) scale(.62)' }), 0, 0, 240, 120, { muro: '#E3C3B4', azar: azar(6) });
+  casa(1, 15, 21, 3.1, M[1], D[1], { vanos: [[.2, 1.1], [.6, 1.1]] }); casa(-1, 15, 21, 3.4, M[2], D[2], { vanos: [[.2, 1.1], [.6, 1.1]] });
+  casa(-1, 10.4, 15, 2.9, M[3], D[3], { vanos: [[.12, .9], [.45, .9, 'puerta'], [.72, .9]], puerta: O.morado });
+  casa(1, 9.6, 15, 3.6, M[4], D[4], { vanos: [[.1, 1.1], [.42, 1, 'puerta'], [.7, 1.1]] });
+  casa(-1, 6.5, 10.4, 3.5, M[0], D[0], { vanos: [[.08, .9], [.42, .95, 'puerta'], [.74, .8]], zocalo: '#5C6FA8' });
+  casa(1, 5.7, 9.6, 2.8, M[2], D[2], { vanos: [[.08, .9], [.4, .95, 'puerta'], [.72, .8]], puerta: O.morado });
+  MK.palma(e, 118, 1130, 420, 26, 14);
+  casa(-1, 2.6, 6.5, 3.0, M[4], D[4], { vanos: [[.52, .8], [.78, .62]], zocalo: '#8C5E86' });
+  casa(1, 2.4, 5.7, 3.7, M[1], D[1], { vanos: [[.3, .8, 'alta'], [.74, .62, 'puerta']], zocalo: '#5C6FA8' });
+  MK.farolPared(e, 268, 1060, .62, { brazo: -1 }); 
+  // postes de guadua que sostienen las luces
+  [[180, 700, 1246], [1012, 690, 1330]].forEach(([x, y0, y1]) => { const g = vol(grupo(e)); el('rect', { x: x - 7, y: y0 - 16, width: 14, height: y1 - y0, rx: 6, fill: '#8A6A3C' }, g); el('rect', { x: x + 2, y: y0 - 16, width: 5, height: y1 - y0, rx: 2, fill: '#5F4527' }, g); for (let y = y0 + 40; y < y1; y += 76) el('rect', { x: x - 9, y, width: 18, height: 6, rx: 3, fill: '#B08C52' }, g); });
+  vol(MK.buganvilia(fr, [[1090, 1130, 74], [1040, 1220, 66], [960, 1310, 60], [860, 1364, 36]], 62, 52, { tam: 1.05 }));
+  // las llaves, enormes
+  el('circle', { cx: 700, cy: 790, r: 380, fill: 'url(#calidaFuerte)', opacity: .42, ...luz }, e);
+  vol(MK.llaves(grupo(fr, { filter: 'url(#s-noche)' }), 716, 648, .98));
+  [[560, 650, 24], [890, 640, 30], [880, 1010, 18], [500, 930, 16]].forEach(a => destello(fr, ...a));
+})();
+
+/* =============================================================== 4 · La fotico */
+(() => {
+  const f = lam(fondo, 3), e = lam(escena, 3), fr = lam(frente, 3);
+  el('rect', { width: 1080, height: 1350, fill: '#FFF4E2' }, f);
+  el('ellipse', { cx: 560, cy: 980, rx: 700, ry: 480, fill: 'url(#calida)', opacity: .55 }, f);
+  // sombra de una palma sobre la pared
+  const so = grupo(f, { opacity: .5, filter: 'url(#sombraHoja)' });
+  [[1120, 700, 520, 158], [1130, 740, 560, 134], [1110, 690, 470, 186], [1140, 780, 520, 112]].forEach(([x, y, L, a]) => MK.hojaPalma(so, x, y, L, a, ['#EFD0A0', '#EFD0A0', '#EFD0A0']));
+  MK.pincelada(f, 88, 484, 590, 15, P.amarillo, 9, 6);
+  el('rect', { y: 1262, width: 1080, height: 88, fill: '#F3CE8D' }, f); el('rect', { y: 1256, width: 1080, height: 11, fill: '#FFE6B8' }, f); el('rect', { y: 1267, width: 1080, height: 5, fill: '#D9A968' }, f);
+  vol(MK.buganvilia(e, [[-10, 760, 30], [40, 860, 58], [50, 1010, 66], [30, 1160, 60], [70, 1290, 46]], 84, 61));
+  // foto instantánea colgada de la guirnalda
+  const ph = grupo(fr, { transform: 'translate(452 968) rotate(-4.5)' });
+  const marco = grupo(ph); marco.setAttribute('filter', 'url(#s-tibia)');
+  el('rect', { x: -292, y: -318, width: 584, height: 640, rx: 9, fill: '#FFFDF7' }, marco);
+  el('rect', { x: -292, y: 306, width: 584, height: 16, rx: 8, fill: '#EBDCC2' }, marco);
+  el('rect', { x: -260, y: -286, width: 520, height: 500, fill: '#D8C6A8' }, ph);
+  MK.corredor(ph, -256, -282, 512, 492);
+  el('rect', { x: -256, y: -282, width: 512, height: 492 }, el('clipPath', { id: 'c-foto' }, ph));
+  const den = grupo(ph, { 'clip-path': 'url(#c-foto)' });
+  MK.matera(den, -178, 204, .62);
+  MK.buganvilia(den, [[262, -290, 14], [226, -262, 34], [150, -276, 26], [70, -290, 10]], 34, 8, { tam: .55 });
+  poli(ph, [[-256, -282], [-90, -282], [-256, 60]], '#FFFFFF', { opacity: .1 });                 // reflejo del papel brillante
+  // ganchos de ropa
+  [[270, 652, -6], [604, 626, 5]].forEach(([x, y, a]) => { const g = vol(grupo(fr, { transform: `translate(${x} ${y + 24}) rotate(${a})` })); el('rect', { x: -13, y: -34, width: 26, height: 84, rx: 6, fill: '#D9A05B' }, g); el('rect', { x: 2, y: -34, width: 11, height: 84, rx: 5, fill: '#B87D3E' }, g); el('rect', { x: -15, y: -2, width: 30, height: 9, rx: 3, fill: '#8F7DAA' }, g); });
+  // reloj de bolsillo: la aguja ya va una hora más tarde
+  const rx = 858, ry = 1040, cad = [];
+  for (let i = 0; i <= 22; i++) { const t = i / 22; cad.push([842 + (rx - 842) * t + Math.sin(t * 9) * 5, 664 + (ry - 184 - 664) * t]); }
+  cad.forEach(([x, y], i) => el('ellipse', { cx: x, cy: y, rx: i % 2 ? 4 : 7, ry: 8, fill: 'none', stroke: i % 2 ? O.oroSombra : O.oro, 'stroke-width': 4 }, fr));
+  el('circle', { cx: rx, cy: ry, r: 250, fill: 'url(#calidaFuerte)', opacity: .6 }, fr);
+  vol(MK.relojBolsillo(grupo(fr, { filter: 'url(#s-tibia)' }), rx, ry, 142, 11, 10));
+  [[1010, 900, 24], [716, 1190, 18], [1022, 1160, 15]].forEach(a => destello(fr, ...a, O.oro));
+  clavo(fr, 82, 640); clavo(fr, 1032, 618);
+})();
+
+/* =============================================================== 5 · Dame una crispeta */
+(() => {
+  const f = lam(fondo, 4), e = lam(escena, 4), fr = lam(frente, 4);
+  el('rect', { width: 1080, height: 1350, fill: '#4F2163' }, f);
+  el('rect', { width: 1080, height: 1350, fill: '#3E1850', opacity: .5 }, f);
+  el('circle', { cx: 700, cy: 880, r: 720, fill: 'url(#vela)' }, f);
+  MK.pincelada(f, 88, 404, 560, 17, P.amarillo, 27, 9);
+  // sala de casa: ventana a la noche, zócalo y baldosa
+  const v = grupo(e);
+  const arco = k => `M${66 - k},${880 + k} L${66 - k},716 C${66 - k},${640 - k * 1.2} ${322 + k},${640 - k * 1.2} ${322 + k},716 L${322 + k},${880 + k} Z`;
+  el('path', { d: arco(20), fill: '#7C3A8D' }, v); el('path', { d: arco(12), fill: '#A963BA' }, v); el('path', { d: arco(0), fill: '#141A4A' }, v);
+  el('path', { d: arco(0) }, el('clipPath', { id: 'v5' }, v)); const vi = grupo(v, { 'clip-path': 'url(#v5)' });
+  MK.estrellas(vi, 66, 660, 322, 860, 26, 5); MK.luna(vi, 258, 738, 24); MK.palma(vi, 128, 920, 150, 6, 4);
+  linea(v, [[194, 662], [194, 880]], '#A963BA', 9); linea(v, [[66, 780], [322, 780]], '#A963BA', 9); el('rect', { x: 36, y: 890, width: 316, height: 20, rx: 6, fill: '#B070C0' }, v);
+  el('rect', { y: 1106, width: 1080, height: 70, fill: '#6A2F7A' }, f); el('rect', { y: 1100, width: 1080, height: 9, fill: '#A963BA' }, f); 
+  MK.embaldosado(f, 0, 1080, 1168, 1350, 640, 900, 178, ['#6E3380', '#8C449C', '#5A2769', '#7C3A8D'], '#451B55');
+  el('ellipse', { cx: 700, cy: 1290, rx: 560, ry: 110, fill: 'url(#calida)', opacity: .75 }, f);
+  el('circle', { cx: 724, cy: 860, r: 540, fill: 'url(#calida)', opacity: .75, ...luz }, e);
+  // empaque real, intacto. Las crispetas desbordan por detrás de la boca
+  const EW = 440, EH = EW * 1353 / 816, ex = 724, ey = 950, gi = 6;
+  const t = grupo(fr, { transform: `translate(${ex} ${ey}) rotate(${gi})` });
+  const r = azar(71);
+  [[-206, 26], [-160, 40], [-104, 47], [-46, 44], [14, 48], [74, 44], [130, 46], [184, 36], [214, 24]].forEach(([x, R], i) => MK.crispeta(t, x, -EH / 2 + 26 - (i % 2) * 8 + Math.abs(x) * -.05, R, r() * 360, i));
+  [[-128, 38], [-66, 44], [-4, 42], [58, 45], [116, 36]].forEach(([x, R], i) => MK.crispeta(t, x, -EH / 2 - 30 - (i % 2) * 14, R, r() * 360, i + 4));
+  el('ellipse', { cx: ex - 30, cy: 1318, rx: 236, ry: 24, fill: '#1C0828', opacity: .5 }, el('g', {}, e));
+  el('image', { href: 'assets/empaque-dulces-y-saladas.png', x: -EW / 2, y: -EH / 2, width: EW, height: EH, 'data-empaque': 1, filter: 'url(#s-empaque)' }, t);
+  // la de gorra morada, ya con la bolsa agarrada
+  vol(MKP.personaje(fr, 352, 1306, 1.02, { expresion: 'emocionada', brazos: ['arriba', 'abraza'], piernas: 'paso', destellos: false }));
+  MK.crispeta(fr, 190, 924, 36, 20, 5);                                       // la "una" que pidió, en alto
+  // crispetas que saltan
+  [[1030, 548, 34, 30, 7], [446, 762, 30, 60, 7], [392, 610, 24, 10, 8], [1034, 1010, 34, 220, 0], [70, 1010, 25, 40, 3], [70, 1216, 34, 300, 6], [988, 1300, 44, 15, 1], [470, 1330, 24, 130, 9], [904, 520, 26, 200, 4]].forEach(a => MK.crispetaEn(fr, ...a, 'cerca'));
+  // rayitas de "ya me la llevo"
+  [[[104, 1092], [152, 1098]], [[88, 1130], [142, 1132]], [[108, 1168], [150, 1164]]].forEach(l => linea(fr, l, P.amarillo, 8));
+  clavo(lam(luces, 4), 228, 634); clavo(lam(luces, 4), 1002, 596);
+})();
+
+/* =============================================================== 6 · Nos faltó una */
+(() => {
+  const f = lam(fondo, 5), e = lam(escena, 5), fr = lam(frente, 5);
+  MK.cielo(f, 1080, 1350, { paradas: NOCHE });
+  MK.estrellas(f, 0, 0, 1080, 960, 170, 26);
+  el('ellipse', { cx: 560, cy: 1020, rx: 640, ry: 300, fill: 'url(#calida)', opacity: .8 }, f);
+  MK.pincelada(f, 92, 436, 430, 15, P.amarillo, 12, 10);
+  // Cali, lejos y pequeña, detrás de la página escrita
+  const p1 = MK.perfil(990, [[330, 104, 130], [556, 124, 130], [200, 56, 80]], 5, 13);
+  MK.relieve(e, p1, 90, 780, 1000, ['#5B4A90', '#7462A8', '#4E3F80']);
+  MK.tresCruces(e, 556, p1(556) + 3, .22);
+  const r = azar(9);
+  for (let i = 0; i < 34; i++) { const x = 196 + i * 13.4, h = entre(r, 10, 38) * (1 - Math.abs(i - 17) / 30); el('rect', { x, y: 930 - h, width: 11, height: h + 40, fill: ['#2C2146', '#33264F', '#3E3160'][i % 3] }, e); for (let k = 0; k < h / 9; k++) if (r() < .7) el('rect', { x: x + 2 + (k % 2) * 4, y: 934 - h + k * 9, width: 3, height: 4, fill: P.ventana }, e); }
+  MK.palma(grupo(e, { transform: 'translate(188 960) scale(.4)' }), 0, 0, 170, 8, 5); MK.palma(grupo(e, { transform: 'translate(664 960) scale(.36)' }), 0, 0, 170, -8, 6);
+  // el mismo libro, ahora más cerca y con una página en blanco
+  vol(MK.libro(e, 540, 984, { w: 488, fondo: 240, alza: 66, grosor: 54, renglones: [true, false] }));
+  // el lápiz empieza a escribir
+  el('ellipse', { cx: 742, cy: 1112, rx: 190, ry: 92, fill: 'url(#calidaFuerte)', opacity: .85 }, fr);
+  linea(fr, Array.from({ length: 30 }, (_, i) => [626 + i * 4, 1092 + i * .55 + Math.sin(i * .62) * 9 * (1 - i / 60)]), O.tinta, 6);
+  vol(MK.lapiz(grupo(fr, { filter: 'url(#s-noche)' }), 746, 1108, 528, -62, 76));
+  destello(fr, 742, 1110, 46, '#FFF6D2'); destello(fr, 806, 1158, 18, O.oro); destello(fr, 672, 1050, 15, O.oro);
+})();
+
+/* ---------------- acabado: volumen suave del post 3 (misma luz arriba a la izquierda), más ligero para no perder lo plano */
+(() => {
+  const f = el('filter', { id: 'volumen', x: '-6%', y: '-6%', width: '112%', height: '112%', 'color-interpolation-filters': 'sRGB' }, defs);
+  el('feGaussianBlur', { in: 'SourceAlpha', stdDeviation: 7, result: 'alto' }, f);
+  const d = el('feDiffuseLighting', { in: 'alto', surfaceScale: 2.4, diffuseConstant: 1, 'lighting-color': '#FFF6E8', result: 'luz' }, f);
+  el('feDistantLight', { azimuth: 228, elevation: 58 }, d);
+  el('feComposite', { in: 'SourceGraphic', in2: 'luz', operator: 'arithmetic', k1: 1.18, k2: 0, k3: 0, k4: 0, result: 's' }, f);
+  el('feComposite', { in: 's', in2: 'SourceAlpha', operator: 'in' }, f);
+  document.querySelectorAll('[data-vol]').forEach(g => { const w = el('g', { filter: 'url(#volumen)' }); if (g.getAttribute('filter')) { w.setAttribute('filter', g.getAttribute('filter')); g.setAttribute('filter', 'url(#volumen)'); } g.parentNode.insertBefore(w, g); w.appendChild(g); });
+})();
+
+/* ---------------- legibilidad: ninguna crispeta se cruza con las letras */
+document.fonts.ready.then(() => {
+  const cajas = [];
+  document.querySelectorAll('.t, .p').forEach(n => { const r = document.createRange(); r.selectNodeContents(n); [...r.getClientRects()].forEach(b => b.width && cajas.push([b.left - 10, b.top - 6, b.right + 10, b.bottom + 6])); });
+  let n = 0;
+  document.querySelectorAll('#fondo > g > circle[fill="#FFF4E2"], #fondo > g > path[stroke="#FFF4E2"]').forEach(c => { const b = c.getBoundingClientRect(); if (cajas.some(([x0, y0, x1, y1]) => b.right > x0 && b.left < x1 && b.bottom > y0 && b.top < y1)) c.remove(); });   // ni estrellas
+  document.querySelectorAll('[data-crispeta]').forEach(c => { const b = c.getBoundingClientRect(); if (cajas.some(([x0, y0, x1, y1]) => b.right > x0 && b.left < x1 && b.bottom > y0 && b.top < y1)) { c.remove(); n++; } });
+  document.documentElement.dataset.despejadas = n;
+});
+</script>
+</body>
+</html>

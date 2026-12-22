@@ -1,6 +1,6 @@
 # Post 4 del feed · Carrusel "El diccionario no oficial de la Navidad colombiana"
 
-**Estado: brief listo, en producción. No está aprobado ni publicado.** Lo aprueba Gabriella.
+**Estado: piezas producidas (22 dic 2026), pendientes de aprobación. No está aprobado ni publicado.** Lo aprueba Gabriella.
 
 Antes de empezar, lee el cerebro maestro, `docs/marca/CEREBRO_MACONDO_SNACKS.md`, sobre todo A6 (reglas), A7 (pandilla), A8 (estilo visual), C5 (dirección de arte), C13 (control de calidad) y D1 (este concepto). Si algo de este brief choca con el cerebro, manda el cerebro y lo anotas en tu entrega.
 

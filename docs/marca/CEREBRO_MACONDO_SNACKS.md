@@ -448,8 +448,8 @@ Si el pedido es conceptual, detenerse antes de escribir piezas finales. Si es un
 
 | Campo | Valor |
 |---|---|
-| Estado | **Concepto seleccionado por Gabriella (21 dic 2026). Brief listo; en producción, pendiente de aprobación definitiva.** No está publicado ni tiene diseño final aprobado |
-| Carpeta | `contenido/macondo/05-carrusel-diccionario-navidad/` (`brief.md` y `moodboard/`) |
+| Estado | **Concepto seleccionado por Gabriella (21 dic 2026). Piezas producidas el 22 dic 2026; pendientes de aprobación de Gabriella.** No está publicado ni tiene diseño final aprobado |
+| Carpeta | `contenido/macondo/05-carrusel-diccionario-navidad/` (`brief.md`, `moodboard/`, `carrusel.html`, `revision.png` y `final/`) |
 | Objetivo | Entretenimiento, identificación cultural, compartidos y participación de la comunidad |
 | Universo y formato | Colombia cotidiana × comedia cotidiana · carrusel de 6 láminas (formato de identificación) |
 | Nivel de Delipop | 2–3 (compañía y función en la historia, lámina 5) |
@@ -619,7 +619,7 @@ Sin entradas todavía. **Campos**: tema anonimizado / canal / período / frecuen
 
 | Recurso | Ruta |
 |---|---|
-| Kit "Macondo mágico" (elementos SVG, tipografías, grano, paleta) | `contenido/macondo/kit-ilustracion/` (`kit.js`, `kit.css`, `fuentes/`, `README.md`) |
+| Kit "Macondo mágico" (elementos SVG, tipografías, grano, paleta) | `contenido/macondo/kit-ilustracion/` (`kit.js`, `objetos.js`, `kit.css`, `fuentes/`, `README.md`) |
 | Guía de estilo y catálogo exportados | `contenido/macondo/kit-ilustracion/exportado/guia-estilo.png`, `catalogo.png` |
 | Personajes | `contenido/macondo/kit-ilustracion/personajes/` |
 | Logos | `contenido/macondo/kit-ilustracion/marca/macondo-tropical-foods.png`, `wapas-logo.png` |

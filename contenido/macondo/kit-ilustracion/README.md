@@ -10,6 +10,7 @@ Kit reutilizable para todos los posts ilustrados de Macondo Snacks. Sigue el est
 | Archivo | Qué es |
 |---|---|
 | `kit.js` | Todos los elementos dibujados en SVG (`window.MK`) |
+| `objetos.js` | Objetos que amplían `MK` (cargar después de `kit.js`): `libro`, `buganvilia`, `hojaPalma`, `matera`, `regalo`, `llaves`, `lapiz`, `relojBolsillo`, `farolPared`, `pincelada`, `embaldosado`, `corredor`, `porton`. Nacieron en el post 4 |
 | `kit.css` | Tipografías, grano y estilos de texto (`.mk-titular`, `.mk-script`, `.mk-apoyo`, `.mk-grano`, `.mk-noche`) |
 | `fuentes/` | Fraunces, Pinyon Script, DM Sans y DM Mono |
 | `marca/` | Logo de Macondo Tropical Foods sin fondo (solo como firma pequeña) |
@@ -42,7 +43,7 @@ La pieza de referencia completa es el primer post: `../02-carrusel-volvimos/vers
 - **Monumentos:** `ermita()` (la versión elegida: silueta clara, siempre asentada en el suelo de la escena), `ermitaDetallada()` (alternativa con más detalle), `cristoRey()`, `tresCruces()`, `capillaSanAntonio()`.
 - **Ciudad:** `edificio()` (ventanas encendidas, luces de cornisa, nieve de crispeta, tanques, antenas), `casaColonial()` (San Antonio).
 - **Vegetación y agua:** `saman()` (con luces navideñas opcionales), `palma()`, `rio()` (con reflejos).
-- **Luces:** `guirnalda()` (alumbrado), `lucesCornisa()`, `farol()`.
+- **Luces:** `guirnalda()` (alumbrado; acepta colores, tamaño de bombillo y un trazo SVG libre), `lucesCornisa()`, `farol()`.
 - **Marca:** `mariposa()` (pocas y sutiles).
 - **Paleta:** `MK.P` reúne todos los colores (noche, relieve, ciudad, luz, crispeta, monumentos, marca).
 

@@ -246,21 +246,28 @@
   }
 
   // ------------------------------------------------------------ LUCES
+  // puntos: [[x, y], …] con caída entre postes, o un trazo SVG libre ('M… Q…') para que la luz siga cualquier recorrido.
+  // opc: paso, cable, grosor, colores, radio (del bombillo), casquillo, postes, suelo. caida puede ser un número o una lista por tramo.
   function guirnalda(p, puntos, caida, opc = {}) {
     const g = el('g', {}, p);
-    const paso = opc.paso || 30, cable = opc.cable || '#2A1E3E';
-    for (let i = 1; i < puntos.length; i++) {
-      const [x0, y0] = puntos[i - 1], [x1, y1] = puntos[i];
-      const q = el('path', { d: `M${x0},${y0} Q${(x0 + x1) / 2},${Math.max(y0, y1) + caida} ${x1},${y1}`, fill: 'none', stroke: cable, 'stroke-width': 2.5 }, g);
+    const paso = opc.paso || 30, cable = opc.cable || '#2A1E3E', R = opc.radio || 5.5, colores = opc.colores || P.alumbrado;
+    const libre = typeof puntos === 'string';
+    const tramos = libre ? [puntos] : puntos.slice(1).map(([x1, y1], j) => {
+      const [x0, y0] = puntos[j], c = Array.isArray(caida) ? caida[j] : caida;
+      return `M${x0},${y0} Q${(x0 + x1) / 2},${Math.max(y0, y1) + c} ${x1},${y1}`;
+    });
+    tramos.forEach((d, j) => {
+      const q = el('path', { d, fill: 'none', stroke: cable, 'stroke-width': opc.grosor || 2.5 }, g);
       const L = q.getTotalLength();
       for (let s = paso / 2, k = 0; s < L; s += paso, k++) {
-        const pt = q.getPointAtLength(s);
-        el('circle', { cx: pt.x, cy: pt.y + 6, r: 18, fill: 'url(#mk-luz)' }, g);
-        el('circle', { cx: pt.x, cy: pt.y + 6, r: 5.5, fill: P.alumbrado[(k + i) % P.alumbrado.length] }, g);
-        el('circle', { cx: pt.x - 1.6, cy: pt.y + 4.4, r: 1.8, fill: '#fff', opacity: .7 }, g);
+        const pt = q.getPointAtLength(s), y = pt.y + 6 * R / 5.5;
+        el('circle', { cx: pt.x, cy: y, r: R * 18 / 5.5, fill: 'url(#mk-luz)' }, g);
+        if (opc.casquillo) el('rect', { x: pt.x - R * .5, y: pt.y - 1, width: R, height: R * .9, rx: 1.5, fill: opc.casquillo }, g);
+        el('circle', { cx: pt.x, cy: y, r: R, fill: colores[(k + j + 1) % colores.length] }, g);
+        el('circle', { cx: pt.x - R * .29, cy: y - R * .29, r: R * .33, fill: '#fff', opacity: .7 }, g);
       }
-    }
-    if (opc.postes !== false) puntos.forEach(([x, y]) => el('rect', { x: x - 3, y, width: 6, height: (opc.suelo || 1350) - y, rx: 2, fill: cable }, g));
+    });
+    if (!libre && opc.postes !== false) puntos.forEach(([x, y]) => el('rect', { x: x - 3, y, width: 6, height: (opc.suelo || 1350) - y, rx: 2, fill: cable }, g));
     return g;
   }
   function lucesCornisa(p, x, y, w, semilla = 1) {
