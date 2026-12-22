@@ -9,7 +9,7 @@ También sirve una grabación propia: se deja en voz/definitivas/ con el mismo n
 import base64, json, os, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 A = os.path.dirname(os.path.abspath(__file__)); G = json.load(open(A + '/../guion.json'))
-tipo = sys.argv[1]; arg = lambda k, d=None: sys.argv[sys.argv.index(k) + 1] if k in sys.argv else d
+tipo = sys.argv[1]; os.makedirs(f"{A}/{tipo}", exist_ok=True); arg = lambda k, d=None: sys.argv[sys.argv.index(k) + 1] if k in sys.argv else d
 solo, toma = arg('--solo'), int(arg('--toma', 1))
 
 def una(l):
