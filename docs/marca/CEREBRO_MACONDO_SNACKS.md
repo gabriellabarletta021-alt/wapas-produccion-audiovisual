@@ -448,7 +448,8 @@ Si el pedido es conceptual, detenerse antes de escribir piezas finales. Si es un
 
 | Campo | Valor |
 |---|---|
-| Estado | **Concepto seleccionado por Gabriella (21 dic 2026). En desarrollo, pendiente de producción y de aprobación definitiva.** No está publicado ni tiene diseño final aprobado |
+| Estado | **Concepto seleccionado por Gabriella (21 dic 2026). Brief listo; en producción, pendiente de aprobación definitiva.** No está publicado ni tiene diseño final aprobado |
+| Carpeta | `contenido/macondo/05-carrusel-diccionario-navidad/` (`brief.md` y `moodboard/`) |
 | Objetivo | Entretenimiento, identificación cultural, compartidos y participación de la comunidad |
 | Universo y formato | Colombia cotidiana × comedia cotidiana · carrusel de 6 láminas (formato de identificación) |
 | Nivel de Delipop | 2–3 (compañía y función en la historia, lámina 5) |
@@ -460,7 +461,7 @@ Si el pedido es conceptual, detenerse antes de escribir piezas finales. Si es un
 | Lámina 6 | Nos faltó una. ¿Qué frase de tu familia debería estar en este diccionario? |
 | Descartado | La entrada «Es una cosita sencilla» |
 | Dirección de arte propuesta | Azul medianoche dominante; amarillo mantequilla, crema y morado; ilustración editorial; realismo mágico colombiano; nostalgia tropical; arquitectura y paisajes de Cali; texturas impresas; tipografía protagonista; una guirnalda de luces como hilo de continuidad entre láminas (el kit tiene `guirnalda()`) |
-| Moodboard | Moodboard conceptual hecho con ChatGPT (archivo fuera del repositorio; pendiente de adjuntar si se quiere conservar) |
+| Moodboard | `contenido/macondo/05-carrusel-diccionario-navidad/moodboard/moodboard-chatgpt.png` (hecho con ChatGPT; referencia de ideas, no se copia). Correcciones: el empaque de la lámina 5 debe ser el real de Dulces & Saladas; fondo lila de la lámina 4 pasa a crema; Cali con un punto de vista distinto en cada lámina; guirnalda continua entre láminas |
 | Por revisar antes de producir | Tablero de color frente a los vecinos del feed (azul medianoche junto a otras dominantes); que la lámina 5 muestre un empaque real con sellos; descripción con cierre de conversación, no de venta; vigencia (temporada navideña) |
 
 ## D2 · Perfil de Instagram propuesto (pendiente de comprobar y aprobar)
@@ -593,7 +594,7 @@ Las tres se hicieron antes de la estrategia editorial v3.0. Son antecedentes vis
 
 | ID | Observación | Público | Universo | Estado |
 |---|---|---|---|---|
-| I01 | El diccionario no oficial de la Navidad colombiana | Anfitrión, comprador familiar | Colombia cotidiana × comedia | En desarrollo (D1) |
+| I01 | El diccionario no oficial de la Navidad colombiana | Anfitrión, comprador familiar | Colombia cotidiana × comedia | En producción (D1, brief en `05-carrusel-diccionario-navidad/`) |
 | I02–I15 | Semillas de D4 | Varios | Varios | Idea |
 
 **Campos**: ID / observación / público / universo / ángulos / evidencia pendiente / próxima oportunidad / estado.
