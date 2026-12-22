@@ -1,0 +1,665 @@
+# Macondo Snacks · Cerebro maestro de marca
+
+**Versión 3.1 · 21 de diciembre de 2026 · Archivo oficial y única fuente normativa del proyecto**
+
+> **La vida entre crispetas.** Territorio creativo interno. No se publica como eslogan.
+>
+> **Magia sí. Cuento no.** Concepto público de marca.
+
+| Campo | Valor |
+|---|---|
+| Archivo oficial | `docs/marca/CEREBRO_MACONDO_SNACKS.md` en `gabriellabarletta021-alt/wapas-produccion-audiovisual` |
+| Responsable editorial | Gabriella Barletta. Es la única que aprueba piezas y decisiones. La fábrica valida producto y operación. |
+| Base | Cerebro general v3.0 (Google Drive, `CEREBRO_MACONDO_SNACKS.md`, corte documental del 18 dic 2026), más las decisiones del repositorio y las instrucciones de Gabriella del 18 al 21 dic 2026 |
+| Respaldo intacto de la v3.0 | Archivo original en Google Drive (https://drive.google.com/file/d/18Xh1smpvdy19o8CinrriTQJlV2INtZml/view). No se edita. |
+| Anexo privado | "Macondo · Anexo privado (economía interna)", documento del Proyecto de Claude "Deliwapaa" (`claude/macondo-anexo-privado.md`). Tiene costos y márgenes. **Nunca se copia a este repositorio, que es público.** |
+| Versiones anteriores | Historial de Git de este archivo y de `cerebro-deliwapaa.md` (cerebro v2, archivado el 21 dic 2026) |
+| Alcance | Instagram, web, WhatsApp, tiendas, producción creativa y memoria del proyecto |
+
+**Misión.** Que alguien llegue por una historia que quiera enviar, vuelva por curiosidad y recuerde a Delipop cuando tenga un antojo, arme un plan, quiera mandar un detalle o busque algo nuevo para su tienda.
+
+---
+
+## 0 · Cómo usar este cerebro
+
+### Mapa del documento
+
+| Parte | Qué contiene | Cambia… |
+|---|---|---|
+| **A · Identidad permanente** | Quiénes somos, voz, concepto, reglas que nunca se rompen, pandilla, estilo visual | Solo si Gabriella lo decide |
+| **B · Información operativa** | Oferta, precios de referencia, canales, web, tiendas, cuentas, qué podemos afirmar | Cada vez que cambie la operación. Se verifica antes de usar |
+| **C · Estrategia editorial vigente** | Públicos, doce universos, método de ideas, formatos, ritmo, temporadas, conversión, medición, control de calidad | Con cada revisión mensual o decisión editorial |
+| **D · Propuestas y experimentos** | Ideas en desarrollo, pilotos, propuestas sin aprobar | Constantemente. Nada de aquí es decisión |
+| **E · Historial de decisiones** | Cronología y registro de cambios con versiones | Se agrega una entrada por cada cambio |
+| **F · Descartado** | Decisiones reemplazadas o rechazadas, para no recuperarlas por error | Se agrega lo que salga de A–D |
+| **G · Pendiente de confirmar** | Cola de verificación y contradicciones sin resolver | Se vacía a medida que se confirma |
+| **H · Registros vivos** | Publicaciones, banco de ideas, actualidad, voz del consumidor, aprendizajes, recursos gráficos | Cada semana |
+| **I · Mantenimiento** | Control de versiones e instrucciones para cualquier IA | Rara vez |
+
+### Siete tipos de información que no se mezclan
+
+| Tipo | Qué es | Cómo se usa |
+|---|---|---|
+| **Decisión permanente** | Regla o identidad aprobada por Gabriella | Se respeta hasta que ella la cambie |
+| **Dato comercial temporal** | Precio, cobertura, stock o fecha documentados | Se verifica antes de prometerlo en cada pedido o pieza |
+| **Piloto o prueba creativa** | Recomendación de trabajo para evaluar | Se puede planificar con ella. No equivale a aprobación de publicación, inversión ni cambio de cuenta |
+| **Propuesta pendiente** | Idea o diseño que espera aprobación | Nunca se presenta como publicado ni aprobado |
+| **Instrucción puntual** | Pedido para una pieza o una tarea | Aplica solo a ese encargo. No se vuelve regla |
+| **Preferencia personal** | Cómo le gusta trabajar a Gabriella | Guía la forma, no reemplaza reglas |
+| **Decisión descartada** | Lo que se reemplazó o rechazó | Solo explica el pasado (parte F). Nunca alimenta una pieza nueva |
+
+### Orden de prioridad cuando algo choca
+
+1. La instrucción explícita más reciente de Gabriella, dentro de su alcance. Se distingue una excepción para una pieza de un cambio permanente.
+2. Para hechos del producto: la etiqueta actual del sabor y el respaldo de la fábrica. Para ventas: inventario, operación y web. Si dos fuentes no coinciden, se omite esa promesa y se registra la diferencia en la parte G.
+3. Para identidad y contenido: este cerebro y sus cambios registrados en la parte E.
+4. Calendarios viejos, borradores, briefs y referentes son solo antecedentes. Una propuesta nunca prueba que algo se publicó o se vendió.
+
+Si otro archivo del repositorio (README, briefs, `kit-ilustracion/README.md`, el cerebro v2 archivado) contradice este cerebro, **manda este cerebro**.
+
+### Regla de salida
+
+Separar siempre **lo listo**, **lo pendiente de validar** y **lo que se propone probar**. No rellenar huecos con testimonios, cifras, resultados, historias familiares, tendencias ni fotos inventadas. Si falta un dato, marcarlo como pendiente y avanzar con lo que sí se puede sustentar.
+
+---
+
+# PARTE A · Identidad permanente de marca
+
+## A1 · Quiénes somos
+
+- **Macondo Tropical Foods S.A.S.**: la fábrica familiar en Cali que produce las crispetas.
+- **Macondo Snacks**: la voz, la cuenta de venta directa y el vínculo con tiendas. Es la marca que comunica.
+- **Delipop**: la marca de crispetas y el producto protagonista hoy. La imagen debe ser coherente con @delipopgourmet, la cuenta de reconocimiento del producto.
+- **Wapas**: marca de papas reservada para una futura ampliación. **No se ofrece ni se anuncia mientras no haya producto.**
+
+## A2 · Concepto y territorio
+
+- **Público: "Magia sí. Cuento no."**
+  - **Magia** = Macondo y el realismo mágico: un gesto imposible dentro de una escena familiar.
+  - **Realismo** = objetos y costumbres reconocibles.
+  - **Cuento no** = verdad al mostrar, describir y vender el producto (viene del "No comas más cuento" de Wapas). Lo que dice el paquete es lo que hay.
+  - El villano **"el cuento"** simboliza las exageraciones y lo artificial. La pandilla le gana con evidencia. Nunca representa a un competidor ni presenta ingredientes como peligrosos sin sustento.
+- **Interno: "La vida entre crispetas."** Permite hablar de películas, amistades, pausas de oficina, viajes, detalles, cultura, gastronomía, humor, actualidad y pequeños placeres. El punto de vista propio está en observar cómo la gente disfruta, negocia y comparte esos momentos.
+- **Un universo, no un catálogo.** Las personas deben tener motivos para seguirnos aunque no estén pensando en comprar crispetas. Buscamos curiosidad, identificación, entretenimiento, complicidad, descubrimiento, antojo, confianza, recordación, preferencia, intención de compra y fidelización.
+
+## A3 · La revista invisible (decidido el 18 dic 2026)
+
+El Instagram se disfruta como una excelente revista de entretenimiento, **sin decirlo nunca**. La idea de revista guía en privado la selección, la variedad y la calidad. En el perfil y en los posts no aparecen la palabra "revista", nombres de revista, ediciones, números, índices, portadas, sellos ni anuncios de secciones. Los formatos simplemente aparecen.
+
+## A4 · Voz
+
+Español colombiano natural, cálido, adulto, observador y preciso. Humor de complicidad. Cali es el corazón cultural y Colombia el campo de conversación. La personalidad se siente adulta, divertida, contemporánea, elegante, cercana, colombiana, ingeniosa y original.
+
+- **Somos:** divertidos, cercanos, chéveres, ingeniosos, elocuentes, bien informados, actuales y respetuosos.
+- **Nunca somos:** ruidosos (gritos, mayúsculas, "¡¡¡OFERTA!!!"), vulgares, groseros, burlones, humillantes, forzados ("cringe"), "muy milenial", ni vendedores desesperados. Nada de diminutivos en cadena, jerga forzada, caricaturas ni afirmaciones grandiosas.
+- **Prueba de la voz:** ¿lo diría una amiga con buen gusto y buen humor, en voz normal, en una novena? Si suena a volante, a meme viejo o a alguien intentando ser joven, no sale.
+
+| Sí | No |
+|---|---|
+| "Después de 42 mensajes para escoger la película, alguien preguntó quién tenía la contraseña." (humor ficticio, nunca testimonio) | "El snack perfecto para momentos inolvidables." |
+| "Se acordó de que tú siempre buscas las moradas." | "Sorprende a esa persona especial." |
+| "Ni colorantes, ni sabores artificiales: lo que ves es lo que hay." (solo con respaldo, ver B6) | "Las otras marcas te engañan." |
+| Humor con situaciones que todos vivimos | Humor que se burla de una persona, un grupo o un físico |
+| Un emoji que suma | Una fila de emojis |
+
+En una consulta comercial se responde primero lo que la persona preguntó. El chiste se guarda si dificulta entender.
+
+## A5 · Prueba de valor
+
+Cada pieza tiene una promesa principal: antojo, plan, verdad, identificación, descubrimiento o cariño. Debe dar una razón concreta para detenerse, enviarla, guardarla, recordarla o comprar. **Si al cambiar el logo la idea queda intacta, no es nuestra:** añadir un detalle propio del sabor, la pandilla, la fábrica o la vida local.
+
+## A6 · Reglas que nunca se rompen
+
+1. **Instagram va sin precios**: ni en posts, portadas, descripciones ni historias. Los precios están solo en la web y en WhatsApp.
+2. **Solo se ofrece lo que existe.** Hoy: crispetas Delipop. Ni Wapas, ni Dulce de caramelo (en pausa), ni presentaciones o combos que no estén vigentes (B1).
+3. **Sin personas reales** (decidido el 18 dic 2026). Todo es ilustración, letras, producto y material de fábrica sin caras.
+4. **Empaques originales intactos**: logo, proporciones, textos y sellos de advertencia nunca se editan, borran ni tapan. El empaque de Delipop con su logo sí se muestra.
+5. **No inventar** características, ingredientes, precios, inventarios, testimonios, cifras, premios, acontecimientos ni datos históricos. Toda afirmación publicitaria se respalda antes de usarla (B6).
+6. **No decir "distribuidores"** en los textos.
+7. **No sustituir Delipop** con crispetas de otra marca en fotos o videos, ni simular evidencia de fábrica.
+8. **No posicionar las crispetas como saludables.** Las Dulces & Saladas tienen sellos de exceso de azúcares y grasas saturadas.
+9. **No atacar competidores** ni usar material protegido (personajes, logos, películas, canciones, imágenes) sin derechos.
+10. **Privacidad**: teléfonos, direcciones y conversaciones de clientes, costos y documentos internos de la fábrica nunca van al repositorio (es público).
+
+## A7 · La pandilla de crispetas (biblia de personajes)
+
+**Reglas comunes (decidido el 30 nov 2026).** Cada sabor es un personaje y el personaje es **la crispeta, no el empaque**. Al paquete nunca se le dibujan ojos, brazos ni boca. El empaque aparece al lado del personaje. Todas comparten la misma forma base aprobada, cara simple, ilustración plana con grano y sin contornos negros. Los accesorios van siempre en el color de su empaque, **nunca en rojo**: ningún empaque de Delipop es rojo. La audiencia debe entender cada pieza aunque nunca haya visto el capítulo anterior.
+
+| Sabor | Personaje | Color | Personalidad | Su mundo |
+|---|---|---|---|---|
+| Dulces & Saladas | **La de gorra morada** (protagonista y cara de Macondo; gorra y tenis morados) | Morado | Soñadora, sociable y espontánea. Organiza cosas y a veces cambia de idea. Pionera. Ante una discusión de sabores, propone compartir | Cali de noche bajo una lluvia de crispetas |
+| Queso cheddar | **La del parche** (gafas y tenis naranjas, cuerpo espolvoreado de cheddar) | Naranja | Extrovertida, segura y rápida para responder. Cuestiona con humor sin humillar | Un mar de cheddar al atardecer, con una ola que se puede surfear |
+| Sal marina | **La clásica** | Azul | Tranquila y observadora. Habla poco, con humor seco y sin drama. Disfruta la sencillez (sin equipararla con ventajas nutricionales) | Por desarrollar con el kit: mañana despejada, salinas, formas de sal y luz azul |
+| De película | **La cinéfila** | Negro y amarillo mantequilla | Nocturna, nostálgica e imaginativa. Convierte una escena corriente en un acontecimiento | Por desarrollar: sala de cine fantástica iluminada por la pantalla, con lenguaje cinematográfico propio, sin franquicias |
+| Dulce de caramelo | **La consentida** (archivada) | Amarillo mostaza | Tierna y hogareña, la del domingo en casa | Mañana dorada. **En pausa: no anunciar su regreso.** No confundir con "Azúcar morena", que no existe |
+
+- **La protagonista ancla la cuenta**: aparece en la imagen principal y en las piezas de conversión cuando conviene. Fue rediseñada al estilo Macondo (30 nov): se conservan el cuerpo de crispeta, la gorra, los tenis, los ojos grandes y el rubor; sin guantes blancos de caricatura, con medias crema.
+- **El carácter no autoriza afirmaciones**: que la del parche sea orgullosa de su cheddar no permite decir qué contiene la receta (ver B6).
+- **Continuidad**: registrar por personaje el último episodio, decisión, frase usada, accesorios y próxima posibilidad (H1).
+- **Archivos**: `contenido/macondo/kit-ilustracion/personajes/` (ficha, `personajes.js`, PNG de la protagonista y de la del parche).
+
+## A8 · Identidad visual permanente
+
+**Estilo de ilustración "Macondo mágico"** (vector editorial con volumen suave). Referencia principal: el carrusel ilustrado de lanzamiento, versión B, Cali de noche (`contenido/macondo/02-carrusel-volvimos/version-b/carrusel-ilustrado.html`). Cada pieza nueva se compara con su riqueza de detalle y jerarquía. Si se ve más pobre, no está lista.
+
+- **Técnica**: formas planas con 2 o 3 tonos por forma, bordes suaves, geometría amable, sin contornos negros gruesos. Degradados solo en cielo y luz. Grano fino de impresión en toda la pieza.
+- **Luz**: siempre una fuente cálida (luces navideñas, faroles, luna, ventanas encendidas) con resplandor suave.
+- **Realismo mágico**: lo cotidiano dibujado con fidelidad y **un solo elemento imposible por pieza**.
+- **Crispetas**: un set fijo y reutilizable de 10 variantes, blancas cremosas con bordes caramelo, volumen suave y un brillo. Nunca la misma forma repetida en patrón.
+- **Empaque**: imagen real del producto integrada con la misma luz, resplandor y sombra suave. Sellos intactos.
+- **Tipografía del kit**: Fraunces (titulares), Pinyon Script (palabra de acento), DM Sans (textos pequeños), DM Mono. Titulares grandes y claros. No inventar familias ni códigos de color como si fueran oficiales. El rojo manuscrito histórico solo se conserva donde ya está aprobado, nunca como accesorio de personaje.
+- **Paleta**: morado (Dulces & Saladas), naranja (Queso cheddar), azul (Sal marina), negro con amarillo mantequilla (De película); crema #FFF4E2 de descanso, tinta oscura para textos y amarillo #FFC93C de acento. Las temporadas se cuentan con objetos y luz, no con colores nuevos (Navidad sin rojo y verde).
+- **Tablero de color del feed**: nunca la misma dominante en dos posts vecinos, ni al lado ni arriba o abajo. Procurar una pieza clara (crema) por cada tres. Antes de diseñar, revisar qué colores tiene alrededor.
+- **Un mundo por sabor** (ver A7). No repetir el mismo escenario en dos posts seguidos. La Cali ilustrada (skyline, Cristo Rey, Tres Cruces, La Ermita) se usa poco y en piezas especiales.
+- **Respeto**: símbolos religiosos y obras locales nunca son objeto de burla.
+- **Kit reutilizable** (`contenido/macondo/kit-ilustracion/`): no dibujar desde cero lo que el kit ya tiene; si falta algo, se agrega al kit.
+
+---
+
+# PARTE B · Información operativa actualizable
+
+> **Todo lo de esta parte es dato temporal.** Antes de prometer precio, disponibilidad, cobertura, fecha o condición, comprobar que sigue vigente. Última verificación documental: 21 dic 2026 contra el código de la web (`web/v2/app.js`, `web/v2/tiendas/index.html`). No acredita existencias en tiempo real.
+
+## B1 · Oferta vigente (desde el 6 dic 2026, precios en COP)
+
+| Oferta | Contenido y precio de referencia | Cobertura documentada |
+|---|---|---|
+| **Combo Lunch** | 6 paquetes por $24.500, envío incluido | Envío gratis en Cali |
+| **Combo Parche** | 13 paquetes por $49.900, envío incluido | Envío gratis a Cali, Bogotá, Medellín y Barranquilla |
+| **Tiendas** | $2.200 por paquete grande | Transporte acordado con cada tienda |
+
+- **Sabores del surtido**: Dulces & Saladas, Queso cheddar, Sal marina y De película (sabor a mantequilla). Confirmar existencias por sabor, en especial Queso cheddar.
+- **No ofrecer** sin nueva decisión: Wapas, Dulce de caramelo, combos Fiesta o Snack, presentaciones sueltas, descuentos ni "ahorros" (la web los tiene apagados: `mostrarAhorro: false`).
+- La web no muestra precio por unidad, solo el del combo.
+
+## B2 · Cómo se pide
+
+- **Cliente final**: perfil de Instagram → web https://macondosnacks.pages.dev → elegir combo y sabores (opcional; si no, va surtido) → botón de WhatsApp con mensaje ya escrito (combo, precio, envío, sabores y "Mi ciudad y dirección son:") → confirmar ciudad, dirección y despacho en privado. Hay un botón directo a WhatsApp para dudas. Abrir WhatsApp no confirma pago ni pedido.
+- **WhatsApp de pedidos y dudas**: +57 311 889 7559 (`wa.me/573118897559`).
+- **Tiendas**: pedir ciudad, barrio, tipo de negocio y necesidad → compartir el catálogo https://macondosnacks.pages.dev/tiendas/ → acordar condiciones → confirmar pedido → registrar reposición. No prometer muestras, exclusividad, rentabilidad ni rotación.
+- **Respuestas en comentarios de Instagram**: lo básico e invitar a DM o WhatsApp para los detalles.
+- **Primer mensaje a negocios**: corto y cálido (saludo, de dónde los conocemos, que tenemos un producto que les puede servir, si quieren más información).
+
+## B3 · Página web (publicada el 1 dic 2026)
+
+- **URL**: https://macondosnacks.pages.dev. Cloudflare Pages, plan gratis (permite uso comercial). Se publica sola con cada cambio en `web/v2/` de la rama `main`.
+- **Qué tiene**: portada con los 4 empaques en abanico y la de gorra morada delante; lluvia de crispetas; carrusel de sabores con inclinación 3D; "Arma tu combo" con casillas, "Llénalo surtido" y celebración; stickers con datos del paquete; tarjeta que se voltea de Papas Wapas a Macondo Snacks para los seguidores viejos (usa el logo de Wapas, nunca un dibujo de papa); barra fija abajo que guía y se vuelve el resumen del pedido; botón directo a WhatsApp con el logo real.
+- **Enlace a Instagram**: hoy apunta a `@papaswapas`. Cuando se haga el cambio de usuario, cambiar `instagram:` en `web/v2/app.js` a `macondosnacks.co`.
+- **Dominio propio**: opcional, más adelante, conectado al mismo proyecto de Cloudflare.
+- **No se modifica la web al actualizar el cerebro.**
+
+## B4 · Catálogo para tiendas (10 dic 2026)
+
+- **URL**: https://macondosnacks.pages.dev/tiendas/ (carpeta `web/v2/tiendas/`). Presentación de 8 pantallas con botones grandes, pensada para tenderos mayores. Se envía por WhatsApp. Sin botón de pedido: se pide por el mismo chat.
+- **Solo paquetes grandes**: Dulces & Saladas 48 g; Queso cheddar, Sal marina y De película 36 g (verificar la etiqueta vigente; no trasladar gramajes a otras presentaciones).
+- **Precio a tiendas**: $2.200 por paquete. **Precio de venta recomendado al público**: $3.000 a $4.500. El tendero decide. Este rango no se publica en Instagram.
+- Los precios se dicen con tranquilidad, sin calculadora ni énfasis: "no vernos hambrientos".
+
+## B5 · Cuentas y perfil
+
+| Cuenta | Qué es | Estado |
+|---|---|---|
+| **@papaswapas** | Instagram de Wapas, con historial de papas | Cuenta en transición hacia Macondo Snacks |
+| **@macondosnacks.co** | Usuario elegido para la cuenta renombrada | **Cambio pendiente de comprobar.** No etiquetar hasta verificarlo |
+| **@delipopgourmet** | Cuenta de reconocimiento de Delipop | Referencia de coherencia visual |
+| ~~deliwapas~~, ~~@crispetasdelipop~~ | Proyectos anteriores | Históricos (parte F) |
+
+El nombre de perfil, la biografía y las destacadas propuestas están en D2 (propuestas, no decisiones). Las portadas de destacadas que ya existen están en `contenido/macondo/perfil/destacadas/`.
+
+## B6 · Qué podemos afirmar (registro de afirmaciones)
+
+| Tema | Regla |
+|---|---|
+| Surtido y empaque | Citar el nombre exacto de cada referencia según la etiqueta vigente (ver G2 sobre "Dulces & Saladas" vs "Dulces y Saladitas") |
+| Ingredientes y elaboración | Antes de decir "cheddar rojo de verdad", "mantequilla de verdad", "sin colorantes", "sin sabores artificiales", "sin tartrazina", "sin glutamato" u "ollas pequeñas y curadas", guardar respaldo de fábrica y etiqueta aplicable. "Sabor a mantequilla" no demuestra composición |
+| Historia | "10 años", "primera", "pionera" o "única" requieren evidencia suficiente y vigente para el alcance exacto. Preferir una fecha concreta sustentada. Las frases de "únicos" de 2023 ("las únicas papas sin sellos", "las únicas kosher") no se reutilizan sin verificar |
+| Salud | No posicionar como saludable ni inventar beneficios. Conservar sellos y rotulado. No responder alérgenos por deducción: consultar la información oficial |
+| Cultura y ciencia | Guardar fuente, fecha y enlace. Eventos: organizador oficial. Ciencia: fuentes especializadas. Las encuestas describen a quienes respondieron |
+| Wapas (cuando exista oferta) | Aceite de girasol prensado en frío, sin TBHQ, certificación kosher: verificar antes de reutilizar |
+
+**Ficha de respaldo por afirmación**: afirmación literal / sabor y presentación / evidencia o ruta privada / quién validó / fecha / próxima revisión / canales permitidos / estado. Si faltan pruebas, usar una alternativa descriptiva segura y dejar el pendiente en G.
+
+**Economía interna**: costos, márgenes y fletes viven solo en el anexo privado (ver tabla inicial). No se publican ni se copian a este repositorio.
+
+## B7 · Responsabilidades
+
+- **Gabriella**: dirige marca, contenido, aprobaciones, atención y ventas. Única que aprueba piezas.
+- **Hermano**: producción. Recibe cantidades por sabor y coordina pedidos. Puede enviar el material de fábrica sin caras.
+- **Papá**: dueño de la fábrica. Respalda historia, capacidad y decisiones de producto.
+- Cualquier cambio operativo se confirma con su responsable.
+
+---
+
+# PARTE C · Estrategia editorial vigente
+
+> Base: cerebro v3.0 (18 dic 2026), adoptada como estrategia que orienta el proyecto. Las cifras de ritmo y reparto son **pilotos** que se evalúan después del primer mes.
+
+## C1 · A quién le hablamos
+
+Público prioritario: **adultos de 20 a 45 años**. Una persona en una situación por pieza. Una misma compradora puede aparecer en varias filas.
+
+**Cuatro motivaciones que organizan la venta**: organizar → Parche; tener un detalle → Parche si la logística funciona; darse un gusto → Lunch según cobertura; probar en el negocio → catálogo de tiendas. Son caminos posibles: no se impone un combo a quien todavía explora.
+
+### Los doce públicos potenciales
+
+| Situación | Pregunta humana | Entrada creativa |
+|---|---|---|
+| Cinéfilo | ¿Qué vemos hoy? | Elegir por estado de ánimo |
+| Amante de quedarse en casa | ¿Cómo disfruto mi tarde libre? | Un ritual de sofá y lluvia |
+| Detallista | ¿Cómo le digo que me acordé? | Recordar su sabor favorito |
+| Anfitrión | ¿Qué llevo o qué pongo en la mesa? | Resolver gustos distintos |
+| Trabajador | ¿Cuándo me doy una pausa? | El cajón de la oficina |
+| Universitario | ¿Cómo hacemos un descanso juntos? | Entre clases y entregas |
+| Jugador | ¿Qué hacemos entre partidas? | Rituales del equipo |
+| Aficionado | ¿Dónde vemos el partido? | Cábala y reunión |
+| Viajero | ¿Qué empacamos para el paseo? | La parada de carretera |
+| Explorador gastronómico | ¿Qué pruebo ahora? | Texturas y combinaciones |
+| Comprador familiar | ¿Qué elegimos para todos? | Negociar la última bolsa |
+| Comerciante | ¿Qué prueba pequeña tiene sentido? | Exhibición, pedido y reposición |
+
+**Oportunidades que requieren validación antes de venderlas**: parejas, personas que viven solas, regalos enviados desde el exterior, eventos y pedidos de empresas. Pueden inspirar historias, pero no se ofrecen servicios sin confirmar pagos, cobertura, cantidades, tiempos y personalización.
+
+## C2 · Doce universos editoriales
+
+Cada universo responde a una pregunta que puede volver en cualquier temporada. Se elige uno principal y, si aporta, se cruza con otro. Los ejemplos son semillas, no hechos ni publicaciones aprobadas.
+
+1. **Comedia cotidiana.** ¿Qué hacemos todos y casi nadie comenta? Reglas de compartir, el "solo una", el chat que nunca confirma. Busca envíos entre amigos.
+2. **El arte de hacer planes.** ¿Qué podemos hacer con el tiempo y los recursos que tenemos? Citas en casa, picnics, reuniones improvisadas, juegos de mesa. Deja una guía guardable.
+3. **Cine y entretenimiento.** ¿Qué pasa antes, durante o después de ver algo? Videoclubes, maratones, indecisión. Con arte propio.
+4. **Colombia cotidiana.** ¿Qué detalle nos hace reconocer un lugar? Visitas, tienda de barrio, paseo de olla, palabras para las crispetas. Verificar lo local.
+5. **Ciencia y curiosidades.** ¿Qué nos gustaría entender? El maíz que explota, el sonido crujiente, aroma y sabor. Investigar antes de concluir.
+6. **Universo del sabor.** ¿Qué hace deseable esta experiencia? Textura, contraste, sonido, bebidas, presentación. Producto fiel.
+7. **Pandilla y magia.** ¿Qué haría cada personaje ante el mismo dilema? Debates, aventuras, pequeñas contradicciones. Con continuidad.
+8. **Actualidad y cultura popular.** ¿Qué conversación merece nuestra mirada? Deportes, estrenos, diseño, hábitos digitales. Verificar vigencia y derechos.
+9. **Pequeños placeres.** ¿Qué momento merece una pausa? Llegar a casa, escuchar llover, descubrir que mañana es festivo. Permite cierres sin venta.
+10. **Regalar y compartir.** ¿Cómo se demuestra atención? El detalle porque sí, agradecimientos, amigos lejos. Conecta sabor con memoria.
+11. **Detrás de la magia.** ¿Qué podemos mostrar de primera mano? Olla, pedidos, recetas e historia de fábrica documentada. Construye confianza.
+12. **Tiendas y negocios.** ¿Qué necesita saber quien vende o busca Delipop? Exhibición, barrios solicitados, aliados autorizados, reposición. Genera contactos útiles.
+
+## C3 · Matriz de renovación: cómo producir ideas sin repetir el feed
+
+**Método**
+
+1. Revisar las últimas 12 publicaciones (H1), el calendario, preguntas reales, productos disponibles y el objetivo de la semana. Si falta historial, decir qué intervalo se desconoce.
+2. Combinar **universo × persona × momento de consumo × perspectiva × emoción × formato × papel de Delipop × objetivo**. Escribir primero la observación humana.
+3. Generar tres caminos distintos. Elegir por especificidad, valor para la audiencia, identidad de marca, evidencia y viabilidad. Guardar los otros en el banco de ideas (H2) si tienen potencial.
+4. Para retomar un tema, cambiar al menos **dos variables de fondo** y escribir qué recibe el lector esta vez. Cambiar solo el color, el nombre o el audio no renueva una idea.
+5. Dejar una historia abierta: una pregunta, hallazgo o decisión que permita continuar.
+
+**Momentos de consumo** (para cruzar con públicos y universos): la película, la tarde libre en casa, la pausa de oficina, entre clases, la reunión o visita, el partido, el paseo o la carretera, el detalle o regalo, la novena y fechas de temporada, el antojo de la semana, la mesa familiar, la exhibición en la tienda.
+
+**Un momento, cinco historias distintas**
+
+| Punto de partida | Tratamiento | Resultado que buscamos |
+|---|---|---|
+| Nadie elige película | Conversación ficticia del grupo; el paquete ya se terminó | Envíos por identificación |
+| Una noche a solas | Guía de tres rituales según el tiempo disponible | Guardados |
+| Volver a ver la misma película | Pregunta abierta en historias y respuestas autorizadas | Participación |
+| Qué suena antes de la película | Reel de audio original con empaque y crispetas reales | Antojo y retención |
+| Llegan invitados con gustos distintos | Demostración de cómo elegir sabores en la web | Pedidos atribuibles |
+
+**Perspectivas para desbloquear una idea**: cambiar de narrador, seguir un objeto, el antes y el después, comparar dos costumbres, plantear un dilema, investigar un origen, documentar un proceso, explicar una decisión, recordar una época, mirar desde la tienda o invitar a la comunidad a decidir. En humor, resolver con una observación concreta. En utilidad, dejar una acción que se pueda ejecutar.
+
+**Criterio de descarte**: si la única conexión con Delipop es un empaque añadido al final, volver a la situación. Si la misma historia ya se contó mejor, recuperar el aprendizaje y elegir otra. No depender de fechas comerciales, tendencias virales o presentaciones de sabores para tener contenido.
+
+## C4 · Biblioteca de formatos creativos
+
+El formato se escoge **después** de la idea. Ninguno tiene cuota obligatoria ni se anuncia como sección.
+
+- **Identificación**: clasificados ficticios, conversaciones, reglas no escritas, diccionarios, confesiones de personajes, top cinco, fe de erratas de una broma previa (nunca para ocultar un error comercial).
+- **Juego**: horóscopo lúdico, test, trivias, dilemas, encuentra las diferencias, mapas, búsquedas visuales. Siempre con respuesta o desenlace.
+- **Conocimiento**: anatomía de una crispeta, cómo leer la etiqueta en diez segundos, cronología, comparación, mini documental, preguntas de producto.
+- **Servicio**: guías, itinerarios, planes, combinaciones, listas, demostraciones de compra. Indicar la vigencia de datos sensibles al tiempo.
+- **Narrativa**: entrevistas con la pandilla, microhistorias, cartas, debates, consultorio "Querida pandilla", notas afectuosas ("Nota de la pandilla"), personajes que responden. Las consultas atribuidas al público deben existir y tener permiso.
+- **Sensorial**: macros reales, secuencias de textura, sonido original, mundos ilustrados por sabor. La fantasía nunca se presenta como fotografía de producto.
+- **Comercial**: cómo llega a tu casa, elige tu combo, dónde encontrarlo, abastecimiento para tiendas, aliados reales, preguntas frecuentes.
+
+## C5 · Dirección artística por pieza
+
+- **Seis tratamientos que conviven**: ilustración mágica, diseño tipográfico editorial, fotografía gastronómica real, escenas cotidianas de objetos, narrativa de personajes y documental de fábrica. Se alterna escala, textura, densidad, composición y perspectiva.
+- Cada pieza tiene una **idea creativa definida antes de diseñar**.
+- Revisar la pieza sola, en miniatura y junto a las últimas nueve del feed.
+- **Antecedentes visuales de la nueva etapa**: los tres primeros posts (H1). La creatividad evoluciona sin perder la identidad.
+- **Cómo evitar que se vea genérico o hecho con IA**: detalles concretos (lugares y eventos reales de Cali, datos reales del empaque, números verificados); insumos reales del público; continuidad entre posts (elenco fijo, chistes que vuelven); firma de oficio (grano, acento manuscrito, misma grilla, mismos personajes); punto de vista (cada post opina o cuenta, no describe); revisión de señales de IA antes de publicar (letras deformadas, brillos plásticos, simetría perfecta, sombras imposibles, objetos copiados, empaques deformados, audio y subtítulos, legibilidad en móvil).
+
+## C6 · Producción mientras no haya personas reales
+
+- Trabajar con las fotos reales de los empaques (`web/v2/img/`, `kit-ilustracion/productos/`), ilustración y letras.
+- **Material pedido a la fábrica en Cali**: 5 clips verticales de 5–10 segundos y 10 fotos con luz natural, sin caras ni datos de pedidos. Prioridad: olla, crispetas saliendo, caramelo, textura, empaques en fila, combo armado, caja lista para enviar.
+- Desde fuera de Cali (Gabriella en Seattle en diciembre de 2026) se puede aprobar, programar publicaciones y manejar historias.
+
+## C7 · Ritmo y repartos (piloto desde el 18 dic 2026)
+
+- **Piloto de frecuencia**: 4 publicaciones semanales, 2 de ellas reels, más historias de 5 a 7 días por semana. Si baja la calidad o faltan recursos, reducir y registrar por qué. Combinación posible: lunes de identificación, miércoles de descubrimiento, viernes de antojo, domingo de historia (rotar).
+- **Reels**: pueden moverse de columna durante el piloto (la columna central obligatoria quedó como antecedente, ver F).
+- **Tres repartos que se miden por separado**:
+
+| Qué se reparte | Referencia |
+|---|---|
+| Función principal | 25 % entretenimiento, 15 % cultura, 15 % utilidad, 20 % producto, 10 % comunidad, 15 % venta directa (en 20 piezas: 5, 3, 3, 4, 2 y 3) |
+| Vigencia | 60 % permanente, 25 % temporada, 15 % oportunidad |
+| Experimentación (cuando haya datos) | 70 % probado, 20 % variaciones, 10 % experimentos |
+
+- Una o dos piezas mensuales para tiendas dentro del total. Mientras no haya datos, explorar y marcar hipótesis.
+- **No borrar ni archivar publicaciones** para cuadrar la cuadrícula.
+
+## C8 · Temporadas y actualidad
+
+**Calendario que se renueva cada año** (verificar fechas locales cada año):
+
+- **Enero a marzo**: regreso a la rutina, vacaciones, amistades, universidad, hobbies, pausas de oficina (la lonchera y el Combo Lunch).
+- **Abril a junio**: descanso, viajes, nostalgia, agradecimientos, familia, día de la madre y del padre, deportes.
+- **Julio a septiembre**: identidad colombiana, carretera, cometas, reuniones al aire libre, amor y amistad, amigo secreto.
+- **Octubre a diciembre**: misterio, Halloween, imaginación, compras, velitas, novenas, regalos a otras ciudades y Feria de Cali (en 2026, del 25 al 30 de diciembre según cali.gov.co).
+
+**Filtro de oportunidad para tendencias** (si falla una, usar una idea permanente): ¿se entiende sin explicación larga? ¿hay una mirada propia? ¿la crispeta participa naturalmente? ¿es respetuosa (nada de tragedias, política, religión como chiste, burlas a personas reales ni marcas de otros)? ¿tenemos derechos y fuentes? ¿se resuelve en 48 horas mientras sigue vigente? No llamar tendencia a algo que no se ha comprobado.
+
+## C9 · Del descubrimiento al pedido
+
+| Etapa | Qué mostrar | Qué medir |
+|---|---|---|
+| Descubrimiento | Humor o dato útil que funciona sin conocer la marca | Alcance nuevo y envíos |
+| Interés | Perfil coherente, sabores reconocibles y personajes | Visitas y seguidores |
+| Confianza | Etiqueta, fábrica o respuesta verificable | Guardados, dudas específicas, clics |
+| Pedido | Producto apetitoso, oferta entendible, ciudad y acción inequívoca | Conversaciones calificadas y pedidos confirmados |
+| Recompra | Ocasiones que sí se repiten y preguntas de reposición | Pedidos repetidos y tiendas activas |
+
+**Niveles de presencia de Delipop** (alternar y registrar el elegido): 1 detalle visual · 2 compañía · 3 función en la historia · 4 experiencia protagonista · 5 oferta directa.
+
+**Cierres**: en humor puede bastar el remate; en una guía, invitar a guardar; en conversación, una pregunta concreta; **en venta**, qué, dónde y cómo, con una acción principal, dirección web visible y ruta web → WhatsApp; para tiendas, el catálogo. No se exige compra después de un mensaje afectuoso. **Ya no hay CTA comercial obligatorio en todas las descripciones** (ver F).
+
+**Piezas de conversión (las que se podrían pautar)**: se entienden sin conocer la cuenta; muestran producto y empaque de forma apetitosa; dicen qué (crispetas Delipop), dónde (ciudades con cobertura vigente) y cómo (web → WhatsApp); pueden decir que hay combos en la web, sin precios; una sola idea y la estética de la marca.
+
+**Pauta**: sin presupuesto confirmado. Preparar variantes autónomas para público nuevo. No activar campañas sin presupuesto y autorización. Verificar margen (anexo privado), disponibilidad y cobertura antes de invertir.
+
+## C10 · Comunidad
+
+- Caja de preguntas, encuestas y comentarios alimentan "Querida pandilla", guías y nuevas ideas.
+- Las consultas atribuidas al público deben existir, sin nombres ni capturas que identifiquen a nadie, y con permiso.
+- Volver a la audiencia con un resultado real: convertir una pregunta en encuesta, explicación, historia de personaje o demostración.
+- Las reacciones reales de clientes y tiendas solo se comparten con permiso. Nunca reseñas ni testimonios inventados.
+
+## C11 · Medición y aprendizaje
+
+**Objetivos prioritarios**: alcance relevante entre adultos de 20 a 45 años, compartidos y guardados; pedidos de Lunch y Parche; más tiendas que prueben Delipop y repongan.
+
+| Objetivo | Indicador principal | Decisión que informa |
+|---|---|---|
+| Identificación | Envíos ÷ alcance | Qué observación merece otra perspectiva |
+| Utilidad | Guardados ÷ alcance | Qué guía ampliar |
+| Descubrimiento | Alcance de no seguidores y visitas al perfil | Qué temas traen público nuevo |
+| Video | Tiempo medio y retención en duraciones similares | Qué inicio o ritmo mantener |
+| Conversación | Respuestas útiles y participación | Qué preguntas investigar |
+| Venta | Pedidos confirmados ÷ conversaciones de compra atribuibles | Dónde se frena el pedido |
+| Tiendas | Contactos, primer pedido y reposición | Qué negocios acompañar |
+| Rentabilidad | Ingreso menos costos variables, flete y pauta (cálculo en el anexo privado) | Qué campaña se sostiene |
+
+- Ventanas comparables (por ejemplo, 7 días desde cada publicación). Separar orgánico de pauta. Si falta un dato, "sin dato". Si el denominador es cero, no se calcula la tasa. No atribuir pedidos a Instagram sin evidencia.
+- **Cadencia**: semanal (piezas, dudas, inventario, promesas desactualizadas); quincenal (las tres piezas con mejores envíos y guardados, qué repetir, cambiar o retirar); mensual (por objetivo, público y formato; revisar el piloto con Gabriella; sin metas numéricas sin línea base).
+- **Primeros 90 días desde la adopción (18 dic 2026)**: mes 1, medir la base y probar universos; mes 2, recuperar personajes, respuestas y ocasiones con buenas señales; mes 3, evaluar recompra, tiendas, ciudades y pruebas comerciales con presupuesto aprobado. Una decisión documentada por aprendizaje.
+
+## C12 · Sistema de experimentación creativa
+
+- Todo experimento se registra en H5 con hipótesis, piezas comparables, ventana, métricas, decisión y siguiente prueba.
+- Un experimento no se vuelve regla hasta que Gabriella lo apruebe con base en resultados. Mientras tanto vive en la parte D.
+- Mientras no haya línea base, cada pieza nueva es una hipótesis explícita: qué esperamos y cómo lo sabremos.
+
+## C13 · Control de calidad creativa
+
+**Antes de idear** (respuesta interna obligatoria): ¿qué representa nuestra marca? ¿qué queremos lograr? ¿a quién queremos llegar y qué está viviendo esa persona? ¿qué hemos publicado antes? ¿qué perspectiva nueva aportamos? ¿qué está pasando ahora? ¿cómo se relaciona naturalmente con Delipop? ¿cómo mantenemos la identidad visual? ¿qué emoción buscamos? ¿por qué alguien la compartiría, la guardaría o nos seguiría? ¿qué resultado esperamos? ¿podría confundirse con otra marca? ¿se siente auténticamente Macondo? Si la propuesta es débil, genérica o repetitiva, se replantea el concepto antes de producir.
+
+**Antes de aprobar**:
+
+1. ¿Una sola idea, una persona, un detalle reconocible y una razón para prestar atención?
+2. ¿Se entiende sin conocer la cuenta? ¿El inicio cumple lo que promete?
+3. ¿Suena a Macondo, sin frases de plantilla, burlas ni presión comercial innecesaria?
+4. ¿Aporta algo frente al historial y usa el producto con intención?
+5. ¿Datos, ingredientes, permisos, fechas, cobertura e inventario tienen respaldo?
+6. ¿El empaque es real y conserva sellos? ¿Personajes, tipografía, contraste y color funcionan en móvil? ¿Respeta el tablero de color con sus vecinos?
+7. ¿Cumple la regla de personas, derechos y privacidad? ¿Se revisaron errores visuales y de audio?
+8. ¿El cierre corresponde al objetivo? ¿Instagram queda sin precios? ¿Está clara la ruta cuando se vende?
+9. ¿Se registraron aprobación y pendientes sin confundirlos con publicación?
+
+Si falla una condición factual o de identidad, se corrige antes de marcar la pieza lista. Para una hipótesis creativa, se explica qué se medirá.
+
+## C14 · Ficha por pieza
+
+- **Identificación**: ID / fecha prevista / canal / responsable / estado (idea · en desarrollo · aprobada · programada · publicada).
+- **Decisión creativa**: persona y momento / observación / universo / perspectiva / emoción / promesa / objetivo / métrica.
+- **Diferencia**: antecedente más próximo / dos variables que cambian / qué recibe ahora la audiencia.
+- **Marca**: sabor o personaje / nivel de presencia / relación natural con Delipop / prueba o fuente / vigencia.
+- **Ejecución**: formato / titular / texto por lámina o toma / dirección de arte / color / activos / audio y subtítulos / descripción / cierre / historia de apoyo.
+- **Seguimiento**: validaciones pendientes / aprobación / enlace real / resultados / siguiente pregunta.
+
+Si el pedido es conceptual, detenerse antes de escribir piezas finales. Si es una parrilla, mostrar la variedad y la lógica antes de diseñar. Si es una pieza lista, incluir redacción y ejecución concretas.
+
+## C15 · Referentes (principios, no copias)
+
+- **@haciendalaveguita y @kamochipsoficial**: variedad, equilibrio, cada post con tema propio, pocos colores bien repartidos, textura que cambia sin perder identidad.
+- **@paranice**: mundo ilustrado propio, personajes con personalidad y continuidad, texto cinético en reels, historia con villano (aquí "el cuento"). Su contorno grueso oscuro no es nuestro estilo.
+- **@natif**: claridad del producto (el empaque sobre su ingrediente, carruseles con diferenciales en stickers) y contexto de consumo. Es competencia directa en crispetas: tomar la idea, diferenciarse.
+- No replicar frases, estilos, guiones, composiciones ni personajes de nadie.
+
+---
+
+# PARTE D · Propuestas y experimentos (nada de aquí es decisión)
+
+## D1 · En desarrollo: "El diccionario no oficial de la Navidad colombiana"
+
+| Campo | Valor |
+|---|---|
+| Estado | **Concepto seleccionado por Gabriella (21 dic 2026). En desarrollo, pendiente de producción y de aprobación definitiva.** No está publicado ni tiene diseño final aprobado |
+| Objetivo | Entretenimiento, identificación cultural, compartidos y participación de la comunidad |
+| Universo y formato | Colombia cotidiana × comedia cotidiana · carrusel de 6 láminas (formato de identificación) |
+| Nivel de Delipop | 2–3 (compañía y función en la historia, lámina 5) |
+| Lámina 1 | El diccionario no oficial de la Navidad colombiana |
+| Lámina 2 | «No traigas nada». Traducción: trae algo |
+| Lámina 3 | «Ya vamos llegando». Todavía estamos buscando las llaves |
+| Lámina 4 | «Nos tomamos la fotico y nos vamos». Falta una hora de despedida en la puerta |
+| Lámina 5 | «Dame una crispeta». Déjame la bolsa acá un momentico |
+| Lámina 6 | Nos faltó una. ¿Qué frase de tu familia debería estar en este diccionario? |
+| Descartado | La entrada «Es una cosita sencilla» |
+| Dirección de arte propuesta | Azul medianoche dominante; amarillo mantequilla, crema y morado; ilustración editorial; realismo mágico colombiano; nostalgia tropical; arquitectura y paisajes de Cali; texturas impresas; tipografía protagonista; una guirnalda de luces como hilo de continuidad entre láminas (el kit tiene `guirnalda()`) |
+| Moodboard | Moodboard conceptual hecho con ChatGPT (archivo fuera del repositorio; pendiente de adjuntar si se quiere conservar) |
+| Por revisar antes de producir | Tablero de color frente a los vecinos del feed (azul medianoche junto a otras dominantes); que la lámina 5 muestre un empaque real con sellos; descripción con cierre de conversación, no de venta; vigencia (temporada navideña) |
+
+## D2 · Perfil de Instagram propuesto (pendiente de comprobar y aprobar)
+
+- **Usuario**: @macondosnacks.co (elegido; cambio pendiente de verificar).
+- **Nombre propuesto en la v3.0**: "Macondo Snacks | Crispetas Delipop". (Reemplaza la propuesta anterior "Delipop y Wapas · Cali", que nombraba un producto no disponible.)
+- **Biografía propuesta**: "Crispetas Delipop · Magia sí. Cuento no. · De nuestra fábrica en Cali a tus planes. · Arma tu combo aquí ↓"
+- **Fijados propuestos**: universo de marca, sabores y cómo pedir.
+- **Destacadas propuestas**: Sabores, Combos, Cómo pedir, Envíos, Pandilla, Fábrica, Tiendas y Opiniones. Activar solo las que tengan información real, actual y autorizada (Opiniones solo con reseñas reales y permiso).
+
+## D3 · Pilotos activos
+
+- Frecuencia de 4 publicaciones semanales con 2 reels (C7). Evaluar al cumplir un mes (alrededor del 18 ene 2027).
+- Repartos de función, vigencia y experimentación (C7).
+- Reels fuera de la columna central (C7).
+
+## D4 · Semillas para desarrollar (sin aprobar)
+
+Los cuatro sabores según el género de película · El recorrido de una caja sin mostrar datos · Antes y después de recibir visitas · Mapa de palabras para nombrar las crispetas en Colombia · La pandilla escoge qué llevar a un paseo · El sabor que alguien siempre te guarda · Historia de la marca en imágenes (solo con archivos fechados) · La tienda que pidió un barrio (solo si se concreta) · Anatomía de una crispeta Delipop · Cómo leer un empaque en 10 segundos · Querida pandilla: "¿qué le regalo a mi jefe?" · Pasatiempos: sopa de letras de sabores · Detrás de la olla con los clips de la fábrica (sin caras) · Los mundos de cada sabor como serie.
+
+**Escena propuesta, no publicada (voces de la pandilla ante una visita inesperada)**: la de gorra morada pregunta "¿Y si movemos la mesa?"; la del parche dice "Yo dije que iban a venir"; la clásica acerca otra silla; la cinéfila susurra "Justo cuando creíamos que había terminado".
+
+## D5 · Ideas planeadas el 18 dic que quedan como antecedente
+
+El plan del 19 dic al 2 ene (Clasificados de Navidad, Querida pandilla, Top 5 de la novena, Nota de la pandilla de Navidad, Guía de la Feria de Cali, Entrevista con la clásica, Horóscopo del antojo 2027, Fe de erratas de propósitos) **no se programa automáticamente**. Sus ideas pueden reutilizarse si pasan el método de C3. No consta que alguna se haya publicado.
+
+---
+
+# PARTE E · Historial de decisiones
+
+## E1 · Cronología
+
+- **Ago 2026**: pedido de lanzamiento de 200 unidades de Wapas (prueba de mercado del proyecto de grado).
+- **Sep 2026**: personaje crispeta inicial (con Leonardo) y rediseño del logo de deliwapas.
+- **3 oct 2026**: la cuenta de ventas deja de llamarse Delipop; tomará nombre derivado de la fábrica.
+- **10 oct 2026**: usuario elegido @macondosnacks.co (idea del hermano).
+- **Oct 2026**: se descarta deliwapas; Macondo arranca solo con crispetas; sin personas reales en videos.
+- **28 nov 2026**: ningún post con precio; el empaque con logo sí se muestra.
+- **29 nov 2026**: concepto "Magia sí. Cuento no."; @papaswapas se transforma en la cuenta de Macondo; contenido ilustrado; primer post: carrusel "Volvimos. Y no venimos solos." (versión B).
+- **30 nov 2026**: sistema de color por sabor; la pandilla de crispetas con la protagonista de gorra morada; un mundo por sabor; kit de ilustración "Macondo mágico".
+- **1 dic 2026**: web publicada en macondosnacks.pages.dev; sin precio por unidad; logo de Wapas en vez de dibujo de papa.
+- **2 dic 2026**: Dulce de caramelo sale de la web; botón directo a WhatsApp.
+- **6 dic 2026**: dos combos con envío incluido (Lunch 6 · Parche 13); portada con 4 empaques.
+- **10 dic 2026**: catálogo para tiendas; precio a tiendas $2.200; precio sugerido $3.000–$4.500.
+- **Dic 2026**: publicados los tres primeros posts de la nueva etapa (H1).
+- **18 dic 2026**: línea editorial con referentes; corrección de Gabriella: la revista es un concepto que no se dice; sin personas reales por ahora (reemplaza la idea del 6 dic de usar una persona real en contenido para tiendas); documento de estrategia para el papá.
+- **18 dic 2026**: cerebro general v3.0 (Google Drive).
+- **21 dic 2026**: v3.1 consolidada en este repositorio; concepto "El diccionario no oficial de la Navidad colombiana" seleccionado (en desarrollo).
+
+## E2 · Registro de cambios del cerebro
+
+| Fecha | Versión | Decisión anterior | Nueva decisión | Motivo | Secciones | Aprobación | Fuente | Próxima revisión |
+|---|---|---|---|---|---|---|---|---|
+| 21 dic 2026 | 3.1 | Cerebro v2 en `cerebro-deliwapaa.md` (raíz), con costos internos en un repositorio público; tres copias editadas en paralelo (repo, Proyecto, Claude Docs) | Un solo maestro en `docs/marca/CEREBRO_MACONDO_SNACKS.md`, organizado en partes A–I; economía interna en anexo privado; `cerebro-deliwapaa.md` archivado; CLAUDE.md apunta al maestro | Encargo de actualización integral de Gabriella; regla de la v3.0 para repositorios públicos | Todas | Encargo explícito de Gabriella (21 dic). La fusión de la rama a `main` la decide ella | CEREBRO_MACONDO_SNACKS.md v3.0 (Drive) + repositorio + instrucciones del 18–21 dic | Revisión mensual, ~18 ene 2027 (fin del primer mes del piloto) |
+| 21 dic 2026 | 3.1 | — | Registro de los tres primeros posts y del concepto del diccionario navideño como contenido en desarrollo | Instrucción de Gabriella | D1, H1 | Concepto seleccionado; producción y diseño pendientes | Mensaje del 21 dic | Al producir el carrusel |
+| 18 dic 2026 | 3.0 | Línea editorial v2 (cuotas 40/30/20/10, columna central obligatoria, CTA comercial en todas las descripciones) | Doce universos, doce públicos, matriz de renovación, repartos piloto, cierres libres según objetivo | Consolidación editorial | C | Estrategia adoptada; frecuencia y repartos como piloto | Documento v3.0 | Tras el primer mes |
+| 18 dic 2026 | 2.x | Formato de revista literal (portadas, ediciones, sellos, carta de la editora) | Revista invisible: concepto que no se dice | Corrección de Gabriella | A3 | Aprobada | Conversación del 18 dic | — |
+
+**Plantilla para la próxima entrada**: fecha real / versión / decisión anterior / decisión nueva / motivo / secciones afectadas / estado de aprobación / fuente / próxima revisión / commit de Git. Se agrega la entrada y se actualiza la sección vigente en el mismo commit.
+
+---
+
+# PARTE F · Información descartada (no recuperar)
+
+| Descartado | Reemplazado por | Desde |
+|---|---|---|
+| Marca y tienda **deliwapas** | Macondo Snacks | Oct 2026 |
+| Perfil **@crispetasdelipop** como distribuidora | Cuenta @papaswapas renombrada | Oct–nov 2026 |
+| Perfil "Macondo Tropical Foods" como nombre visible | Propuesta "Macondo Snacks \| Crispetas Delipop" (D2) | 18 dic 2026 |
+| Personaje de **gorra roja** y render 3D original | La de gorra morada, al estilo Macondo | 30 nov 2026 |
+| Accesorios rojos en personajes | Color de cada empaque | 30 nov 2026 |
+| Estética neutra / feed beige | Paleta por sabor y tablero de color | 28–30 nov 2026 |
+| Venta solo por DM | Web → WhatsApp | 1 dic 2026 |
+| Combos de 7/12/19 (Lunch/Parche/Fiesta, 1 dic), Snack 8 / Parche 12 (2 dic), 5/8/12 (2 dic), Fiesta, Snack | Lunch 6 y Parche 13 con envío incluido (B1) | 6 dic 2026 |
+| Tope de $3.500 por crispeta y "ahorro" frente a crispetas sueltas | Precio de combo con envío incluido; ahorro apagado | 6 dic 2026 |
+| Precio a tiendas de $2.800 y sugerido de $3.800–$4.500 | $2.200 y $3.000–$4.500 | 10 dic 2026 |
+| Wapas en la oferta, nombre de perfil o biografía | Wapas en reserva | 29 nov y 18 dic 2026 |
+| Persona real en contenido para tiendas (idea del 6 dic) | Sin personas reales | 18 dic 2026 |
+| Plan inicial de 9 publicaciones (30 nov) como tarea | Antecedente | 18 dic 2026 |
+| Reparto 40/30/20/10 y reel obligatorio en la columna central | Repartos piloto de C7 | 18 dic 2026 |
+| CTA comercial obligatorio en todas las descripciones | Cierre según objetivo (C9) | 18 dic 2026 |
+| Revista literal: "la revista del antojo", portadas, "Edición N.º", sello de revista, "Carta de la editora", secciones anunciadas | Revista invisible (A3); "Nota de la pandilla" | 18 dic 2026 |
+| Ideas demasiado cercanas a @kamochipsoficial ("Tu año en crispetas", "¿Dónde nos encuentras?") | Ideas propias | 18 dic 2026 |
+| Entrada «Es una cosita sencilla» del diccionario navideño | Las cinco entradas de D1 | 21 dic 2026 |
+| Fotografiar crispetas de otra marca como si fueran Delipop | Empaques reales, ilustración y material de fábrica | 18 dic 2026 |
+| Destacar la historia de la fábrica familiar como "solo distribuidores" (enfoque deliwapas) | "Detrás de la magia" con historia documentada | 18 dic 2026 |
+
+### Wapas en reserva (información histórica, no ofrecer)
+
+Chips de papa premium en bolsas de 100 g, cinco sabores: Sal de los Andes y BBQ Dulce (los más vendidos), Queso Crema Jalapeño (el polémico), Aceite de Oliva y Romero, y Sal y Vinagre. Proyecto de grado de Gabriella (plan de negocio y estrategia digital). Logo en `contenido/macondo/kit-ilustracion/marca/wapas-logo.png`. Se suma a la cuenta solo cuando haya producto y una nueva decisión.
+
+---
+
+# PARTE G · Pendiente de confirmar
+
+## G1 · Cola de verificación
+
+| Responsable | Qué confirmar | Mientras tanto |
+|---|---|---|
+| Gabriella | Cambio efectivo a @macondosnacks.co, nombre, biografía, enlace y destacadas | Nombre y biografía siguen como propuesta (D2); la web sigue enlazando a @papaswapas |
+| Gabriella | Enlaces, fechas reales y métricas de los tres primeros posts; si algo se publicó entre el 19 y el 21 dic | Sin línea base; no calcular resultados |
+| Producción | Stock por sabor (en especial Queso cheddar), fechas de despacho, fecha límite de pedidos de temporada | No prometer disponibilidad ni fechas |
+| Producción | Regreso de Dulce de caramelo y de Wapas | No anunciar |
+| Fábrica | Ingredientes, proceso ("ollas pequeñas y curadas"), antigüedad ("10 años", "pioneros del dulce y sal"), permisos de archivo | Usar descripciones observables |
+| Ventas | Costo real del domicilio en Cali, flete nacional vigente, zonas | Verificar antes de cotizar |
+| Equipo creativo | Material de fábrica (5 clips y 10 fotos sin caras) | Trabajar con activos aprobados |
+| Dirección | Presupuesto y costo aceptable por pedido para pauta | Sin inversión |
+
+## G2 · Contradicciones detectadas sin resolver
+
+1. **Nombre del sabor protagonista**: el cerebro y el catálogo dicen "Dulces & Saladas"; la web y el archivo del kit dicen "Dulces y Saladitas" (`paquete-dulces-y-saladitas.png`). Confirmar el nombre exacto de la etiqueta y usarlo en todo.
+2. **"No escribir 'Delipop' en los textos"** (`contenido/macondo/kit-ilustracion/README.md`, 29 nov 2026) frente a la v3.0, que pide nombrar las crispetas Delipop en piezas de conversión, perfil y biografía. Mientras Gabriella no lo aclare, manda este cerebro: Delipop se nombra en textos de conversión, descripciones y perfil; dentro de las ilustraciones el empaque ya lo muestra. **Pendiente de confirmar** el alcance que tenía esa regla.
+3. **Historial público de costos**: las versiones anteriores de `cerebro-deliwapaa.md` con costos y márgenes siguen visibles en el historial de Git de este repositorio público. Borrarlas exige reescribir el historial (acción destructiva) o volver privado el repositorio. **Decisión pendiente de Gabriella.**
+
+---
+
+# PARTE H · Registros vivos
+
+## H1 · Historial de publicaciones
+
+| ID | Fecha | Pieza | Formato | Color dominante | Sabor / personaje | Objetivo | Archivos | Estado y resultados |
+|---|---|---|---|---|---|---|---|---|
+| P01 | Dic 2026 (fecha real por confirmar; planeado para el 1 dic) | «Volvimos. Y no venimos solos.» Cali de noche con lluvia de crispetas, realismo mágico | Carrusel ilustrado de 6 láminas | Morado | Dulces & Saladas | Lanzamiento y transición | `contenido/macondo/02-carrusel-volvimos/final/` (láminas y `descripcion.txt`), fuente en `version-b/` | Publicado (reportado). Poco alcance según el equipo, sin cifras |
+| P02 | Dic 2026 (fecha real por confirmar) | «¿Te pintas? La del parche». Debut de Queso cheddar en el mar de cheddar | Reel ilustrado | Naranja | Queso cheddar · la del parche | Presentación del sabor | `contenido/macondo/03-reel-queso-cheddar/` (`reel-v2-te-pintas*.mp4`, `descripcion-v3.txt`) | Publicado (reportado). Poco alcance según el equipo, sin cifras |
+| P03 | Dic 2026 (fecha real por confirmar) | «¿Qué combo eres esta Navidad?» | Carrusel de 6 láminas | Crema | Varios (sin Queso cheddar) | Identificación y conversión | `contenido/macondo/04-carrusel-que-combo-eres/final/` y `descripcion.txt` | Publicado (reportado). Sin resultados documentados; no inferir que funcionó mejor |
+
+Las tres se hicieron antes de la estrategia editorial v3.0. Son antecedentes visuales, no plantillas. **Campos para nuevas entradas**: ID / fecha / enlace / versión final / sabor / formato / personaje / nivel de Delipop / objetivo / resultado a 7 días / continuación.
+
+## H2 · Banco de ideas
+
+| ID | Observación | Público | Universo | Estado |
+|---|---|---|---|---|
+| I01 | El diccionario no oficial de la Navidad colombiana | Anfitrión, comprador familiar | Colombia cotidiana × comedia | En desarrollo (D1) |
+| I02–I15 | Semillas de D4 | Varios | Varios | Idea |
+
+**Campos**: ID / observación / público / universo / ángulos / evidencia pendiente / próxima oportunidad / estado.
+
+## H3 · Observatorio de actualidad
+
+| Tema | Ciudad | Fuente | Consulta | Caducidad | Derechos | Decisión |
+|---|---|---|---|---|---|---|
+| Feria de Cali 2026 (Salsódromo, Carnaval de Cali Viejo) | Cali | cali.gov.co | 18 dic 2026 | 30 dic 2026 | Sin material oficial; solo arte propio | Antecedente (D5) |
+
+## H4 · Voz del consumidor
+
+Sin entradas todavía. **Campos**: tema anonimizado / canal / período / frecuencia observada / permiso / respuesta / próxima pregunta. Nunca nombres, teléfonos ni capturas.
+
+## H5 · Aprendizajes y experimentos
+
+| Hipótesis | Piezas | Ventana | Métricas | Decisión | Siguiente prueba |
+|---|---|---|---|---|---|
+| Los posts de presentación de producto (P01, P02) no traen alcance nuevo por sí solos | P01, P02 | Sin cifras | Sin dato | Motivó la estrategia editorial de entretenimiento (v3.0) | Medir el diccionario navideño (D1) por envíos ÷ alcance y comentarios |
+
+## H6 · Recursos gráficos y archivos originales
+
+| Recurso | Ruta |
+|---|---|
+| Kit "Macondo mágico" (elementos SVG, tipografías, grano, paleta) | `contenido/macondo/kit-ilustracion/` (`kit.js`, `kit.css`, `fuentes/`, `README.md`) |
+| Guía de estilo y catálogo exportados | `contenido/macondo/kit-ilustracion/exportado/guia-estilo.png`, `catalogo.png` |
+| Personajes | `contenido/macondo/kit-ilustracion/personajes/` |
+| Logos | `contenido/macondo/kit-ilustracion/marca/macondo-tropical-foods.png`, `wapas-logo.png` |
+| Empaque en alta resolución | `contenido/macondo/kit-ilustracion/productos/paquete-dulces-y-saladitas.png` |
+| Fotos reales de los cuatro empaques | `web/v2/img/` |
+| Pieza de referencia (P01, versión B) | `contenido/macondo/02-carrusel-volvimos/version-b/carrusel-ilustrado.html` |
+| Portadas de destacadas | `contenido/macondo/perfil/destacadas/` |
+| Presentación inicial y pruebas tipográficas | `contenido/macondo/01-presentacion/` |
+| Brief de la web | `web/brief.md` |
+
+---
+
+# PARTE I · Mantenimiento e instrucciones para cualquier IA
+
+## I1 · Archivos del sistema
+
+| Archivo | Papel |
+|---|---|
+| `docs/marca/CEREBRO_MACONDO_SNACKS.md` | **Maestro oficial.** Única fuente normativa |
+| `CLAUDE.md` (raíz) | Instrucción de entrada para Claude Code: leer el maestro antes de trabajar |
+| `README.md` (raíz) | Presentación del repositorio; remite al maestro |
+| `cerebro-deliwapaa.md` (raíz) | Aviso de archivo del cerebro v2. Su contenido anterior vive en el historial de Git |
+| `contenido/macondo/*/brief.md`, `LEEME.md`, `kit-ilustracion/README.md` | Documentos de producción complementarios. Si contradicen el maestro, manda el maestro |
+| Proyecto de Claude "Deliwapaa" · `claude/cerebro-deliwapaa.md` | Espejo del maestro para sesiones de chat sin acceso a GitHub. Se sincroniza en el mismo cambio |
+| Proyecto de Claude "Deliwapaa" · `claude/macondo-anexo-privado.md` | Anexo privado con economía interna. Nunca va al repositorio |
+| Google Drive · `CEREBRO_MACONDO_SNACKS.md` v3.0 | Respaldo del documento de entrada. No se edita |
+| Claude Docs "Cerebro Deliwapaa" | Archivado. Solo historial |
+
+## I2 · Instrucción permanente para cualquier sesión
+
+> Antes de trabajar en Macondo Snacks, lee el cerebro maestro en `docs/marca/CEREBRO_MACONDO_SNACKS.md` (repositorio `gabriellabarletta021-alt/wapas-produccion-audiovisual`), revisa su versión, el registro de cambios (E2), las últimas publicaciones (H1), los recursos gráficos (H6), la información comercial vigente (B) y los aprendizajes relacionados (H5). Aplica sus reglas, distingue pilotos de decisiones y verifica los datos variables. Si no puedes acceder, declara esa limitación y marca tu trabajo como borrador. Al recibir una decisión permanente, actualiza la sección correspondiente y el registro de cambios en el mismo commit.
+
+**Para una IA sin acceso a GitHub**: adjuntar este Markdown al comenzar (o usar el espejo del Proyecto). El archivo por sí solo no sincroniza conversaciones, agentes ni repositorios.
+
+## I3 · Cómo se mantiene
+
+1. **Una decisión permanente** → se edita la sección vigente (A, B o C), se mueve lo reemplazado a F y se agrega una fila en E2, todo en un mismo commit.
+2. **Una propuesta o prueba** → va a D o H, nunca a A–C.
+3. **Un dato comercial** → se actualiza en B con la fecha de verificación.
+4. **Cada publicación real** → fila en H1 con enlace y resultado a 7 días.
+5. **Espejo del Proyecto** → se reemplaza con el maestro en el mismo cambio. El anexo privado solo se edita en el Proyecto.
+6. **Versiones**: el historial de Git es el archivo de versiones. No se crean otros cerebros maestros. La versión sube un decimal por cambio relevante y un entero por reorganización.
+7. **Copia PDF**: si se necesita, se genera desde este Markdown.
+8. **Privacidad**: antes de cada commit, revisar que no entren costos, márgenes, datos de clientes ni documentos internos.

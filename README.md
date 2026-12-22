@@ -22,23 +22,15 @@ Crispetas con sabor dulce y saladito, ya conocidas en Cali.
 
 Instagram: [@delipopgourmet](https://www.instagram.com/delipopgourmet/)
 
-### Macondo Tropical Foods
-Marca sombrilla de la venta directa en Cali de los productos de la fábrica Macondo Tropical Foods SAS. Aparece solo como firma pequeña: los protagonistas son los productos.
+### Macondo Snacks
+La voz y la cuenta de venta directa de los productos de la fábrica Macondo Tropical Foods S.A.S., en Cali. Hoy vende crispetas Delipop; las papas Wapas se suman cuando haya producto.
 
-- **Instagram**: la cuenta @papaswapas se renombra a **@macondosnacks.co**. Lanzamiento planeado para el **1 de diciembre de 2026**.
-- **Por ahora solo se venden crispetas Delipop.** Las papas Wapas llegan cuando haya producto.
-- **Pedidos**: enlace del perfil → página web → botón de WhatsApp.
-- Entregas a domicilio en Cali y envíos a otras ciudades.
-- Atención a revendedores por WhatsApp Business.
+- Web: https://macondosnacks.pages.dev · Catálogo para tiendas: https://macondosnacks.pages.dev/tiendas/
+- Concepto público: "Magia sí. Cuento no."
 
-## Identidad
+## Cerebro de marca
 
-- **Tono**: divertido y espontáneo, pero siempre formal y cuidado.
-- **Concepto**: "Magia sí. Cuento no."
-- **Estética**: todo el contenido es ilustrado; letras grandes y contundentes; alineado con la imagen de Delipop.
-- **Sin precios** en ningún post.
-
-La guía completa de marca y contenido está en [`cerebro-deliwapaa.md`](cerebro-deliwapaa.md).
+La guía completa y oficial de marca, contenido, operación y memoria está en [`docs/marca/CEREBRO_MACONDO_SNACKS.md`](docs/marca/CEREBRO_MACONDO_SNACKS.md). Si algo de este README lo contradice, manda el cerebro.
 
 ## Contenido de este repositorio
 
