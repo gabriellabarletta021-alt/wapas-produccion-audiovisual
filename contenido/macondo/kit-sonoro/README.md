@@ -1,0 +1,49 @@
+# Kit sonoro de Macondo
+
+Inventario de sonidos y derechos. Desarrolla la propuesta D7 del [cerebro maestro](../../../docs/marca/CEREBRO_MACONDO_SNACKS.md). **La firma y la dirección musical son propuestas, todavía sin aprobar.**
+
+**Regla**: nada entra a una pieza si no está en este inventario con su licencia.
+
+## Firma sonora
+
+Pop de crispeta + tres notas de marimba + destello. Cada archivo dura 0,95 s. Se rehacen con `python3 firma.py`.
+
+| Archivo (`firma/`) | Notas | Para qué |
+|---|---|---|
+| `firma-macondo.wav` | re, sol, si + destello | Abrir, cerrar, presentar |
+| `firma-macondo-remate.wav` | si, re, sol | Caer sobre un remate sin distraer |
+| `firma-macondo-pregunta.wav` | fa sostenido, do, re | Quedar abierta e invitar a responder |
+
+Hay un `.mid` de cada una para tocarla con otros instrumentos. En el reel 06 v2 la firma va integrada a la música y su destello dura un poco más que en estos archivos.
+
+## Música
+
+| Pieza | Origen y derechos | Archivos |
+|---|---|---|
+| Cumbia del reel 06 v1 (sol mayor, 100 ppm) | Original del proyecto. Muestras FluidR3 GM (licencia MIT) | `../06-reel-diccionario-navidad/sonido/` |
+| Cumbia cinematográfica del reel 06 v2 (sol mayor, 116 ppm) | Original del proyecto. Muestras FluidR3 GM (licencia MIT) | `../06-reel-diccionario-navidad/v2/sonido/` (`pistas/musica.wav`, `midi/`) |
+
+## Efectos
+
+| Grupo | Origen y derechos | Archivos |
+|---|---|---|
+| Página, obturador, madera, papel, plástico, lápiz, pops y destellos | SFX Kit by Wyzowl, CC0 1.0 (uso comercial libre) | `../06-reel-diccionario-navidad/v2/sonido/biblioteca/`, con su licencia |
+| Crujido, bolsa, llaves, bisagra | Síntesis propia, en `montar.py`. **Provisionales**: conviene grabarlos | `../06-reel-diccionario-navidad/v2/sonido/pistas/efectos.wav` (mezclados) |
+
+## Ambientes
+
+Sin entradas todavía.
+
+## Voces
+
+| Voz | Papel | Derechos | Estado |
+|---|---|---|---|
+| Guías del reel 06 v2 | Todos los papeles | Plan gratuito de ElevenLabs: **sin uso comercial** | Solo para montar. No se guardan aquí ni se publican |
+| Carlos, Colombian Spanish Narrator | Candidata a narrador (D6) | Requiere plan de pago de ElevenLabs | Sin elegir |
+| Grabaciones propias | Familia | Requieren permiso escrito. El permiso no se sube a este repositorio | Sin grabar |
+
+## Por hacer
+
+- Grabar bolsa, mordiscos y llaves reales (instrucciones en `../06-reel-diccionario-navidad/v2/sonido/foley/LEEME.md`).
+- Escuchar y aprobar o corregir la firma.
+- Una versión de la música sin Navidad.

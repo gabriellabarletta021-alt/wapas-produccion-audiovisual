@@ -38,9 +38,10 @@ La guía completa y oficial de marca, contenido, operación y memoria está en [
 |---|---|
 | `docs/marca/` | **El cerebro maestro**: todo lo que sabemos y decidimos de la marca. Se lee antes de cualquier tarea |
 | `contenido/macondo/kit-ilustracion/` | El kit de dibujo "Macondo mágico": elementos, personajes, logos, tipografías |
-| `contenido/macondo/02-…`, `03-…`, `04-…` | Una carpeta por publicación, con su brief, archivos fuente y versión final |
+| `contenido/macondo/kit-sonoro/` | La firma sonora (propuesta) y el inventario de música, efectos y voces con sus derechos |
+| `contenido/macondo/02-…` a `06-…` | Una carpeta por pieza, con su brief o ficha, archivos fuente y versión final |
 | `contenido/macondo/perfil/` | Portadas de las historias destacadas |
 | `contenido/macondo/_archivo/` | Material viejo que no se usa para crear (solo historia) |
 | `web/v2/` | La página web publicada y el catálogo para tiendas |
 
-Cada publicación nueva lleva su propia carpeta numerada en `contenido/macondo/`.
+Cada pieza nueva lleva su propia carpeta numerada en `contenido/macondo/` y una `FICHA.md` con lo que se aprendió al hacerla. Las instrucciones para trabajar con IA están en `CLAUDE.md` y `AGENTS.md`.

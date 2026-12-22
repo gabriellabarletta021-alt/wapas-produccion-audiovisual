@@ -1,6 +1,6 @@
-# Reel del diccionario, versión 2 · primer capítulo de la serie
+# Reel del diccionario, versión 2 · episodio piloto de una posible serie
 
-Un investigador muy serio documenta lo que dicen las familias colombianas en diciembre; la familia habla; la crispeta reacciona. **Piloto sin aprobar ni publicar.** La versión 1 sigue intacta en la carpeta de arriba.
+Un investigador muy serio documenta lo que dicen las familias colombianas en diciembre; la familia habla; la crispeta reacciona. **Piloto sin aprobar ni publicar.** La versión 1 sigue intacta en la carpeta de arriba. Historia, decisiones y aprendizajes: [`../FICHA.md`](../FICHA.md).
 
 ## Qué está listo y qué no
 

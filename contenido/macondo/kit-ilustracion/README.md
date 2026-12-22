@@ -63,4 +63,6 @@ MKP.personaje(svg, x, y, escala, { sabor: 'protagonista' | 'parche', vista: 'fre
   expresion: 'feliz' | 'emocionada' | 'guino' | 'sorprendida' | 'segura', brazos: ['saludo', 'pulgar'], piernas: 'paso' });
 ```
 
+Para animar (reel 06), todo opcional: `parpado: true`, `boca: 'abierta' | 'sonrisa' | 'ladeada' | 'o' | 'cerrada'`, `ceja: 0–1`, `mira: [x, y]` de −1 a 1, `ojos: 'abierto' | 'sorpresa' | 'feliz' | 'entrecerrado'`, `pies: [[dx, dy], [dx, dy]]`, y brazos como `[[codo], [mano]]`. Qué gesto se arma con qué: parte A7 del cerebro.
+
 Fichas: `personajes/personaje-protagonista.png` (la de gorra morada) y `personajes/personaje-la-del-parche.png` (Queso cheddar). Se regeneran con `node personajes/render.js`.

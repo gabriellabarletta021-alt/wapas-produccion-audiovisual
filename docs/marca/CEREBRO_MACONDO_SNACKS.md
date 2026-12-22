@@ -1,6 +1,6 @@
 # Macondo Snacks · Cerebro maestro de marca
 
-**Versión 3.1 · 21 de diciembre de 2026 · Archivo oficial y única fuente normativa del proyecto**
+**Versión 3.2 · 22 de diciembre de 2026 · Archivo oficial y única fuente normativa del proyecto**
 
 > **La vida entre crispetas.** Territorio creativo interno. No se publica como eslogan.
 >
@@ -10,7 +10,7 @@
 |---|---|
 | Archivo oficial | `docs/marca/CEREBRO_MACONDO_SNACKS.md` en `gabriellabarletta021-alt/wapas-produccion-audiovisual` |
 | Responsable editorial | Gabriella Barletta. Es la única que aprueba piezas y decisiones. La fábrica valida producto y operación. |
-| Base | Cerebro general v3.0 (Google Drive, `CEREBRO_MACONDO_SNACKS.md`, corte documental del 18 dic 2026), más las decisiones del repositorio y las instrucciones de Gabriella del 18 al 21 dic 2026 |
+| Base | Cerebro general v3.0 (Google Drive, `CEREBRO_MACONDO_SNACKS.md`, corte documental del 18 dic 2026), más las decisiones del repositorio y las instrucciones de Gabriella del 18 al 22 dic 2026 |
 | Respaldo intacto de la v3.0 | Archivo original en Google Drive (https://drive.google.com/file/d/18Xh1smpvdy19o8CinrriTQJlV2INtZml/view). No se edita. |
 | Anexo privado | "Macondo · Anexo privado (economía interna)", documento del Proyecto de Claude "Deliwapaa" (`claude/macondo-anexo-privado.md`). Tiene costos y márgenes. **Nunca se copia a este repositorio, que es público.** |
 | Versiones anteriores | Historial de Git: este archivo y el cerebro v2 `cerebro-deliwapaa.md` (borrado el 21 dic 2026; último texto completo en el commit `16873dc`) |
@@ -26,15 +26,15 @@
 
 | Parte | Qué contiene | Cambia… |
 |---|---|---|
-| **A · Identidad permanente** | Quiénes somos, voz, concepto, reglas que nunca se rompen, pandilla, estilo visual | Solo si Gabriella lo decide |
+| **A · Identidad permanente** | Quiénes somos, voz, concepto, reglas que nunca se rompen, pandilla, estilo visual, identidad audiovisual (A9) | Solo si Gabriella lo decide |
 | **B · Información operativa** | Oferta, precios de referencia, canales, web, tiendas, cuentas, qué podemos afirmar | Cada vez que cambie la operación. Se verifica antes de usar |
-| **C · Estrategia editorial vigente** | Públicos, doce universos, método de ideas, formatos, ritmo, temporadas, conversión, medición, control de calidad | Con cada revisión mensual o decisión editorial |
-| **D · Propuestas y experimentos** | Ideas en desarrollo, pilotos, propuestas sin aprobar | Constantemente. Nada de aquí es decisión |
+| **C · Estrategia editorial vigente** | Públicos, doce universos, método de ideas, formatos, ritmo, temporadas, conversión, medición, control de calidad, humor (C16), narrativa audiovisual (C17), papel del producto (C18) | Con cada revisión mensual o decisión editorial |
+| **D · Propuestas y experimentos** | Ideas en desarrollo, pilotos, propuestas sin aprobar: diccionario (D1, D8), narrador (D6), identidad sonora (D7) | Constantemente. Nada de aquí es decisión |
 | **E · Historial de decisiones** | Cronología y registro de cambios con versiones | Se agrega una entrada por cada cambio |
 | **F · Descartado** | Decisiones reemplazadas o rechazadas, para no recuperarlas por error | Se agrega lo que salga de A–D |
 | **G · Pendiente de confirmar** | Cola de verificación y contradicciones sin resolver | Se vacía a medida que se confirma |
-| **H · Registros vivos** | Publicaciones, banco de ideas, actualidad, voz del consumidor, aprendizajes, recursos gráficos | Cada semana |
-| **I · Mantenimiento** | Control de versiones e instrucciones para cualquier IA | Rara vez |
+| **H · Registros vivos** | Publicaciones, banco de ideas, actualidad, voz del consumidor, aprendizajes, recursos gráficos, fichas de producción (H7) | Cada semana |
+| **I · Mantenimiento** | Control de versiones, instrucciones para cualquier IA y protocolo de aprendizaje (I4) | Rara vez |
 
 ### Siete tipos de información que no se mezclan
 
@@ -47,6 +47,20 @@
 | **Instrucción puntual** | Pedido para una pieza o una tarea | Aplica solo a ese encargo. No se vuelve regla |
 | **Preferencia personal** | Cómo le gusta trabajar a Gabriella | Guía la forma, no reemplaza reglas |
 | **Decisión descartada** | Lo que se reemplazó o rechazó | Solo explica el pasado (parte F). Nunca alimenta una pieza nueva |
+
+**Cómo se clasifica lo que se aprende.** Todo descubrimiento de una producción lleva una clase, según su estado real (protocolo en I4):
+
+| Clase | Qué es | Dónde vive |
+|---|---|---|
+| **Clase A** | Decisión permanente aprobada | A, B o C, con fila en E2 |
+| **Clase B** | Principio creativo reutilizable: recomendación, no obligación | C |
+| **Clase C** | Experimento en desarrollo | D3 y H5 |
+| **Clase D** | Propuesta pendiente de aprobación | D |
+| **Clase E** | Instrucción específica de una pieza | Solo en la ficha de esa pieza (H7) |
+| **Clase F** | Aprendizaje validado con resultados reales | H5; sube a A–C si Gabriella lo aprueba |
+| **Clase G** | Decisión obsoleta o descartada | F |
+
+Un comentario positivo sobre una pieza no la convierte en regla. En la duda, se elige la clase con menos fuerza y se pregunta.
 
 ### Orden de prioridad cuando algo choca
 
@@ -112,7 +126,7 @@ Cada pieza tiene una promesa principal: antojo, plan, verdad, identificación, d
 
 1. **Instagram va sin precios**: ni en posts, portadas, descripciones ni historias. Los precios están solo en la web y en WhatsApp.
 2. **Solo se ofrece lo que existe.** Hoy: crispetas Delipop. Ni Wapas, ni Dulce de caramelo (en pausa), ni presentaciones o combos que no estén vigentes (B1).
-3. **Sin personas reales** (decidido el 18 dic 2026). Todo es ilustración, letras, producto y material de fábrica sin caras.
+3. **Sin personas reales en pantalla** (decidido el 18 dic 2026; confirmado el 22 dic). Todo es ilustración, letras, producto y material de fábrica sin caras.
 4. **Empaques originales intactos**: logo, proporciones, textos y sellos de advertencia nunca se editan, borran ni tapan. El empaque de Delipop con su logo sí se muestra.
 5. **No inventar** características, ingredientes, precios, inventarios, testimonios, cifras, premios, acontecimientos ni datos históricos. Toda afirmación publicitaria se respalda antes de usarla (B6).
 6. **No decir "distribuidores"** en los textos.
@@ -136,6 +150,25 @@ Cada pieza tiene una promesa principal: antojo, plan, verdad, identificación, d
 - **La protagonista ancla la cuenta**: aparece en la imagen principal y en las piezas de conversión cuando conviene. Fue rediseñada al estilo Macondo (30 nov): se conservan el cuerpo de crispeta, la gorra, los tenis, los ojos grandes y el rubor; sin guantes blancos de caricatura, con medias crema.
 - **El carácter no autoriza afirmaciones**: que la del parche sea orgullosa de su cheddar no permite decir qué contiene la receta (ver B6).
 - **Continuidad**: registrar por personaje el último episodio, decisión, frase usada, accesorios y próxima posibilidad (H1).
+- **Capacidades narrativas (22 dic 2026).** Un personaje puede ser protagonista, testigo, cómplice, investigador, narrador visual, retrato de un comportamiento humano o la reacción que el espectador está teniendo. Se escoge un papel por escena.
+- **Cada quien reacciona a su manera.** El mismo gesto cambia según la personalidad de la tabla: la de gorra morada se ilusiona y se delata; la del parche sostiene la mirada; la clásica apenas mueve una ceja; la cinéfila lo vuelve un acontecimiento. No se altera anatomía, apariencia ni accesorios.
+
+**Biblioteca de microexpresiones y gestos.** «Listo» significa que ya se dibujó en el reel 06 v2 con la de gorra morada. Los demás personajes no se han probado.
+
+| Gesto | Cómo se logra con el kit (`MKP.personaje`) | Estado |
+|---|---|---|
+| Levantar una ceja | `ceja: 0–1` | Listo |
+| Mirar a cámara, mirar a los lados | `mira: [-1…1, -1…1]` | Listo |
+| Suspender un movimiento | Congelar el cuerpo y mover solo `mira` | Listo |
+| Sorpresa | `ojos: 'sorpresa'`, `boca: 'o'` | Listo |
+| Incredulidad, hacerse la que no es con ella | `mira` hacia un lado, `boca: 'cerrada'`, `ceja` | Listo |
+| Quedarse dormida | `parpado: true`, `boca: 'o'`, cuerpo ladeado | Listo |
+| Complicidad | `mira: [0, 0]`, `boca: 'ladeada'`, `ceja` | Listo |
+| Celebrar un pequeño descubrimiento | Salto, brazos `arriba`, `expresion: 'emocionada'` | Listo |
+| Impacientarse | `ojos: 'entrecerrado'`; el golpeteo se hizo con el lápiz, falta en el personaje | Parcial |
+| Intentar esconder algo | — | Por desarrollar |
+| Indignación | — | Por desarrollar (falta un gesto de cejas fruncidas en el kit) |
+
 - **Archivos**: `contenido/macondo/kit-ilustracion/personajes/` (ficha, `personajes.js`, PNG de la protagonista y de la del parche).
 
 ## A8 · Identidad visual permanente
@@ -153,6 +186,24 @@ Cada pieza tiene una promesa principal: antojo, plan, verdad, identificación, d
 - **Un mundo por sabor** (ver A7). No repetir el mismo escenario en dos posts seguidos. La Cali ilustrada (skyline, Cristo Rey, Tres Cruces, La Ermita) se usa poco y en piezas especiales.
 - **Respeto**: símbolos religiosos y obras locales nunca son objeto de burla.
 - **Kit reutilizable** (`contenido/macondo/kit-ilustracion/`): no dibujar desde cero lo que el kit ya tiene; si falta algo, se agrega al kit.
+
+## A9 · Identidad audiovisual y narrativa (22 dic 2026)
+
+**Objetivo (decisión de Gabriella).** Que alguien reconozca un contenido de Macondo Snacks **antes** de ver el logo, el nombre o el producto. Construimos un universo propio de entretenimiento alrededor de la vida cotidiana, siempre unido a «La vida entre crispetas» (territorio interno, A2) y «Magia sí. Cuento no.» (concepto público).
+
+Son cinco dimensiones que se desarrollan poco a poco. La meta es permanente; los recursos de cada una tienen su propio estado:
+
+| Dimensión | Qué la hace nuestra | Dónde se desarrolla | Estado hoy |
+|---|---|---|---|
+| **Visual** | Macondo mágico, la pandilla, luz cálida, papel impreso, un solo imposible por pieza | A7, A8, H6 | Aprobada y en uso |
+| **Verbal** | Voz cálida, observadora y precisa; decir en serio lo que da risa | A4 | Aprobada; el recurso de la «traducción» es piloto (D8) |
+| **Sonora** | Firma, instrumentos cálidos, silencio antes del remate | D7 | Propuesta |
+| **Narrativa** | Lo cotidiano contado como un hallazgo; un narrador posible | C17, D6, D8 | Principios en uso; narrador y serie, propuestas |
+| **Humorística** | Observación cómplice, seriedad desproporcionada | C16 | Línea de exploración permanente |
+
+- **No todo a la vez.** Una pieza puede reconocerse por dos o tres dimensiones. Usar siempre las cinco la vuelve fórmula.
+- **La prueba**: tapar el logo y el empaque, y después quitar el sonido. ¿Todavía parece nuestro? Complementa la prueba de valor (A5).
+- **Ninguna temporada define la marca.** La estética navideña es de esa edición; no pasa a la identidad permanente.
 
 ---
 
@@ -310,7 +361,7 @@ El formato se escoge **después** de la idea. Ninguno tiene cuota obligatoria ni
 - **Juego**: horóscopo lúdico, test, trivias, dilemas, encuentra las diferencias, mapas, búsquedas visuales. Siempre con respuesta o desenlace.
 - **Conocimiento**: anatomía de una crispeta, cómo leer la etiqueta en diez segundos, cronología, comparación, mini documental, preguntas de producto.
 - **Servicio**: guías, itinerarios, planes, combinaciones, listas, demostraciones de compra. Indicar la vigencia de datos sensibles al tiempo.
-- **Narrativa**: entrevistas con la pandilla, microhistorias, cartas, debates, consultorio "Querida pandilla", notas afectuosas ("Nota de la pandilla"), personajes que responden. Las consultas atribuidas al público deben existir y tener permiso.
+- **Narrativa**: falso documental claramente humorístico (narrador, D6), entrevistas con la pandilla, microhistorias, cartas, debates, consultorio "Querida pandilla", notas afectuosas ("Nota de la pandilla"), personajes que responden. Las consultas atribuidas al público deben existir y tener permiso.
 - **Sensorial**: macros reales, secuencias de textura, sonido original, mundos ilustrados por sabor. La fantasía nunca se presenta como fotografía de producto.
 - **Comercial**: cómo llega a tu casa, elige tu combo, dónde encontrarlo, abastecimiento para tiendas, aliados reales, preguntas frecuentes.
 
@@ -376,6 +427,7 @@ El formato se escoge **después** de la idea. Ninguno tiene cuota obligatoria ni
 
 - Caja de preguntas, encuestas y comentarios alimentan "Querida pandilla", guías y nuevas ideas.
 - Las consultas atribuidas al público deben existir, sin nombres ni capturas que identifiquen a nadie, y con permiso.
+- **La comunidad como investigación creativa (22 dic 2026)**: las frases, costumbres y respuestas que la gente deje se anotan en H4 sin nombre ni usuario, y alimentan nuevas piezas (por ejemplo, otra edición del diccionario). Si una frase se va a citar como de alguien, se pide permiso.
 - Volver a la audiencia con un resultado real: convertir una pregunta en encuesta, explicación, historia de personaje o demostración.
 - Las reacciones reales de clientes y tiendas solo se comparten con permiso. Nunca reseñas ni testimonios inventados.
 
@@ -388,7 +440,7 @@ El formato se escoge **después** de la idea. Ninguno tiene cuota obligatoria ni
 | Identificación | Envíos ÷ alcance | Qué observación merece otra perspectiva |
 | Utilidad | Guardados ÷ alcance | Qué guía ampliar |
 | Descubrimiento | Alcance de no seguidores y visitas al perfil | Qué temas traen público nuevo |
-| Video | Tiempo medio y retención en duraciones similares | Qué inicio o ritmo mantener |
+| Video | Tiempo medio y retención en duraciones similares (lista completa en I4, paso 4) | Qué inicio o ritmo mantener |
 | Conversación | Respuestas útiles y participación | Qué preguntas investigar |
 | Venta | Pedidos confirmados ÷ conversaciones de compra atribuibles | Dónde se frena el pedido |
 | Tiendas | Contactos, primer pedido y reposición | Qué negocios acompañar |
@@ -420,6 +472,18 @@ El formato se escoge **después** de la idea. Ninguno tiene cuota obligatoria ni
 8. ¿El cierre corresponde al objetivo? ¿Instagram queda sin precios? ¿Está clara la ruta cuando se vende?
 9. ¿Se registraron aprobación y pendientes sin confundirlos con publicación?
 
+**Para toda pieza audiovisual (22 dic 2026)**, además de lo anterior, se responden por escrito en su ficha:
+
+1. ¿Qué hace que alguien se detenga?
+2. ¿Qué hace que continúe mirando?
+3. ¿Qué hace que llegue al final?
+4. ¿Qué hace que quiera volver a verla?
+5. ¿Qué hace que quiera compartirla?
+6. ¿Qué hace que recuerde a Macondo?
+7. ¿Qué podría despertar su antojo por Delipop?
+
+Una respuesta débil no bloquea la pieza: dice qué mejorar. Antes de publicar son hipótesis; se contrastan con resultados (I4).
+
 Si falla una condición factual o de identidad, se corrige antes de marcar la pieza lista. Para una hipótesis creativa, se explica qué se medirá.
 
 ## C14 · Ficha por pieza
@@ -430,6 +494,10 @@ Si falla una condición factual o de identidad, se corrige antes de marcar la pi
 - **Marca**: sabor o personaje / nivel de presencia / relación natural con Delipop / prueba o fuente / vigencia.
 - **Ejecución**: formato / titular / texto por lámina o toma / dirección de arte / color / activos / audio y subtítulos / descripción / cierre / historia de apoyo.
 - **Seguimiento**: validaciones pendientes / aprobación / enlace real / resultados / siguiente pregunta.
+- **Audiovisual** (si es video): guion original y final / escenas y tiempos / voces, música y efectos con sus derechos / versión sin sonido / las siete preguntas de C13.
+- **Aprendizaje** (I4): descubrimientos con su clase / dificultades / qué se reutiliza y dónde está.
+
+La ficha completa vive en la carpeta de la pieza como `FICHA.md` y se indexa en H7. Modelo: [`06-reel-diccionario-navidad/FICHA.md`](../../contenido/macondo/06-reel-diccionario-navidad/FICHA.md).
 
 Si el pedido es conceptual, detenerse antes de escribir piezas finales. Si es una parrilla, mostrar la variedad y la lógica antes de diseñar. Si es una pieza lista, incluir redacción y ejecución concretas.
 
@@ -439,6 +507,47 @@ Si el pedido es conceptual, detenerse antes de escribir piezas finales. Si es un
 - **@paranice**: mundo ilustrado propio, personajes con personalidad y continuidad, texto cinético en reels, historia con villano (aquí "el cuento"). Su contorno grueso oscuro no es nuestro estilo.
 - **@natif**: claridad del producto (el empaque sobre su ingrediente, carruseles con diferenciales en stickers) y contexto de consumo. Es competencia directa en crispetas: tomar la idea, diferenciarse.
 - No replicar frases, estilos, guiones, composiciones ni personajes de nadie.
+
+## C16 · Filosofía del humor (línea de exploración permanente, 22 dic 2026)
+
+Humor observacional, inteligente, cotidiano, cómplice y con raíz cultural. Buscamos que alguien piense: «Eso me pasa a mí», «Mi mamá es exactamente así», «Tengo que mandarle esto a alguien», «Así somos en mi casa», «Nunca lo había pensado, pero es verdad».
+
+**Recursos para escoger** (uno o dos por pieza, no todos): contradicción entre imagen y sonido · traducción de expresiones · exageración visual · seriedad aplicada a lo absurdo · falso documental claramente humorístico · objetos con personalidad · silencio incómodo · reacción inesperada · detalle escondido · doble lectura · complicidad con quien mira · comportamiento humano.
+
+**Límites**: sin burla cruel, discriminación, estereotipos ofensivos, humor forzado, infantilización ni referencias culturales de adorno. Nos reímos de lo que hacemos todos, no de quién es alguien. Valen también A4 y A6: el empaque no se personifica (A7) y los símbolos religiosos no son chiste (A8).
+
+**El falso documental no es un permiso para inventar.** La exageración debe notarse en la primera frase. Nunca imita un dato verificable (una cifra, un estudio, una fuente) ni toca ingredientes, salud o producto (A6, B6).
+
+## C17 · Principios de narrativa audiovisual (Clase B: buenas prácticas por evaluar)
+
+Orientan; no son una lista obligatoria. Se confirman o se corrigen con resultados.
+
+| Momento | Principio |
+|---|---|
+| **Inicio** | Captar desde el primer segundo y presentar pronto la promesa |
+| **Desarrollo** | Movimiento con intención. Crear expectativa. Quitar cada segundo que no aporte información, emoción, humor o belleza |
+| **Remate** | Pausa antes. Sonido, texto y animación caen juntos. La reacción del personaje va después |
+| **Lectura** | Legible en el celular y comprensible sin sonido. El texto grande es el del remate |
+| **Personajes** | Microexpresiones (A7): a veces basta mover los ojos |
+| **Producto** | Entra por la historia (C18) |
+| **Final** | Invita a participar con una sola pregunta. Si se presta, el final empata con el comienzo |
+| **Repetición** | Detalles pequeños que premian una segunda vista |
+
+**Método probado en el reel 06 v2** (técnica comprobada; efecto en la audiencia, sin dato):
+
+- **La voz manda.** Primero se graba o genera, después se calculan los tiempos, y la música y la imagen se acomodan a la interpretación.
+- **Una sola fuente de tiempos** (`tiempos.json`) para sonido y animación: así no se descuadran.
+- **Escribir no es decir.** Un guion pensado para 29 s duró 43 s a ritmo natural. Se lee en voz alta con cronómetro antes de fijar la duración.
+- **No escribir una cosa y decir otra.** Si el texto en pantalla y la voz difieren en una palabra, se nota.
+- **Subtitular solo lo que no está ya escrito en la escena.**
+
+## C18 · Papeles del producto en la historia (Clase B)
+
+Antes de poner a Delipop en una pieza se decide **qué hace** en ella: protagonista · objeto de deseo · compañero de una experiencia · detonante de un conflicto cómico · recompensa · elemento compartido · remate · símbolo de un pequeño placer · elemento ambiental reconocible · excusa para reunir gente.
+
+- Si se quita el producto y la historia queda igual, le falta papel (ver el criterio de descarte de C3). También es válido que no aparezca.
+- **Caso de referencia**: en el diccionario navideño, «Dame una crispeta» es una entrada más del diccionario. Delipop causa la situación y la remata; nadie lo anuncia. Está sin publicar: es referencia de construcción, no de resultados.
+- Empaque, marca, tipografía, logo y sellos, siempre intactos (A6).
 
 ---
 
@@ -452,6 +561,8 @@ Si el pedido es conceptual, detenerse antes de escribir piezas finales. Si es un
 | Carpeta | `contenido/macondo/05-carrusel-diccionario-navidad/` (`brief.md`, `moodboard/`, `carrusel.html`, `revision.png` y `final/`) |
 | Versión en video | Piloto, pendiente de aprobación: reel de 30 s con las mismas frases y música navideña original, en `contenido/macondo/06-reel-diccionario-navidad/` (22 dic 2026). Falta decidir si acompaña o reemplaza al carrusel |
 | Versión 2 del video (serie) | Piloto, pendiente de aprobación (22 dic 2026), por encargo de Gabriella: pieza con narrador investigador, voces de familia, música original, firma sonora, subtítulos y loop, en `contenido/macondo/06-reel-diccionario-navidad/v2/`. Pensada como primer capítulo de una serie recurrente; la estructura para otras ediciones está en su `LEEME.md`. **Faltan las voces definitivas**: las actuales son guías provisionales, sin licencia comercial, y no se publican. Cambios de texto respecto al carrusel: lámina 3 «Todavía están buscando las llaves», lámina 4 «Comienza la primera de siete despedidas», lámina 5 «¿Me das una crispeta?», cierre «¿Qué dice tu familia y qué significa realmente?» |
+| Ficha de producción | [`06-reel-diccionario-navidad/FICHA.md`](../../contenido/macondo/06-reel-diccionario-navidad/FICHA.md): guiones, escenas, versiones, dificultades y aprendizajes del carrusel y del reel |
+| Posible serie | D8 |
 | Objetivo | Entretenimiento, identificación cultural, compartidos y participación de la comunidad |
 | Universo y formato | Colombia cotidiana × comedia cotidiana · carrusel de 6 láminas (formato de identificación) |
 | Nivel de Delipop | 2–3 (compañía y función en la historia, lámina 5) |
@@ -479,6 +590,7 @@ Si el pedido es conceptual, detenerse antes de escribir piezas finales. Si es un
 - Frecuencia de 4 publicaciones semanales con 2 reels (C7). Evaluar al cumplir un mes (alrededor del 18 ene 2027).
 - Repartos de función, vigencia y experimentación (C7).
 - Reels fuera de la columna central (C7).
+- Reel 06 v2 como primera prueba de narrador (D6), identidad sonora (D7) y serie (D8). Sin publicar.
 
 ## D4 · Semillas para desarrollar (sin aprobar)
 
@@ -489,6 +601,43 @@ Los cuatro sabores según el género de película · El recorrido de una caja si
 ## D5 · Ideas planeadas el 18 dic que quedan como antecedente
 
 El plan del 19 dic al 2 ene (Clasificados de Navidad, Querida pandilla, Top 5 de la novena, Nota de la pandilla de Navidad, Guía de la Feria de Cali, Entrevista con la clásica, Horóscopo del antojo 2027, Fe de erratas de propósitos) **no se programa automáticamente**. Sus ideas pueden reutilizarse si pasan el método de C3. No consta que alguna se haya publicado.
+
+## D6 · El narrador de Macondo (propuesta, 22 dic 2026)
+
+**Clase D.** Un narrador omnisciente y recurrente que puede existir solo como voz. Es un recurso disponible para varios formatos, **no una obligación**.
+
+- **Quién es**: adulto, colombiano, cálido, inteligente, observador, cómplice, elegante, natural, ligeramente irónico.
+- **Qué hace**: investiga y explica peculiaridades del comportamiento humano con una seriedad desproporcionada. Mezcla de narrador de documentales, cuentacuentos de realismo mágico, investigador de costumbres y cronista de lo pequeño.
+- **Regla de actuación**: jamás se ríe de sus chistes ni avisa que viene uno. La naturalidad y la seriedad son el humor.
+- **Evitar**: voz robótica, infantil, comercial, artificial o caricaturizada.
+- **Frases de referencia** (humor observacional, no afirmaciones científicas; revisar con C16 antes de usarlas):
+  - «Durante años, la humanidad ha intentado comprender por qué las crispetas del vecino saben mejor».
+  - «Existe un momento exacto en toda película en el que alguien pregunta qué acaba de pasar».
+  - «Los colombianos han desarrollado una extraordinaria capacidad para convertir cualquier reunión de veinte minutos en un evento de seis horas».
+- **Relación con la pandilla**: él describe; la crispeta desmiente o confirma con la cara. En la prueba, ella reacciona después del remate.
+- **La voz**: se busca conservar la misma en futuras producciones, con derechos claros. Candidata: Carlos, Colombian Spanish Narrator (ElevenLabs; requiere plan de pago). Alternativa: una persona que grabe con permiso escrito. **Sin elegir** (G1).
+
+## D7 · Identidad sonora (propuesta, 22 dic 2026)
+
+**Objetivo a largo plazo**: que Macondo se reconozca de oído. Archivos, inventario y derechos: [`kit-sonoro/README.md`](../../contenido/macondo/kit-sonoro/README.md).
+
+- **Firma sonora (Clase D)**: un pop de crispeta + tres notas de marimba + un pequeño destello mágico, en menos de un segundo. Hay tres variantes de 0,95 s: principal, para remates y para preguntas. **Sin aprobar.**
+- **Dónde probarla**: apariciones de personajes, revelaciones, transiciones, descubrimientos, transformaciones mágicas, presentaciones de producto, remates y cierres. No en todos a la vez: si suena siempre, deja de significar algo.
+- **Dirección musical (Clase C, exploración)**: cumbia instrumental, tropical colombiana, realismo mágico y comedia cinematográfica. Marimba, clarinete, contrabajo, pizzicato, güiro, bongós, piano, metales suaves y percusión orgánica. Se adapta a la temporada, la emoción y el concepto. Lo navideño es solo de esa edición.
+- **Evitar**: música genérica, muy infantil, corporativa o que compita con la voz.
+- **El silencio también es nuestro**: callar la música justo antes del remate fue el recurso más claro de la prueba.
+- **Derechos**: solo material original o con licencia comercial, anotado en el inventario **antes** de usarlo. Una voz del plan gratuito de ElevenLabs sirve para montar, no para publicar.
+
+## D8 · Serie posible: El diccionario no oficial de Macondo (propuesta, 22 dic 2026)
+
+**Clase D.** La edición de Navidad (D1) es el episodio piloto. Se decide si continúa después de publicarla y mirar resultados. El libro mágico puede volverse un objeto recurrente del universo.
+
+- **Concepto**: investigar la distancia entre lo que la gente dice y lo que quiere decir: costumbres, familia, relaciones, comida y pequeños comportamientos.
+- **Estructura base**: 1) introducción que despierta curiosidad; 2) expresión reconocible; 3) interpretación literal; 4) traducción humorística; 5) representación visual inesperada; 6) reacción de los personajes; 7) Delipop, cuando corresponda (C18); 8) invitación a participar.
+- **Ritmo**: no se producen seguidas. Se alternan con los demás universos (C2) y cada edición pasa por C3: al menos dos variables de fondo distintas.
+- **Banco de ediciones**: H2, I16 a I35.
+- **Base técnica reutilizable**: `06-reel-diccionario-navidad/v2/` (cómo hacer otra edición, en su `LEEME.md`).
+- **En público no se anuncia como serie ni se numera** (A3).
 
 ---
 
@@ -512,11 +661,13 @@ El plan del 19 dic al 2 ene (Clasificados de Navidad, Querida pandilla, Top 5 de
 - **18 dic 2026**: línea editorial con referentes; corrección de Gabriella: la revista es un concepto que no se dice; sin personas reales por ahora (reemplaza la idea del 6 dic de usar una persona real en contenido para tiendas); documento de estrategia para el papá.
 - **18 dic 2026**: cerebro general v3.0 (Google Drive).
 - **21 dic 2026**: v3.1 consolidada en este repositorio; concepto "El diccionario no oficial de la Navidad colombiana" seleccionado (en desarrollo).
+- **22 dic 2026**: producidos el carrusel del diccionario y dos versiones del reel, sin aprobar ni publicar; v3.2: identidad audiovisual, humor, narrativa, papeles del producto y protocolo de aprendizaje; narrador, firma sonora y serie quedan como propuestas.
 
 ## E2 · Registro de cambios del cerebro
 
 | Fecha | Versión | Decisión anterior | Nueva decisión | Motivo | Secciones | Aprobación | Fuente | Próxima revisión |
 |---|---|---|---|---|---|---|---|---|
+| 22 dic 2026 | 3.2 | Sin apartado audiovisual; la pandilla se describía por apariencia y personalidad; los aprendizajes se anotaban sin clasificar | A9 identidad audiovisual en cinco dimensiones; capacidades y microexpresiones de la pandilla (A7); siete preguntas para video (C13); humor (C16), narrativa (C17) y papeles del producto (C18); protocolo de aprendizaje y clases A–G (sección 0, I4); fichas de producción (H7). **Como propuestas, no decisiones**: narrador (D6), identidad sonora (D7), serie (D8) y veinte ediciones (H2). Se conserva todo lo anterior | Que cada producción haga más completo el cerebro y no se repitan errores | 0, A6, A7, A9, C4, C10, C11, C13, C14, C16–C18, D1, D3, D6–D8, E1, G1, H2, H4–H7, I1–I4 | Encargo explícito de Gabriella (22 dic). Lo registrado como propuesta sigue sin aprobar | Mensajes de Gabriella del 22 dic y producción del reel 06 | Al publicar el reel o ~18 ene 2027 |
 | 21 dic 2026 | 3.1 | Cerebro v2 en `cerebro-deliwapaa.md` (raíz), con costos internos en un repositorio público; tres copias editadas en paralelo (repo, Proyecto, Claude Docs) | Un solo maestro en `docs/marca/CEREBRO_MACONDO_SNACKS.md`, organizado en partes A–I; economía interna en anexo privado; `cerebro-deliwapaa.md` borrado (queda en el historial); la propuesta de presentación nunca publicada pasa a `contenido/macondo/_archivo/`; CLAUDE.md y README apuntan al maestro | Encargo de actualización integral de Gabriella; regla de la v3.0 para repositorios públicos | Todas | Encargo explícito de Gabriella (21 dic). Fusionado a `main` el 21 dic (PR #1) | CEREBRO_MACONDO_SNACKS.md v3.0 (Drive) + repositorio + instrucciones del 18–21 dic | Revisión mensual, ~18 ene 2027 (fin del primer mes del piloto) |
 | 21 dic 2026 | 3.1 | — | Registro de los tres primeros posts y del concepto del diccionario navideño como contenido en desarrollo | Instrucción de Gabriella | D1, H1 | Concepto seleccionado; producción y diseño pendientes | Mensaje del 21 dic | Al producir el carrusel |
 | 18 dic 2026 | 3.0 | Línea editorial v2 (cuotas 40/30/20/10, columna central obligatoria, CTA comercial en todas las descripciones) | Doce universos, doce públicos, matriz de renovación, repartos piloto, cierres libres según objetivo | Consolidación editorial | C | Estrategia adoptada; frecuencia y repartos como piloto | Documento v3.0 | Tras el primer mes |
@@ -571,6 +722,9 @@ Chips de papa premium en bolsas de 100 g, cinco sabores: Sal de los Andes y BBQ 
 | Ventas | Costo real del domicilio en Cali, flete nacional vigente, zonas | Verificar antes de cotizar |
 | Equipo creativo | Material de fábrica (5 clips y 10 fotos sin caras) | Trabajar con activos aprobados |
 | Dirección | Presupuesto y costo aceptable por pedido para pauta | Sin inversión |
+| Gabriella | Aprobar o corregir el carrusel (05) y el reel (06 v2); si se publica uno o los dos | No publicar |
+| Gabriella | Voces definitivas del reel: plan de pago de ElevenLabs, grabaciones propias con permiso escrito o mezcla | Las guías solo sirven para montar |
+| Gabriella | Narrador (D6), firma sonora (D7) y serie (D8): ¿pasan de propuesta a decisión? | Se usan solo como prueba |
 
 ## G2 · Contradicciones detectadas sin resolver
 
@@ -596,8 +750,28 @@ Las tres se hicieron antes de la estrategia editorial v3.0. Son antecedentes vis
 
 | ID | Observación | Público | Universo | Estado |
 |---|---|---|---|---|
-| I01 | El diccionario no oficial de la Navidad colombiana | Anfitrión, comprador familiar | Colombia cotidiana × comedia | En producción (D1, brief en `05-carrusel-diccionario-navidad/`) |
+| I01 | El diccionario no oficial de la Navidad colombiana | Anfitrión, comprador familiar | Colombia cotidiana × comedia | Producida, sin aprobar ni publicar (D1, H7) |
 | I02–I15 | Semillas de D4 | Varios | Varios | Idea |
+| I16 | El diccionario de las mamás colombianas | Comprador familiar | Colombia cotidiana × comedia | Propuesta (D8) |
+| I17 | El diccionario de los papás colombianos | Comprador familiar | Colombia cotidiana × comedia | Propuesta (D8) |
+| I18 | El diccionario de los amigos | Anfitrión | Colombia cotidiana × comedia | Propuesta (D8) |
+| I19 | El diccionario de las parejas | Detallista | Colombia cotidiana × comedia | Propuesta (D8) |
+| I20 | El diccionario de los universitarios | Universitario | Colombia cotidiana × comedia | Propuesta (D8) |
+| I21 | El diccionario del gimnasio | Por definir | Colombia cotidiana × comedia | Propuesta (D8). Sin cuerpos como chiste ni crispetas como opción saludable (A6) |
+| I22 | El diccionario de los viajes | Viajero | Colombia cotidiana × comedia | Propuesta (D8) |
+| I23 | El diccionario de las películas | Cinéfilo | Colombia cotidiana × comedia | Propuesta (D8). Sin títulos, personajes ni imágenes protegidas |
+| I24 | El diccionario de los caleños | Por definir | Colombia cotidiana × comedia | Propuesta (D8). Verificar expresiones con gente de Cali |
+| I25 | El diccionario de los antojos | Explorador gastronómico | Colombia cotidiana × comedia | Propuesta (D8) |
+| I26 | El diccionario de las oficinas | Trabajador | Colombia cotidiana × comedia | Propuesta (D8) |
+| I27 | El diccionario de las vacaciones | Viajero | Colombia cotidiana × comedia | Propuesta (D8) |
+| I28 | El diccionario de los partidos de fútbol | Aficionado | Colombia cotidiana × comedia | Propuesta (D8). Sin escudos, marcas ni jugadores |
+| I29 | El diccionario de los grupos de WhatsApp | Por definir | Colombia cotidiana × comedia | Propuesta (D8). Sin logo ni capturas reales |
+| I30 | El diccionario de los cumpleaños | Anfitrión | Colombia cotidiana × comedia | Propuesta (D8) |
+| I31 | El diccionario de las reuniones familiares | Anfitrión, comprador familiar | Colombia cotidiana × comedia | Propuesta (D8) |
+| I32 | El diccionario de las citas | Por definir | Colombia cotidiana × comedia | Propuesta (D8) |
+| I33 | El diccionario de los que están a dieta | Por definir | Colombia cotidiana × comedia | Propuesta (D8). Delicada: sin burla del cuerpo, sin mensajes de salud o culpa (A6, C16) |
+| I34 | El diccionario de los domingos | Amante de quedarse en casa | Colombia cotidiana × comedia | Propuesta (D8) |
+| I35 | El diccionario de diciembre | Anfitrión, comprador familiar | Colombia cotidiana × comedia | Propuesta (D8). Se cruza con el piloto: buscar otro ángulo |
 
 **Campos**: ID / observación / público / universo / ángulos / evidencia pendiente / próxima oportunidad / estado.
 
@@ -609,13 +783,31 @@ Las tres se hicieron antes de la estrategia editorial v3.0. Son antecedentes vis
 
 ## H4 · Voz del consumidor
 
-Sin entradas todavía. **Campos**: tema anonimizado / canal / período / frecuencia observada / permiso / respuesta / próxima pregunta. Nunca nombres, teléfonos ni capturas.
+Sin entradas todavía. Aquí van también las frases que la comunidad aporte para el diccionario. **Campos**: tema anonimizado / canal / período / frecuencia observada / permiso / respuesta / próxima pregunta. Nunca nombres, teléfonos ni capturas.
 
 ## H5 · Aprendizajes y experimentos
 
 | Hipótesis | Piezas | Ventana | Métricas | Decisión | Siguiente prueba |
 |---|---|---|---|---|---|
 | Los posts de presentación de producto (P01, P02) no traen alcance nuevo por sí solos | P01, P02 | Sin cifras | Sin dato | Motivó la estrategia editorial de entretenimiento (v3.0) | Medir el diccionario navideño (D1) por envíos ÷ alcance y comentarios |
+| Una situación familiar reconocible genera más envíos que una pieza de producto | Carrusel 05 y reel 06, al publicarse | 7 días | Envíos ÷ alcance | Sin publicar | Comparar con P01–P03 si se consiguen sus cifras |
+| Preguntar por la frase de tu familia trae respuestas que se pueden usar | Carrusel 05 y reel 06 | 7 días | Comentarios con una frase propia | Sin publicar | Llevar las frases a H4 |
+| Un loop sin corte aumenta las repeticiones | Reel 06 v2 | 7 días | Reproducciones ÷ cuentas alcanzadas | Sin publicar | Otro reel sin loop de duración parecida |
+| 43 s se sostienen si hay un remate cada 7 a 10 s | Reel 06 v2 | 7 días | Retención y porcentaje de finalización | Sin publicar | Versión corta con menos entradas |
+| El narrador serio mejora el humor frente a la versión solo con música | Reel 06 v2 | 7 días | Sin comparación directa si solo se publica una versión | Sin publicar | Dos reels parecidos, con y sin narrador |
+
+**Aprendizajes de producción** (observados al trabajar; no dicen nada del desempeño con el público)
+
+| Fecha | Aprendizaje | Clase | Dónde quedó |
+|---|---|---|---|
+| 22 dic 2026 | La voz manda sobre los tiempos; una sola fuente para sonido e imagen | B | C17 |
+| 22 dic 2026 | Un guion de 29 s puede durar 43 s hablado con naturalidad | B | C17 |
+| 22 dic 2026 | Callar la música antes del remate y reaccionar después | B | C17, D7 |
+| 22 dic 2026 | Con mover solo los ojos la crispeta ya cuenta un chiste | B | A7 |
+| 22 dic 2026 | El resaltador amarillo sobre la palabra clave agranda el remate y es un gesto propio de diccionario | C | D8 |
+| 22 dic 2026 | El plan gratuito de ElevenLabs no permite por API las voces de biblioteca ni publicar con fines comerciales | B | D7, G1 |
+| 22 dic 2026 | Al alargar una escena, revisar cámara y bordes: asomaron franjas vacías que no se veían en la primera revisión | B | Ficha 06 |
+| 22 dic 2026 | Quien produce con IA no puede escuchar el resultado: el sonido siempre necesita el oído de una persona antes de aprobar | B | I4 |
 
 ## H6 · Recursos gráficos y archivos originales
 
@@ -628,9 +820,21 @@ Sin entradas todavía. **Campos**: tema anonimizado / canal / período / frecuen
 | Empaque en alta resolución | `contenido/macondo/kit-ilustracion/productos/paquete-dulces-y-saladitas.png` |
 | Fotos reales de los cuatro empaques | `web/v2/img/` |
 | Pieza de referencia (P01, versión B) | `contenido/macondo/02-carrusel-volvimos/version-b/carrusel-ilustrado.html` |
+| Mirada, ojos, cejas, párpados y brazos animables de la pandilla | `contenido/macondo/kit-ilustracion/personajes/personajes.js` (tabla de gestos en A7) |
+| Kit sonoro: firma, música, efectos, voces e inventario de derechos | `contenido/macondo/kit-sonoro/README.md` |
+| Motor de reels ilustrados: papel, paso de página, texto sincronizado con la voz, resaltador, globos, tiras de subtítulo, loop | `contenido/macondo/06-reel-diccionario-navidad/v2/` (`motor.js`, `render.js`) |
+| Montador sonoro: mide voces, calcula tiempos, compone, mezcla y separa pistas | `contenido/macondo/06-reel-diccionario-navidad/v2/sonido/montar.py` |
 | Portadas de destacadas | `contenido/macondo/perfil/destacadas/` |
 | Presentación inicial y pruebas tipográficas (archivo, no publicada) | `contenido/macondo/_archivo/01-presentacion/` |
 | Brief de la web | `web/brief.md` |
+
+## H7 · Fichas de producción
+
+Índice de las fichas completas (campos en C14). Cubren lo producido, esté o no publicado; lo publicado va además en H1. Las piezas 02 a 04 son anteriores a este sistema y solo tienen brief.
+
+| Pieza | Ficha | Estado de aprobación | Estado de publicación | Resultados |
+|---|---|---|---|---|
+| El diccionario no oficial de la Navidad colombiana (carrusel 05 y reel 06, v1 y v2) | [`06-reel-diccionario-navidad/FICHA.md`](../../contenido/macondo/06-reel-diccionario-navidad/FICHA.md) | Pendiente | Sin publicar | Sin dato |
 
 ---
 
@@ -642,17 +846,20 @@ Sin entradas todavía. **Campos**: tema anonimizado / canal / período / frecuen
 |---|---|
 | `docs/marca/CEREBRO_MACONDO_SNACKS.md` | **Maestro oficial.** Única fuente normativa |
 | `CLAUDE.md` (raíz) | Instrucción de entrada para Claude Code: leer el maestro antes de trabajar |
+| `AGENTS.md` (raíz) | La misma entrada para otras IA; remite a `CLAUDE.md` y al maestro, sin reglas propias |
 | `README.md` (raíz) | Presentación del repositorio; remite al maestro |
 | `contenido/macondo/_archivo/` | Material viejo que no se usa para crear (primera propuesta de presentación, nunca publicada) |
 | `contenido/macondo/*/brief.md`, `LEEME.md`, `kit-ilustracion/README.md` | Documentos de producción complementarios. Si contradicen el maestro, manda el maestro |
-| Proyecto de Claude "Deliwapaa" · `claude/cerebro-deliwapaa.md` | Espejo del maestro para sesiones de chat sin acceso a GitHub. Se sincroniza en el mismo cambio |
+| `contenido/macondo/*/FICHA.md` | Ficha de producción de cada pieza, indexada en H7 |
+| `contenido/macondo/kit-sonoro/README.md` | Inventario de sonidos y derechos. Desarrolla D7 |
+| Proyecto de Claude "Deliwapaa" · `claude/cerebro-deliwapaa.md` | Espejo del maestro para sesiones de chat sin acceso a GitHub. Se sincroniza en el mismo cambio. **Pendiente de actualizar a la v3.2** (la sesión del 22 dic no tenía acceso al Proyecto) |
 | Proyecto de Claude "Deliwapaa" · `claude/macondo-anexo-privado.md` | Anexo privado con economía interna. Nunca va al repositorio |
 | Google Drive · `CEREBRO_MACONDO_SNACKS.md` v3.0 | Respaldo del documento de entrada. No se edita |
 | Claude Docs "Cerebro Deliwapaa" | Archivado. Solo historial |
 
 ## I2 · Instrucción permanente para cualquier sesión
 
-> Antes de trabajar en Macondo Snacks, lee el cerebro maestro en `docs/marca/CEREBRO_MACONDO_SNACKS.md` (repositorio `gabriellabarletta021-alt/wapas-produccion-audiovisual`), revisa su versión, el registro de cambios (E2), las últimas publicaciones (H1), los recursos gráficos (H6), la información comercial vigente (B) y los aprendizajes relacionados (H5). Aplica sus reglas, distingue pilotos de decisiones y verifica los datos variables. Si no puedes acceder, declara esa limitación y marca tu trabajo como borrador. Al recibir una decisión permanente, actualiza la sección correspondiente y el registro de cambios en el mismo commit.
+> Antes de trabajar en Macondo Snacks, lee el cerebro maestro en `docs/marca/CEREBRO_MACONDO_SNACKS.md` (repositorio `gabriellabarletta021-alt/wapas-produccion-audiovisual`), revisa su versión, el registro de cambios (E2), las últimas publicaciones (H1), los recursos gráficos (H6), la información comercial vigente (B) y los aprendizajes relacionados (H5). Aplica sus reglas, distingue pilotos de decisiones y verifica los datos variables. Si no puedes acceder, declara esa limitación y marca tu trabajo como borrador. Al recibir una decisión permanente, actualiza la sección correspondiente y el registro de cambios en el mismo commit. En cada pieza sigue el protocolo de aprendizaje (I4).
 
 **Para una IA sin acceso a GitHub**: adjuntar este Markdown al comenzar (o usar el espejo del Proyecto). El archivo por sí solo no sincroniza conversaciones, agentes ni repositorios.
 
@@ -666,3 +873,34 @@ Sin entradas todavía. **Campos**: tema anonimizado / canal / período / frecuen
 6. **Versiones**: el historial de Git es el archivo de versiones. No se crean otros cerebros maestros. La versión sube un decimal por cambio relevante y un entero por reorganización.
 7. **Copia PDF**: si se necesita, se genera desde este Markdown.
 8. **Privacidad**: antes de cada commit, revisar que no entren costos, márgenes, datos de clientes ni documentos internos.
+
+## I4 · Protocolo de aprendizaje acumulativo (permanente, 22 dic 2026)
+
+Vale para toda pieza y para cualquier IA o persona que la produzca.
+
+**1. Antes de crear.** Consultar el maestro, las decisiones vigentes (A, B, C), el historial reciente (H1, H7), los aprendizajes (H5) y lo que ya se puede reutilizar (H6).
+
+**2. Durante la creación.** Anotar en la `FICHA.md` de la pieza los descubrimientos, recursos nuevos, decisiones, experimentos, errores y oportunidades de reutilización.
+
+**3. Al terminar.** Responder en la ficha:
+
+1. ¿Qué descubrimos durante el proceso?
+2. ¿Qué aprendimos sobre nuestra identidad?
+3. ¿Qué recursos creativos nuevos desarrollamos?
+4. ¿Qué decisiones podrían servir en el futuro?
+5. ¿Qué errores debemos evitar?
+6. ¿Qué formatos podrían convertirse en series?
+7. ¿Qué recursos técnicos podemos reutilizar?
+8. ¿Qué preguntas nuevas debemos investigar?
+9. ¿Qué hipótesis debemos comprobar con resultados?
+10. ¿Qué debe incorporarse al cerebro?
+
+Después: dar a cada descubrimiento su clase (sección 0), llevarlo a su sitio, enlazar la ficha en H7, los recursos en H6 y las hipótesis en H5, y revisar que no contradiga lo vigente.
+
+**4. Después de publicar.** Con estadísticas reales, registrar lo disponible y poner «sin dato» en lo demás: alcance, reproducciones, retención inicial, tiempo promedio, porcentaje de finalización, repeticiones, compartidos, guardados, comentarios, seguidores obtenidos, visitas al perfil, consultas comerciales y respuestas espontáneas. Las cifras de negocio internas no van a este repositorio.
+
+- Escribir por separado **lo que se observó**, **lo que podría explicarlo** y **lo que está comprobado**. Una sola pieza no comprueba nada: que dos cosas pasen juntas no significa que una cause la otra.
+- Un aprendizaje pasa a Clase F solo con datos comparables, y a decisión solo si Gabriella lo aprueba (C12).
+- Las frases de la comunidad van a H4, sin nombres ni usuarios.
+
+**Lo que este protocolo no hace.** No convierte cada idea en regla. Si una regla empieza a estorbar una buena idea, se dice y Gabriella decide. Tampoco obliga a llenar campos: si no se descubrió nada, se escribe eso.
