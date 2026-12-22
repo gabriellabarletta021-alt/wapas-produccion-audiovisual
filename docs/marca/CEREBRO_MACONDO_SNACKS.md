@@ -13,7 +13,7 @@
 | Base | Cerebro general v3.0 (Google Drive, `CEREBRO_MACONDO_SNACKS.md`, corte documental del 18 dic 2026), más las decisiones del repositorio y las instrucciones de Gabriella del 18 al 21 dic 2026 |
 | Respaldo intacto de la v3.0 | Archivo original en Google Drive (https://drive.google.com/file/d/18Xh1smpvdy19o8CinrriTQJlV2INtZml/view). No se edita. |
 | Anexo privado | "Macondo · Anexo privado (economía interna)", documento del Proyecto de Claude "Deliwapaa" (`claude/macondo-anexo-privado.md`). Tiene costos y márgenes. **Nunca se copia a este repositorio, que es público.** |
-| Versiones anteriores | Historial de Git de este archivo y de `cerebro-deliwapaa.md` (cerebro v2, archivado el 21 dic 2026) |
+| Versiones anteriores | Historial de Git: este archivo y el cerebro v2 `cerebro-deliwapaa.md` (borrado el 21 dic 2026; último texto completo en el commit `16873dc`) |
 | Alcance | Instagram, web, WhatsApp, tiendas, producción creativa y memoria del proyecto |
 
 **Misión.** Que alguien llegue por una historia que quiera enviar, vuelva por curiosidad y recuerde a Delipop cuando tenga un antojo, arme un plan, quiera mandar un detalle o busque algo nuevo para su tienda.
@@ -55,7 +55,7 @@
 3. Para identidad y contenido: este cerebro y sus cambios registrados en la parte E.
 4. Calendarios viejos, borradores, briefs y referentes son solo antecedentes. Una propuesta nunca prueba que algo se publicó o se vendió.
 
-Si otro archivo del repositorio (README, briefs, `kit-ilustracion/README.md`, el cerebro v2 archivado) contradice este cerebro, **manda este cerebro**.
+Si otro archivo del repositorio (README, briefs, `kit-ilustracion/README.md`) contradice este cerebro, **manda este cerebro**.
 
 ### Regla de salida
 
@@ -514,7 +514,7 @@ El plan del 19 dic al 2 ene (Clasificados de Navidad, Querida pandilla, Top 5 de
 
 | Fecha | Versión | Decisión anterior | Nueva decisión | Motivo | Secciones | Aprobación | Fuente | Próxima revisión |
 |---|---|---|---|---|---|---|---|---|
-| 21 dic 2026 | 3.1 | Cerebro v2 en `cerebro-deliwapaa.md` (raíz), con costos internos en un repositorio público; tres copias editadas en paralelo (repo, Proyecto, Claude Docs) | Un solo maestro en `docs/marca/CEREBRO_MACONDO_SNACKS.md`, organizado en partes A–I; economía interna en anexo privado; `cerebro-deliwapaa.md` archivado; CLAUDE.md apunta al maestro | Encargo de actualización integral de Gabriella; regla de la v3.0 para repositorios públicos | Todas | Encargo explícito de Gabriella (21 dic). La fusión de la rama a `main` la decide ella | CEREBRO_MACONDO_SNACKS.md v3.0 (Drive) + repositorio + instrucciones del 18–21 dic | Revisión mensual, ~18 ene 2027 (fin del primer mes del piloto) |
+| 21 dic 2026 | 3.1 | Cerebro v2 en `cerebro-deliwapaa.md` (raíz), con costos internos en un repositorio público; tres copias editadas en paralelo (repo, Proyecto, Claude Docs) | Un solo maestro en `docs/marca/CEREBRO_MACONDO_SNACKS.md`, organizado en partes A–I; economía interna en anexo privado; `cerebro-deliwapaa.md` borrado (queda en el historial); la propuesta de presentación nunca publicada pasa a `contenido/macondo/_archivo/`; CLAUDE.md y README apuntan al maestro | Encargo de actualización integral de Gabriella; regla de la v3.0 para repositorios públicos | Todas | Encargo explícito de Gabriella (21 dic). La fusión de la rama a `main` la decide ella | CEREBRO_MACONDO_SNACKS.md v3.0 (Drive) + repositorio + instrucciones del 18–21 dic | Revisión mensual, ~18 ene 2027 (fin del primer mes del piloto) |
 | 21 dic 2026 | 3.1 | — | Registro de los tres primeros posts y del concepto del diccionario navideño como contenido en desarrollo | Instrucción de Gabriella | D1, H1 | Concepto seleccionado; producción y diseño pendientes | Mensaje del 21 dic | Al producir el carrusel |
 | 18 dic 2026 | 3.0 | Línea editorial v2 (cuotas 40/30/20/10, columna central obligatoria, CTA comercial en todas las descripciones) | Doce universos, doce públicos, matriz de renovación, repartos piloto, cierres libres según objetivo | Consolidación editorial | C | Estrategia adoptada; frecuencia y repartos como piloto | Documento v3.0 | Tras el primer mes |
 | 18 dic 2026 | 2.x | Formato de revista literal (portadas, ediciones, sellos, carta de la editora) | Revista invisible: concepto que no se dice | Corrección de Gabriella | A3 | Aprobada | Conversación del 18 dic | — |
@@ -626,7 +626,7 @@ Sin entradas todavía. **Campos**: tema anonimizado / canal / período / frecuen
 | Fotos reales de los cuatro empaques | `web/v2/img/` |
 | Pieza de referencia (P01, versión B) | `contenido/macondo/02-carrusel-volvimos/version-b/carrusel-ilustrado.html` |
 | Portadas de destacadas | `contenido/macondo/perfil/destacadas/` |
-| Presentación inicial y pruebas tipográficas | `contenido/macondo/01-presentacion/` |
+| Presentación inicial y pruebas tipográficas (archivo, no publicada) | `contenido/macondo/_archivo/01-presentacion/` |
 | Brief de la web | `web/brief.md` |
 
 ---
@@ -640,7 +640,7 @@ Sin entradas todavía. **Campos**: tema anonimizado / canal / período / frecuen
 | `docs/marca/CEREBRO_MACONDO_SNACKS.md` | **Maestro oficial.** Única fuente normativa |
 | `CLAUDE.md` (raíz) | Instrucción de entrada para Claude Code: leer el maestro antes de trabajar |
 | `README.md` (raíz) | Presentación del repositorio; remite al maestro |
-| `cerebro-deliwapaa.md` (raíz) | Aviso de archivo del cerebro v2. Su contenido anterior vive en el historial de Git |
+| `contenido/macondo/_archivo/` | Material viejo que no se usa para crear (primera propuesta de presentación, nunca publicada) |
 | `contenido/macondo/*/brief.md`, `LEEME.md`, `kit-ilustracion/README.md` | Documentos de producción complementarios. Si contradicen el maestro, manda el maestro |
 | Proyecto de Claude "Deliwapaa" · `claude/cerebro-deliwapaa.md` | Espejo del maestro para sesiones de chat sin acceso a GitHub. Se sincroniza en el mismo cambio |
 | Proyecto de Claude "Deliwapaa" · `claude/macondo-anexo-privado.md` | Anexo privado con economía interna. Nunca va al repositorio |

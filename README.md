@@ -32,6 +32,15 @@ La voz y la cuenta de venta directa de los productos de la fábrica Macondo Trop
 
 La guía completa y oficial de marca, contenido, operación y memoria está en [`docs/marca/CEREBRO_MACONDO_SNACKS.md`](docs/marca/CEREBRO_MACONDO_SNACKS.md). Si algo de este README lo contradice, manda el cerebro.
 
-## Contenido de este repositorio
+## Cómo está organizado
 
-Aquí reuniremos el material audiovisual y de marca: piezas para redes, guiones, logos y recursos gráficos.
+| Carpeta | Qué hay |
+|---|---|
+| `docs/marca/` | **El cerebro maestro**: todo lo que sabemos y decidimos de la marca. Se lee antes de cualquier tarea |
+| `contenido/macondo/kit-ilustracion/` | El kit de dibujo "Macondo mágico": elementos, personajes, logos, tipografías |
+| `contenido/macondo/02-…`, `03-…`, `04-…` | Una carpeta por publicación, con su brief, archivos fuente y versión final |
+| `contenido/macondo/perfil/` | Portadas de las historias destacadas |
+| `contenido/macondo/_archivo/` | Material viejo que no se usa para crear (solo historia) |
+| `web/v2/` | La página web publicada y el catálogo para tiendas |
+
+Cada publicación nueva lleva su propia carpeta numerada en `contenido/macondo/`.

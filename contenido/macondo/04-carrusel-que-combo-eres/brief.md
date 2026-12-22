@@ -1,6 +1,6 @@
 # Post 3 del feed · Carrusel "¿Qué combo eres esta Navidad?"
 
-Antes de empezar, lee `cerebro-deliwapaa.md` (raíz del repositorio). Este brief manda sobre el plan viejo de 9 posts.
+Antes de empezar, lee el cerebro maestro, `docs/marca/CEREBRO_MACONDO_SNACKS.md`. Este brief manda sobre el plan viejo de 9 posts.
 
 ## Por qué existe este post
 

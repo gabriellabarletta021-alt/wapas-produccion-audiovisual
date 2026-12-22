@@ -1,6 +1,6 @@
 # Brief · Página web de Macondo Snacks · Etapa 1 (urgente)
 
-Antes de empezar, lee `cerebro-deliwapaa.md` (raíz del repositorio): concepto, estilo "Macondo mágico", sistema de color, personajes, estándar de calidad y cuidados con los mensajes. Usa el kit de `contenido/macondo/kit-ilustracion/`.
+Antes de empezar, lee el cerebro maestro, `docs/marca/CEREBRO_MACONDO_SNACKS.md`: concepto, estilo "Macondo mágico", sistema de color, personajes, estándar de calidad y cuidados con los mensajes. Usa el kit de `contenido/macondo/kit-ilustracion/`.
 
 ## Objetivo
 

@@ -1,6 +1,6 @@
 # Kit de ilustración "Macondo mágico"
 
-Kit reutilizable para todos los posts ilustrados de Macondo Snacks. Sigue el estilo definido en `cerebro-deliwapaa.md` → *Estilo de ilustración*: vector editorial con volumen suave, 2 o 3 tonos por forma, sin contornos negros, grano fino y siempre una luz cálida.
+Kit reutilizable para todos los posts ilustrados de Macondo Snacks. Sigue el estilo definido en el cerebro maestro (`docs/marca/CEREBRO_MACONDO_SNACKS.md`, parte A8): vector editorial con volumen suave, 2 o 3 tonos por forma, sin contornos negros, grano fino y siempre una luz cálida.
 
 - **Guía de estilo (1 lámina):** [`exportado/guia-estilo.png`](exportado/guia-estilo.png)
 - **Catálogo de elementos:** [`exportado/catalogo.png`](exportado/catalogo.png)
