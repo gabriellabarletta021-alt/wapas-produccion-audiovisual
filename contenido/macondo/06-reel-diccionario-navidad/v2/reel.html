@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Macondo · Reel · El diccionario no oficial de la Navidad colombiana</title>
+<!--
+  Reel de 1080 × 1920, 30 fps. Versión 2: con narrador, voces de familia y música original. Las voces mandan sobre los tiempos.
+  Mismos dibujos del carrusel (../../05-carrusel-diccionario-navidad).
+  El video es un diccionario al que se le pasan las hojas: cada frase es una página.
+
+  window.dibujar(t) pinta el fotograma del segundo t (siempre igual para el mismo t). Los tiempos salen de tiempos.json (lo calcula sonido/montar.py).
+  Exportar: node render.js     Ver un instante: reel.html?t=12.5 (Chrome con --allow-file-access-from-files)
+
+  Coordenadas: las de cada lámina del carrusel (1080 × 1350), corridas BAJA = 210 px hacia abajo.
+  Zona segura: textos entre y = 250 y y = 1500, lejos del borde derecho y de los botones de Instagram.
+  El empaque es la foto real: solo se mueve y se inclina. No se deforma, no se tapa y el acabado de papel no lo toca.
+-->
+<link rel="stylesheet" href="../../kit-ilustracion/kit.css">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box } body { background: #111; overflow: hidden }
+  canvas { display: block; width: 1080px; height: 1920px }
+  #medidor { position: absolute; left: 0; top: 0; visibility: hidden }
+  .t { position: absolute; line-height: .98; white-space: nowrap }
+  .p { position: absolute; font-family: var(--mk-sans); font-size: 54px; line-height: 1.22; letter-spacing: -.01em; font-weight: 560; white-space: nowrap }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<div id="medidor">
+  <div class="t mk-titular" data-e="0" style="left:0;top:74px;width:1080px;text-align:center;font-size:106px">El diccionario<br>no oficial de la</div>
+  <div class="t mk-titular" data-e="0" data-g="navidad" style="left:0;top:281px;width:1080px;text-align:center;font-size:214px;line-height:.86;font-weight:700">Navidad</div>
+  <!-- data-voz: línea de guion.json; cada palabra aparece cuando se dice. <b>: palabra clave, con resaltador -->
+  <div class="p" data-e="1" data-g="antes" data-voz="02-tia" style="left:84px;top:60px">Ay, mi amor,</div>
+  <div class="t mk-titular" data-e="1" data-g="frase" data-voz="02-tia" style="left:76px;top:128px;font-size:130px">«No traigas<br>nada»</div>
+  <div class="p" data-e="1" data-g="trad" data-voz="03-narrador" style="left:84px;top:424px;font-size:60px">Traducción:</div>
+  <div class="t mk-titular" data-e="1" data-g="trad" data-voz="03-narrador" style="left:92px;top:502px;font-size:128px"><b>trae algo.</b></div>
+  <div class="p" data-e="2" data-g="antes" data-voz="04-prima" style="left:84px;top:60px">Sí, sí,</div>
+  <div class="t mk-titular" data-e="2" data-g="frase" data-voz="04-prima" style="left:76px;top:128px;font-size:130px">«Ya vamos<br>llegando»</div>
+  <div class="p" data-e="2" data-g="trad" data-voz="05-narrador" style="left:84px;top:426px;font-size:64px">Todavía están buscando</div>
+  <div class="t mk-titular" data-e="2" data-g="trad" data-voz="05-narrador" style="left:92px;top:508px;font-size:122px"><b>las llaves.</b></div>
+  <div class="p" data-e="3" data-g="antes" data-voz="07-tia" style="left:84px;top:50px">Bueno,</div>
+  <div class="t mk-titular" data-e="3" data-g="frase" data-voz="07-tia" style="left:76px;top:116px;font-size:106px">«Nos tomamos<br>la fotico y<br>nos vamos»</div>
+  <div class="p" data-e="3" data-g="trad" data-voz="08-narrador" style="left:84px;top:458px;font-size:62px">Comienza la primera</div>
+  <div class="t mk-titular" data-e="3" data-g="trad" data-voz="08-narrador" style="left:84px;top:536px;font-size:90px">de <b>siete</b> despedidas.</div>
+  <div class="t mk-titular" data-e="4" data-g="frase" data-voz="10-crispeta" style="left:76px;top:58px;font-size:126px">«¿Me das una<br>crispeta?»</div>
+  <div class="t mk-titular" data-e="4" data-g="deja" data-t="agarra" style="left:84px;top:346px;font-size:84px;line-height:1.08">Déjame <b>la bolsa</b><br>acá un momentico.</div>
+  <div class="t mk-titular" data-e="5" data-g="frase" data-voz="14-narrador" style="left:76px;top:76px;font-size:138px">¿Qué dice<br>tu familia</div>
+  <div class="p" data-e="5" data-g="trad" data-voz="14-narrador" style="left:84px;top:390px;font-size:66px">y qué significa</div>
+  <div class="t mk-titular" data-e="5" data-g="trad" data-voz="14-narrador" style="left:92px;top:474px;font-size:126px"><b>realmente?</b></div>
+</div>
+<script src="../../kit-ilustracion/kit.js"></script>
+<script src="../../kit-ilustracion/objetos.js"></script>
+<script src="../../kit-ilustracion/personajes/personajes.js"></script>
+<script src="motor.js"></script>
+<script src="escenas.js"></script>
+</body>
+</html>

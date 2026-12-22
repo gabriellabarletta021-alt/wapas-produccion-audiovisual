@@ -1,0 +1,57 @@
+{
+  "serie": "El diccionario no oficial",
+  "edicion": "Navidad colombiana",
+  "bpm": 116,
+  "ritmo_guia": 1.15,
+  "fps": 30,
+  "voces": {
+    "narrador": {
+      "papel": "Narrador omnisciente: colombiano, adulto, algo grave, elegante, irónico sin guiñar el ojo. Un investigador que documenta algo importantísimo.",
+      "definitiva": { "nombre": "Carlos - Colombian Spanish Narrator", "id": "Y4HwpMNrBWN5dFKi5Lw8" },
+      "alternativa": { "nombre": "Mauricio - Warm and Grounded", "id": "Zqy1Jiy7U3hjIFJMvfa7" },
+      "guia": { "nombre": "George", "id": "JBFqnCBsd6RMkjVDRZzb" }
+    },
+    "tia": {
+      "papel": "La tía que invita. Cálida, 50 años, sin caricatura.",
+      "definitiva": { "nombre": "Claudia Isabel - Warm Colombian Narrator", "id": "heUagVbSyc7SphaYWFT3" },
+      "alternativa": { "nombre": "Luisa - Warm and Chatty", "id": "POJBxjPicK4yyU5Yv2Vu" },
+      "guia": { "nombre": "Matilda", "id": "XrExE9yKIg1WjnnlVkGX" }
+    },
+    "prima": {
+      "papel": "La prima de la nota de voz. Habla caminando y miente con toda tranquilidad.",
+      "definitiva": { "nombre": "Lina - Colombian Warm & Confident", "id": "yfUfwZTRubVrsUZWqzwp" },
+      "alternativa": { "nombre": "Yuli - Warm, Natural", "id": "9b3epFpN8VNQyCsbs3ER" },
+      "guia": { "nombre": "Sarah", "id": "EXAVITQu4vr4xnSDxMaL" }
+    },
+    "primo": {
+      "papel": "El que grita desde el cuarto del fondo. Adulto.",
+      "definitiva": { "nombre": "Robert - Colombian, Paisa", "id": "AQkGeuTY47dqKKfZBMOO" },
+      "alternativa": { "nombre": "Andres Orozco - Chill", "id": "0lrnhCh3VMZMQQIGD701" },
+      "guia": { "nombre": "Will", "id": "bIHbv24MWmeRgasZH58o" }
+    },
+    "crispeta": {
+      "papel": "La voz inocente: dulce y pequeña, pero adulta. Nunca infantil.",
+      "definitiva": { "nombre": "Marcela - Tender and Inviting", "id": "8YKx053SUHA7Aqzzd33d" },
+      "alternativa": { "nombre": "Lina - Colombian Warm & Confident", "id": "yfUfwZTRubVrsUZWqzwp" },
+      "guia": { "nombre": "Jessica", "id": "cgSgspJ2msm6clMCkdW9" }
+    }
+  },
+  "lineas": [
+    { "id": "01-narrador", "voz": "narrador", "escena": 0, "texto": "En Colombia, en diciembre, las palabras cambian de significado.", "actuacion": "[thoughtful] En Colombia, en diciembre… las palabras cambian de significado.", "subtitulo": ["En Colombia, en diciembre,", "las palabras cambian de significado."] },
+    { "id": "02-tia", "voz": "tia", "escena": 1, "texto": "Ay, mi amor, no traigas nada.", "actuacion": "[warmly] Ay, mi amor, no traigas nada." },
+    { "id": "03-narrador", "voz": "narrador", "escena": 1, "pausa": 0.25, "texto": "Traducción… trae algo.", "actuacion": "[deadpan] Traducción… [pause] trae algo.", "golpe": "trae" },
+    { "id": "04-prima", "voz": "prima", "escena": 2, "texto": "Sí, sí, ya vamos llegando.", "actuacion": "[casually] Sí, sí, ya vamos llegando.", "efecto": "nota de voz" },
+    { "id": "05-narrador", "voz": "narrador", "escena": 2, "pausa": 0.2, "texto": "Todavía están buscando las llaves.", "actuacion": "[deadpan] Todavía están buscando las llaves.", "golpe": "llaves" },
+    { "id": "06-primo", "voz": "primo", "escena": 2, "pausa": 0.15, "texto": "¡Maaaa, ¿usted vio las llaves?!", "actuacion": "[shouting] ¡Maaaa! ¿Usted vio las llaves?", "efecto": "lejana", "globo": "¡Maaaa!\n¿Usted vio las llaves?" },
+    { "id": "07-tia", "voz": "tia", "escena": 3, "texto": "Bueno, nos tomamos la fotico y nos vamos.", "actuacion": "[cheerfully] Bueno, nos tomamos la fotico y nos vamos." },
+    { "id": "08-narrador", "voz": "narrador", "escena": 3, "pausa": 0.95, "texto": "Aquí comienza la primera de siete despedidas.", "actuacion": "[deadpan] Aquí comienza la primera… de siete despedidas.", "golpe": "siete" },
+    { "id": "09a-despedida", "voz": "tia", "escena": 3, "pausa": 0.05, "texto": "¡Me saludas a tu mamá!", "actuacion": "[cheerfully] ¡Me saludas a tu mamá!", "efecto": "fondo", "globo": "¡Me saludas\na tu mamá!" },
+    { "id": "09b-despedida", "voz": "primo", "escena": 3, "encima": 0.8, "texto": "Avisan cuando lleguen.", "actuacion": "[casually] Avisan cuando lleguen.", "efecto": "fondo", "globo": "Avisan\ncuando lleguen." },
+    { "id": "09c-despedida", "voz": "prima", "escena": 3, "encima": 0.8, "texto": "Ay, espera, que falta la del abuelo.", "actuacion": "[excited] ¡Ay, espera, que falta la del abuelo!", "efecto": "fondo", "globo": "Espera, falta\nla del abuelo." },
+    { "id": "10-crispeta", "voz": "crispeta", "escena": 4, "texto": "¿Me das una crispeta?", "actuacion": "[softly] ¿Me das una crispeta?" },
+    { "id": "11-narrador", "voz": "narrador", "escena": 4, "pausa": 1.25, "texto": "En Colombia, la palabra una es una unidad de medida bastante… flexible.", "actuacion": "[thoughtful] En Colombia, la palabra «una»… es una unidad de medida bastante… [pause] flexible.", "golpe": "flexible", "subtitulo": ["En Colombia, la palabra «una»", "es una unidad de medida", "bastante… flexible."] },
+    { "id": "12-crispeta", "voz": "crispeta", "escena": 4, "pausa": 0.8, "texto": "¿Hay más?", "actuacion": "[softly] ¿Hay más?", "globo": "¿Hay más?" },
+    { "id": "13-narrador", "voz": "narrador", "escena": 5, "pausa": 0.1, "texto": "Este diccionario sigue en construcción…", "actuacion": "[warmly] Este diccionario sigue en construcción…", "subtitulo": ["Este diccionario", "sigue en construcción…"] },
+    { "id": "14-narrador", "voz": "narrador", "escena": 5, "pausa": 0.25, "texto": "¿Qué dice tu familia, y qué significa realmente?", "actuacion": "[curious] ¿Qué dice tu familia… y qué significa realmente?" }
+  ]
+}

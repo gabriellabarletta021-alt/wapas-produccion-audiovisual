@@ -99,7 +99,8 @@
 
   // ------------------------------------------------------------ cara (común a toda la pandilla)
   const OJO = '#3B2314', CEJA = '#6B4026', BOCA = '#6E2318', LENGUA = '#E46A5E', RUBOR = '#F4A08E';
-  function ojo(g, x, y, k = 1, tipo = 'abierto', estrecho = 1) {
+  function ojo(g, x, y, k = 1, tipo = 'abierto', estrecho = 1, mira = [0, 0]) {
+    x += mira[0] * 7; y += mira[1] * 6;            // mirada: el ojo entero se corre y el brillo un poco más
     if (tipo === 'cerrado') {
       el('path', { d: `M${x - 13 * k},${y + 2} Q${x},${y - 10 * k} ${x + 13 * k},${y + 2}`, stroke: OJO, 'stroke-width': 6 * k, fill: 'none', 'stroke-linecap': 'round' }, g);
       return;
@@ -111,7 +112,7 @@
     const grande = tipo === 'sorpresa' ? 1.25 : 1;
     el('ellipse', { cx: x, cy: y, rx: 16 * k * grande * estrecho, ry: 22 * k * grande, fill: OJO }, g);
     el('ellipse', { cx: x, cy: y + 7 * k, rx: 10 * k * grande * estrecho, ry: 10 * k * grande, fill: '#6B3A1E', opacity: .55 }, g);
-    el('circle', { cx: x - 5 * k * estrecho, cy: y - 8 * k, r: 6.5 * k * grande, fill: '#FFFFFF' }, g);
+    el('circle', { cx: x - 5 * k * estrecho + mira[0] * 5, cy: y - 8 * k + mira[1] * 4, r: 6.5 * k * grande, fill: '#FFFFFF' }, g);
     el('circle', { cx: x + 5 * k * estrecho, cy: y + 8 * k, r: 2.6 * k, fill: '#FFFFFF', opacity: .85 }, g);
   }
   function ceja(g, x, y, ang, k = 1) {
@@ -137,7 +138,7 @@
   }
   function cara(g, expresion, vista, an = {}) {
     if (vista === 'espalda') return;
-    if (an.parpado || an.boca || an.ceja) return caraAnimada(g, expresion, vista, an);
+    if (an.parpado || an.boca || an.ceja || an.mira || an.ojos) return caraAnimada(g, expresion, vista, an);
     const P = vista === 'perfil';
     const ex = P ? [36, 80] : [-36, 36];         // posición de los ojos
     const ey = -16;
@@ -175,7 +176,8 @@
     }
   }
 
-  // cara con animación: parpado (true = ojos cerrados), boca ('abierta' | 'sonrisa' | 'ladeada' | 'o' | 'cerrada'), ceja (0–1: levanta la ceja derecha)
+  // cara con animación: parpado (true = ojos cerrados), boca ('abierta' | 'sonrisa' | 'ladeada' | 'o' | 'cerrada'), ceja (0–1: levanta la ceja derecha),
+  // mira ([-1…1, -1…1]: a dónde mira), ojos ('abierto' | 'sorpresa' | 'feliz' | 'entrecerrado')
   function caraAnimada(g, expresion, vista, an) {
     const P = vista === 'perfil';
     const ex = P ? [36, 80] : [-36, 36], ey = -16, k2 = P ? .72 : 1;
@@ -183,9 +185,9 @@
     el('ellipse', { cx: P ? 96 : 56, cy: 22, rx: P ? 9 : 17, ry: 10, fill: RUBOR, opacity: .75 }, g);
     const guino = expresion === 'guino';
     if (an.parpado) { ojo(g, ex[0], ey, 1, 'cerrado'); ojo(g, ex[1], ey, 1, 'cerrado'); }
-    else if (expresion === 'emocionada') { ojo(g, ex[0], ey, 1, 'feliz'); ojo(g, ex[1], ey, 1, 'feliz'); }
-    else { ojo(g, ex[0], ey, 1, guino ? 'cerrado' : 'abierto', P ? .8 : 1); ojo(g, ex[1], ey, 1, 'abierto', P ? k2 : 1); }
-    if (expresion === 'segura' && !an.parpado) {
+    else if (an.ojos === 'feliz' || (!an.ojos && expresion === 'emocionada')) { ojo(g, ex[0], ey, 1, 'feliz'); ojo(g, ex[1], ey, 1, 'feliz'); }
+    else { const so = an.ojos === 'sorpresa' ? 'sorpresa' : 'abierto'; ojo(g, ex[0], ey, 1, guino ? 'cerrado' : so, P ? .8 : 1, an.mira); ojo(g, ex[1], ey, 1, so, P ? k2 : 1, an.mira); }
+    if ((an.ojos === 'entrecerrado' || (expresion === 'segura' && !an.ojos)) && !an.parpado) {
       el('rect', { x: ex[0] - 19, y: ey - 26, width: 38, height: 14, rx: 6, fill: '#FFF1DA' }, g);
       el('rect', { x: ex[1] - 19, y: ey - 26, width: 38, height: 14, rx: 6, fill: '#FFF1DA' }, g);
     }
@@ -340,7 +342,7 @@
     pierna(g, S, 'izq', vista, opc.piernas === 'paso', pies[0]);
     pierna(g, S, 'der', vista, opc.piernas === 'paso', pies[1]);
     cuerpo(g, S, vista);
-    cara(g, exp, vista, { parpado: opc.parpado, boca: opc.boca, ceja: opc.ceja });
+    cara(g, exp, vista, { parpado: opc.parpado, boca: opc.boca, ceja: opc.ceja, mira: opc.mira, ojos: opc.ojos });
     if (S.accesorio === 'gorra') gorra(g, vista, S.gorra); else gafas(g, vista, opc.gafas || 0);
     if (vista === 'frente') lados.forEach(([l, pz]) => brazo(g, S, l, pz, vista));
     if (vista === 'perfil') brazo(g, S, 'der', bd, vista);

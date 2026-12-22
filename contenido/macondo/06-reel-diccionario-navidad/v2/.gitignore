@@ -1,0 +1,8 @@
+# Voces guía: provisionales y sin licencia comercial. No se publican en este repositorio.
+voz/guia/*.mp3
+sonido/pistas/voces.wav
+*-PRUEBA-voces-guia.mp4
+# Se regeneran con sonido/montar.py
+sonido/mezcla.wav
+sonido/mezcla-sin-voces.wav
+__pycache__/

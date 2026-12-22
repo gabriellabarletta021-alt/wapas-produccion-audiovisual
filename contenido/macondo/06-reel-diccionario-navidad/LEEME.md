@@ -1,5 +1,7 @@
 # Reel · El diccionario no oficial de la Navidad colombiana
 
+> Esta es la **versión 1**, guardada sin cambios. La versión 2, con narrador, voces y estructura de serie, está en [`v2/`](v2/LEEME.md).
+
 **Estado: piloto, pendiente de aprobación (22 dic 2026). No se ha publicado.**
 
 Versión en video del carrusel `../05-carrusel-diccionario-navidad/`: mismas frases y mismos dibujos. 1080 × 1920, 30 s, 30 fps, con música.
