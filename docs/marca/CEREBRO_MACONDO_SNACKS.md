@@ -235,7 +235,7 @@ Son cinco dimensiones que se desarrollan poco a poco. La meta es permanente; los
 
 - **URL**: https://macondosnacks.pages.dev. Cloudflare Pages, plan gratis (permite uso comercial). Se publica sola con cada cambio en `web/v2/` de la rama `main`.
 - **Qué tiene**: portada con los 4 empaques en abanico y la de gorra morada delante; lluvia de crispetas; carrusel de sabores con inclinación 3D; "Arma tu combo" con casillas, "Llénalo surtido" y celebración; stickers con datos del paquete; tarjeta que se voltea de Papas Wapas a Macondo Snacks para los seguidores viejos (usa el logo de Wapas, nunca un dibujo de papa); barra fija abajo que guía y se vuelve el resumen del pedido; botón directo a WhatsApp con el logo real.
-- **Enlace a Instagram**: hoy apunta a `@papaswapas`. Cuando se haga el cambio de usuario, cambiar `instagram:` en `web/v2/app.js` a `macondosnacks.co`.
+- **Enlace a Instagram**: hoy apunta a `@papaswapas`. El cambio de usuario ya se hizo (22 dic 2026): **pendiente** cambiar `instagram:` en `web/v2/app.js` a `macondosnacks.co`.
 - **Dominio propio**: opcional, más adelante, conectado al mismo proyecto de Cloudflare.
 - **No se modifica la web al actualizar el cerebro.**
 
@@ -250,8 +250,8 @@ Son cinco dimensiones que se desarrollan poco a poco. La meta es permanente; los
 
 | Cuenta | Qué es | Estado |
 |---|---|---|
-| **@papaswapas** | Instagram de Wapas, con historial de papas | Cuenta en transición hacia Macondo Snacks |
-| **@macondosnacks.co** | Usuario elegido para la cuenta renombrada | **Cambio pendiente de comprobar.** No etiquetar hasta verificarlo |
+| **@papaswapas** | Nombre anterior de la cuenta, con historial de papas | Reemplazado por @macondosnacks.co |
+| **@macondosnacks.co** | Cuenta de Instagram de Macondo Snacks | **Activa** (captura de Gabriella, 22 dic 2026) |
 | **@delipopgourmet** | Cuenta de reconocimiento de Delipop | Referencia de coherencia visual |
 | ~~deliwapas~~, ~~@crispetasdelipop~~ | Proyectos anteriores | Históricos (parte F) |
 
@@ -579,7 +579,7 @@ Antes de poner a Delipop en una pieza se decide **qué hace** en ella: protagoni
 
 ## D2 · Perfil de Instagram propuesto (pendiente de comprobar y aprobar)
 
-- **Usuario**: @macondosnacks.co (elegido; cambio pendiente de verificar).
+- **Usuario**: @macondosnacks.co (activo, verificado el 22 dic 2026).
 - **Nombre propuesto en la v3.0**: "Macondo Snacks | Crispetas Delipop". (Reemplaza la propuesta anterior "Delipop y Wapas · Cali", que nombraba un producto no disponible.)
 - **Biografía propuesta**: "Crispetas Delipop · Magia sí. Cuento no. · De nuestra fábrica en Cali a tus planes. · Arma tu combo aquí ↓"
 - **Fijados propuestos**: universo de marca, sabores y cómo pedir.
@@ -714,7 +714,8 @@ Chips de papa premium en bolsas de 100 g, cinco sabores: Sal de los Andes y BBQ 
 
 | Responsable | Qué confirmar | Mientras tanto |
 |---|---|---|
-| Gabriella | Cambio efectivo a @macondosnacks.co, nombre, biografía, enlace y destacadas | Nombre y biografía siguen como propuesta (D2); la web sigue enlazando a @papaswapas |
+| Gabriella | Biografía: la publicada dice «Y las papas Wapas vuelven pronto» y hay una destacada de Wapas, pero A6 pide no anunciar Wapas. ¿Se quita o cambia la regla? | No anunciar Wapas en piezas nuevas |
+| Gabriella | Permiso para actualizar en la web el enlace de Instagram a @macondosnacks.co | La web sigue enlazando a @papaswapas |
 | Gabriella | Enlaces, fechas reales y métricas de los tres primeros posts; si algo se publicó entre el 19 y el 21 dic | Sin línea base; no calcular resultados |
 | Producción | Stock por sabor (en especial Queso cheddar), fechas de despacho, fecha límite de pedidos de temporada | No prometer disponibilidad ni fechas |
 | Producción | Regreso de Dulce de caramelo y de Wapas | No anunciar |
@@ -740,9 +741,9 @@ Chips de papa premium en bolsas de 100 g, cinco sabores: Sal de los Andes y BBQ 
 
 | ID | Fecha | Pieza | Formato | Color dominante | Sabor / personaje | Objetivo | Archivos | Estado y resultados |
 |---|---|---|---|---|---|---|---|---|
-| P01 | Dic 2026 (fecha real por confirmar; planeado para el 1 dic) | «Volvimos. Y no venimos solos.» Cali de noche con lluvia de crispetas, realismo mágico | Carrusel ilustrado de 6 láminas | Morado | Dulces & Saladas | Lanzamiento y transición | `contenido/macondo/02-carrusel-volvimos/final/` (láminas y `descripcion.txt`), fuente en `version-b/` | Publicado (reportado). Poco alcance según el equipo, sin cifras |
-| P02 | Dic 2026 (fecha real por confirmar) | «¿Te pintas? La del parche». Debut de Queso cheddar en el mar de cheddar | Reel ilustrado | Naranja | Queso cheddar · la del parche | Presentación del sabor | `contenido/macondo/03-reel-queso-cheddar/` (`reel-v2-te-pintas*.mp4`, `descripcion-v3.txt`) | Publicado (reportado). Poco alcance según el equipo, sin cifras |
-| P03 | Dic 2026 (fecha real por confirmar) | «¿Qué combo eres esta Navidad?» | Carrusel de 6 láminas | Crema | Varios (sin Queso cheddar) | Identificación y conversión | `contenido/macondo/04-carrusel-que-combo-eres/final/` y `descripcion.txt` | Publicado (reportado). Sin resultados documentados; no inferir que funcionó mejor |
+| P01 | Dic 2026 (fecha real por confirmar; planeado para el 1 dic) | «Volvimos. Y no venimos solos.» Cali de noche con lluvia de crispetas, realismo mágico | Carrusel ilustrado de 6 láminas | Morado | Dulces & Saladas | Lanzamiento y transición | `contenido/macondo/02-carrusel-volvimos/final/` (láminas y `descripcion.txt`), fuente en `version-b/` | Publicado (reportado). Poco alcance según el equipo, sin cifras. 1.186 visualizaciones al 22 dic 2026 (captura del perfil; con distinta antigüedad, no son comparables) |
+| P02 | Dic 2026 (fecha real por confirmar) | «¿Te pintas? La del parche». Debut de Queso cheddar en el mar de cheddar | Reel ilustrado | Naranja | Queso cheddar · la del parche | Presentación del sabor | `contenido/macondo/03-reel-queso-cheddar/` (`reel-v2-te-pintas*.mp4`, `descripcion-v3.txt`) | Publicado (reportado). Poco alcance según el equipo, sin cifras. 325 visualizaciones al 22 dic 2026 (captura del perfil; con distinta antigüedad, no son comparables) |
+| P03 | Dic 2026 (fecha real por confirmar) | «¿Qué combo eres esta Navidad?» | Carrusel de 6 láminas | Crema | Varios (sin Queso cheddar) | Identificación y conversión | `contenido/macondo/04-carrusel-que-combo-eres/final/` y `descripcion.txt` | Publicado (reportado). Sin resultados documentados; no inferir que funcionó mejor. 146 visualizaciones al 22 dic 2026 (captura del perfil; con distinta antigüedad, no son comparables) |
 
 Las tres se hicieron antes de la estrategia editorial v3.0. Son antecedentes visuales, no plantillas. **Campos para nuevas entradas**: ID / fecha / enlace / versión final / sabor / formato / personaje / nivel de Delipop / objetivo / resultado a 7 días / continuación.
 

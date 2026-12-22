@@ -29,6 +29,8 @@ Episodio piloto. Cubre el carrusel (05) y el reel (06, versiones 1 y 2). Índice
 | Reel v2, prueba | 43,4 s, narrador, voces guía, música nueva, subtítulos y loop | `v2/reel-diccionario-navidad-v2-sin-voces.mp4` (misma prueba, sin voces) |
 | **Reel v2, final** | 51,7 s, voces definitivas, cascabeles, cita de «Jingle Bells» y última página con la marca y el logo | Se rehace con `v2/`. El MP4 y las tomas de voz se entregaron por chat: no se suben a este repositorio público hasta confirmar su licencia comercial |
 
+**Portada**: dos opciones para no repetir morado sobre «Volvimos» en el perfil, `v2/portada-amarilla.png` (recomendada) y `v2/portada-azul.png`. Se hacen con `node v2/portadas.js`. Por elegir.
+
 ## Guion
 
 **Original** (carrusel y reel v1)
