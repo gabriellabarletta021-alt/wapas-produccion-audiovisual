@@ -317,8 +317,8 @@
   }
 
   // ------------------------------------------------------------ PORTÓN COLONIAL azul abierto (cx, base; w = vano, h = alto total)
-  // dentro(g): dibuja lo que se ve por el vano
-  function porton(p, cx, base, w, h, dentro) {
+  // dentro(g): dibuja lo que se ve por el vano · opc.apertura: 0 cerrado … 1 abierto (animable)
+  function porton(p, cx, base, w, h, dentro, opc = {}) {
     const g = el('g', {}, p), a = w / 2, ys = base - h + a * .86;
     const vano = k => `M${cx - a - k},${base} L${cx - a - k},${ys} A${a + k},${a * .86 + k} 0 0 1 ${cx + a + k},${ys} L${cx + a + k},${base} Z`;
     el('path', { d: vano(46), fill: '#E3BE8E' }, g); el('path', { d: vano(38), fill: '#F6DDB6' }, g);
@@ -333,9 +333,10 @@
     for (let i = 1; i < 9; i++) { const x = cx - a + w * i / 9; el('rect', { x: x - 5, y: ys - a, width: 10, height: a, fill: O.azul }, m); el('ellipse', { cx: x, cy: ys - 34, rx: 11, ry: 17, fill: O.azulLuz }, m); el('ellipse', { cx: x + 3, cy: ys - 32, rx: 7, ry: 14, fill: O.azul }, m); }
     // hojas abiertas hacia afuera
     [-1, 1].forEach(s => {
-      const x0 = cx + s * a, an = w * .34, q = (u, v) => [x0 + s * an * u, (ys + 14 - 26 * u) + (base + 44 * u - (ys + 14 - 26 * u)) * v];
+      const ap = opc.apertura == null ? 1 : opc.apertura, fi = ap * Math.acos(-.68), px = ap === 1 ? 1 : Math.sin(fi) / Math.sin(Math.acos(-.68));      // la hoja gira sobre la bisagra
+      const x0 = cx + s * a, an = ap === 1 ? w * .34 : -Math.cos(fi) * a, q = (u, v) => [x0 + s * an * u, (ys + 14 - 26 * u * px) + (base + 44 * u * px - (ys + 14 - 26 * u * px)) * v];
       poli(g, [q(-.02, 0), q(1, 0), q(1, 1), q(-.02, 1)], s < 0 ? O.azul : O.azulOsc);
-      poli(g, [q(1, 0), [q(1, 0)[0] + s * 12, q(1, 0)[1] + 8], [q(1, 1)[0] + s * 12, q(1, 1)[1] - 6], q(1, 1)], s < 0 ? O.azulLuz : O.azul);
+      poli(g, [q(1, 0), [q(1, 0)[0] + s * 12 * ap, q(1, 0)[1] + 8 * ap], [q(1, 1)[0] + s * 12 * ap, q(1, 1)[1] - 6 * ap], q(1, 1)], s < 0 ? O.azulLuz : O.azul);
       [[.05, .27], [.32, .6], [.65, .94]].forEach(([v0, v1]) => {
         poli(g, [q(.14, v0), q(.86, v0), q(.86, v1), q(.14, v1)], s < 0 ? O.azulOsc : O.azulHondo);
         poli(g, [q(.24, v0 + .02), q(.8, v0 + .02), q(.8, v1 - .02), q(.24, v1 - .02)], s < 0 ? O.azulLuz : O.azul);

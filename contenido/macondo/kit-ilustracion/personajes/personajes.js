@@ -14,6 +14,7 @@
        expresion: 'feliz' | 'emocionada' | 'guino' | 'sorprendida' | 'segura',
        brazos: ['abajo' | 'saludo' | 'arriba' | 'cintura' | 'pulgar' | 'mejilla' | 'senala' | 'apunta' | ...],   // [izquierdo, derecho] del personaje en pantalla
        piernas: 'quieta' | 'paso',
+       // para animar: brazos: [[[codoX, codoY], [manoX, manoY]], …] y pies: [[dx, dy], [dx, dy]]
      });
    (x, y) es el punto entre los pies, sobre el suelo. A escala 1 mide ≈ 420 px de alto.
    ===================================================================== */
@@ -269,7 +270,7 @@
     const sx = izq ? -1 : 1;
     let hombro = [sx * 128, 34];
     if (vista === 'perfil') hombro = izq ? [-100, 34] : [40, 60];
-    const [codo, mano] = BRAZOS[pose] || BRAZOS.abajo;
+    const [codo, mano] = Array.isArray(pose) ? pose : BRAZOS[pose] || BRAZOS.abajo;      // también acepta [[codo], [mano]] para animar
     const c = [hombro[0] + (izq ? codo[0] : -codo[0]), hombro[1] + codo[1]];
     const m = [hombro[0] + (izq ? mano[0] : -mano[0]), hombro[1] + mano[1]];
     if (vista === 'perfil' && !izq) { c[0] = 64; c[1] = 100; m[0] = 70; m[1] = 140; }
@@ -295,11 +296,11 @@
       el('ellipse', { cx: 2, cy: -6, rx: 7, ry: 4, fill: '#FFFFFF', opacity: .35 }, h);
     }
   }
-  function pierna(g, S, lado, vista, paso) {
+  function pierna(g, S, lado, vista, paso, pie0) {
     const sx = lado === 'izq' ? -1 : 1;
     const x0 = sx * (vista === 'perfil' ? 24 : 38), y0 = 118;
     const desfase = paso ? sx * 20 : 0;
-    const x1 = x0 + desfase, y1 = 200;
+    const x1 = x0 + (pie0 ? pie0[0] : desfase), y1 = 200 + (pie0 ? pie0[1] : 0);
     el('path', { d: `M${x0},${y0} L${x1},${y1}`, stroke: S.extremidad, 'stroke-width': 19, 'stroke-linecap': 'round' }, g);
     el('path', { d: `M${x0 + 4},${y0 + 30} L${x1 + 4},${y1 - 20}`, stroke: S.extremidadSombra, 'stroke-width': 6, 'stroke-linecap': 'round', opacity: .6 }, g);
     // media
@@ -335,8 +336,9 @@
     const lados = vista === 'espalda' ? [['izq', bd], ['der', bi]] : [['izq', bi], ['der', bd]];
     if (vista === 'perfil') brazo(g, S, 'izq', bi, vista);                     // brazo de atrás
     if (vista === 'espalda') lados.forEach(([l, pz]) => brazo(g, S, l, pz, vista));
-    pierna(g, S, 'izq', vista, opc.piernas === 'paso');
-    pierna(g, S, 'der', vista, opc.piernas === 'paso');
+    const pies = opc.pies || [];                                                // [[dx, dy], [dx, dy]]: pies animados
+    pierna(g, S, 'izq', vista, opc.piernas === 'paso', pies[0]);
+    pierna(g, S, 'der', vista, opc.piernas === 'paso', pies[1]);
     cuerpo(g, S, vista);
     cara(g, exp, vista, { parpado: opc.parpado, boca: opc.boca, ceja: opc.ceja });
     if (S.accesorio === 'gorra') gorra(g, vista, S.gorra); else gafas(g, vista, opc.gafas || 0);
@@ -349,5 +351,5 @@
     return g;
   }
 
-  window.MKP = { SABORES, personaje };
+  window.MKP = { SABORES, BRAZOS, personaje };
 })();

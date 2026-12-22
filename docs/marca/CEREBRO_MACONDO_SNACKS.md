@@ -450,6 +450,7 @@ Si el pedido es conceptual, detenerse antes de escribir piezas finales. Si es un
 |---|---|
 | Estado | **Concepto seleccionado por Gabriella (21 dic 2026). Piezas producidas el 22 dic 2026; pendientes de aprobación de Gabriella.** No está publicado ni tiene diseño final aprobado |
 | Carpeta | `contenido/macondo/05-carrusel-diccionario-navidad/` (`brief.md`, `moodboard/`, `carrusel.html`, `revision.png` y `final/`) |
+| Versión en video | Piloto, pendiente de aprobación: reel de 30 s con las mismas frases y música navideña original, en `contenido/macondo/06-reel-diccionario-navidad/` (22 dic 2026). Falta decidir si acompaña o reemplaza al carrusel |
 | Objetivo | Entretenimiento, identificación cultural, compartidos y participación de la comunidad |
 | Universo y formato | Colombia cotidiana × comedia cotidiana · carrusel de 6 láminas (formato de identificación) |
 | Nivel de Delipop | 2–3 (compañía y función en la historia, lámina 5) |

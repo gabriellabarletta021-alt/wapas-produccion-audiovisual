@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Macondo · Reel · El diccionario no oficial de la Navidad colombiana</title>
+<!--
+  Reel de 1080 × 1920, 30 fps. Mismas ideas, textos y dibujos del carrusel (../05-carrusel-diccionario-navidad).
+  El video es un diccionario al que se le pasan las hojas: cada frase es una página.
+
+  window.dibujar(t) pinta el fotograma del segundo t (siempre igual para el mismo t). Los tiempos salen de tiempos.json.
+  Exportar: node render.js     Ver un instante: reel.html?t=12.5 (Chrome con --allow-file-access-from-files)
+
+  Coordenadas: las de cada lámina del carrusel (1080 × 1350), corridas BAJA = 210 px hacia abajo.
+  Zona segura: textos entre y = 230 y y = 1000, lejos del borde derecho y de los botones de Instagram.
+  El empaque es la foto real: solo se mueve y se inclina. No se deforma, no se tapa y el acabado de papel no lo toca.
+-->
+<link rel="stylesheet" href="../kit-ilustracion/kit.css">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box } body { background: #111; overflow: hidden }
+  canvas { display: block; width: 1080px; height: 1920px }
+  #medidor { position: absolute; left: 0; top: 0; visibility: hidden }
+  .t { position: absolute; line-height: .98; white-space: nowrap }
+  .p { position: absolute; font-family: var(--mk-sans); font-size: 54px; line-height: 1.22; letter-spacing: -.01em; font-weight: 560; white-space: nowrap }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<div id="medidor">
+  <div class="t mk-titular" data-e="0" style="left:0;top:74px;width:1080px;text-align:center;font-size:106px">El diccionario<br>no oficial de la</div>
+  <div class="t mk-titular" data-e="0" data-g="navidad" style="left:0;top:281px;width:1080px;text-align:center;font-size:214px;line-height:.86;font-weight:700">Navidad</div>
+  <div class="t mk-titular" data-e="1" style="left:76px;top:92px;font-size:156px">«No traigas<br>nada»</div>
+  <div class="p" data-e="1" style="left:88px;top:432px">Traducción: trae algo.</div>
+  <div class="t mk-titular" data-e="2" style="left:76px;top:92px;font-size:156px">«Ya vamos<br>llegando»</div>
+  <div class="p" data-e="2" style="left:88px;top:446px;font-size:50px">Todavía estamos buscando las llaves.</div>
+  <div class="t mk-titular" data-e="3" style="left:76px;top:84px;font-size:134px">«Nos tomamos<br>la fotico y<br>nos vamos»</div>
+  <div class="p" data-e="3" style="left:86px;top:508px;font-size:46px">Falta una hora de despedida en la puerta.</div>
+  <div class="t mk-titular" data-e="4" style="left:76px;top:92px;font-size:156px">«Dame una<br>crispeta»</div>
+  <div class="p" data-e="4" style="left:88px;top:446px;font-size:50px">Déjame la bolsa acá un momentico.</div>
+  <div class="t mk-titular" data-e="5" style="left:76px;top:92px;font-size:168px">Nos faltó</div>
+  <div class="p" data-e="5" style="left:88px;top:478px;font-size:56px">¿Qué frase de tu familia<br>debería estar en este<br>diccionario?</div>
+</div>
+<script src="../kit-ilustracion/kit.js"></script>
+<script src="../kit-ilustracion/objetos.js"></script>
+<script src="../kit-ilustracion/personajes/personajes.js"></script>
+<script src="motor.js"></script>
+<script src="escenas.js"></script>
+</body>
+</html>
