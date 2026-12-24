@@ -1,0 +1,10 @@
+# Voces: las guías no tienen licencia comercial y las tomas definitivas no van a un repositorio público
+voz/guia/
+voz/definitivas/
+sonido/pistas/voces.wav
+*VOCES-GUIA*.mp4
+*-CON-VOCES*.mp4
+# Se regeneran con sonido/montar.py
+sonido/mezcla.wav
+sonido/mezcla-sin-voces.wav
+__pycache__/

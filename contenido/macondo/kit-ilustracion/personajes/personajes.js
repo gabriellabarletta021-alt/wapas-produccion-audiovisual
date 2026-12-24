@@ -232,6 +232,18 @@
     el('path', { d: 'M-96,8 Q-40,-4 50,6', stroke: RL, 'stroke-width': 5, fill: 'none', 'stroke-linecap': 'round', opacity: .8 }, t);
   }
 
+  // turbante removible (reel 07, el oráculo): va enrollado ENCIMA de la gorra, que sigue debajo con la visera a la vista. Sin él, queda el personaje de siempre
+  function turbante(g) {
+    const t = el('g', { transform: 'translate(4 -118) rotate(-6)' }, g), A = '#B070C0', M = '#9A55AB', S = '#6E3380', B = '#5A2769';
+    el('path', { d: 'M-94,6 C-112,-34 -84,-84 -34,-96 C-8,-106 28,-104 52,-90 C96,-70 108,-30 92,6 C40,-8 -40,-8 -94,6 Z', fill: M }, t);
+    el('path', { d: 'M52,-90 C96,-70 108,-30 92,6 C74,1 56,-2 38,-4 C66,-30 70,-62 52,-90 Z', fill: S }, t);
+    el('path', { d: 'M-90,-8 C-100,-44 -72,-82 -30,-92 C-54,-66 -52,-40 -6,-22 C-34,-18 -64,-14 -90,-8 Z', fill: A }, t);
+    [['M-86,-22 C-66,-44 -34,-44 -4,-24', B], ['M-66,-66 C-54,-44 -30,-32 -4,-26', B], ['M-16,-98 C-28,-72 -22,-44 0,-28', B], ['M38,-96 C32,-70 20,-46 6,-28', B], ['M88,-48 C64,-48 34,-42 8,-26', B], ['M94,-14 C68,-26 38,-28 8,-23', B]].forEach(([d, c]) => el('path', { d, stroke: c, 'stroke-width': 5, fill: 'none', 'stroke-linecap': 'round', opacity: .75 }, t));
+    el('path', { d: 'M-78,-46 C-68,-66 -52,-78 -36,-84', stroke: '#D3A2DE', 'stroke-width': 7, fill: 'none', 'stroke-linecap': 'round', opacity: .8 }, t);
+    el('path', { d: 'M-95,6 C-40,-8 40,-8 93,6', stroke: '#E9A93A', 'stroke-width': 7, fill: 'none', 'stroke-linecap': 'round' }, t);
+    el('ellipse', { cx: 2, cy: -25, rx: 15, ry: 19, fill: '#B8742A' }, t); el('ellipse', { cx: 1, cy: -27, rx: 13, ry: 16.5, fill: '#E9A93A' }, t); el('ellipse', { cx: 1, cy: -27, rx: 7.5, ry: 10.5, fill: '#FFD66B' }, t); el('ellipse', { cx: -2, cy: -32, rx: 3, ry: 4, fill: '#FFF0B8' }, t);
+  }
+
   function gafas(g, vista, bajada = 0) {
     // gafas de sol naranjas subidas sobre la cabeza (bajada: 0 en la cabeza … 1 puestas sobre los ojos)
     const F = '#F07A1E', FS = '#C65E10', L = '#3A1E2A', LL = '#FFB25E';
@@ -344,6 +356,7 @@
     cuerpo(g, S, vista);
     cara(g, exp, vista, { parpado: opc.parpado, boca: opc.boca, ceja: opc.ceja, mira: opc.mira, ojos: opc.ojos });
     if (S.accesorio === 'gorra') gorra(g, vista, S.gorra); else gafas(g, vista, opc.gafas || 0);
+    if (opc.turbante && vista === 'frente') turbante(g);
     if (vista === 'frente') lados.forEach(([l, pz]) => brazo(g, S, l, pz, vista));
     if (vista === 'perfil') brazo(g, S, 'der', bd, vista);
     if (exp === 'emocionada' && opc.destellos !== false) {                                          // destellos de emoción

@@ -1,0 +1,127 @@
+{
+ "pieza": "El oráculo de Macondo",
+ "edicion": "Nochebuena 2026",
+ "bpm": 112,
+ "ritmo_guia": 1.4,
+ "fps": 30,
+ "voces": {
+  "narrador": {
+   "papel": "Narrador omnisciente: colombiano, adulto, algo grave, elegante, irónico sin guiñar el ojo. Un investigador que documenta algo importantísimo.",
+   "ritmo": 1.08,
+   "definitiva": {
+    "nombre": "Juan Carlos - Expressive & Friendly",
+    "id": "GMEpD7vcmVahuyz6NuZA"
+   },
+   "alternativa": {
+    "nombre": "Carlos - Colombian Spanish Narrator",
+    "id": "Y4HwpMNrBWN5dFKi5Lw8"
+   },
+   "guia": {
+    "nombre": "George",
+    "id": "JBFqnCBsd6RMkjVDRZzb"
+   }
+  },
+  "tia": {
+   "papel": "La tía que invita. Cálida, 50 años, sin caricatura.",
+   "definitiva": {
+    "nombre": "Claudia Isabel - Warm Colombian Narrator",
+    "id": "heUagVbSyc7SphaYWFT3"
+   },
+   "alternativa": {
+    "nombre": "Luisa - Warm and Chatty",
+    "id": "POJBxjPicK4yyU5Yv2Vu"
+   },
+   "guia": {
+    "nombre": "Matilda",
+    "id": "XrExE9yKIg1WjnnlVkGX"
+   }
+  },
+  "prima": {
+   "papel": "La prima de la nota de voz. Habla caminando y miente con toda tranquilidad.",
+   "definitiva": {
+    "nombre": "Marcela - Youthful, Smooth and Natural",
+    "id": "86V9x9hrQds83qf7zaGn"
+   },
+   "alternativa": {
+    "nombre": "Yuli - Warm, Natural",
+    "id": "9b3epFpN8VNQyCsbs3ER"
+   },
+   "guia": {
+    "nombre": "Sarah",
+    "id": "EXAVITQu4vr4xnSDxMaL"
+   }
+  },
+  "primo": {
+   "papel": "El que grita desde el cuarto del fondo. Adulto.",
+   "definitiva": {
+    "nombre": "Robert - Colombian, Paisa",
+    "id": "AQkGeuTY47dqKKfZBMOO"
+   },
+   "alternativa": {
+    "nombre": "Andres Orozco - Chill",
+    "id": "0lrnhCh3VMZMQQIGD701"
+   },
+   "guia": {
+    "nombre": "Will",
+    "id": "bIHbv24MWmeRgasZH58o"
+   }
+  }
+ },
+ "lineas": [
+  {
+   "id": "01-narrador",
+   "voz": "narrador",
+   "texto": "En Colombia, para predecir el futuro… no hace falta tener poderes.",
+   "actuacion": "[mysteriously] En Colombia, para predecir el futuro… [deadpan] no hace falta tener poderes.",
+   "tope": 0.34
+  },
+  {
+   "id": "02-narrador",
+   "voz": "narrador",
+   "texto": "Esta noche, alguien dirá:",
+   "actuacion": "[mysteriously] Esta noche, alguien dirá…",
+   "tope": 0.16
+  },
+  {
+   "id": "03-primo",
+   "voz": "primo",
+   "texto": "No tengo hambre.",
+   "actuacion": "[casually] No tengo hambre."
+  },
+  {
+   "id": "04-tia",
+   "voz": "tia",
+   "texto": "¿Y el novio?",
+   "actuacion": "[curious] ¿Y el novio?"
+  },
+  {
+   "id": "05-prima",
+   "voz": "prima",
+   "texto": "Ábrela, que yo no quiero.",
+   "actuacion": "[casually] Ábrela, que yo no quiero.",
+   "tope": 0.16
+  },
+  {
+   "id": "06-narrador",
+   "voz": "narrador",
+   "texto": "Y faltando cinco minutos para las doce…",
+   "actuacion": "[whispers] Y faltando cinco minutos para las doce…",
+   "tope": 0.12
+  },
+  {
+   "id": "07-tia",
+   "voz": "tia",
+   "texto": "¡Espérense, que falta la foto!",
+   "actuacion": "[shouting] ¡Espérense, que falta la foto!",
+   "efecto": "lejana",
+   "tope": 0.2
+  },
+  {
+   "id": "08-narrador",
+   "voz": "narrador",
+   "texto": "¿Y a ti qué te espera esta noche?",
+   "actuacion": "[mysteriously] ¿Y a ti… qué te espera esta noche?",
+   "tope": 0.16
+  }
+ ]
+}

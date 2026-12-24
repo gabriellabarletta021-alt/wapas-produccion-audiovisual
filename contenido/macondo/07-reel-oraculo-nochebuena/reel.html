@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Macondo · Reel · El oráculo de Macondo (Nochebuena)</title>
+<!--
+  Reel 07. 1080 × 1920, 30 fps. Un solo viaje de cámara: la bola de cristal → el plato → la lupa → la bolsa → el reloj → la sala → la foto → la bola.
+  window.dibujar(t) pinta el segundo t (siempre igual para el mismo t). Los tiempos salen de tiempos.json (sonido/montar.py).
+  Exportar: node render.js     Ver un instante: reel.html?t=6 (Chrome con --allow-file-access-from-files)
+  Coordenadas: las del video. Zona segura: textos entre y = 250 y y = 1500, x < 1000.
+  El empaque es la foto real: solo se mueve y se inclina. El acabado de papel no lo toca.
+-->
+<link rel="stylesheet" href="../kit-ilustracion/kit.css">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box } body { background: #111; overflow: hidden }
+  canvas { display: block; width: 1080px; height: 1920px }
+  #medidor { position: absolute; left: 0; top: 0; visibility: hidden }
+  .t { position: absolute; line-height: .98; white-space: nowrap; left: 0; width: 1080px; text-align: center }
+  .p { position: absolute; font-family: var(--mk-sans); font-size: 62px; line-height: 1.22; letter-spacing: -.01em; font-weight: 560; white-space: nowrap; left: 0; width: 1080px; text-align: center }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<!-- data-voz: línea de guion.json; cada palabra aparece cuando se dice (con o sin voz) -->
+<div id="medidor">
+  <div class="t mk-titular" data-e="0" data-g="a" data-voz="01-narrador" style="top:560px;font-size:170px">En Colombia,</div>
+  <div class="t mk-titular" data-e="0" data-g="b" data-voz="01-narrador" style="top:748px;font-size:132px">para predecir</div>
+  <div class="t mk-titular" data-e="1" data-g="a" data-voz="01-narrador" style="top:268px;font-size:128px">no hace falta<br>tener poderes.</div>
+  <div class="t mk-titular" data-e="2" data-g="antes" data-voz="02-narrador" style="top:300px;font-size:84px">Esta noche, alguien dirá:</div>
+  <div class="t mk-titular" data-e="2" data-g="frase" data-voz="03-primo" style="top:828px;font-size:158px">«No tengo<br>hambre»</div>
+  <div class="t mk-titular" data-e="3" data-g="luz" data-voz="04-tia" style="top:560px;font-size:300px;line-height:1.06">¿Y el<br>novio?</div>
+  <div class="t mk-titular" data-e="4" data-g="a" data-voz="05-prima" style="top:262px;font-size:204px">«Ábrela,</div>
+  <div class="t mk-titular" data-e="4" data-g="a" data-voz="05-prima" style="top:1330px;font-size:142px">que yo no quiero»</div>
+  <div class="t mk-titular" data-e="5" data-g="a" data-voz="06-narrador" style="top:272px;font-size:116px">Y faltando cinco<br>minutos para<br>las doce…</div>
+  <div class="t mk-titular" data-e="6" data-g="golpe1" data-t="grito" style="top:262px;font-size:184px">¡Espérense,</div>
+  <div class="t mk-titular" data-e="6" data-g="golpe2" data-t="golpe2" style="top:434px;font-size:142px">que falta la foto!</div>
+  <div class="t mk-titular" data-e="7" data-g="a" data-voz="08-narrador" style="top:272px;font-size:104px">¿Y a ti qué te espera</div>
+</div>
+<script src="../kit-ilustracion/kit.js"></script>
+<script src="../kit-ilustracion/objetos.js"></script>
+<script src="../kit-ilustracion/objetos-oraculo.js"></script>
+<script src="../kit-ilustracion/personajes/personajes.js"></script>
+<script src="motor.js"></script>
+<script src="escenas.js"></script>
+</body>
+</html>

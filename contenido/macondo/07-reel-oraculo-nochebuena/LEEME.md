@@ -1,0 +1,23 @@
+# Reel 07 · El oráculo de Macondo (Nochebuena)
+
+Sin aprobar ni publicar. Decisiones y aprendizajes: [`FICHA.md`](FICHA.md). Guion, textos para las voces y descripción: [`guion.md`](guion.md).
+
+| Archivo | Qué es |
+|---|---|
+| `reel-oraculo-nochebuena.mp4` | El reel: música, efectos y textos, **sin voces** |
+| `portada-morada.png` (recomendada), `portada-azul.png` | Portadas; `perfil-simulado.png` muestra la morada junto a las dos portadas posibles del diccionario |
+| `revision.jpg` | Las composiciones, en orden |
+| `historia/` | Video «mantén presionado», diez predicciones y el fondo con la bola vacía |
+| `recursos/` | Piezas sueltas en PNG: la adivina (cuatro gestos), el personaje sin turbante, la bola, el escenario limpio, el regalo, la comida, la lupa y el reloj |
+| `sonido/pistas/` | Música y efectos por separado, alineados desde el segundo 0. `sonido/midi/`: cada instrumento, editable |
+| `guion.json` | Lo que se dice. **Es lo que se edita** |
+| `reel.html`, `motor.js`, `escenas.js`, `piezas.js` | La versión editable: dibujos y animación. Los dibujos vienen de `../kit-ilustracion/` |
+
+```
+python3 sonido/montar.py                 # tiempos.json, pistas y mezclas (necesita fluidsynth, fluid-soundfont-gm, mido, numpy, scipy)
+node render.js                           # reel sin voces
+node render.js --cuadros 0,8.4,17.5      # fotogramas sueltos
+node recursos.js [portada sueltos historia video]
+```
+
+Con voces: ver el final de `guion.md`. Las tomas y el video con voces no se suben a este repositorio, que es público.

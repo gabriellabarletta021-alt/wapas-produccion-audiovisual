@@ -1,6 +1,6 @@
 # Macondo Snacks · Cerebro maestro de marca
 
-**Versión 3.2 · 22 de diciembre de 2026 · Archivo oficial y única fuente normativa del proyecto**
+**Versión 3.3 · 24 de diciembre de 2026 · Archivo oficial y única fuente normativa del proyecto**
 
 > **La vida entre crispetas.** Territorio creativo interno. No se publica como eslogan.
 >
@@ -10,7 +10,7 @@
 |---|---|
 | Archivo oficial | `docs/marca/CEREBRO_MACONDO_SNACKS.md` en `gabriellabarletta021-alt/wapas-produccion-audiovisual` |
 | Responsable editorial | Gabriella Barletta. Es la única que aprueba piezas y decisiones. La fábrica valida producto y operación. |
-| Base | Cerebro general v3.0 (Google Drive, `CEREBRO_MACONDO_SNACKS.md`, corte documental del 18 dic 2026), más las decisiones del repositorio y las instrucciones de Gabriella del 18 al 22 dic 2026 |
+| Base | Cerebro general v3.0 (Google Drive, `CEREBRO_MACONDO_SNACKS.md`, corte documental del 18 dic 2026), más las decisiones del repositorio y las instrucciones de Gabriella del 18 al 24 dic 2026 |
 | Respaldo intacto de la v3.0 | Archivo original en Google Drive (https://drive.google.com/file/d/18Xh1smpvdy19o8CinrriTQJlV2INtZml/view). No se edita. |
 | Anexo privado | "Macondo · Anexo privado (economía interna)", documento del Proyecto de Claude "Deliwapaa" (`claude/macondo-anexo-privado.md`). Tiene costos y márgenes. **Nunca se copia a este repositorio, que es público.** |
 | Versiones anteriores | Historial de Git: este archivo y el cerebro v2 `cerebro-deliwapaa.md` (borrado el 21 dic 2026; último texto completo en el commit `16873dc`) |
@@ -169,12 +169,15 @@ Cada pieza tiene una promesa principal: antojo, plan, verdad, identificación, d
 | Intentar esconder algo | — | Por desarrollar |
 | Indignación | — | Por desarrollar (falta un gesto de cejas fruncidas en el kit) |
 
+- **Límite de expresividad (decisión permanente, 24 dic 2026).** El reel del diccionario (06 v2) es el **máximo** de estilización y de gesto de la pandilla. Detalle en A8.
+- **Accesorios removibles.** Un personaje puede ponerse un objeto de una historia encima de lo suyo, sin cambiar cuerpo, gorra ni tenis. Al quitarlo queda igual. Primer caso: el turbante morado de la adivina (`turbante: true`, reel 07), que deja ver la visera. No pasa a ser parte del personaje.
 - **Archivos**: `contenido/macondo/kit-ilustracion/personajes/` (ficha, `personajes.js`, PNG de la protagonista y de la del parche).
 
 ## A8 · Identidad visual permanente
 
 **Estilo de ilustración "Macondo mágico"** (vector editorial con volumen suave). Referencia principal: el carrusel ilustrado de lanzamiento, versión B, Cali de noche (`contenido/macondo/02-carrusel-volvimos/version-b/carrusel-ilustrado.html`). Cada pieza nueva se compara con su riqueza de detalle y jerarquía. Si se ve más pobre, no está lista.
 
+- **Trazo original y límite de estilización (decisión permanente de Gabriella, 24 dic 2026).** El trazo, las proporciones, los ojos, las manos, las sombras y la textura del reel del diccionario (06 v2) son la referencia y el límite **hasta nueva decisión de Gabriella**. Ninguna pieza aumenta por su cuenta la caricatura ni la animación de los personajes. Se evitan ojos más grandes, acabado plástico, 3D o de peluche, sonrisas exageradas y exceso de brillos o partículas. La novedad se busca en dirección de arte, historia, composición, cámara, tipografía, encuadres, transiciones, sonido y montaje. **Antes de entregar se comparan fotogramas** con los del diccionario.
 - **Técnica**: formas planas con 2 o 3 tonos por forma, bordes suaves, geometría amable, sin contornos negros gruesos. Degradados solo en cielo y luz. Grano fino de impresión en toda la pieza.
 - **Luz**: siempre una fuente cálida (luces navideñas, faroles, luna, ventanas encendidas) con resplandor suave.
 - **Realismo mágico**: lo cotidiano dibujado con fidelidad y **un solo elemento imposible por pieza**.
@@ -541,6 +544,14 @@ Orientan; no son una lista obligatoria. Se confirman o se corrigen con resultado
 - **No escribir una cosa y decir otra.** Si el texto en pantalla y la voz difieren en una palabra, se nota.
 - **Subtitular solo lo que no está ya escrito en la escena.**
 
+**Continuidad sin repetición** (principios pedidos por Gabriella, 24 dic 2026):
+
+- **Continuidad no es repetir estructura.** Se conserva lo que nos hace reconocibles y se cambia la forma de contar. Cada publicación aporta una experiencia distinta.
+- **Una imagen de inspiración no reemplaza los recursos originales** ni actualiza el manual. Muestra una intención; se dibuja con el kit.
+- **Los recursos se reutilizan desde otra perspectiva.** El diccionario volvió en el reel 07 cerrado, debajo de la bola.
+- **Vigilar la infantilización progresiva.** Un poco más de ojos y un poco más de brillo en cada pieza, y en diez piezas es otra marca. Se compara con el diccionario, no con la última pieza.
+- **Un objeto que se vuelve el siguiente** puede reemplazar el corte y llevar la historia sin mover más al personaje (probado en el reel 07; efecto en la audiencia, sin dato).
+
 ## C18 · Papeles del producto en la historia (Clase B)
 
 Antes de poner a Delipop en una pieza se decide **qué hace** en ella: protagonista · objeto de deseo · compañero de una experiencia · detonante de un conflicto cómico · recompensa · elemento compartido · remate · símbolo de un pequeño placer · elemento ambiental reconocible · excusa para reunir gente.
@@ -557,7 +568,7 @@ Antes de poner a Delipop en una pieza se decide **qué hace** en ella: protagoni
 
 | Campo | Valor |
 |---|---|
-| Estado | **Concepto seleccionado por Gabriella (21 dic 2026). Piezas producidas el 22 dic 2026; pendientes de aprobación de Gabriella.** No está publicado ni tiene diseño final aprobado |
+| Estado | **Reel v2 con voces publicado, según informó Gabriella el 24 dic 2026.** Falta registrar enlace, fecha exacta y portada usada. Dijo que tuvo una respuesta favorable; no hay cifras. El carrusel no consta como publicado |
 | Carpeta | `contenido/macondo/05-carrusel-diccionario-navidad/` (`brief.md`, `moodboard/`, `carrusel.html`, `revision.png` y `final/`) |
 | Versión en video | Piloto, pendiente de aprobación: reel de 30 s con las mismas frases y música navideña original, en `contenido/macondo/06-reel-diccionario-navidad/` (22 dic 2026). Falta decidir si acompaña o reemplaza al carrusel |
 | Versión 2 del video (serie) | Piloto, pendiente de aprobación (22 dic 2026), por encargo de Gabriella: pieza con narrador investigador, voces de familia, música original, firma sonora, subtítulos y loop, en `contenido/macondo/06-reel-diccionario-navidad/v2/`. Pensada como primer capítulo de una serie recurrente; la estructura para otras ediciones está en su `LEEME.md`. **Faltan las voces definitivas**: las actuales son guías provisionales, sin licencia comercial, y no se publican. Cambios de texto respecto al carrusel: lámina 3 «Todavía están buscando las llaves», lámina 4 «Comienza la primera de siete despedidas», lámina 5 «¿Me das una crispeta?», cierre «¿Qué dice tu familia y qué significa realmente?» |
@@ -590,7 +601,8 @@ Antes de poner a Delipop en una pieza se decide **qué hace** en ella: protagoni
 - Frecuencia de 4 publicaciones semanales con 2 reels (C7). Evaluar al cumplir un mes (alrededor del 18 ene 2027).
 - Repartos de función, vigencia y experimentación (C7).
 - Reels fuera de la columna central (C7).
-- Reel 06 v2 como primera prueba de narrador (D6), identidad sonora (D7) y serie (D8). Sin publicar.
+- Reel 06 v2 como primera prueba de narrador (D6), identidad sonora (D7) y serie (D8). Publicado, sin cifras todavía.
+- Reel 07, El oráculo de Macondo (D9), con historia «mantén presionado». Producido el 24 dic 2026; sin aprobar ni publicar.
 
 ## D4 · Semillas para desarrollar (sin aprobar)
 
@@ -639,6 +651,27 @@ El plan del 19 dic al 2 ene (Clasificados de Navidad, Querida pandilla, Top 5 de
 - **Base técnica reutilizable**: `06-reel-diccionario-navidad/v2/` (cómo hacer otra edición, en su `LEEME.md`).
 - **En público no se anuncia como serie ni se numera** (A3).
 
+## D9 · El oráculo de Macondo y los objetos mágicos (propuesta, 24 dic 2026)
+
+**Clase D.** La edición de Nochebuena (reel 07) es el piloto. Se decide si sigue después de publicarla y mirar resultados.
+
+- **Concepto**: hay cosas que ni la magia puede evitar. El oráculo predice, muy en serio, lo que todos ya sabemos que va a pasar.
+- **Qué la distingue del diccionario**: el diccionario traduce lo que se dice; el oráculo anuncia lo que viene. Una historia continua, no entradas sueltas.
+- **Lo reutilizable**: la bola puede tener cualquier mundo adentro y abrir o cerrar una escena. La historia interactiva solo cambia de predicciones.
+- **Ediciones posibles**: H2, I36 a I45.
+- **Colección de objetos mágicos (posibilidad, no obligación)**: cada uno mira la vida cotidiana de otra manera.
+
+| Objeto | Qué revela | Estado |
+|---|---|---|
+| Diccionario | Lo que de verdad se quiso decir | Piloto publicado (D8) |
+| Bola de cristal | Lo inevitable | Piloto producido (reel 07) |
+| Máquina del tiempo | Cómo empezó, o cómo va a terminar | Idea |
+| Radio que escucha pensamientos | Lo que nadie dice en voz alta | Idea |
+| Cámara que revela secretos | Lo que pasó fuera de la foto | Idea |
+| Otros | — | Abierto |
+
+- **Límites**: no se anuncia como serie ni se numera (A3); un objeto imposible por pieza (A8); se alterna con los demás universos (C3).
+
 ---
 
 # PARTE E · Historial de decisiones
@@ -662,11 +695,13 @@ El plan del 19 dic al 2 ene (Clasificados de Navidad, Querida pandilla, Top 5 de
 - **18 dic 2026**: cerebro general v3.0 (Google Drive).
 - **21 dic 2026**: v3.1 consolidada en este repositorio; concepto "El diccionario no oficial de la Navidad colombiana" seleccionado (en desarrollo).
 - **22 dic 2026**: producidos el carrusel del diccionario y dos versiones del reel, sin aprobar ni publicar; v3.2: identidad audiovisual, humor, narrativa, papeles del producto y protocolo de aprendizaje; narrador, firma sonora y serie quedan como propuestas.
+- **24 dic 2026**: Gabriella informa que el reel del diccionario se publicó. v3.3: el trazo y la expresividad de ese reel quedan como límite permanente (A8). Producido el reel 07, «El oráculo de Macondo», sin aprobar ni publicar.
 
 ## E2 · Registro de cambios del cerebro
 
 | Fecha | Versión | Decisión anterior | Nueva decisión | Motivo | Secciones | Aprobación | Fuente | Próxima revisión |
 |---|---|---|---|---|---|---|---|---|
+| 24 dic 2026 | 3.3 | El estilo se describía sin un límite de estilización; la continuidad entre piezas no estaba definida | **Permanente**: el trazo y la expresividad del reel del diccionario son la referencia y el máximo hasta nueva decisión (A7, A8). **Principios**: continuidad sin repetición (C17). **Propuestas**: El oráculo de Macondo y los objetos mágicos (D9). Registro del diccionario como publicado | Evitar que los personajes se vuelvan más caricatura pieza a pieza, y que las piezas repitan estructura | A7, A8, C17, D1, D3, D9, E1, G1, H1, H2, H5–H7, I1 | Decisión explícita de Gabriella (24 dic). D9, sin aprobar | Encargo del 24 dic y producción del reel 07 | Al publicar el reel 07 |
 | 22 dic 2026 | 3.2 | Sin apartado audiovisual; la pandilla se describía por apariencia y personalidad; los aprendizajes se anotaban sin clasificar | A9 identidad audiovisual en cinco dimensiones; capacidades y microexpresiones de la pandilla (A7); siete preguntas para video (C13); humor (C16), narrativa (C17) y papeles del producto (C18); protocolo de aprendizaje y clases A–G (sección 0, I4); fichas de producción (H7). **Como propuestas, no decisiones**: narrador (D6), identidad sonora (D7), serie (D8) y veinte ediciones (H2). Se conserva todo lo anterior | Que cada producción haga más completo el cerebro y no se repitan errores | 0, A6, A7, A9, C4, C10, C11, C13, C14, C16–C18, D1, D3, D6–D8, E1, G1, H2, H4–H7, I1–I4 | Encargo explícito de Gabriella (22 dic). Lo registrado como propuesta sigue sin aprobar | Mensajes de Gabriella del 22 dic y producción del reel 06 | Al publicar el reel o ~18 ene 2027 |
 | 21 dic 2026 | 3.1 | Cerebro v2 en `cerebro-deliwapaa.md` (raíz), con costos internos en un repositorio público; tres copias editadas en paralelo (repo, Proyecto, Claude Docs) | Un solo maestro en `docs/marca/CEREBRO_MACONDO_SNACKS.md`, organizado en partes A–I; economía interna en anexo privado; `cerebro-deliwapaa.md` borrado (queda en el historial); la propuesta de presentación nunca publicada pasa a `contenido/macondo/_archivo/`; CLAUDE.md y README apuntan al maestro | Encargo de actualización integral de Gabriella; regla de la v3.0 para repositorios públicos | Todas | Encargo explícito de Gabriella (21 dic). Fusionado a `main` el 21 dic (PR #1) | CEREBRO_MACONDO_SNACKS.md v3.0 (Drive) + repositorio + instrucciones del 18–21 dic | Revisión mensual, ~18 ene 2027 (fin del primer mes del piloto) |
 | 21 dic 2026 | 3.1 | — | Registro de los tres primeros posts y del concepto del diccionario navideño como contenido en desarrollo | Instrucción de Gabriella | D1, H1 | Concepto seleccionado; producción y diseño pendientes | Mensaje del 21 dic | Al producir el carrusel |
@@ -723,8 +758,9 @@ Chips de papa premium en bolsas de 100 g, cinco sabores: Sal de los Andes y BBQ 
 | Ventas | Costo real del domicilio en Cali, flete nacional vigente, zonas | Verificar antes de cotizar |
 | Equipo creativo | Material de fábrica (5 clips y 10 fotos sin caras) | Trabajar con activos aprobados |
 | Dirección | Presupuesto y costo aceptable por pedido para pauta | Sin inversión |
-| Gabriella | Aprobar o corregir el carrusel (05) y el reel (06 v2); si se publica uno o los dos | No publicar |
-| Gabriella | Que las voces entregadas para el reel (22 dic) se generaron con un plan de pago de ElevenLabs, que da la licencia comercial | No publicar el reel con esas voces |
+| Gabriella | Aprobar o corregir el reel 07, su portada y la historia | No publicar |
+| Gabriella | Voces del reel 07 (textos en su `guion.md`) y si salieron de un plan de pago de ElevenLabs. Lo mismo para las del reel 06, ya publicado | El reel 07 se entrega sin voces |
+| Gabriella | Enlace, fecha, portada usada y cifras del reel del diccionario; si el carrusel 05 se publica | Sin cifras; no calcular resultados |
 | Gabriella | Narrador (D6), firma sonora (D7) y serie (D8): ¿pasan de propuesta a decisión? | Se usan solo como prueba |
 
 ## G2 · Contradicciones detectadas sin resolver
@@ -744,14 +780,15 @@ Chips de papa premium en bolsas de 100 g, cinco sabores: Sal de los Andes y BBQ 
 | P01 | Dic 2026 (fecha real por confirmar; planeado para el 1 dic) | «Volvimos. Y no venimos solos.» Cali de noche con lluvia de crispetas, realismo mágico | Carrusel ilustrado de 6 láminas | Morado | Dulces & Saladas | Lanzamiento y transición | `contenido/macondo/02-carrusel-volvimos/final/` (láminas y `descripcion.txt`), fuente en `version-b/` | Publicado (reportado). Poco alcance según el equipo, sin cifras. 1.186 visualizaciones al 22 dic 2026 (captura del perfil; con distinta antigüedad, no son comparables) |
 | P02 | Dic 2026 (fecha real por confirmar) | «¿Te pintas? La del parche». Debut de Queso cheddar en el mar de cheddar | Reel ilustrado | Naranja | Queso cheddar · la del parche | Presentación del sabor | `contenido/macondo/03-reel-queso-cheddar/` (`reel-v2-te-pintas*.mp4`, `descripcion-v3.txt`) | Publicado (reportado). Poco alcance según el equipo, sin cifras. 325 visualizaciones al 22 dic 2026 (captura del perfil; con distinta antigüedad, no son comparables) |
 | P03 | Dic 2026 (fecha real por confirmar) | «¿Qué combo eres esta Navidad?» | Carrusel de 6 láminas | Crema | Varios (sin Queso cheddar) | Identificación y conversión | `contenido/macondo/04-carrusel-que-combo-eres/final/` y `descripcion.txt` | Publicado (reportado). Sin resultados documentados; no inferir que funcionó mejor. 146 visualizaciones al 22 dic 2026 (captura del perfil; con distinta antigüedad, no son comparables) |
+| P04 | Entre el 22 y el 24 dic 2026 (fecha exacta por confirmar) | «El diccionario no oficial de la Navidad colombiana» | Reel ilustrado con voces, 51,7 s | Azul medianoche; portada amarilla o azul, por confirmar | Dulces & Saladas · la de gorra morada | Identificación y envíos | `contenido/macondo/06-reel-diccionario-navidad/` (`v2/`, `FICHA.md`) | Publicado (reportado por Gabriella el 24 dic, con «una respuesta favorable»). Sin enlace ni cifras |
 
-Las tres se hicieron antes de la estrategia editorial v3.0. Son antecedentes visuales, no plantillas. **Campos para nuevas entradas**: ID / fecha / enlace / versión final / sabor / formato / personaje / nivel de Delipop / objetivo / resultado a 7 días / continuación.
+Las tres primeras se hicieron antes de la estrategia editorial v3.0. Son antecedentes visuales, no plantillas. **Campos para nuevas entradas**: ID / fecha / enlace / versión final / sabor / formato / personaje / nivel de Delipop / objetivo / resultado a 7 días / continuación.
 
 ## H2 · Banco de ideas
 
 | ID | Observación | Público | Universo | Estado |
 |---|---|---|---|---|
-| I01 | El diccionario no oficial de la Navidad colombiana | Anfitrión, comprador familiar | Colombia cotidiana × comedia | Producida, sin aprobar ni publicar (D1, H7) |
+| I01 | El diccionario no oficial de la Navidad colombiana | Anfitrión, comprador familiar | Colombia cotidiana × comedia | Reel publicado (P04); carrusel sin publicar (D1, H7) |
 | I02–I15 | Semillas de D4 | Varios | Varios | Idea |
 | I16 | El diccionario de las mamás colombianas | Comprador familiar | Colombia cotidiana × comedia | Propuesta (D8) |
 | I17 | El diccionario de los papás colombianos | Comprador familiar | Colombia cotidiana × comedia | Propuesta (D8) |
@@ -773,6 +810,16 @@ Las tres se hicieron antes de la estrategia editorial v3.0. Son antecedentes vis
 | I33 | El diccionario de los que están a dieta | Por definir | Colombia cotidiana × comedia | Propuesta (D8). Delicada: sin burla del cuerpo, sin mensajes de salud o culpa (A6, C16) |
 | I34 | El diccionario de los domingos | Amante de quedarse en casa | Colombia cotidiana × comedia | Propuesta (D8) |
 | I35 | El diccionario de diciembre | Anfitrión, comprador familiar | Colombia cotidiana × comedia | Propuesta (D8). Se cruza con el piloto: buscar otro ángulo |
+| I36 | El oráculo de Nochebuena | Anfitrión, comprador familiar | Colombia cotidiana × comedia | Producida, sin aprobar ni publicar (reel 07) |
+| I37 | El oráculo de Año Nuevo | Anfitrión, comprador familiar | Colombia cotidiana × comedia | Propuesta (D9) |
+| I38 | El oráculo de San Valentín | Detallista | Colombia cotidiana × comedia | Propuesta (D9) |
+| I39 | El oráculo de la Feria de Cali | Por definir | Colombia cotidiana × comedia | Propuesta (D9). Verificar expresiones con gente de Cali |
+| I40 | El oráculo de la vida universitaria | Universitario | Colombia cotidiana × comedia | Propuesta (D9) |
+| I41 | El oráculo de las vacaciones | Viajero | Colombia cotidiana × comedia | Propuesta (D9) |
+| I42 | El oráculo del fin de semana | Amante de quedarse en casa | Colombia cotidiana × comedia | Propuesta (D9) |
+| I43 | El oráculo de los partidos de fútbol | Aficionado | Colombia cotidiana × comedia | Propuesta (D9). Sin escudos, marcas, jugadores ni marcadores inventados |
+| I44 | El oráculo de los antojos | Explorador gastronómico | Colombia cotidiana × comedia | Propuesta (D9) |
+| I45 | El oráculo de los cumpleaños | Anfitrión | Colombia cotidiana × comedia | Propuesta (D9) |
 
 **Campos**: ID / observación / público / universo / ángulos / evidencia pendiente / próxima oportunidad / estado.
 
@@ -796,6 +843,9 @@ Sin entradas todavía. Aquí van también las frases que la comunidad aporte par
 | Un loop sin corte aumenta las repeticiones | Reel 06 v2 | 7 días | Reproducciones ÷ cuentas alcanzadas | Sin publicar | Otro reel sin loop de duración parecida |
 | 52 s se sostienen si hay un remate cada 7 a 10 s | Reel 06 v2 | 7 días | Retención y porcentaje de finalización | Sin publicar | Versión corta con menos entradas |
 | El narrador serio mejora el humor frente a la versión solo con música | Reel 06 v2 | 7 días | Sin comparación directa si solo se publica una versión | Sin publicar | Dos reels parecidos, con y sin narrador |
+| Transformar un objeto en el siguiente sostiene la retención mejor que las entradas separadas | Reel 07 frente al 06 v2 | 7 días | Retención y finalización | Sin publicar | Tener en cuenta que también cambia la duración |
+| «Mantén presionado» invita a participar más que una historia quieta | Historia del reel 07 | 24 h | Respuestas y compartidos ÷ alcance | Sin publicar | Compararla con otra historia de la misma semana |
+| 21 s solo con texto y música se entienden sin voces | Reel 07 | 7 días | Finalización y comentarios | Sin publicar | Otra edición con narrador |
 
 **Aprendizajes de producción** (observados al trabajar; no dicen nada del desempeño con el público)
 
@@ -810,6 +860,10 @@ Sin entradas todavía. Aquí van también las frases que la comunidad aporte par
 | 22 dic 2026 | El plan gratuito de ElevenLabs no permite por API las voces de biblioteca ni publicar con fines comerciales | B | D7, G1 |
 | 22 dic 2026 | Al alargar una escena, revisar cámara y bordes: asomaron franjas vacías que no se veían en la primera revisión | B | Ficha 06 |
 | 22 dic 2026 | Quien produce con IA no puede escuchar el resultado: el sonido siempre necesita el oído de una persona antes de aprobar | B | I4 |
+| 24 dic 2026 | El primer cuadro ya debe traer texto: un cielo bonito y vacío no engancha | B | C17, ficha 07 |
+| 24 dic 2026 | Con la misma forma de dibujar se puede cambiar cámara, estructura y ritmo sin perder identidad | B | C17 |
+| 24 dic 2026 | Revisar que la comida y los objetos no formen caras por accidente (pasó con los buñuelos) | B | Ficha 07 |
+| 24 dic 2026 | Si una mano o una mirada cuenta el chiste, tiene que notarse en miniatura | B | Ficha 07 |
 
 ## H6 · Recursos gráficos y archivos originales
 
@@ -826,6 +880,8 @@ Sin entradas todavía. Aquí van también las frases que la comunidad aporte par
 | Kit sonoro: firma, música, efectos, voces e inventario de derechos | `contenido/macondo/kit-sonoro/README.md` |
 | Motor de reels ilustrados: papel, paso de página, texto sincronizado con la voz, resaltador, globos, tiras de subtítulo, loop | `contenido/macondo/06-reel-diccionario-navidad/v2/` (`motor.js`, `render.js`) |
 | Montador sonoro: mide voces, calcula tiempos, compone, mezcla y separa pistas | `contenido/macondo/06-reel-diccionario-navidad/v2/sonido/montar.py` |
+| Objetos del oráculo: bola, turbante, regalo, comida de Navidad, lupa, corazón, reloj de crispetas. En PNG y editables | `contenido/macondo/07-reel-oraculo-nochebuena/recursos/`, `contenido/macondo/kit-ilustracion/objetos-oraculo.js` |
+| Escenario limpio del oráculo e historia «mantén presionado» | `contenido/macondo/07-reel-oraculo-nochebuena/recursos/` y `historia/` |
 | Portadas de destacadas | `contenido/macondo/perfil/destacadas/` |
 | Presentación inicial y pruebas tipográficas (archivo, no publicada) | `contenido/macondo/_archivo/01-presentacion/` |
 | Brief de la web | `web/brief.md` |
@@ -836,7 +892,8 @@ Sin entradas todavía. Aquí van también las frases que la comunidad aporte par
 
 | Pieza | Ficha | Estado de aprobación | Estado de publicación | Resultados |
 |---|---|---|---|---|
-| El diccionario no oficial de la Navidad colombiana (carrusel 05 y reel 06, v1 y v2) | [`06-reel-diccionario-navidad/FICHA.md`](../../contenido/macondo/06-reel-diccionario-navidad/FICHA.md) | Pendiente | Sin publicar | Sin dato |
+| El diccionario no oficial de la Navidad colombiana (carrusel 05 y reel 06, v1 y v2) | [`06-reel-diccionario-navidad/FICHA.md`](../../contenido/macondo/06-reel-diccionario-navidad/FICHA.md) | Reel v2: publicado por Gabriella. Carrusel: pendiente | Reel v2: publicado (P04). Carrusel: no consta | Sin cifras |
+| El oráculo de Macondo, edición Nochebuena (reel 07 e historia) | [`07-reel-oraculo-nochebuena/FICHA.md`](../../contenido/macondo/07-reel-oraculo-nochebuena/FICHA.md) | Pendiente | Sin publicar | Sin dato |
 
 ---
 
@@ -854,7 +911,7 @@ Sin entradas todavía. Aquí van también las frases que la comunidad aporte par
 | `contenido/macondo/*/brief.md`, `LEEME.md`, `kit-ilustracion/README.md` | Documentos de producción complementarios. Si contradicen el maestro, manda el maestro |
 | `contenido/macondo/*/FICHA.md` | Ficha de producción de cada pieza, indexada en H7 |
 | `contenido/macondo/kit-sonoro/README.md` | Inventario de sonidos y derechos. Desarrolla D7 |
-| Proyecto de Claude "Deliwapaa" · `claude/cerebro-deliwapaa.md` | Espejo del maestro para sesiones de chat sin acceso a GitHub. Se sincroniza en el mismo cambio. **Pendiente de actualizar a la v3.2** (la sesión del 22 dic no tenía acceso al Proyecto) |
+| Proyecto de Claude "Deliwapaa" · `claude/cerebro-deliwapaa.md` | Espejo del maestro para sesiones de chat sin acceso a GitHub. Se sincroniza en el mismo cambio. **Pendiente de actualizar a la v3.3** (las sesiones del 22 y del 24 dic no tenían acceso al Proyecto) |
 | Proyecto de Claude "Deliwapaa" · `claude/macondo-anexo-privado.md` | Anexo privado con economía interna. Nunca va al repositorio |
 | Google Drive · `CEREBRO_MACONDO_SNACKS.md` v3.0 | Respaldo del documento de entrada. No se edita |
 | Claude Docs "Cerebro Deliwapaa" | Archivado. Solo historial |
