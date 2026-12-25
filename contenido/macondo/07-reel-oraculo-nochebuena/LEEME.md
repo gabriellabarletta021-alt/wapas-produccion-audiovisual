@@ -7,7 +7,7 @@ Sin aprobar ni publicar. Decisiones y aprendizajes: [`FICHA.md`](FICHA.md). Guio
 | `reel-oraculo-nochebuena.mp4` | El reel **sin voces**: música, efectos y textos. La versión con voces se entregó por chat |
 | `portada-morada.png` (recomendada), `portada-azul.png` | Portadas; `perfil-simulado.png` muestra la morada junto a las dos portadas posibles del diccionario |
 | `revision.jpg` | Las composiciones, en orden |
-| `historia/` | Video «mantén presionado», diez predicciones y el fondo con la bola vacía |
+| `historia/` | Video «mantén presionado» con su propia música (`python3 sonido/historia.py`, después de `recursos.js video`), diez predicciones y el fondo con la bola vacía |
 | `recursos/` | Piezas sueltas en PNG: la adivina (cuatro gestos), el personaje sin turbante, la bola, el escenario limpio, el regalo, la comida, la lupa y el reloj |
 | `sonido/pistas/` | Música y efectos por separado, alineados desde el segundo 0. `sonido/midi/`: cada instrumento, editable |
 | `guion.json` | Lo que se dice. **Es lo que se edita** |

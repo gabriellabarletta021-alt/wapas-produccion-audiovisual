@@ -862,6 +862,7 @@ Sin entradas todavía. Aquí van también las frases que la comunidad aporte par
 | 22 dic 2026 | Quien produce con IA no puede escuchar el resultado: el sonido siempre necesita el oído de una persona antes de aprobar | B | I4 |
 | 24 dic 2026 | El primer cuadro ya debe traer texto: un cielo bonito y vacío no engancha | B | C17, ficha 07 |
 | 24 dic 2026 | Con la misma forma de dibujar se puede cambiar cámara, estructura y ritmo sin perder identidad | B | C17 |
+| 24 dic 2026 | Elegir el tempo según el ritmo del cambio visual: a 150 ppm la corchea dura 0,2 s, igual que cada predicción de la historia | B | `07-…/sonido/historia.py` |
 | 24 dic 2026 | Transcribir la mezcla final y compararla con el guion: así se descubrió una sílaba cortada | B | Ficha 07 |
 | 24 dic 2026 | La firma sonora necesita silencio alrededor para reconocerse (sigue siendo propuesta, D7) | B | D7, ficha 07 |
 | 24 dic 2026 | Revisar que la comida y los objetos no formen caras por accidente (pasó con los buñuelos) | B | Ficha 07 |

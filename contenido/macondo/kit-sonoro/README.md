@@ -22,6 +22,7 @@ Hay un `.mid` de cada una para tocarla con otros instrumentos. En el reel 06 v2 
 |---|---|---|
 | Cumbia del reel 06 v1 (sol mayor, 100 ppm) | Original del proyecto. Muestras FluidR3 GM (licencia MIT) | `../06-reel-diccionario-navidad/sonido/` |
 | Cumbia cinematográfica del reel 06 v2 (sol mayor, 116 ppm) | Original del proyecto. Muestras FluidR3 GM (licencia MIT). La página final cita «Jingle Bells» (J. Pierpont, 1857), de dominio público, en arreglo propio | `../06-reel-diccionario-navidad/v2/sonido/` (`pistas/musica.wav`, `midi/`) |
+| Parranda de la historia «mantén presionado» (150 ppm, 14 s) | Arreglo original del proyecto, `sonido/historia.py`. Muestras FluidR3 GM (licencia MIT). Los mismos dos villancicos de dominio público del reel 07 | `../07-reel-oraculo-nochebuena/sonido/pistas/historia.wav` |
 | Parranda navideña del reel 07 (mi menor a sol mayor, 126 ppm) | Arreglo original del proyecto. Muestras FluidR3 GM (licencia MIT). Cita «Carol of the Bells» (M. Leontovich, 1916; solo la melodía) y «Deck the Halls» (galesa, s. XVI), de dominio público | `../07-reel-oraculo-nochebuena/sonido/` (`pistas/musica.wav`, `midi/`) |
 
 ## Efectos
