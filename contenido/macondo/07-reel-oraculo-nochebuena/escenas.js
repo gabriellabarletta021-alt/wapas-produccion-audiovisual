@@ -240,7 +240,7 @@ window.dibujar = async t => {
   else { if (!fotoCapa) await revelar(); await final(c, t); }
   c.restore(); acabado(c, null, claro);
   if (K.verBolsa) { c.save(); c.setTransform(K.verBolsa); c.imageSmoothingQuality = 'high'; c.drawImage(K.emp, -EW / 2, -EH / 2, EW, EH); c.restore(); }      // el empaque, igual a la foto: sin grano ni viñeta
-  if (K.verLogo) { const { x, y, k, a } = K.verLogo, w = 268 * k, h = w * K.logo.height / K.logo.width; c.save(); c.globalAlpha = a * lim(k * 2); c.imageSmoothingQuality = 'high'; c.drawImage(K.logo, x - w / 2, y - h / 2, w, h); c.restore(); }      // el logo va después del acabado: colores originales
+  if (K.verLogo) { const { x, y, k, a } = K.verLogo, w = 336 * k, h = w * K.logo.height / K.logo.width; c.save(); c.globalAlpha = a * lim(k * 2); c.imageSmoothingQuality = 'high'; c.drawImage(K.logo, x - w / 2, y - h / 2, w, h); c.restore(); }      // el logo va después del acabado: colores originales
   cx0.drawImage(A, 0, 0);
 };
 (async () => {

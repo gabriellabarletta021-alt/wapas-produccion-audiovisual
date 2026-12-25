@@ -1,7 +1,7 @@
 {
  "pieza": "El oráculo de Macondo",
  "edicion": "Nochebuena 2026",
- "bpm": 112,
+ "bpm": 126,
  "ritmo_guia": 1.4,
  "fps": 30,
  "voces": {
@@ -78,15 +78,15 @@
   {
    "id": "02-narrador",
    "voz": "narrador",
-   "texto": "Esta noche, alguien dirá:",
-   "actuacion": "[mysteriously] Esta noche, alguien dirá…",
+   "texto": "Esta noche, alguien dirá…",
+   "actuacion": "[playfully] Esta noche, alguien dirá…",
    "tope": 0.16
   },
   {
    "id": "03-primo",
    "voz": "primo",
-   "texto": "No tengo hambre.",
-   "actuacion": "[casually] No tengo hambre."
+   "texto": "Yo quiero poquito.",
+   "actuacion": "[casually] Yo quiero poquito."
   },
   {
    "id": "04-tia",

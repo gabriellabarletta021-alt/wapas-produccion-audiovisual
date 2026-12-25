@@ -4,7 +4,7 @@ Reel 07 e historia interactiva. Índice en el [cerebro maestro](../../../docs/ma
 
 | Campo | Estado al 24 dic 2026 |
 |---|---|
-| **Producción** | Reel exportado con música, efectos y textos. **Sin voces**: faltan las tomas |
+| **Producción** | Reel terminado, 26,7 s, con las voces que entregó Gabriella el 24 dic y música nueva. Hay versión sin voces |
 | **Aprobación** | Pendiente de Gabriella |
 | **Publicación** | No publicado |
 | **Resultados** | Sin dato |
@@ -28,7 +28,8 @@ Reel 07 e historia interactiva. Índice en el [cerebro maestro](../../../docs/ma
 | Cámara | Láminas con cámara en mano | Entra y sale de los objetos |
 | Texto | Arriba, con resaltador | Dentro del plato, gigante detrás de la lupa, partido por la bolsa, caído con dos golpes |
 | Humor | Traducir lo que se dice | Adivinar lo inevitable |
-| Duración | 51,7 s | 21,4 s |
+| Duración | 51,7 s | 26,7 s |
+| Música | Cumbia, 116 ppm, «Jingle Bells» | Parranda, 126 ppm, «Carol of the Bells» y «Deck the Halls» |
 
 El diccionario aparece una vez, cerrado, debajo de la bola: un guiño para quien ya lo vio.
 
@@ -36,11 +37,12 @@ El diccionario aparece una vez, cerrado, debajo de la bola: un guiño para quien
 
 | Brief | Quedó | Motivo |
 |---|---|---|
-| «Esta noche, alguien va a decir:» | «Esta noche, alguien dirá:» | Más corto y suena a profecía. El título de la escena ya no tapa el remate |
+| «No tengo hambre» | «Yo quiero poquito» | Llegó así en la toma de Gabriella. El plato desbordado lo desmiente mejor |
+| «Esta noche, alguien va a decir:» | «Esta noche, alguien dirá…» | Más corto y suena a profecía. El título de la escena ya no tapa el remate |
 | «Dame una» / «Yo solo voy a probar» / «Ábrela, que yo no quiero» | «Ábrela, que yo no quiero» | Es la que más se contradice con la bolsa vacía, y no repite la «una» del diccionario |
 | La escena del novio con narrador | Solo la tía | La pregunta se entiende sola |
 | La foto | Sale con los ojos cerrados y el regalo cerrado | Remate para quien mira dos veces |
-| ~15 a 20 s | 21,4 s | Los silencios antes de los remates. Con las voces reales puede moverse |
+| ~15 a 20 s | 26,7 s | Las voces a ritmo natural, los silencios antes de los remates y tres segundos de cierre con la firma y el logo |
 | — | El primer cuadro ya trae texto | En la primera versión el video arrancaba con el cielo vacío |
 
 ## Dirección artística
@@ -53,13 +55,15 @@ El diccionario aparece una vez, cerrado, debajo de la bola: un guiño para quien
 
 ## Dirección sonora
 
-Cumbia original de misterio (mi menor) que se abre a sol mayor en las escenas cálidas, 112 pulsos por minuto. Pizzicato, clarinete, marimba, celesta, contrabajo y cascabel. La música calla antes de cada remate y desaparece del todo cuando ella suelta el lazo: queda el tictac. Al final, cuatro notas de «Noche de paz» (F. X. Gruber, 1818, dominio público). La firma sonora (D7, propuesta) suena en el corazón y en el logo. −14 LUFS.
+Parranda navideña a 126 pulsos por minuto, por pedido de Gabriella: festiva y distinta a la del diccionario. Acordeón, trompeta, marimba, clave, tambora y cascabel corrido. Para el misterio, el tema de cuatro notas de «Carol of the Bells» (M. Leontovich, 1916); para la comida y la bolsa, «Deck the Halls» (galesa, s. XVI). Las dos melodías son de dominio público; el arreglo es propio. La música calla antes de cada remate y desaparece cuando ella suelta el lazo: queda el tictac. En el cierre se calla otra vez, suena **sola la firma de Macondo** (D7) con el logo, y un «fa la la» de campanitas despide. −14 LUFS.
 
 ## Dificultades y cómo se resolvieron
 
 | Qué pasó | Solución o lección |
 |---|---|
-| ElevenLabs no deja usar por API las voces elegidas con el plan de esta cuenta | Video sin voces, textos listos para pegar y `voz/cortar.py`. Las guías solo midieron el ritmo y no se entregan |
+| ElevenLabs no deja usar por API las voces elegidas con el plan de esta cuenta | Textos listos para pegar; Gabriella generó las tomas en la web y `voz/cortar.py` las separó |
+| Al cortar por silencios se perdía la «Es» de «¡Espérense!»: la p también es un silencio corto | Volver a transcribir la mezcla final y comparar con el guion, palabra por palabra |
+| La firma sonaba más bajita que la música del cierre | La música calla alrededor de la firma y el nivel de la firma sube |
 | Al alejarse la cámara, dentro de la bola se veían los bordes del dibujo | Los mundos que van dentro de la bola son más anchos que la pantalla |
 | Los brazos abrazando la bola se veían como aros | Brazos cortos y manos apoyadas en el vidrio. La posición se calcula con el tamaño de la bola |
 | La mano que iba hacia la cinta no se notaba | Brazo dibujado por delante del regalo y mirada hacia ese lado |
@@ -92,7 +96,7 @@ Cumbia original de misterio (mi menor) que se abre a sol mayor en las escenas c�
 5. **Errores por evitar**: los de la tabla.
 6. **Posible serie**: El oráculo de Macondo (D9), sin aprobar.
 7. **Se reutiliza**: `motor.js`, `piezas.js`, `sonido/montar.py`.
-8. **Por investigar**: ¿la gente mantiene presionado? ¿Se entiende sin voces?
+8. **Por investigar**: ¿la gente mantiene presionado? ¿Se reconocen los villancicos?
 9. **Hipótesis**: las tres de H5.
 10. **Pasó al cerebro**: A7, A8, C17, D1, D3, D9, E1, E2, G1, H1, H2, H5–H7.
 
@@ -100,7 +104,7 @@ Cumbia original de misterio (mi menor) que se abre a sol mayor en las escenas c�
 |---|---|
 | El trazo y la expresividad del diccionario son el límite | A |
 | Continuidad no es repetir estructura; referencias que no actualizan el manual; reutilizar desde otra perspectiva; evitar la infantilización; objeto que se transforma | B |
-| Historia «mantén presionado», 21 s sin voces | C |
+| Historia «mantén presionado», música de villancico en parranda | C |
 | El oráculo como serie; colección de objetos mágicos | D |
 | Regalo rojo, turbante de oráculo, textos y tiempos | E |
 | — (falta publicar) | F |

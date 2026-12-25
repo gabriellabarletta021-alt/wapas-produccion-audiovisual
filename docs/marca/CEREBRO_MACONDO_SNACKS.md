@@ -759,7 +759,7 @@ Chips de papa premium en bolsas de 100 g, cinco sabores: Sal de los Andes y BBQ 
 | Equipo creativo | Material de fábrica (5 clips y 10 fotos sin caras) | Trabajar con activos aprobados |
 | Dirección | Presupuesto y costo aceptable por pedido para pauta | Sin inversión |
 | Gabriella | Aprobar o corregir el reel 07, su portada y la historia | No publicar |
-| Gabriella | Voces del reel 07 (textos en su `guion.md`) y si salieron de un plan de pago de ElevenLabs. Lo mismo para las del reel 06, ya publicado | El reel 07 se entrega sin voces |
+| Gabriella | Que las voces de los reels 06 y 07 salieron de un plan de pago de ElevenLabs, que da la licencia comercial | Confirmar antes de publicar el 07 |
 | Gabriella | Enlace, fecha, portada usada y cifras del reel del diccionario; si el carrusel 05 se publica | Sin cifras; no calcular resultados |
 | Gabriella | Narrador (D6), firma sonora (D7) y serie (D8): ¿pasan de propuesta a decisión? | Se usan solo como prueba |
 
@@ -845,7 +845,7 @@ Sin entradas todavía. Aquí van también las frases que la comunidad aporte par
 | El narrador serio mejora el humor frente a la versión solo con música | Reel 06 v2 | 7 días | Sin comparación directa si solo se publica una versión | Sin publicar | Dos reels parecidos, con y sin narrador |
 | Transformar un objeto en el siguiente sostiene la retención mejor que las entradas separadas | Reel 07 frente al 06 v2 | 7 días | Retención y finalización | Sin publicar | Tener en cuenta que también cambia la duración |
 | «Mantén presionado» invita a participar más que una historia quieta | Historia del reel 07 | 24 h | Respuestas y compartidos ÷ alcance | Sin publicar | Compararla con otra historia de la misma semana |
-| 21 s solo con texto y música se entienden sin voces | Reel 07 | 7 días | Finalización y comentarios | Sin publicar | Otra edición con narrador |
+| Un villancico conocido en ritmo de parranda retiene más que una cumbia original | Reel 07 frente al 06 v2 | 7 días | Retención en los primeros 3 s | Sin publicar | Cambian más cosas entre las dos piezas: tomarlo como indicio |
 
 **Aprendizajes de producción** (observados al trabajar; no dicen nada del desempeño con el público)
 
@@ -862,6 +862,8 @@ Sin entradas todavía. Aquí van también las frases que la comunidad aporte par
 | 22 dic 2026 | Quien produce con IA no puede escuchar el resultado: el sonido siempre necesita el oído de una persona antes de aprobar | B | I4 |
 | 24 dic 2026 | El primer cuadro ya debe traer texto: un cielo bonito y vacío no engancha | B | C17, ficha 07 |
 | 24 dic 2026 | Con la misma forma de dibujar se puede cambiar cámara, estructura y ritmo sin perder identidad | B | C17 |
+| 24 dic 2026 | Transcribir la mezcla final y compararla con el guion: así se descubrió una sílaba cortada | B | Ficha 07 |
+| 24 dic 2026 | La firma sonora necesita silencio alrededor para reconocerse (sigue siendo propuesta, D7) | B | D7, ficha 07 |
 | 24 dic 2026 | Revisar que la comida y los objetos no formen caras por accidente (pasó con los buñuelos) | B | Ficha 07 |
 | 24 dic 2026 | Si una mano o una mirada cuenta el chiste, tiene que notarse en miniatura | B | Ficha 07 |
 

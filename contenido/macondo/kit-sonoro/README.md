@@ -22,7 +22,7 @@ Hay un `.mid` de cada una para tocarla con otros instrumentos. En el reel 06 v2 
 |---|---|---|
 | Cumbia del reel 06 v1 (sol mayor, 100 ppm) | Original del proyecto. Muestras FluidR3 GM (licencia MIT) | `../06-reel-diccionario-navidad/sonido/` |
 | Cumbia cinematográfica del reel 06 v2 (sol mayor, 116 ppm) | Original del proyecto. Muestras FluidR3 GM (licencia MIT). La página final cita «Jingle Bells» (J. Pierpont, 1857), de dominio público, en arreglo propio | `../06-reel-diccionario-navidad/v2/sonido/` (`pistas/musica.wav`, `midi/`) |
-| Cumbia de misterio del reel 07 (mi menor a sol mayor, 112 ppm) | Original del proyecto. Muestras FluidR3 GM (licencia MIT). Cierra con cuatro notas de «Noche de paz» (F. X. Gruber, 1818), de dominio público, en arreglo propio | `../07-reel-oraculo-nochebuena/sonido/` (`pistas/musica.wav`, `midi/`) |
+| Parranda navideña del reel 07 (mi menor a sol mayor, 126 ppm) | Arreglo original del proyecto. Muestras FluidR3 GM (licencia MIT). Cita «Carol of the Bells» (M. Leontovich, 1916; solo la melodía) y «Deck the Halls» (galesa, s. XVI), de dominio público | `../07-reel-oraculo-nochebuena/sonido/` (`pistas/musica.wav`, `midi/`) |
 
 ## Efectos
 
@@ -42,7 +42,7 @@ Sin entradas todavía.
 |---|---|---|---|
 | Guías del reel 06 v2 | Todos los papeles | Plan gratuito de ElevenLabs: **sin uso comercial** | Solo para montar. No se guardan aquí ni se publican |
 | Tomas del reel 06 v2 (Juan Carlos, narrador; Claudia Isabel, tía; Marcela, prima; las demás, por anotar) | Todos | ElevenLabs. **Confirmar que se generaron con un plan de pago** antes de publicar | Montadas en la versión final. No se guardan aquí |
-| Reel 07 | Narrador, tía, prima y primo | — | **Sin grabar.** Textos listos en `../07-reel-oraculo-nochebuena/guion.md` |
+| Tomas del reel 07 | Narrador, tía, prima y primo | Entregadas por Gabriella el 24 dic 2026. **Confirmar que salieron de un plan de pago** | Montadas. No se guardan aquí |
 | Carlos, Colombian Spanish Narrator | Candidata a narrador (D6) | Requiere plan de pago de ElevenLabs | Sin elegir |
 | Grabaciones propias | Familia | Requieren permiso escrito. El permiso no se sube a este repositorio | Sin grabar |
 

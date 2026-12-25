@@ -2,11 +2,14 @@
 
   python3 cortar.py toma.mp3                    busca los silencios y corta
   python3 cortar.py toma.mp3 0-3.4,3.9-5.2,…    con los segundos a mano (ocho tramos), si los silencios no bastan
-El segundo de cada palabra se reparte según su largo. Es aproximado: hay que mirar el resultado y oírlo.
+  python3 cortar.py toma.mp3 tramos.json        con el inicio, el fin y el segundo de cada palabra (así se montó la toma del 24 dic 2026)
+En los dos primeros casos, el segundo de cada palabra se reparte según su largo. Es aproximado: hay que mirar el resultado y oírlo.
 """
 import json, os, re, subprocess, sys
 A = os.path.dirname(os.path.abspath(__file__)); G = json.load(open(A + '/../guion.json'))['lineas']; F = sys.argv[1]; os.makedirs(A + '/definitivas', exist_ok=True)
-if len(sys.argv) > 2: T = [tuple(map(float, x.split('-'))) for x in sys.argv[2].split(',')]
+E = json.load(open(sys.argv[2])) if sys.argv[-1].endswith('.json') else None
+if E: T = [tuple(E[g['id']][:2]) for g in G]
+elif len(sys.argv) > 2: T = [tuple(map(float, x.split('-'))) for x in sys.argv[2].split(',')]
 else:
     e = subprocess.run(['ffmpeg', '-hide_banner', '-i', F, '-af', 'silencedetect=n=-38dB:d=0.12', '-f', 'null', '-'], capture_output=True, text=True).stderr
     h, m, s = re.search(r'Duration: (\d+):(\d+):([\d.]+)', e).groups(); dur = int(h) * 3600 + int(m) * 60 + float(s)
@@ -29,5 +32,11 @@ assert len(T) == len(G), 'Hacen falta ocho tramos'
 for g, (a, b) in zip(G, T):
     s, d = g['texto'], b - a - .15; n = len(s)
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', str(a), '-to', str(b), '-i', F, '-ac', '1', '-ar', '48000', f"{A}/definitivas/{g['id']}.wav"], check=True)
-    json.dump({'voz': 'toma entregada', 'letras': list(s), 'inicio': [round(.05 + d * i / n, 3) for i in range(n)], 'fin': [round(.05 + d * (i + 1) / n, 3) for i in range(n)]}, open(f"{A}/definitivas/{g['id']}.json", 'w'), ensure_ascii=False)
+    ini, fin = [.05 + d * i / n for i in range(n)], [.05 + d * (i + 1) / n for i in range(n)]
+    if E:
+        w = E[g['id']][2].split(); W = [(w[i], float(w[i + 1]) - a) for i in range(0, len(w), 2)]; s = ' '.join(p for p, _ in W); assert s == g['texto'], (s, g['texto']); ini, fin = [], []
+        for i, (p, t) in enumerate(W):
+            z = min(W[i + 1][1] if i + 1 < len(W) else b - a - .12, t + .095 * len(p) + .1); ini += [t + (z - t) * k / len(p) for k in range(len(p))]; fin += [t + (z - t) * (k + 1) / len(p) for k in range(len(p))]
+            if i + 1 < len(W): ini.append(fin[-1]); fin.append(W[i + 1][1])
+    json.dump({'voz': 'toma entregada', 'letras': list(s), 'inicio': [round(x, 3) for x in ini], 'fin': [round(x, 3) for x in fin]}, open(f"{A}/definitivas/{g['id']}.json", 'w'), ensure_ascii=False)
     print(f"{g['id']:12s} {a:6.2f} – {b:6.2f}  {s}")

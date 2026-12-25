@@ -4,7 +4,7 @@ Sin aprobar ni publicar. Decisiones y aprendizajes: [`FICHA.md`](FICHA.md). Guio
 
 | Archivo | Qué es |
 |---|---|
-| `reel-oraculo-nochebuena.mp4` | El reel: música, efectos y textos, **sin voces** |
+| `reel-oraculo-nochebuena.mp4` | El reel **sin voces**: música, efectos y textos. La versión con voces se entregó por chat |
 | `portada-morada.png` (recomendada), `portada-azul.png` | Portadas; `perfil-simulado.png` muestra la morada junto a las dos portadas posibles del diccionario |
 | `revision.jpg` | Las composiciones, en orden |
 | `historia/` | Video «mantén presionado», diez predicciones y el fondo con la bola vacía |
@@ -20,4 +20,4 @@ node render.js --cuadros 0,8.4,17.5      # fotogramas sueltos
 node recursos.js [portada sueltos historia video]
 ```
 
-Con voces: ver el final de `guion.md`. Las tomas y el video con voces no se suben a este repositorio, que es público.
+Con voces: ver `guion.md`. Las tomas y el video con voces no se suben a este repositorio, que es público.

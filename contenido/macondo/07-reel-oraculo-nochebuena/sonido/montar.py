@@ -4,7 +4,7 @@
 
 La voz manda: cada acción se calcula a partir de las líneas de ../guion.json. Si una línea existe en ../voz/definitivas/ usa esa; si no, la guía
 (../voz/guia/, solo para medir tiempos) y, si tampoco hay guía, los tiempos guardados en ../voz/duraciones.json.
-Música original (mi menor → sol mayor) con muestras de FluidR3 GM (MIT). Efectos: biblioteca CC0 del reel 06 y síntesis propia. Motor de sonido heredado del reel 06.
+Música: parranda navideña original a 126 ppm (mi menor → sol mayor) con dos melodías de dominio público, «Carol of the Bells» (M. Leontovich, 1916) y «Deck the Halls» (galesa, s. XVI), con muestras de FluidR3 GM (MIT). Efectos: biblioteca CC0 del reel 06 y síntesis propia. Motor de sonido heredado del reel 06.
 """
 import glob, json, os, re, subprocess, tempfile
 from concurrent.futures import ThreadPoolExecutor
@@ -72,8 +72,8 @@ f = linea('04', Q['lupa'] + .16); Q['halla'] = q(f + .36); Q['pop'] = Q['halla']
 f = linea('05', Q['pop'] + .24); Q['una'] = q(f - .2); Q['muerde'] = Q['una'] + .34; Q['todas'] = q(Q['muerde'] + .3); Q['reloj'] = Q['todas'] + .8
 f = linea('06', Q['reloj'] - .2); Q['cuarto'] = f - .5; Q['tira'] = f + .15; Q['abre'] = Q['tira'] + .4
 f = linea('07', q(Q['abre'] + .34)); Q['grito'] = X['07']['t']; Q['golpe2'] = pal('07', 'que'); Q['posa'] = f + .1; Q['flash'] = q(f + .42)
-Q['cae'] = Q['flash'] + .4; f = linea('08', Q['flash'] + .6); Q['historias'] = f + .05; Q['logo'] = f + .12
-D = float(np.ceil((f + 1.8) / (2 * NEGRA) - .1) * 2 * NEGRA); D = round(D * G['fps']) / G['fps']; Q['duracion'] = D; Q['zoom'] = D - .55
+Q['cae'] = Q['flash'] + .4; f = linea('08', Q['flash'] + .6); Q['historias'] = f + .05; Q['logo'] = q(f + .3)
+D = float(np.ceil((Q['logo'] + 2.7) / (2 * NEGRA) - .1) * 2 * NEGRA); D = round(D * G['fps']) / G['fps']; Q['duracion'] = D; Q['zoom'] = D - .55
 N = int(round(D * SR))
 Q['lineas'] = {l['id']: dict(t=round(l['t'], 3), dur=round(l['dur'], 3), voz=l['voz'], tipo=l['tipo'], texto=l['texto'], palabras=[[w, round(l['t'] + a, 3), round(l['t'] + z, 3)] for w, a, z in l['pal']]) for l in L}
 json.dump(json.loads(json.dumps(Q), parse_float=lambda s: round(float(s), 4)), open(V2 + '/tiempos.json', 'w'), ensure_ascii=False, indent=1)
@@ -113,17 +113,18 @@ RA = {'G': 'G2 D2', 'Bm': 'B2 F#2', 'C': 'C2 G2', 'D7': 'D2 A2', 'E7': 'E2 B2', 
 # secciones: desde qué segundo, acordes por medio compás, melodía en corcheas ('.' silencio, '-' ligadura), quién toca, quién acompaña, cuánta percusión
 AC.update({'F#o': 'F#3 A3 C4', 'Eb': 'G3 A#3 D#4'}); RA.update({'F#o': 'F#2 C3', 'Eb': 'D#2 A#2'})
 cuerdas = pista('cuerdas', 44, .62, -.1, .4)                                       # trémolo: la expectativa
+acordeon = pista('acordeon', 21, .5, -.25, .2); trompeta = pista('trompeta', 59, .42, .3, .28); tubulares = pista('campanas-tubulares', 14, .42, .12, .4)
 SEC = [
-    (0, 'Em B7 Em Am B7', ['. . B4 E5', 'G5 - F#5 D#5', 'E5 - . B4', 'C5 E5 A5 -', 'F#5 - D#5 -'], 'celesta clarinete', 'pizz', .35),
-    (Q['entra'], 'G C G E7 Am D7', ['D5 . B4 G4', 'E5 . C5 G4', 'D5 G5 B5 G5', 'G#5 . E5 .', 'A5 G5 E5 C5', 'F#5 . A5 .'], 'marimba', 'pizz piano', 1.0),
-    (Q['lupa'], 'Em F#o Em B7', ['E4 F#4 G4 .', 'A4 . C5 .', 'B4 A#4 A4 .', 'D#5 . B4 .'], 'pizz clarinete', 'pizz', .5),
-    (Q['pop'], 'G C D7 G', ['G5 . B5 G5', 'E5 G5 C6 .', 'A5 F#5 D5 F#5', 'G5 . D5 .'], 'marimba clarinete', 'piano pizz', 1.15),
+    (0, 'Em G C Em', ['. . . .'], 'celesta', 'pizz', .5),
+    (Q['entra'], 'G G D7 G', ['. . . .'], 'marimba', 'piano', 1.1),
+    (Q['lupa'], 'Em C Em B7', ['. . . .'], 'pizz', 'pizz', .6),
+    (Q['pop'], 'D7 G G D7 G G D7 G', ['. . . .'], 'marimba', 'piano pizz', 1.2),
     (Q['reloj'], 'Em Em F#o B7', ['. . . .'], 'celesta', '', .2),
-    (Q['flash'], 'G C G D7', ['B5 . G5 D5', 'E5 G5 C6 .', 'B5 A5 G5 .', 'A5 F#5 D5 .'], 'marimba', 'piano pizz', 1.1),
-    (Q['historias'], 'C G D7 G D7', ['. . . .'], 'celesta', 'pizz', .8),
+    (Q['flash'], 'G G D7 G', ['. . . .'], 'marimba', 'piano pizz', 1.15),
+    (Q['logo'], 'G D7 G', ['. . . .'], 'celesta', 'pizz', .7),
 ]
 CAN = dict(marimba=marimba, clarinete=clarinete, pizz=pizz, piano=piano, campanas=campanas, celesta=celesta)
-calla = [(Q['sale'] - .2, Q['sale'] + .28), (Q['caen'][-1] + .12, Q['ultimo']), (Q['ultimo'] + .12, Q['lupa'] - .08), (Q['halla'] + .15, Q['pop']), (Q['una'] - .03, Q['todas']), (Q['tira'] - .25, Q['flash'] - .001)]     # silencios antes de los remates
+calla = [(Q['sale'] - .2, Q['sale'] + .28), (Q['caen'][-1] + .12, Q['ultimo']), (Q['ultimo'] + .12, Q['lupa'] - .08), (Q['halla'] + .15, Q['pop']), (Q['una'] - .03, Q['todas']), (Q['tira'] - .25, Q['flash'] - .001), (Q['logo'] - .24, Q['logo'] + .8)]     # silencios antes de los remates
 libre = lambda s: not any(a <= s + .01 < z for a, z in calla)
 mas = lambda c, s, d, n, v: c.append((s, d, midi(n) if isinstance(n, str) else n, v))
 H = 2 * NEGRA; ini = [round(s[0] / H) for s in SEC] + [round(D / H)]
@@ -131,20 +132,20 @@ for (_, ac, mel, toca, con, z), h0, h1 in zip(SEC, ini, ini[1:]):
     ac, toca, con = ac.split(), toca.split(), con.split()
     for j, h in enumerate(range(h0, h1)):
         s0 = h * H; c = ac[j % len(ac)]; V = AC[c].split(); r1, r2 = RA[c].split()
-        for s, no, v, d in [(0, r1, 96, 1.4 * COR), (3 * COR if h % 2 else 2 * COR, r2, 80, .8 * COR)]:
+        # parranda: bajo que se adelanta, clave, tambora y cascabel corrido. Sin güiro: nada de la cumbia del diccionario
+        for s, no, v, d in [(0, r1, 96, 1.2 * COR), (1.5 * COR, r2, 82, 1.2 * COR), (3 * COR, r1, 88, .8 * COR)]:
             if libre(s0 + s) and (z > .3 or s == 0): mas(bajo, s0 + s, d, no, v if z > .3 else 70)
-        for k in range(4):
-            s = s0 + k * COR
+        for k in range(8):
+            s = s0 + k * COR / 2
             if not libre(s): continue
-            if k % 2:
+            if k % 2 == 0 and z > .3: mas(perc, s, .2, 83, int((64 if k % 4 == 0 else 46) * min(1, z + .1)))        # cascabel de Navidad
+            elif z > 1: mas(perc, s, .1, 83, 26)
+            if z > .55: mas(perc, s, .1, 70, int((34 if k % 2 else 22) * z))
+            if z > .55 and k in ((0, 3, 6) if h % 2 == 0 else (2, 4)): mas(perc, s, .1, 75, int(46 * z))            # clave
+            if z >= 1 and k in (3, 6, 7): mas(perc, s, .2, 45 if k == 3 else 41, int((58 if k != 7 else 44) * z))   # tambora
+            if k in ((2, 5) if h % 2 == 0 else (1, 4, 6)):
                 for i, no in enumerate(V):
-                    for w in con: mas(CAN[w], s + i * .009, .2, no, 62 if w == 'piano' else 64)
-            if z > .3: mas(perc, s, .2, 83, int((38 if k % 2 else 56) * min(1, z + .15)))         # cascabel de Navidad
-            if z > .65: mas(perc, s, .1, 70, int((44 if k % 2 else 30) * z)); mas(perc, s + COR / 2, .1, 70, int(22 * z))
-            if k % 2 == 0 and z > .4: mas(perc, s, .3, 74, int(48 * z))
-            elif z > .4: mas(perc, s, .1, 73, int(42 * z)); mas(perc, s + COR / 2, .1, 73, int(34 * z))
-            if z > .85 and k in (1, 3): mas(perc, s, .2, 64 if k == 3 else 63, int(56 * z))
-            if z >= 1 and k == 0: mas(perc, s, .3, 41, int(54 * z))
+                    for w in con: mas(CAN[w], s + i * .008, .16, no, 60 if w == 'piano' else 62)
         ce = mel[j % len(mel)].split()
         for k, no in enumerate(ce):
             if no in '.-': continue
@@ -154,6 +155,21 @@ for (_, ac, mel, toca, con, z), h0, h1 in zip(SEC, ini, ini[1:]):
             if not libre(s): continue
             w = toca[(j // 2) % len(toca)]; mas(CAN[w], s, lar * COR * (.95 if w == 'clarinete' else .7), no, 84 if k % 2 == 0 else 74)
             if w == 'clarinete' and k == 0: mas(clarinete, s - .06, .06, midi(no) - 1, 54)
+CAROL = 'G5:2 F#5:1 G5:1 E5:2 -:2'; CAROL_B = 'B5:2 A5:1 B5:1 G5:2 -:2'                      # el tema de cuatro notas, en compás de la parranda
+DECK_A = 'D5:3 C5:1 B4:2 A4:2 G4:2 A4:2 B4:2 G4:2 A4:1 B4:1 C5:1 A4:1 B4:3 A4:1 G4:2 F#4:2 G4:4'; DECK_B = 'A4:3 B4:1 C5:2 A4:2 B4:3 C5:1 D5:2 A4:2 B4:1 C#5:1 D5:2 E5:1 F#5:1 G5:2 F#5:2 E5:2 D5:4'
+def tema(s, hasta, txt, quien, v=84, oct=0, u=COR / 2):
+    ns = [x.split(':') for x in txt.split()]; i = 0
+    while s < hasta - .06:
+        no, d = ns[i % len(ns)][0], float(ns[i % len(ns)][1]) * u
+        if no != '-' and libre(s):
+            for w in quien: mas(w, s, min(d * .92, hasta - s), midi(no) + oct, v)
+        s += d; i += 1
+en_h = lambda s: round(s / H) * H
+tema(0, Q['entra'], CAROL, [celesta, campanas], 80); tema(2 * H, Q['entra'], CAROL, [tubulares, pizz], 66, -12)
+tema(en_h(Q['entra']), Q['lupa'], DECK_A, [marimba, acordeon], 90); tema(en_h(Q['lupa']), Q['pop'], CAROL, [pizz, clarinete], 82, -12); tema(en_h(Q['lupa']) + H, Q['pop'], CAROL_B, [celesta], 66)
+tema(en_h(Q['pop']), Q['reloj'], DECK_B + ' ' + DECK_A, [acordeon, trompeta], 88); tema(Q['reloj'] + .1, Q['tira'] - .25, CAROL, [celesta], 62, 0, COR)
+tema(en_h(Q['flash']), Q['logo'] - .24, DECK_A, [marimba, acordeon, trompeta], 88)
+tema(Q['logo'] + .86, 999, 'A5:1 B5:1 C6:1 A5:1 B5:3 A5:1 G5:2 F#5:2 G5:4 -:99', [celesta, marimba], 62)     # «fa la la»: la despedida
 FIRMAS = []
 def firma(s, notas, v=96, destello=True):                                          # pop de crispeta, tres notas de marimba y un destello
     for i, no in enumerate(notas.split()): mas(marimba, s + .1 + i * COR / 2, .3, no, v); mas(celesta, s + .1 + i * COR / 2, .3, midi(no) + 12, v - 34)
@@ -170,7 +186,6 @@ for s, a in [(Q['grito'], 'Em'), (Q['golpe2'], 'B7')]:                          
     for no in AC[a].split(): mas(pizz, s, .3, no, 104); mas(piano, s, .35, no, 92)
     mas(bajo, s, .5, RA[a].split()[0], 112); mas(perc, s, .4, 41, 100)
 firma(Q['logo'], 'D5 G5 B5', 108)
-for i, (no, d) in enumerate([('G5', 1.5), ('A5', .5), ('G5', 1), ('E5', 2)]): mas(celesta, Q['logo'] + 3 * COR + sum([1.5, .5, 1, 2][:i]) * COR * .62, d * COR * .6, no, 74); mas(campanas, Q['logo'] + 3 * COR + sum([1.5, .5, 1, 2][:i]) * COR * .62, d * COR * .6, no, 60)      # «Noche de paz» (F. X. Gruber, 1818, dominio público)
 
 def tocar(nombre):
     prog, vol, pan, rev, notas = PIS[nombre]; r = np.random.default_rng(sum(map(ord, nombre))); ca = 9 if prog < 0 else 0; ev = []
@@ -252,7 +267,8 @@ fx = fx + sala(fx) * .1
 # ================================================================ 4 · mezcla: la voz manda
 voces, musica, fx = cerrar(voces), cerrar(musica), cerrar(fx)
 lufs = lambda x: float(re.findall(r'I:\s+(-?[\d.]+) LUFS', subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-f', 'f32le', '-ar', str(SR), '-ac', '2', '-i', '-', '-af', 'ebur128=framelog=quiet', '-f', 'null', '-'], input=x.astype(np.float32).tobytes(), capture_output=True).stderr.decode())[-1])
-musica *= db(-19 - lufs(musica)); fx *= .6; hay = abs(voces).max() > 0
+musica *= db(-19 - lufs(musica)); fx *= .6
+t = np.arange(len(musica)) / SR; g = (1 + 1.9 * np.interp(t, [Q['logo'] - .03, Q['logo'], Q['logo'] + .72, Q['logo'] + .86], [0, 1, 1, 0]))[:, None]; musica *= g; fx *= g      # la firma del logo es la protagonista del cierre
 e = np.sqrt(signal.fftconvolve((voces ** 2).mean(1), np.ones(4800) / 4800, 'same').clip(0)); k = np.clip(e / db(-30), 0, 1)
 k = signal.sosfiltfilt(signal.butter(1, 3.2, 'low', fs=SR, output='sos'), signal.convolve(k, np.ones(1), 'same')).clip(0, 1)
 duck, duckfx = 10 ** (-12 * k / 20), 10 ** (-4 * k / 20); mus2 = musica * duck[:, None]; fx2 = fx * duckfx[:, None]
