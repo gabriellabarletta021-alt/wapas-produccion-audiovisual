@@ -1,4 +1,4 @@
-// node recursos.js [portada | sueltos | historia | video]   → portada-azul.png · portada-morada.png · recursos/*.png · historia/*.png · historia/historia-manten-presionado.mp4
+// node recursos.js [portada | feed | sueltos | historia | video]   → portada-azul.png · portada-morada.png · recursos/*.png · historia/*.png · historia/historia-manten-presionado.mp4
 // Sin argumento, hace las cuatro cosas.
 const { chromium } = require('playwright'), path = require('path'), fs = require('fs'), { spawn } = require('child_process');
 const que = process.argv.slice(2), va = x => !que.length || que.includes(x), R = f => path.join(__dirname, f);
@@ -8,6 +8,7 @@ const que = process.argv.slice(2), va = x => !que.length || que.includes(x), R =
   await p.goto('file://' + R('reel.html')); await p.waitForFunction(() => document.documentElement.dataset.listo === '1', null, { timeout: 60000 }); await p.addScriptTag({ path: R('piezas.js') });
   const foto = async (f, codigo) => { await p.evaluate(codigo); await p.screenshot({ path: R(f) }); };
   if (va('portada')) { await foto('portada-azul.png', 'portada(cx0)'); await foto('portada-morada.png', 'portada(cx0, true)'); }
+  if (va('portada') || va('feed')) for (const x of ['amarilla', 'violeta']) await foto(`portada-feed-${x}.png`, `portadaFeed(cx0, '${x}')`);
   if (va('sueltos')) {
     await foto('recursos/escenario-limpio-con-bola.png', 'escenario(cx0, true)'); await foto('recursos/escenario-limpio-sin-bola.png', 'escenario(cx0, false)');
     const n = await p.evaluate(async () => (window.S = await sueltos()).map(s => s[0]));

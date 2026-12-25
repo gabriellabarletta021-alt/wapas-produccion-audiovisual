@@ -601,7 +601,7 @@ Antes de poner a Delipop en una pieza se decide **qué hace** en ella: protagoni
 - Frecuencia de 4 publicaciones semanales con 2 reels (C7). Evaluar al cumplir un mes (alrededor del 18 ene 2027).
 - Repartos de función, vigencia y experimentación (C7).
 - Reels fuera de la columna central (C7).
-- Reel 06 v2 como primera prueba de narrador (D6), identidad sonora (D7) y serie (D8). Publicado, sin cifras todavía.
+- Reel 06 v2 como primera prueba de narrador (D6), identidad sonora (D7) y serie (D8). Publicado. Vistas en la cuadrícula, captura del 24 dic 2026 a las 6:19 p. m.: diccionario 1.618; «Volvimos» 1.188; «¿Te pintas?» 332; combos 234. Son vistas de piezas con distinto tiempo publicadas: todavía no permiten concluir por qué. Sin dato de retención ni alcance.
 - Reel 07, El oráculo de Macondo (D9), con historia «mantén presionado». Producido el 24 dic 2026; sin aprobar ni publicar.
 
 ## D4 · Semillas para desarrollar (sin aprobar)
@@ -862,6 +862,7 @@ Sin entradas todavía. Aquí van también las frases que la comunidad aporte par
 | 22 dic 2026 | Quien produce con IA no puede escuchar el resultado: el sonido siempre necesita el oído de una persona antes de aprobar | B | I4 |
 | 24 dic 2026 | El primer cuadro ya debe traer texto: un cielo bonito y vacío no engancha | B | C17, ficha 07 |
 | 24 dic 2026 | Con la misma forma de dibujar se puede cambiar cámara, estructura y ritmo sin perder identidad | B | C17 |
+| 24 dic 2026 | Probar la portada pegada en una captura real del perfil, junto a sus vecinas, y elegir un color que no esté al lado | B | `07-…/portada-feed-amarilla.png` |
 | 24 dic 2026 | Elegir el tempo según el ritmo del cambio visual: a 150 ppm la corchea dura 0,2 s, igual que cada predicción de la historia | B | `07-…/sonido/historia.py` |
 | 24 dic 2026 | Transcribir la mezcla final y compararla con el guion: así se descubrió una sílaba cortada | B | Ficha 07 |
 | 24 dic 2026 | La firma sonora necesita silencio alrededor para reconocerse (sigue siendo propuesta, D7) | B | D7, ficha 07 |

@@ -39,6 +39,22 @@ async function portada(c, morada, titulo = true) {
   bola(c, 540, y, R, c => cali(c, 0, -9), t); manos(c, y, R); await regalo(c, t, 172, 1520, .86, -5); [[930, 1576, 62, 1], [858, 1610, 44, 3], [992, 1616, 40, 4]].forEach(([x, q, r, i], j) => cris(c, i, x, q, r, j * 70));
   if (titulo) { await letra(c, 'El oráculo de', 540, 390, 138, CREMA); pon(c, await script('Nochebuena', 540, 566, 222, P.amarillo, [20, 330, 1040, 330])); } acabado(c, null);
 }
+// portada para el perfil: fondo limpio con rayos, bombillos y crispetas, como las portadas vecinas. Lo importante cabe en el recorte 3:4 (y 240 a 1680)
+const FONDOS = { amarilla: { f: ['#FFDC72', '#FFC23A', '#F5A21E'], rayo: '#FFF0B8', a: .42, t1: TINTA, t2: '#6A2391' }, violeta: { f: ['#A65BC4', '#7C359F', '#56207A'], rayo: '#D79BE8', a: .2, t1: CREMA, t2: P.amarillo } };
+async function portadaFeed(c, cual) {
+  const t = 3.4, F = FONDOS[cual], y = 1335, R = 275, k = 1.18, pie = y - R + 206; T = t; empieza(c);
+  const g = c.createRadialGradient(540, 1050, 60, 540, 1050, 1150); F.f.forEach((x, i) => g.addColorStop(i / 2, x)); c.fillStyle = g; c.fillRect(0, 0, W, H);
+  c.save(); c.translate(540, 1080); c.globalAlpha = F.a; c.fillStyle = F.rayo; for (let i = 0; i < 16; i++) { c.rotate(Math.PI / 8); c.beginPath(); c.moveTo(0, 0); c.lineTo(-150, -1700); c.lineTo(150, -1700); c.closePath(); c.fill(); } c.restore();
+  pon(c, K.flD, { piv: [0, 0], x: -52, y: -70 });
+  guirnalda(c, [[-60, 262], [300, 276], [780, 276], [1140, 262]], [46, 54, 46], t);
+  [[110, 800, 40, 0, 20], [955, 770, 46, 2, -30], [190, 1000, 30, 3, 80], [905, 985, 32, 4, 140], [70, 1180, 44, 1, 200], [1010, 1190, 38, 5, 60]].forEach(([x, q, r, i, gi]) => cris(c, i, x, q, r, gi));
+  const bz = [128 - Math.sin(.68) * R / k, (y - Math.cos(.68) * R + 6 - pie) / k + 202], br = [[-34 + bz[0] * .5, bz[1] * .35], bz];
+  await pandilla(c, 540, pie, k, { turbante: true, expresion: 'feliz', ojos: 'abierto', boca: 'ladeada', mira: [0, 0], ceja: 1, brazos: [br, br] });
+  await vivo(c, CAJA(260), g => vol(MK.baseBola(grupo(g), 0, 0, 1.45)), { piv: [0, 0], x: 540, y: y + R - 8, k: R / 236 }); bola(c, 540, y, R, c => cali(c, 0, -9), t); manos(c, y, R);
+  for (let f = 0; f < 5; f++) for (let i = 0; i < 17; i++) cris(c, i * 5 + f, -20 + i * 68 + (f % 2) * 34, 1655 + f * 62 + ((i * 13 + f * 3) % 7) * 6, 52 + ((i * 7 + f * 5) % 5) * 5, i * 67 + f * 40);
+  await regalo(c, t, 180, 1580, .84, -5);
+  await letra(c, 'El oráculo de', 540, 456, 136, F.t1); pon(c, await script('Nochebuena', 540, 630, 222, F.t2, [20, 394, 1040, 330])); acabado(c, null);
+}
 async function escenario(c, conBola) { T = 1; empieza(c); await mostrador(c, 1, { y: 1085, R: 372, gente: false, bola: conBola }); if (conBola) bola(c, 540, 1085, 372, c => humo(c, 1), 1); acabado(c, null); }
 // recursos con fondo transparente: nombre, ancho, alto, dibujo en el centro
 async function sueltos() {

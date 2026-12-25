@@ -5,7 +5,8 @@ Sin aprobar ni publicar. Decisiones y aprendizajes: [`FICHA.md`](FICHA.md). Guio
 | Archivo | Qué es |
 |---|---|
 | `reel-oraculo-nochebuena.mp4` | El reel **sin voces**: música, efectos y textos. La versión con voces se entregó por chat |
-| `portada-morada.png` (recomendada), `portada-azul.png` | Portadas; `perfil-simulado.png` muestra la morada junto a las dos portadas posibles del diccionario |
+| `portada-feed-amarilla.png` (recomendada), `portada-feed-violeta.png` | Portadas con el lenguaje de las vecinas del perfil: rayos, bombillos, crispetas y título en el recorte 3:4 |
+| `portada-morada.png`, `portada-azul.png` | Primeras portadas; `perfil-simulado.png` muestra la morada junto a las dos portadas posibles del diccionario |
 | `revision.jpg` | Las composiciones, en orden |
 | `historia/` | Video «mantén presionado» con su propia música (`python3 sonido/historia.py`, después de `recursos.js video`), diez predicciones y el fondo con la bola vacía |
 | `recursos/` | Piezas sueltas en PNG: la adivina (cuatro gestos), el personaje sin turbante, la bola, el escenario limpio, el regalo, la comida, la lupa y el reloj |
