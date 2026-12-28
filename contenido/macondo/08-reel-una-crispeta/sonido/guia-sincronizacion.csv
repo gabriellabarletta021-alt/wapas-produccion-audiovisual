@@ -1,24 +1,24 @@
 segundo,pista,qué suena
-0,música,"Objeto: marimba sola, sol"
+0,música,"Objeto: marimba sola, sol mayor"
 0.1,efecto,Pop de crispeta
 1.8,efecto,Aire: el cielo sale del contorno
-2,música,"Nube: flauta y piano, do"
-2.35,efecto,"Avión distante, de izquierda a derecha"
-4,música,"Montaña: clarinete grave y cuerdas, mi menor"
+2,música,"Nube: flauta y arpa, do mayor"
+2.35,efecto,"Avión distante, tocado por un chelo"
+4,música,"Montaña: cornos, chelos y timbal, mi menor"
 4.32,efecto,Bandera al viento
 5.3,efecto,Ráfaga de nieve que se vuelve espuma
 5.95,efecto,Oleaje
-6,música,"Isla: kalimba y tumbao, la menor y re"
-8,música,"Oveja: clarinete y pizzicato, sol"
-9.0,efecto,Oveja (el único sonido que se permite el chiste)
+6,música,"Isla: tumbao, clave, maracas y clarinete, la menor y re"
+8,música,"Oveja: fagot y pizzicato en puntillas, sol mayor"
+9.0,efecto,Oveja: la tocan un oboe y un fagot. La orquesta se calla para dejarla cantar
 9.6,efecto,El tallo crece
-10,música,"Flor: celesta, si bemol"
+10,música,"Flor: chelo que sube, arpa y campanas, si bemol"
 10.1,efecto,Hojas que se abren
 10.35,efecto,Aleteo: llega la mariposa
 11.52,efecto,Aleteo: la vuelta que dibuja el anillo
 12.0,efecto,Destello espacial
-12,música,"Planeta: celesta, flauta y cuerdas, mi bemol lidio"
+12,música,"Planeta: toda la orquesta, mi bemol lidio"
 13.7,efecto,El universo se recoge en la crispeta
-14,música,"Descubrimiento: marimba sola, re suspendido"
+14,música,Descubrimiento: marimba que no termina la frase
 14.36,efecto,Pop pequeño: queda sola
-15.3,efecto,"Firma sonora de Macondo, versión pregunta (propuesta D7)"
+15.3,efecto,"Firma sonora de Macondo, versión pregunta (propuesta D7), con la marimba de la pieza"

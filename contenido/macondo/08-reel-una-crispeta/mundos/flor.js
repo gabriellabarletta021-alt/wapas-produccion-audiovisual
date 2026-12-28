@@ -1,6 +1,6 @@
 /* 6 · La flor. Un tallo crece hasta tocarla; la mariposa amarilla se posa arriba. */
 const FLO = {};
-const TALLO = () => { const [x, y] = ancla(.49, .9); return curva([[600, 1980], [470, 1720], [690, 1500], [x, y]], 60); };
+const TALLO = () => { const [x, y] = ancla(.57, .92); return curva([[600, 1980], [470, 1720], [690, 1500], [x, y]], 60); };
 MUNDOS.push({ id: 'flor', pose: { giro: 0 }, luz: { modo: 'soft-light', color: '#FFD9DC', a: .3 }, async preparar() {
     const hoja = (L, a, b) => g => { el('path', { d: `M0,0 C${L * .2},${-L * .34} ${L * .68},${-L * .38} ${L},${-L * .1} C${L * .76},${L * .16} ${L * .3},${L * .2} 0,0 Z`, fill: a }, g); el('path', { d: `M0,0 C${L * .34},${-L * .06} ${L * .66},${-L * .1} ${L},${-L * .1} C${L * .76},${L * .16} ${L * .3},${L * .2} 0,0 Z`, fill: b }, g); el('path', { d: `M6,-1 C${L * .34},${-L * .07} ${L * .66},${-L * .11} ${L * .94},${-L * .1} ` + [.22, .38, .54, .7].map(q => `M${L * q},${-L * .07 - L * .02 * q} L${L * (q + .11)},${-L * .24 + L * .1 * q} M${L * q},${-L * .06} L${L * (q + .12)},${L * .055 - L * .04 * q}`).join(' '), fill: 'none', stroke: '#CFE0A0', 'stroke-width': 3.2, 'stroke-linecap': 'round' }, g); return g; };
     FLO.h = [await sprite([-20, -170, 400, 280], hoja(330, '#4F8F56', '#3A7449')), await sprite([-20, -170, 400, 280], hoja(270, '#5C9C5C', '#417F4D'))];

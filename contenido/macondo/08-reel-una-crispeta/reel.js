@@ -32,7 +32,7 @@ async function dibujar(t) {
   marca(c);                                                          // mientras foto.json diga temporal, el aviso no se puede quitar
 }
 /* la mariposa es de la flor, pero su vuelo dibuja el anillo del planeta */
-function mariposear(c, t) { if (t < 10.35 || t > 12.72) return; const F = M('flor'), L = ancla(.36, .06), ini = Math.PI * 1.12, s = PLA.inc * Math.PI / 180, en = a => { const x = Math.cos(a) * PLA.rx, y = Math.sin(a) * PLA.ry; return [CX + x * Math.cos(s) - y * Math.sin(s), CY + x * Math.sin(s) + y * Math.cos(s)]; }, O = en(ini);
+function mariposear(c, t) { if (t < 10.35 || t > 12.72) return; const F = M('flor'), L = ancla(.43, .03), ini = Math.PI * 1.12, s = PLA.inc * Math.PI / 180, en = a => { const x = Math.cos(a) * PLA.rx, y = Math.sin(a) * PLA.ry; return [CX + x * Math.cos(s) - y * Math.sin(s), CY + x * Math.sin(s) + y * Math.cos(s)]; }, O = en(ini);
   if (t < 11.15) { const k = suave(tramo(t, 10.35, 11.1)), p = curva([[1160, 420], [820, 300], [240, 420], L], 40), q = k * 40, i = Math.min(39, Math.floor(q)), f = q - i; return F.mariposa(c, mez(p[i][0], p[i + 1][0], f), mez(p[i][1], p[i + 1][1], f) + Math.sin(t * 13) * 9 * (1 - k), .95, mez(-40, 14, k), t * 15); }
   if (t < 11.5) return F.mariposa(c, L[0], L[1], .95, 14, Math.sin(t * 5) * .9);
   if (t < 11.75) { const k = suave(tramo(t, 11.5, 11.75)); return F.mariposa(c, mez(L[0], O[0], k), mez(L[1], O[1], k), .95 - k * .15, mez(14, -70, k), t * 15); }
@@ -44,8 +44,8 @@ async function portada(limpia) {
   if (!limpia) M('planeta').anillo(x, 13, 0, 1);
   papelear(x); c.globalAlpha = 1; c.globalCompositeOperation = 'source-over'; c.drawImage(A1, 0, 0); fotografiar(c, p, [O.luz]);
   if (!limpia) { M('planeta').anillo(y, 13, 1, 1);
-    const [a, b] = ancla(.71, .035); y.save(); y.beginPath(); y.rect(0, 0, W, b + 16); y.clip(); M('montana').asta(y, 5.4); y.restore();
-    const [q, r] = ancla(.33, .12), P = ISL.palma[1]; pon(y, P[0], { piv: [0, 0], x: q, y: r, k: .78 }); pon(y, P[1], { piv: [0, 0], x: q + P[2] * .78, y: r - 117, k: .78 }); pon(y, ISL.mata, { piv: [0, 0], x: q + 3, y: r + 6, k: .66 });
+    const [a, b] = ancla(.555, .03); y.save(); y.beginPath(); y.rect(0, 0, W, b + 16); y.clip(); M('montana').asta(y, 5.4); y.restore();
+    const [q, r] = ancla(.12, .14), P = ISL.palma[1]; pon(y, P[0], { piv: [0, 0], x: q, y: r, k: .78 }); pon(y, P[1], { piv: [0, 0], x: q + P[2] * .78, y: r - 117, k: .78 }); pon(y, ISL.mata, { piv: [0, 0], x: q + 3, y: r + 6, k: .66 });
     papelear(y, .8); c.drawImage(D1, 0, 0); pon(c, OBJ.p[0], {}); pon(c, OBJ.p[1], {}); }
   CY = cy; marca(c);
 }

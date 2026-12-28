@@ -4,7 +4,14 @@ amplía con Lanczos y corrige luz y balance de color. Para cambiar de crispeta s
 import json, os, cv2, numpy as np
 A = os.path.dirname(os.path.abspath(__file__)); F = json.load(open(A + '/../foto.json')); R = F['recorte']; x, y, w, h = R['zona']; K = R['ampliar']
 im = cv2.imread(A + '/../' + F['archivo'], cv2.IMREAD_UNCHANGED)
-if im.shape[2] == 4: a = im[y:y + h, x:x + w, 3].astype(np.float32) / 255; im = im[y:y + h, x:x + w, :3]
+if im.shape[2] == 4:                                                                          # ya viene sin fondo; "quitar" es la zona de otra crispeta que la toca
+    a = im[..., 3].astype(np.float32) / 255
+    if 'quitar' in R:
+        P = np.array(R['quitar'], float)
+        for _ in range(3): Q = np.roll(P, -1, 0); P = np.stack([P * .75 + Q * .25, P * .25 + Q * .75], 1).reshape(-1, 2)
+        m = np.zeros(a.shape, np.uint8); cv2.fillPoly(m, [(P * 16).round().astype(np.int32)], 255, cv2.LINE_AA, 4); a *= 1 - m / 255.
+        n, lab, st, _ = cv2.connectedComponentsWithStats((a > .5).astype(np.uint8)); a[cv2.dilate((lab == 1 + int(np.argmax(st[1:, 4]))).astype(np.uint8), np.ones((5, 5))) == 0] = 0
+    a = a[y:y + h, x:x + w]; im = im[y:y + h, x:x + w, :3]
 else:
     im = im[y:y + h, x:x + w]; b = im.max(2); m = np.full((h, w), cv2.GC_PR_BGD, np.uint8); m[b > 62] = cv2.GC_PR_FGD; m[b > 130] = cv2.GC_FGD; m[b < 14] = cv2.GC_BGD
     n, lab, st, _ = cv2.connectedComponentsWithStats((b > 48).astype(np.uint8)); g = 1 + int(np.argmax(st[1:, 4])); otras = (lab > 0) & (lab != g); m[cv2.dilate(otras.astype(np.uint8), np.ones((5, 5))) > 0] = cv2.GC_BGD

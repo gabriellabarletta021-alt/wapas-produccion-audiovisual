@@ -1,5 +1,5 @@
 // Exporta el reel (1080 × 1920, 30 fps, H.264 + AAC). Reparte el video en tramos que se pintan a la vez.
-// Uso: node render.js                         → reel-una-crispeta-BORRADOR.mp4 (música y efectos: sonido/mezcla.wav)
+// Uso: node render.js                         → reel-una-crispeta.mp4 (música y efectos: sonido/mezcla.wav)
 //      node render.js --cuadros 0.5,3,12.4 --salida carpeta   → fotogramas sueltos para revisar
 //      --procesos 3   --sonido mezcla.wav (con voces)   --video otro-nombre.mp4
 // Requiere: playwright (node), ffmpeg y sonido/mezcla.wav (python3 sonido/montar.py).
@@ -40,7 +40,7 @@ const foto = async (p, t, o) => { await p.evaluate(t => window.dibujar(t), t); r
     await b.close();
   }));
   const lista = path.join(tmp, 'lista.txt'); fs.writeFileSync(lista, fs.readdirSync(tmp).filter(f => f.endsWith('.mkv')).sort().map(f => `file '${path.join(tmp, f)}'`).join('\n'));
-  const sal = path.join(__dirname, arg('--video', 'reel-una-crispeta-BORRADOR.mp4'));
+  const sal = path.join(__dirname, arg('--video', 'reel-una-crispeta.mp4'));
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', lista, '-i', path.join(__dirname, 'sonido', arg('--sonido', 'mezcla.wav')), '-c:v', 'libx264', '-preset', 'slow', '-crf', arg('--crf', '16'), '-maxrate', '20M', '-bufsize', '40M', '-pix_fmt', 'yuv420p', '-profile:v', 'high', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:a', 'aac', '-b:a', '320k', '-ar', '48000', '-t', String(Q.duracion), '-movflags', '+faststart', path.join(tmp, 'final.mp4')], { stdio: 'inherit' }); fs.copyFileSync(path.join(tmp, 'final.mp4'), sal);
   fs.rmSync(tmp, { recursive: true, force: true }); console.log('listo:', sal);
 })();

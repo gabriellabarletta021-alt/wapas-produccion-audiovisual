@@ -24,7 +24,11 @@ Hay un `.mid` de cada una para tocarla con otros instrumentos. En el reel 06 v2 
 | Cumbia cinematográfica del reel 06 v2 (sol mayor, 116 ppm) | Original del proyecto. Muestras FluidR3 GM (licencia MIT). La página final cita «Jingle Bells» (J. Pierpont, 1857), de dominio público, en arreglo propio | `../06-reel-diccionario-navidad/v2/sonido/` (`pistas/musica.wav`, `midi/`) |
 | Parranda de la historia «mantén presionado» (150 ppm, 14 s) | Arreglo original del proyecto, `sonido/historia.py`. Muestras FluidR3 GM (licencia MIT). Los mismos dos villancicos de dominio público del reel 07 | `../07-reel-oraculo-nochebuena/sonido/pistas/historia.wav` |
 | Parranda navideña del reel 07 (mi menor a sol mayor, 126 ppm) | Arreglo original del proyecto. Muestras FluidR3 GM (licencia MIT). Cita «Carol of the Bells» (M. Leontovich, 1916; solo la melodía) y «Deck the Halls» (galesa, s. XVI), de dominio público | `../07-reel-oraculo-nochebuena/sonido/` (`pistas/musica.wav`, `midi/`) |
-| «Una crispeta. Mil universos.», reel 08 (120 ppm, 17 s, sin Navidad) | Original del proyecto. Muestras FluidR3 GM (licencia MIT) | `../08-reel-una-crispeta/sonido/` (`pistas/musica.wav`, `musica.mid`) |
+| «Una crispeta. Mil universos.», reel 08 (120 ppm, 17 s, sin Navidad) | Original del proyecto. Instrumentos reales grabados: VSCO 2 Community Edition, Versilian Studios, CC0 1.0 (uso comercial libre) | `../08-reel-una-crispeta/sonido/` (`componer.py`, `pistas/musica.wav`) |
+
+### Orquesta de instrumentos reales
+
+`orquesta/` tiene 25 instrumentos grabados (marimba, arpa, cuerdas, maderas, metales y percusión) de VSCO 2 CE, CC0, en la selección del paquete `tiny-orchestra` 0.2.0, también CC0. Licencia y créditos en la misma carpeta. Se toca con `orquesta.py`: `o.nota('marimba', segundo, duración, 'G4', fuerza)`. Suena más natural que FluidR3 y conviene usarla en la música nueva.
 
 ## Efectos
 
@@ -32,7 +36,7 @@ Hay un `.mid` de cada una para tocarla con otros instrumentos. En el reel 06 v2 
 |---|---|---|
 | Página, obturador, madera, papel, plástico, lápiz, pops y destellos | SFX Kit by Wyzowl, CC0 1.0 (uso comercial libre) | `../06-reel-diccionario-navidad/v2/sonido/biblioteca/`, con su licencia |
 | Cristal, loza y paso de cámara (reel 07) | Síntesis propia, en `montar.py`. El resto de efectos del reel 07 sale de los dos grupos de esta tabla | `../07-reel-oraculo-nochebuena/sonido/pistas/efectos.wav` (mezclados) |
-| Avión, bandera, ráfaga, oleaje, oveja, hojas, aleteo (reel 08) | Síntesis propia, en `componer.py`. **Provisionales**: falta que alguien los escuche | `../08-reel-una-crispeta/sonido/efectos-solos.wav` (mezclados) |
+| Bandera, ráfaga, oleaje, hojas, aleteo (reel 08) | Síntesis propia, en `componer.py`. La oveja y el avión los toca la orquesta (CC0). **Provisionales**: falta que alguien los escuche | `../08-reel-una-crispeta/sonido/efectos-solos.wav` (mezclados) |
 | Crujido, bolsa, llaves, bisagra | Síntesis propia, en `montar.py`. **Provisionales**: conviene grabarlos | `../06-reel-diccionario-navidad/v2/sonido/pistas/efectos.wav` (mezclados) |
 
 ## Ambientes
