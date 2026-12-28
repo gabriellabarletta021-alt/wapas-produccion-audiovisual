@@ -1,6 +1,6 @@
 # Macondo Snacks · Cerebro maestro de marca
 
-**Versión 3.3 · 24 de diciembre de 2026 · Archivo oficial y única fuente normativa del proyecto**
+**Versión 3.4 · 28 de diciembre de 2026 · Archivo oficial y única fuente normativa del proyecto**
 
 > **La vida entre crispetas.** Territorio creativo interno. No se publica como eslogan.
 >
@@ -379,7 +379,7 @@ El formato se escoge **después** de la idea. Ninguno tiene cuota obligatoria ni
 ## C6 · Producción mientras no haya personas reales
 
 - Trabajar con las fotos reales de los empaques (`web/v2/img/`, `kit-ilustracion/productos/`), ilustración y letras.
-- **Material pedido a la fábrica en Cali**: 5 clips verticales de 5–10 segundos y 10 fotos con luz natural, sin caras ni datos de pedidos. Prioridad: olla, crispetas saliendo, caramelo, textura, empaques en fila, combo armado, caja lista para enviar.
+- **Material pedido a la fábrica en Cali**: 5 clips verticales de 5–10 segundos y 10 fotos con luz natural, sin caras ni datos de pedidos. **Lo primero, porque bloquea el reel 08**: fotos macro de 5 a 10 crispetas Delipop, una por foto (indicaciones en la ficha 08). Después: olla, crispetas saliendo, caramelo, textura, empaques en fila, combo armado, caja lista para enviar.
 - Desde fuera de Cali (Gabriella en Seattle en diciembre de 2026) se puede aprobar, programar publicaciones y manejar historias.
 
 ## C7 · Ritmo y repartos (piloto desde el 18 dic 2026)
@@ -603,6 +603,7 @@ Antes de poner a Delipop en una pieza se decide **qué hace** en ella: protagoni
 - Reels fuera de la columna central (C7).
 - Reel 06 v2 como primera prueba de narrador (D6), identidad sonora (D7) y serie (D8). Publicado. Vistas en la cuadrícula, captura del 24 dic 2026 a las 6:19 p. m.: diccionario 1.618; «Volvimos» 1.188; «¿Te pintas?» 332; combos 234. Son vistas de piezas con distinto tiempo publicadas: todavía no permiten concluir por qué. Sin dato de retención ni alcance.
 - Reel 07, El oráculo de Macondo (D9), con historia «mantén presionado». Producido el 24 dic 2026; sin aprobar ni publicar.
+- Reel 08, Una crispeta. Mil universos. (D10). Previsualización del 28 dic 2026 con foto temporal; sin aprobar ni publicar.
 
 ## D4 · Semillas para desarrollar (sin aprobar)
 
@@ -672,6 +673,17 @@ El plan del 19 dic al 2 ene (Clasificados de Navidad, Querida pandilla, Top 5 de
 
 - **Límites**: no se anuncia como serie ni se numera (A3); un objeto imposible por pieza (A8); se alterna con los demás universos (C3).
 
+## D10 · Una crispeta. Mil universos. (propuesta, 28 dic 2026)
+
+**Clase D.** Concepto de Gabriella. El reel 08 es el piloto. Se decide si sigue después de publicarlo y mirar resultados.
+
+- **Concepto**: la crispeta es siempre la misma foto; lo que cambia es lo que imaginamos a su alrededor.
+- **Qué la distingue**: no tiene pandilla, narrador ni chistes. El producto es el punto de partida de todo (C18) y el protagonista es la imaginación.
+- **Lo que la sostiene**: foto auténtica de Delipop, sin deformar, reconocible desde el primer cuadro; pocas palabras; no se nombra lo que se ve; cierra con «¿Tú qué ves?».
+- **Lo reutilizable**: el sistema acepta otra foto y otros mundos. Cada crispeta tiene su silueta y pide los suyos.
+- **Territorios posibles**: animales, lugares, obras de arte propias, objetos cotidianos, constelaciones y los universos que propongan los comentarios (H2, I46 a I51).
+- **Límites**: no se publica con una crispeta que no sea Delipop; no se anuncia como serie ni se numera (A3).
+
 ---
 
 # PARTE E · Historial de decisiones
@@ -696,11 +708,13 @@ El plan del 19 dic al 2 ene (Clasificados de Navidad, Querida pandilla, Top 5 de
 - **21 dic 2026**: v3.1 consolidada en este repositorio; concepto "El diccionario no oficial de la Navidad colombiana" seleccionado (en desarrollo).
 - **22 dic 2026**: producidos el carrusel del diccionario y dos versiones del reel, sin aprobar ni publicar; v3.2: identidad audiovisual, humor, narrativa, papeles del producto y protocolo de aprendizaje; narrador, firma sonora y serie quedan como propuestas.
 - **24 dic 2026**: Gabriella informa que el reel del diccionario se publicó. v3.3: el trazo y la expresividad de ese reel quedan como límite permanente (A8). Producido el reel 07, «El oráculo de Macondo», sin aprobar ni publicar.
+- **28 dic 2026**: Gabriella propone «Una crispeta. Mil universos.». v3.4: entra como piloto (D10). Previsualización del reel 08 con foto temporal.
 
 ## E2 · Registro de cambios del cerebro
 
 | Fecha | Versión | Decisión anterior | Nueva decisión | Motivo | Secciones | Aprobación | Fuente | Próxima revisión |
 |---|---|---|---|---|---|---|---|---|
+| 28 dic 2026 | 3.4 | Sin una serie donde el producto real fuera el centro de la imagen | **Propuesta**: Una crispeta. Mil universos. (D10), con piloto en previsualización. Se registra que no existe foto macro de Delipop. Ninguna regla permanente cambia | Explorar imaginación sin personajes ni humor | C6, D3, D10, E1, G1, H2, H5, H6, H7 | Concepto de Gabriella; piezas pendientes de aprobar | Mensaje del 28 dic y ficha 08 | Al publicar el reel 08 |
 | 24 dic 2026 | 3.3 | El estilo se describía sin un límite de estilización; la continuidad entre piezas no estaba definida | **Permanente**: el trazo y la expresividad del reel del diccionario son la referencia y el máximo hasta nueva decisión (A7, A8). **Principios**: continuidad sin repetición (C17). **Propuestas**: El oráculo de Macondo y los objetos mágicos (D9). Registro del diccionario como publicado | Evitar que los personajes se vuelvan más caricatura pieza a pieza, y que las piezas repitan estructura | A7, A8, C17, D1, D3, D9, E1, G1, H1, H2, H5–H7, I1 | Decisión explícita de Gabriella (24 dic). D9, sin aprobar | Encargo del 24 dic y producción del reel 07 | Al publicar el reel 07 |
 | 22 dic 2026 | 3.2 | Sin apartado audiovisual; la pandilla se describía por apariencia y personalidad; los aprendizajes se anotaban sin clasificar | A9 identidad audiovisual en cinco dimensiones; capacidades y microexpresiones de la pandilla (A7); siete preguntas para video (C13); humor (C16), narrativa (C17) y papeles del producto (C18); protocolo de aprendizaje y clases A–G (sección 0, I4); fichas de producción (H7). **Como propuestas, no decisiones**: narrador (D6), identidad sonora (D7), serie (D8) y veinte ediciones (H2). Se conserva todo lo anterior | Que cada producción haga más completo el cerebro y no se repitan errores | 0, A6, A7, A9, C4, C10, C11, C13, C14, C16–C18, D1, D3, D6–D8, E1, G1, H2, H4–H7, I1–I4 | Encargo explícito de Gabriella (22 dic). Lo registrado como propuesta sigue sin aprobar | Mensajes de Gabriella del 22 dic y producción del reel 06 | Al publicar el reel o ~18 ene 2027 |
 | 21 dic 2026 | 3.1 | Cerebro v2 en `cerebro-deliwapaa.md` (raíz), con costos internos en un repositorio público; tres copias editadas en paralelo (repo, Proyecto, Claude Docs) | Un solo maestro en `docs/marca/CEREBRO_MACONDO_SNACKS.md`, organizado en partes A–I; economía interna en anexo privado; `cerebro-deliwapaa.md` borrado (queda en el historial); la propuesta de presentación nunca publicada pasa a `contenido/macondo/_archivo/`; CLAUDE.md y README apuntan al maestro | Encargo de actualización integral de Gabriella; regla de la v3.0 para repositorios públicos | Todas | Encargo explícito de Gabriella (21 dic). Fusionado a `main` el 21 dic (PR #1) | CEREBRO_MACONDO_SNACKS.md v3.0 (Drive) + repositorio + instrucciones del 18–21 dic | Revisión mensual, ~18 ene 2027 (fin del primer mes del piloto) |
@@ -758,6 +772,9 @@ Chips de papa premium en bolsas de 100 g, cinco sabores: Sal de los Andes y BBQ 
 | Ventas | Costo real del domicilio en Cali, flete nacional vigente, zonas | Verificar antes de cotizar |
 | Equipo creativo | Material de fábrica (5 clips y 10 fotos sin caras) | Trabajar con activos aprobados |
 | Dirección | Presupuesto y costo aceptable por pedido para pauta | Sin inversión |
+| Gabriella o producción | Foto macro de crispetas Delipop para el reel 08 (indicaciones en su ficha) | El reel 08 no se publica |
+| Gabriella | Aprobar o corregir las composiciones, la música y la portada del reel 08 | No publicar |
+| Gabriella | Autor y licencia de las tres fotos sueltas de crispetas del carrusel 02 («Volvimos»), y si son Delipop | No reutilizarlas en piezas nuevas |
 | Gabriella | Aprobar o corregir el reel 07, su portada y la historia | No publicar |
 | Gabriella | Que las voces de los reels 06 y 07 salieron de un plan de pago de ElevenLabs, que da la licencia comercial | Confirmar antes de publicar el 07 |
 | Gabriella | Enlace, fecha, portada usada y cifras del reel del diccionario; si el carrusel 05 se publica | Sin cifras; no calcular resultados |
@@ -820,6 +837,12 @@ Las tres primeras se hicieron antes de la estrategia editorial v3.0. Son anteced
 | I43 | El oráculo de los partidos de fútbol | Aficionado | Colombia cotidiana × comedia | Propuesta (D9). Sin escudos, marcas, jugadores ni marcadores inventados |
 | I44 | El oráculo de los antojos | Explorador gastronómico | Colombia cotidiana × comedia | Propuesta (D9) |
 | I45 | El oráculo de los cumpleaños | Anfitrión | Colombia cotidiana × comedia | Propuesta (D9) |
+| I46 | Una crispeta. Mil universos. | Por definir | Pequeños placeres | Piloto: previsualización del reel 08 |
+| I47 | Una crispeta, mil animales | Por definir | Pequeños placeres | Propuesta (D10) |
+| I48 | Una crispeta, mil lugares | Por definir | Pequeños placeres | Propuesta (D10). Lugares colombianos reconocibles, sin inventar datos |
+| I49 | Una crispeta, mil obras de arte | Por definir | Pequeños placeres | Propuesta (D10). Solo composiciones propias o de dominio público |
+| I50 | Una crispeta, mil cosas de la casa | Por definir | Pequeños placeres | Propuesta (D10) |
+| I51 | Lo que ustedes vieron: universos de los comentarios | Por definir | Pequeños placeres | Propuesta (D10). Solo con comentarios reales y permiso para citarlos |
 
 **Campos**: ID / observación / público / universo / ángulos / evidencia pendiente / próxima oportunidad / estado.
 
@@ -846,6 +869,8 @@ Sin entradas todavía. Aquí van también las frases que la comunidad aporte par
 | Transformar un objeto en el siguiente sostiene la retención mejor que las entradas separadas | Reel 07 frente al 06 v2 | 7 días | Retención y finalización | Sin publicar | Tener en cuenta que también cambia la duración |
 | «Mantén presionado» invita a participar más que una historia quieta | Historia del reel 07 | 24 h | Respuestas y compartidos ÷ alcance | Sin publicar | Compararla con otra historia de la misma semana |
 | Un villancico conocido en ritmo de parranda retiene más que una cumbia original | Reel 07 frente al 06 v2 | 7 días | Retención en los primeros 3 s | Sin publicar | Cambian más cosas entre las dos piezas: tomarlo como indicio |
+| Una pregunta abierta sobre una imagen trae más comentarios que una pregunta sobre la familia | Reel 08 frente al 06 v2 | 7 días | Comentarios ÷ alcance | Sin publicar | Llevar las respuestas a H4 y a I51 |
+| Una foto real que no cambia, con mundos dibujados que sí, sostiene la retención sin personajes ni voz | Reel 08 frente al 07 | 7 días | Retención y finalización | Sin publicar | También cambian duración y tema: tomarlo como indicio |
 
 **Aprendizajes de producción** (observados al trabajar; no dicen nada del desempeño con el público)
 
@@ -868,6 +893,10 @@ Sin entradas todavía. Aquí van también las frases que la comunidad aporte par
 | 24 dic 2026 | La firma sonora necesita silencio alrededor para reconocerse (sigue siendo propuesta, D7) | B | D7, ficha 07 |
 | 24 dic 2026 | Revisar que la comida y los objetos no formen caras por accidente (pasó con los buñuelos) | B | Ficha 07 |
 | 24 dic 2026 | Si una mano o una mirada cuenta el chiste, tiene que notarse en miniatura | B | Ficha 07 |
+| 28 dic 2026 | Para integrar una foto en una ilustración, algo dibujado tiene que pasar por delante de ella y algo por detrás | B | Ficha 08 |
+| 28 dic 2026 | Calcular espuma y máscaras desde el contorno real de la foto: se acomodan solas al cambiarla | B | `08-…/crispeta.js` |
+| 28 dic 2026 | Registrar autor, licencia y producto de cada foto al guardarla. No hay ninguna macro de Delipop, y las tres fotos sueltas de crispetas del carrusel 02 no tienen origen anotado | B | C6, G1 |
+| 28 dic 2026 | La música puede contar el concepto: una melodía que no cambia y armonías que sí | B | Ficha 08 |
 
 ## H6 · Recursos gráficos y archivos originales
 
@@ -886,6 +915,7 @@ Sin entradas todavía. Aquí van también las frases que la comunidad aporte par
 | Montador sonoro: mide voces, calcula tiempos, compone, mezcla y separa pistas | `contenido/macondo/06-reel-diccionario-navidad/v2/sonido/montar.py` |
 | Objetos del oráculo: bola, turbante, regalo, comida de Navidad, lupa, corazón, reloj de crispetas. En PNG y editables | `contenido/macondo/07-reel-oraculo-nochebuena/recursos/`, `contenido/macondo/kit-ilustracion/objetos-oraculo.js` |
 | Escenario limpio del oráculo e historia «mantén presionado» | `contenido/macondo/07-reel-oraculo-nochebuena/recursos/` y `historia/` |
+| Universos dibujados alrededor de una foto: 26 ilustraciones sueltas, siete transiciones y foto reemplazable desde un solo archivo | `contenido/macondo/08-reel-una-crispeta/` (`LEEME.md`, `ilustraciones/`, `mundos/`, `foto.json`) |
 | Portadas de destacadas | `contenido/macondo/perfil/destacadas/` |
 | Presentación inicial y pruebas tipográficas (archivo, no publicada) | `contenido/macondo/_archivo/01-presentacion/` |
 | Brief de la web | `web/brief.md` |
@@ -898,6 +928,7 @@ Sin entradas todavía. Aquí van también las frases que la comunidad aporte par
 |---|---|---|---|---|
 | El diccionario no oficial de la Navidad colombiana (carrusel 05 y reel 06, v1 y v2) | [`06-reel-diccionario-navidad/FICHA.md`](../../contenido/macondo/06-reel-diccionario-navidad/FICHA.md) | Reel v2: publicado por Gabriella. Carrusel: pendiente | Reel v2: publicado (P04). Carrusel: no consta | Sin cifras |
 | El oráculo de Macondo, edición Nochebuena (reel 07 e historia) | [`07-reel-oraculo-nochebuena/FICHA.md`](../../contenido/macondo/07-reel-oraculo-nochebuena/FICHA.md) | Pendiente | Sin publicar | Sin dato |
+| Una crispeta. Mil universos. (reel 08) | [`08-reel-una-crispeta/FICHA.md`](../../contenido/macondo/08-reel-una-crispeta/FICHA.md) | Previsualización por aprobar; falta la foto real | Sin publicar | Sin dato |
 
 ---
 

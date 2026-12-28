@@ -1,0 +1,23 @@
+{
+ "temporal": true,
+ "origen": "Foto suelta que ya estaba en el repositorio (carrusel 02). No hay registro de quién la tomó ni de que sea Delipop: solo sirve para previsualizar.",
+ "archivo": "../02-carrusel-volvimos/assets/fotos/originales/crispetas-flotando.jpg",
+ "recorte": {
+  "zona": [
+   510,
+   175,
+   350,
+   360
+  ],
+  "ampliar": 1.85,
+  "gama": 0.8,
+  "menos_amarillo": 0.5,
+  "nitidez": 0.35
+ },
+ "ancho": 610,
+ "centro": [
+  540,
+  900
+ ],
+ "giro": 0
+}
