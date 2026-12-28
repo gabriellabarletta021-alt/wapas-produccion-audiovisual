@@ -6,7 +6,7 @@ Reel 08. Índice en el [cerebro maestro](../../../docs/marca/CEREBRO_MACONDO_SNA
 |---|---|
 | **Producción** | Versión 2: foto entregada por Gabriella y música nueva con instrumentos reales grabados. 17 s |
 | **Por confirmar** | Que la crispeta de la foto es Delipop y que se puede usar |
-| **Aprobación** | Pendiente de Gabriella: composiciones, música y portada |
+| **Aprobación** | Video y música aprobados por Gabriella el 28 dic 2026. Falta elegir la portada: turquesa (recomendada) o guayaba |
 | **Publicación** | No publicado |
 | **Resultados** | Sin dato |
 
@@ -62,7 +62,7 @@ La misma idea de la foto: una melodía de seis notas que no cambia, y siete armo
 - Confirmar la foto.
 - Nadie del equipo de producción ha escuchado la mezcla: está medida (−14 LUFS, melodía por encima del acompañamiento), no oída.
 - Bandera, ráfaga y oleaje siguen siendo síntesis.
-- Probar la portada en una captura actual del perfil.
+- Portada probada en la captura del perfil del 28 dic (`perfil-simulado.png`). El turquesa no repite el morado de al lado ni el crema de abajo, y retoma los rayos, el titular grande y la palabra manuscrita de las vecinas.
 
 ## Cierre: las diez preguntas de I4
 

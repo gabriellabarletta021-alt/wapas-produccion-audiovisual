@@ -602,8 +602,8 @@ Antes de poner a Delipop en una pieza se decide **qué hace** en ella: protagoni
 - Repartos de función, vigencia y experimentación (C7).
 - Reels fuera de la columna central (C7).
 - Reel 06 v2 como primera prueba de narrador (D6), identidad sonora (D7) y serie (D8). Publicado. Vistas en la cuadrícula, captura del 24 dic 2026 a las 6:19 p. m.: diccionario 1.618; «Volvimos» 1.188; «¿Te pintas?» 332; combos 234. Son vistas de piezas con distinto tiempo publicadas: todavía no permiten concluir por qué. Sin dato de retención ni alcance.
-- Reel 07, El oráculo de Macondo (D9), con historia «mantén presionado». Producido el 24 dic 2026; sin aprobar ni publicar.
-- Reel 08, Una crispeta. Mil universos. (D10). Versión 2 del 28 dic 2026, con foto entregada por Gabriella; sin aprobar ni publicar.
+- Reel 07, El oráculo de Macondo (D9), con historia «mantén presionado». Publicado entre el 24 y el 28 dic 2026 (captura del perfil).
+- Reel 08, Una crispeta. Mil universos. (D10). Versión 2 del 28 dic 2026, con foto entregada por Gabriella. Video y música aprobados el 28 dic; falta elegir portada y confirmar la foto. Sin publicar.
 
 ## D4 · Semillas para desarrollar (sin aprobar)
 
@@ -708,7 +708,7 @@ El plan del 19 dic al 2 ene (Clasificados de Navidad, Querida pandilla, Top 5 de
 - **21 dic 2026**: v3.1 consolidada en este repositorio; concepto "El diccionario no oficial de la Navidad colombiana" seleccionado (en desarrollo).
 - **22 dic 2026**: producidos el carrusel del diccionario y dos versiones del reel, sin aprobar ni publicar; v3.2: identidad audiovisual, humor, narrativa, papeles del producto y protocolo de aprendizaje; narrador, firma sonora y serie quedan como propuestas.
 - **24 dic 2026**: Gabriella informa que el reel del diccionario se publicó. v3.3: el trazo y la expresividad de ese reel quedan como límite permanente (A8). Producido el reel 07, «El oráculo de Macondo», sin aprobar ni publicar.
-- **28 dic 2026**: Gabriella propone «Una crispeta. Mil universos.». v3.4: entra como piloto (D10). Reel 08 previsualizado y rehecho el mismo día con la foto que entregó Gabriella y música con instrumentos reales.
+- **28 dic 2026**: Gabriella propone «Una crispeta. Mil universos.». v3.4: entra como piloto (D10). Reel 08 previsualizado y rehecho el mismo día con la foto que entregó Gabriella y música con instrumentos reales. En la captura del perfil de ese día ya aparece publicado el reel 07, y la biografía dice «Y las papas Wapas vuelven pronto»: lo escribió Gabriella; la regla de no ofrecer Wapas (A6) no cambia mientras no lo decida.
 
 ## E2 · Registro de cambios del cerebro
 
@@ -773,11 +773,11 @@ Chips de papa premium en bolsas de 100 g, cinco sabores: Sal de los Andes y BBQ 
 | Equipo creativo | Material de fábrica (5 clips y 10 fotos sin caras) | Trabajar con activos aprobados |
 | Dirección | Presupuesto y costo aceptable por pedido para pauta | Sin inversión |
 | Gabriella | Que la crispeta de `08-reel-una-crispeta/foto/crispeta.png` es Delipop y que tenemos derecho a usar la foto | El reel 08 no se publica |
-| Gabriella | Aprobar o corregir las composiciones, la música y la portada del reel 08 | No publicar |
+| Gabriella | Elegir la portada del reel 08: turquesa (recomendada) o guayaba | Usar la turquesa solo con su visto bueno |
 | Gabriella | Autor y licencia de las tres fotos sueltas de crispetas del carrusel 02 («Volvimos»), y si son Delipop | No reutilizarlas en piezas nuevas |
-| Gabriella | Aprobar o corregir el reel 07, su portada y la historia | No publicar |
+| Gabriella | Enlace y fecha del reel 07, y si se publicó la historia | Sin esos datos, no calcular resultados |
 | Gabriella | Que las voces de los reels 06 y 07 salieron de un plan de pago de ElevenLabs, que da la licencia comercial | Confirmar antes de publicar el 07 |
-| Gabriella | Enlace, fecha, portada usada y cifras del reel del diccionario; si el carrusel 05 se publica | Sin cifras; no calcular resultados |
+| Gabriella | Enlace, fecha y cifras a 7 días del reel del diccionario; si el carrusel 05 se publica | Sin cifras; no calcular resultados |
 | Gabriella | Narrador (D6), firma sonora (D7) y serie (D8): ¿pasan de propuesta a decisión? | Se usan solo como prueba |
 
 ## G2 · Contradicciones detectadas sin resolver
@@ -794,10 +794,11 @@ Chips de papa premium en bolsas de 100 g, cinco sabores: Sal de los Andes y BBQ 
 
 | ID | Fecha | Pieza | Formato | Color dominante | Sabor / personaje | Objetivo | Archivos | Estado y resultados |
 |---|---|---|---|---|---|---|---|---|
-| P01 | Dic 2026 (fecha real por confirmar; planeado para el 1 dic) | «Volvimos. Y no venimos solos.» Cali de noche con lluvia de crispetas, realismo mágico | Carrusel ilustrado de 6 láminas | Morado | Dulces & Saladas | Lanzamiento y transición | `contenido/macondo/02-carrusel-volvimos/final/` (láminas y `descripcion.txt`), fuente en `version-b/` | Publicado (reportado). Poco alcance según el equipo, sin cifras. 1.186 visualizaciones al 22 dic 2026 (captura del perfil; con distinta antigüedad, no son comparables) |
-| P02 | Dic 2026 (fecha real por confirmar) | «¿Te pintas? La del parche». Debut de Queso cheddar en el mar de cheddar | Reel ilustrado | Naranja | Queso cheddar · la del parche | Presentación del sabor | `contenido/macondo/03-reel-queso-cheddar/` (`reel-v2-te-pintas*.mp4`, `descripcion-v3.txt`) | Publicado (reportado). Poco alcance según el equipo, sin cifras. 325 visualizaciones al 22 dic 2026 (captura del perfil; con distinta antigüedad, no son comparables) |
-| P03 | Dic 2026 (fecha real por confirmar) | «¿Qué combo eres esta Navidad?» | Carrusel de 6 láminas | Crema | Varios (sin Queso cheddar) | Identificación y conversión | `contenido/macondo/04-carrusel-que-combo-eres/final/` y `descripcion.txt` | Publicado (reportado). Sin resultados documentados; no inferir que funcionó mejor. 146 visualizaciones al 22 dic 2026 (captura del perfil; con distinta antigüedad, no son comparables) |
-| P04 | Entre el 22 y el 24 dic 2026 (fecha exacta por confirmar) | «El diccionario no oficial de la Navidad colombiana» | Reel ilustrado con voces, 51,7 s | Azul medianoche; portada amarilla o azul, por confirmar | Dulces & Saladas · la de gorra morada | Identificación y envíos | `contenido/macondo/06-reel-diccionario-navidad/` (`v2/`, `FICHA.md`) | Publicado (reportado por Gabriella el 24 dic, con «una respuesta favorable»). Sin enlace ni cifras |
+| P01 | Dic 2026 (fecha real por confirmar; planeado para el 1 dic) | «Volvimos. Y no venimos solos.» Cali de noche con lluvia de crispetas, realismo mágico | Carrusel ilustrado de 6 láminas | Morado | Dulces & Saladas | Lanzamiento y transición | `contenido/macondo/02-carrusel-volvimos/final/` (láminas y `descripcion.txt`), fuente en `version-b/` | Publicado (reportado). Poco alcance según el equipo, sin cifras. 1.186 visualizaciones al 22 dic 2026 (captura del perfil; con distinta antigüedad, no son comparables) 1.188 visualizaciones al 28 dic 2026 (captura del perfil). |
+| P02 | Dic 2026 (fecha real por confirmar) | «¿Te pintas? La del parche». Debut de Queso cheddar en el mar de cheddar | Reel ilustrado | Naranja | Queso cheddar · la del parche | Presentación del sabor | `contenido/macondo/03-reel-queso-cheddar/` (`reel-v2-te-pintas*.mp4`, `descripcion-v3.txt`) | Publicado (reportado). Poco alcance según el equipo, sin cifras. 325 visualizaciones al 22 dic 2026 (captura del perfil; con distinta antigüedad, no son comparables) 332 visualizaciones al 28 dic 2026 (captura del perfil). |
+| P03 | Dic 2026 (fecha real por confirmar) | «¿Qué combo eres esta Navidad?» | Carrusel de 6 láminas | Crema | Varios (sin Queso cheddar) | Identificación y conversión | `contenido/macondo/04-carrusel-que-combo-eres/final/` y `descripcion.txt` | Publicado (reportado). Sin resultados documentados; no inferir que funcionó mejor. 146 visualizaciones al 22 dic 2026 (captura del perfil; con distinta antigüedad, no son comparables) 235 visualizaciones al 28 dic 2026 (captura del perfil). |
+| P04 | Entre el 22 y el 24 dic 2026 (fecha exacta por confirmar) | «El diccionario no oficial de la Navidad colombiana» | Reel ilustrado con voces, 51,7 s | Azul medianoche; portada azul | Dulces & Saladas · la de gorra morada | Identificación y envíos | `contenido/macondo/06-reel-diccionario-navidad/` (`v2/`, `FICHA.md`) | Publicado (reportado por Gabriella el 24 dic, con «una respuesta favorable»). Sin enlace 1.624 visualizaciones al 28 dic 2026 (captura del perfil). |
+| P05 | Entre el 24 y el 28 dic 2026 (fecha exacta por confirmar) | «El oráculo de Nochebuena» | Reel ilustrado con voces | Morado; portada morada con rayos | Dulces & Saladas · la de gorra morada | Identificación | `contenido/macondo/07-reel-oraculo-nochebuena/` | Publicado (se ve en la captura del perfil del 28 dic). 386 visualizaciones al 28 dic 2026 (captura del perfil). Sin enlace. Las piezas tienen distinta antigüedad: no son comparables |
 
 Las tres primeras se hicieron antes de la estrategia editorial v3.0. Son antecedentes visuales, no plantillas. **Campos para nuevas entradas**: ID / fecha / enlace / versión final / sabor / formato / personaje / nivel de Delipop / objetivo / resultado a 7 días / continuación.
 
@@ -827,7 +828,7 @@ Las tres primeras se hicieron antes de la estrategia editorial v3.0. Son anteced
 | I33 | El diccionario de los que están a dieta | Por definir | Colombia cotidiana × comedia | Propuesta (D8). Delicada: sin burla del cuerpo, sin mensajes de salud o culpa (A6, C16) |
 | I34 | El diccionario de los domingos | Amante de quedarse en casa | Colombia cotidiana × comedia | Propuesta (D8) |
 | I35 | El diccionario de diciembre | Anfitrión, comprador familiar | Colombia cotidiana × comedia | Propuesta (D8). Se cruza con el piloto: buscar otro ángulo |
-| I36 | El oráculo de Nochebuena | Anfitrión, comprador familiar | Colombia cotidiana × comedia | Producida, sin aprobar ni publicar (reel 07) |
+| I36 | El oráculo de Nochebuena | Anfitrión, comprador familiar | Colombia cotidiana × comedia | Publicada (reel 07, P05) |
 | I37 | El oráculo de Año Nuevo | Anfitrión, comprador familiar | Colombia cotidiana × comedia | Propuesta (D9) |
 | I38 | El oráculo de San Valentín | Detallista | Colombia cotidiana × comedia | Propuesta (D9) |
 | I39 | El oráculo de la Feria de Cali | Por definir | Colombia cotidiana × comedia | Propuesta (D9). Verificar expresiones con gente de Cali |
@@ -837,7 +838,7 @@ Las tres primeras se hicieron antes de la estrategia editorial v3.0. Son anteced
 | I43 | El oráculo de los partidos de fútbol | Aficionado | Colombia cotidiana × comedia | Propuesta (D9). Sin escudos, marcas, jugadores ni marcadores inventados |
 | I44 | El oráculo de los antojos | Explorador gastronómico | Colombia cotidiana × comedia | Propuesta (D9) |
 | I45 | El oráculo de los cumpleaños | Anfitrión | Colombia cotidiana × comedia | Propuesta (D9) |
-| I46 | Una crispeta. Mil universos. | Por definir | Pequeños placeres | Piloto: reel 08, por aprobar |
+| I46 | Una crispeta. Mil universos. | Por definir | Pequeños placeres | Piloto: reel 08, video aprobado, sin publicar |
 | I47 | Una crispeta, mil animales | Por definir | Pequeños placeres | Propuesta (D10) |
 | I48 | Una crispeta, mil lugares | Por definir | Pequeños placeres | Propuesta (D10). Lugares colombianos reconocibles, sin inventar datos |
 | I49 | Una crispeta, mil obras de arte | Por definir | Pequeños placeres | Propuesta (D10). Solo composiciones propias o de dominio público |
@@ -929,8 +930,8 @@ Sin entradas todavía. Aquí van también las frases que la comunidad aporte par
 | Pieza | Ficha | Estado de aprobación | Estado de publicación | Resultados |
 |---|---|---|---|---|
 | El diccionario no oficial de la Navidad colombiana (carrusel 05 y reel 06, v1 y v2) | [`06-reel-diccionario-navidad/FICHA.md`](../../contenido/macondo/06-reel-diccionario-navidad/FICHA.md) | Reel v2: publicado por Gabriella. Carrusel: pendiente | Reel v2: publicado (P04). Carrusel: no consta | Sin cifras |
-| El oráculo de Macondo, edición Nochebuena (reel 07 e historia) | [`07-reel-oraculo-nochebuena/FICHA.md`](../../contenido/macondo/07-reel-oraculo-nochebuena/FICHA.md) | Pendiente | Sin publicar | Sin dato |
-| Una crispeta. Mil universos. (reel 08) | [`08-reel-una-crispeta/FICHA.md`](../../contenido/macondo/08-reel-una-crispeta/FICHA.md) | Versión 2 por aprobar; confirmar la foto | Sin publicar | Sin dato |
+| El oráculo de Macondo, edición Nochebuena (reel 07 e historia) | [`07-reel-oraculo-nochebuena/FICHA.md`](../../contenido/macondo/07-reel-oraculo-nochebuena/FICHA.md) | Publicado | P05 | 386 visualizaciones al 28 dic 2026 |
+| Una crispeta. Mil universos. (reel 08) | [`08-reel-una-crispeta/FICHA.md`](../../contenido/macondo/08-reel-una-crispeta/FICHA.md) | Versión 2 aprobada; falta elegir portada y confirmar la foto | Sin publicar | Sin dato |
 
 ---
 

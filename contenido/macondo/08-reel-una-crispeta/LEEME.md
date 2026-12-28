@@ -1,12 +1,14 @@
 # Reel 08 · Una crispeta. Mil universos.
 
-**Versión 2, por aprobar.** Antes de publicar, Gabriella confirma que la crispeta de la foto es Delipop. Decisiones y aprendizajes: [`FICHA.md`](FICHA.md).
+**Versión 2, aprobada; sin publicar.** Antes de publicar, Gabriella confirma que la crispeta de la foto es Delipop. Decisiones y aprendizajes: [`FICHA.md`](FICHA.md).
 
 | Archivo | Qué es |
 |---|---|
 | `tablero.jpg` | Las ocho composiciones, para revisar |
 | `composiciones/` | Las ocho en 1080 × 1920 |
-| `portada.png` | Portada propuesta: palmera, bandera y anillo a la vez |
+| `portada-feed-turquesa.png` | **Portada recomendada para el perfil.** `portada-feed-guayaba.png` es la alternativa y `perfil-simulado.png` la muestra junto a las publicadas |
+| `portada.png` | Primera portada propuesta, en crema |
+| `descripcion.txt` | Descripción y hashtags para pegar |
 | `historia/crispeta-limpia.png` | La crispeta sola, para una historia con caja de preguntas o para dibujar encima |
 | `ilustraciones/` | Cada dibujo suelto, con fondo transparente |
 | `foto/crispeta.png` | La crispeta recortada. La original (`IMG_2513`) no está en el repositorio, que es público, hasta confirmar sus derechos: para recortar de nuevo se guarda como `foto/original.png` |

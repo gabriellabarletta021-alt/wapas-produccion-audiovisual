@@ -49,5 +49,20 @@ async function portada(limpia) {
     papelear(y, .8); c.drawImage(D1, 0, 0); pon(c, OBJ.p[0], {}); pon(c, OBJ.p[1], {}); }
   CY = cy; marca(c);
 }
+/* portada para el perfil: el lenguaje de las vecinas (rayos, titular grande y palabra manuscrita) en un color que ninguna tiene al lado. Cabe en el recorte 3:4 */
+async function portadaFeed(color) {
+  T = 5.4; const c = cx0, x = limpiar(A1), y = limpiar(D1), cy = CY, R = [PLA.rx, PLA.ry], p = { k: 1.2, giro: -4 }, [f1, f2, som] = { turquesa: ['#1F9C98', '#38B3AB', '#0B5C62'], guayaba: ['#E88794', '#F2A5AC', '#8C3A55'] }[color]; CY = 1140; PLA.rx = 482; PLA.ry = 122;
+  x.fillStyle = f1; x.fillRect(0, 0, W, H); x.fillStyle = f2; for (let i = 0; i < 16; i++) { const a = i * Math.PI / 8 + .1; x.beginPath(); x.moveTo(CX, CY); x.lineTo(CX + Math.cos(a) * 2200, CY + Math.sin(a) * 2200); x.lineTo(CX + Math.cos(a + Math.PI / 16) * 2200, CY + Math.sin(a + Math.PI / 16) * 2200); x.fill(); }
+  const g = x.createRadialGradient(CX, CY, 120, CX, CY, 760); g.addColorStop(0, 'rgba(255,244,214,.42)'); g.addColorStop(1, 'rgba(255,244,214,0)'); x.fillStyle = g; x.fillRect(0, 0, W, H);
+  const s = nuevo(), z = s.getContext('2d'); posar(z, p); z.globalCompositeOperation = 'source-in'; z.fillStyle = som; z.fillRect(0, 0, W, H); x.save(); x.filter = 'blur(34px)'; x.globalAlpha = .5; x.drawImage(s, -26, 58); x.restore();
+  M('planeta').anillo(x, 13, 0, 1); papelear(x); c.globalAlpha = 1; c.globalCompositeOperation = 'source-over'; c.drawImage(A1, 0, 0); fotografiar(c, p, [{ modo: 'soft-light', color: '#FFF1DC', a: .15 }]);
+  M('planeta').anillo(y, 13, 1, 1);
+  const F = ancla(.555, .03, p), A0 = ancla(.555, .03, { dy: -10 }); y.save(); y.beginPath(); y.rect(0, 0, W, F[1] + 14); y.clip(); y.translate(F[0] - A0[0], F[1] - A0[1]); M('montana').asta(y, 5.4); y.restore();
+  const [q, r] = ancla(.12, .13, p), P = ISL.palma[1], k = .86; pon(y, P[0], { piv: [0, 0], x: q, y: r, k }); pon(y, P[1], { piv: [0, 0], x: q + P[2] * k, y: r - 150 * k, k }); pon(y, ISL.mata, { piv: [0, 0], x: q + 3, y: r + 6, k: .72 });
+  M('flor').mariposa(y, 930, 830, 1.05, 24, .3);
+  pluma(y, curva([[-30, 1530], [90, 1590], [250, 1570], [345, 1500]], 40), 15, '#FFF8EA', 1, .8); pon(y, NUB.avion, { piv: [0, 0], x: 388, y: 1478, k: 1.05, giro: -24 });
+  [[900, 1700, 1.25, 0], [160, 1790, 1.5, 1], [560, 1850, 1.7, 0]].forEach(([a, b, e, i]) => pon(y, NUB.nube[i], { piv: [0, 0], x: a, y: b, k: e }));
+  papelear(y, .8); c.drawImage(D1, 0, 0); OBJ.feed[color].forEach(l => pon(c, l, {})); CY = cy; [PLA.rx, PLA.ry] = R; marca(c);
+}
 const marca = c => { if (!FOTO.temporal) return; c.save(); c.font = "600 26px 'DM Sans'"; c.textAlign = 'center'; const s = 'PREVISUALIZACIÓN · FOTO TEMPORAL, NO ES DELIPOP', w = c.measureText(s).width + 44; c.fillStyle = 'rgba(42,30,68,.86)'; c.beginPath(); c.roundRect(540 - w / 2, 1806, w, 48, 24); c.fill(); c.fillStyle = '#FFF4E2'; c.fillText(s, 540, 1839); c.restore(); };
 (async () => { Q = await leerJson('tiempos.json'); await document.fonts.ready; await cargarFuentes(); hacerPapel(); await cargarCrispeta(); for (const m of MUNDOS) await m.preparar(); window.dibujar = dibujar; const q = new URLSearchParams(location.search); await dibujar(+q.get('t') || 0); document.documentElement.dataset.listo = '1'; })();
