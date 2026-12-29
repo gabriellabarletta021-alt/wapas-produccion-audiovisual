@@ -25,6 +25,7 @@ Hay un `.mid` de cada una para tocarla con otros instrumentos. En el reel 06 v2 
 | Parranda de la historia «mantén presionado» (150 ppm, 14 s) | Arreglo original del proyecto, `sonido/historia.py`. Muestras FluidR3 GM (licencia MIT). Los mismos dos villancicos de dominio público del reel 07 | `../07-reel-oraculo-nochebuena/sonido/pistas/historia.wav` |
 | Parranda navideña del reel 07 (mi menor a sol mayor, 126 ppm) | Arreglo original del proyecto. Muestras FluidR3 GM (licencia MIT). Cita «Carol of the Bells» (M. Leontovich, 1916; solo la melodía) y «Deck the Halls» (galesa, s. XVI), de dominio público | `../07-reel-oraculo-nochebuena/sonido/` (`pistas/musica.wav`, `midi/`) |
 | «Una crispeta. Mil universos.», reel 08 (120 ppm, 17 s, sin Navidad) | Original del proyecto. Instrumentos reales grabados: VSCO 2 Community Edition, Versilian Studios, CC0 1.0 (uso comercial libre) | `../08-reel-una-crispeta/sonido/` (`componer.py`, `pistas/musica.wav`) |
+| Historias del antojo, pieza 09 (120 ppm, 6 y 7 s) | Original del proyecto, con la melodía del reel 08. Instrumentos VSCO 2 CE, CC0 | `../09-historias-antojo/sonido/componer.py` |
 
 ### Orquesta de instrumentos reales
 

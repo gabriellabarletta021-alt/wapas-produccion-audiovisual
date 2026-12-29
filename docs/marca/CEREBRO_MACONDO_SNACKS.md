@@ -604,6 +604,7 @@ Antes de poner a Delipop en una pieza se decide **qué hace** en ella: protagoni
 - Reel 06 v2 como primera prueba de narrador (D6), identidad sonora (D7) y serie (D8). Publicado. Vistas en la cuadrícula, captura del 24 dic 2026 a las 6:19 p. m.: diccionario 1.618; «Volvimos» 1.188; «¿Te pintas?» 332; combos 234. Son vistas de piezas con distinto tiempo publicadas: todavía no permiten concluir por qué. Sin dato de retención ni alcance.
 - Reel 07, El oráculo de Macondo (D9), con historia «mantén presionado». Publicado entre el 24 y el 28 dic 2026 (captura del perfil).
 - Reel 08, Una crispeta. Mil universos. (D10). Versión 2 del 28 dic 2026, con foto entregada por Gabriella. Video y música aprobados el 28 dic; falta elegir portada y confirmar la foto. Sin publicar.
+- Pieza 09, dos historias animadas que continúan el reel 08 hacia la compra: el antojo (encuesta) y el sabor (enlace). Producidas el 29 dic 2026; sin aprobar ni publicar. Van al día siguiente del reel.
 
 ## D4 · Semillas para desarrollar (sin aprobar)
 
@@ -709,6 +710,7 @@ El plan del 19 dic al 2 ene (Clasificados de Navidad, Querida pandilla, Top 5 de
 - **22 dic 2026**: producidos el carrusel del diccionario y dos versiones del reel, sin aprobar ni publicar; v3.2: identidad audiovisual, humor, narrativa, papeles del producto y protocolo de aprendizaje; narrador, firma sonora y serie quedan como propuestas.
 - **24 dic 2026**: Gabriella informa que el reel del diccionario se publicó. v3.3: el trazo y la expresividad de ese reel quedan como límite permanente (A8). Producido el reel 07, «El oráculo de Macondo», sin aprobar ni publicar.
 - **28 dic 2026**: Gabriella propone «Una crispeta. Mil universos.». v3.4: entra como piloto (D10). Reel 08 previsualizado y rehecho el mismo día con la foto que entregó Gabriella y música con instrumentos reales. En la captura del perfil de ese día ya aparece publicado el reel 07, y la biografía dice «Y las papas Wapas vuelven pronto»: lo escribió Gabriella; la regla de no ofrecer Wapas (A6) no cambia mientras no lo decida.
+- **29 dic 2026**: producidas las dos historias del antojo (pieza 09), por encargo de Gabriella. Sin aprobar ni publicar.
 
 ## E2 · Registro de cambios del cerebro
 
@@ -773,6 +775,8 @@ Chips de papa premium en bolsas de 100 g, cinco sabores: Sal de los Andes y BBQ 
 | Equipo creativo | Material de fábrica (5 clips y 10 fotos sin caras) | Trabajar con activos aprobados |
 | Dirección | Presupuesto y costo aceptable por pedido para pauta | Sin inversión |
 | Gabriella | Que la crispeta de `08-reel-una-crispeta/foto/crispeta.png` es Delipop y que tenemos derecho a usar la foto | El reel 08 no se publica |
+| Gabriella | Aprobar o corregir las dos historias del antojo (pieza 09) | No publicar |
+| Gabriella | Empaques originales en alta de Sal marina y De película (hoy tienen 272 y 415 px de ancho) | Usarlos pequeños |
 | Gabriella | Elegir la portada del reel 08: turquesa (recomendada) o guayaba | Usar la turquesa solo con su visto bueno |
 | Gabriella | Autor y licencia de las tres fotos sueltas de crispetas del carrusel 02 («Volvimos»), y si son Delipop | No reutilizarlas en piezas nuevas |
 | Gabriella | Enlace y fecha del reel 07, y si se publicó la historia | Sin esos datos, no calcular resultados |
@@ -899,6 +903,7 @@ Sin entradas todavía. Aquí van también las frases que la comunidad aporte par
 | 28 dic 2026 | Registrar autor, licencia y producto de cada foto al guardarla. Las tres fotos sueltas de crispetas del carrusel 02 no tienen origen anotado | B | C6, G1 |
 | 28 dic 2026 | Instrumentos reales grabados (CC0) en vez de General MIDI, y que la orquesta haga los efectos con humor | B | Kit sonoro, ficha 08 |
 | 28 dic 2026 | La música puede contar el concepto: una melodía que no cambia y armonías que sí | B | Ficha 08 |
+| 29 dic 2026 | Conectar dos historias con el mismo objeto a la misma altura, un fondo que él trae y una melodía que pregunta en una y responde en la otra | B | Ficha 09 |
 
 ## H6 · Recursos gráficos y archivos originales
 
@@ -919,6 +924,7 @@ Sin entradas todavía. Aquí van también las frases que la comunidad aporte par
 | Escenario limpio del oráculo e historia «mantén presionado» | `contenido/macondo/07-reel-oraculo-nochebuena/recursos/` y `historia/` |
 | Universos dibujados alrededor de una foto: 26 ilustraciones sueltas, siete transiciones y foto reemplazable desde un solo archivo | `contenido/macondo/08-reel-una-crispeta/` (`LEEME.md`, `ilustraciones/`, `mundos/`, `foto.json`) |
 | Orquesta de 25 instrumentos reales grabados, CC0, y el programa que la toca | `contenido/macondo/kit-sonoro/orquesta/`, `orquesta.py` |
+| Crispeta 2, recortada de la misma foto (por confirmar que es Delipop) | `contenido/macondo/09-historias-antojo/foto/crispeta-2.png` |
 | Portadas de destacadas | `contenido/macondo/perfil/destacadas/` |
 | Presentación inicial y pruebas tipográficas (archivo, no publicada) | `contenido/macondo/_archivo/01-presentacion/` |
 | Brief de la web | `web/brief.md` |
@@ -932,6 +938,7 @@ Sin entradas todavía. Aquí van también las frases que la comunidad aporte par
 | El diccionario no oficial de la Navidad colombiana (carrusel 05 y reel 06, v1 y v2) | [`06-reel-diccionario-navidad/FICHA.md`](../../contenido/macondo/06-reel-diccionario-navidad/FICHA.md) | Reel v2: publicado por Gabriella. Carrusel: pendiente | Reel v2: publicado (P04). Carrusel: no consta | Sin cifras |
 | El oráculo de Macondo, edición Nochebuena (reel 07 e historia) | [`07-reel-oraculo-nochebuena/FICHA.md`](../../contenido/macondo/07-reel-oraculo-nochebuena/FICHA.md) | Publicado | P05 | 386 visualizaciones al 28 dic 2026 |
 | Una crispeta. Mil universos. (reel 08) | [`08-reel-una-crispeta/FICHA.md`](../../contenido/macondo/08-reel-una-crispeta/FICHA.md) | Versión 2 aprobada; falta elegir portada y confirmar la foto | Sin publicar | Sin dato |
+| Historias del antojo (pieza 09) | [`09-historias-antojo/FICHA.md`](../../contenido/macondo/09-historias-antojo/FICHA.md) | Por aprobar | Sin publicar | Sin dato |
 
 ---
 
