@@ -7,6 +7,7 @@ Vertical, 1080 × 1920, 30 fps, 38,7 s. Por qué es así: [`FICHA.md`](FICHA.md)
 | `reel-ano-nuevo-2027-FINAL.mp4` | Reel definitivo, con voz, música y efectos. Los videos no están en el repositorio |
 | `reel-ano-nuevo-2027-sin-voz.mp4`, `-sin-musica.mp4` | El mismo reel sin voz, y sin música |
 | `portada-guayaba.png` | Portada recomendada. `portada-noche.png` es la alternativa |
+| `perfil-simulado.png` | La portada en la cuadrícula, sin y con el reel 08 al lado |
 | `composiciones/`, `tablero.jpg` | Las diez composiciones finales. Se rehacen con `node exportar.js composiciones` |
 | `GUION-SINCRONIZADO.md`, `guion.json` | Guion definitivo con tiempos |
 | `recursos/` | 25 objetos sin fondo; `recursos/primer-pop/` es para el reel siguiente |

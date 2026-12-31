@@ -57,7 +57,7 @@ Re mayor, 96 pulsos por minuto. Cuatro notas (la, re, mi, fa sostenido) hacen lo
 - **«Te la guardé»** se leía medio segundo con la voz nueva. Se le dio más tiempo.
 - **Primer pase**: sombras sucias en el mantel, «canción» tapada por flores, ciudad demasiado densa, 2027 gris. Corregidos.
 - **Segundo pase**, con el video completo: primer cuadro sin texto, «GRANDES» encima de «te desea», cuenco que llegaba vacío, fachada lisa y fuegos sobre «Feliz». Corregidos.
-- **Portada**: la versión de noche se confundía en el perfil con «Volvimos». La guayaba no repite el color de ninguna vecina.
+- **Portada**: la versión de noche se confundía en el perfil con «Volvimos». La guayaba no repite el color de ninguna vecina. En miniatura la crispeta se perdía contra el durazno: ahora la silueta es una ventana al cielo de noche del video (`perfil-simulado.png`).
 
 ## Pendientes técnicos
 
