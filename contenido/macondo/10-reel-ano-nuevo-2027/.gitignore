@@ -6,3 +6,4 @@ sonido/mezcla-guia*.wav
 sonido/mezcla-definitivas*.wav
 sonido/pistas/voz-*.wav
 __pycache__/
+*.zip
