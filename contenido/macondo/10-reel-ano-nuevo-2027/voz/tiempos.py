@@ -17,7 +17,7 @@ def leer(l):
     pal = [[m.group(), max(a, d['inicio'][m.start()])] for m in re.finditer(r'\S+', s2)]
     return a, b, pal
 ANTES = {'01': .12, '02': .2, '03': .42, '04': .25, '05': .35, '06': .5, '07': .4, '08': .25, '09': .3, '10': .28, '11': .2}     # del corte (o de la línea anterior) a la voz
-CORTE = {'02': ('pequenas', 0), '03': ('domingo', .12), '04': ('planes', .3), '05': ('cancion', .2), '06': ('ultima', .45), '07': ('ciudad', .8), '09': ('cielo', .25)}       # escena que empieza y respiro mínimo después de la línea anterior
+CORTE = {'02': ('pequenas', 0), '03': ('domingo', .12), '04': ('planes', .3), '05': ('cancion', .2), '06': ('ultima', .7), '07': ('ciudad', 1.35), '09': ('cielo', .25)}       # escena que empieza y respiro mínimo después de la línea anterior
 t, L, C = 0., {}, {}
 for l in G['lineas']:
     i = l['id']; a, b, pal = leer(l); antes = ANTES[i]

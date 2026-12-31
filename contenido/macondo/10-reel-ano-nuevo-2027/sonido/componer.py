@@ -108,8 +108,8 @@ g('piano', tc / P, 3, 'D2 A2 D3', .34); O.nota('harp', tc, 2, 'D3', .42); O.nota
 seco, sala = O.mezclar(dict(marimba=1.2, violins=.62, violas=.6, celli=.8, basses=.95, horn=.62, trumpet=.42, trombone=.5, tuba=.6, flute=.6, clarinet=.72, oboe=.6, harp=.95, glockenspiel=.75, celliPizz=1.0, violinsPizz=.9, timpani=.7, timpaniRoll=.5, cymbal=.4, bassdrum=.8)); orq = seco + sala
 ref = np.sqrt((orq[int(C['cancion'] * SR):int(C['ultima'] * SR)] ** 2).mean()); musica = orq.copy(); ir = iglesia(1.3)
 for q, gan in (('piano', 1.0), ('bajo', .8), ('perc', .62)):
-    y = tocar(q); r = np.sqrt((y[int(C['cancion'] * SR):int(C['ultima'] * SR)] ** 2).mean()); y *= ref / r * gan * {'piano': .62, 'bajo': .5, 'perc': .42}[q]; musica += y + signal.fftconvolve(y.mean(1)[:, None].repeat(2, 1), ir, axes=0)[:len(y)] * .16
-t = np.arange(N + COLA) / SR
+    y = tocar(q)[:len(orq)]; r = np.sqrt((y[int(C['cancion'] * SR):int(C['ultima'] * SR)] ** 2).mean()); y *= ref / r * gan * {'piano': .62, 'bajo': .5, 'perc': .42}[q]; musica += y + signal.fftconvolve(y.mean(1)[:, None].repeat(2, 1), ir, axes=0)[:len(y)] * .16
+t = np.arange(len(musica)) / SR
 def mezclar_en(a, b, w): return a * (1 - w[:, None]) + b * w[:, None]
 corte = np.ones(len(t)); i = int((C['pequenas'] - .02) * SR); corte[i:i + 2400] = np.linspace(1, .0, 2400); corte[i + 2400:i + 2400 + int(.32 * SR)] = np.linspace(.0, 1, int(.32 * SR)) ** 3                # el golpe de «grandes» se corta en seco
 i = int(tR * SR); corte[i:i + 1200] = np.linspace(1, .04, 1200); corte[i + 1200:i + 1200 + int(.25 * SR)] = np.linspace(.04, 1, int(.25 * SR)) ** 2; musica *= corte[:, None]
@@ -155,7 +155,7 @@ voz = np.zeros(N); tipo = Q['voz']
 for l, x in L.items():
     f = next((f'{A}/../voz/{tipo}/{l}.{e}' for e in ('wav', 'mp3', 'm4a') if os.path.exists(f'{A}/../voz/{tipo}/{l}.{e}')), None)
     if not f: tipo = None; break
-    y = leer(f).mean(1)[int(x['desde'] * SR):int(x['hasta'] * SR)]; y = signal.sosfilt(signal.butter(2, 75, 'high', fs=SR, output='sos'), y); y /= np.sqrt((y[abs(y) > abs(y).max() * .05] ** 2).mean()); k = 600; y[:k] *= np.linspace(0, 1, k); y[-k:] *= np.linspace(1, 0, k); i = int(x['t'] * SR); m = min(len(y), N - i); voz[i:i + m] += y[:m] * .1
+    y = leer(f).mean(1)[int(x['desde'] * SR):int(x['hasta'] * SR)]; y = signal.sosfilt(signal.butter(2, 75, 'high', fs=SR, output='sos'), y); rm_ = np.sqrt((y[abs(y) > abs(y).max() * .05] ** 2).mean()); y /= rm_; y *= (rm_ / .1) ** .3 * (1.15 if l == '08' else 1); k = 600; y[:k] *= np.linspace(0, 1, k); y[-k:] *= np.linspace(1, 0, k); i = int(x['t'] * SR); m = min(len(y), N - i); voz[i:i + m] += y[:m] * .1
 def lufs(x): wavfile.write(tmp + '/l.wav', SR, x.astype(np.float32)); e = subprocess.run(['ffmpeg', '-hide_banner', '-i', tmp + '/l.wav', '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr; return float(e.split('I:')[-1].split('LUFS')[0])
 from scipy.ndimage import maximum_filter1d as mx, uniform_filter1d as un
 def guardar(x, f, meta):
@@ -164,7 +164,7 @@ def guardar(x, f, meta):
     wavfile.write(f, SR, (np.clip(x, -1, 1) * 32767).astype(np.int16)); print(os.path.basename(f), round(lufs(x), 1), 'LUFS · pico', round(20 * np.log10(abs(x).max()), 1))
 musica *= db(-17 - lufs(musica)); q = un(mx(np.abs(musica).max(1), 9600), 9600); musica *= np.minimum(1, (.42 / np.maximum(q, 1e-6)) ** .45)[:, None]; musica *= db(-17 - lufs(musica))
 if tipo:
-    V = np.c_[voz, voz]; V = V + signal.fftconvolve(V, iglesia(.5), axes=0)[:N] * .035; V *= db(-15.5 - lufs(V)); hay = np.zeros(N); [hay.__setitem__(slice(max(0, int((x['t'] - .1) * SR)), int((x['fin'] + .05) * SR)), {'10': 1.25, '11': 1.15}.get(l, 1)) for l, x in L.items()]; baja = 1 - (1 - db(-7.8)) * un(hay, int(.22 * SR)); baja2 = 1 - (1 - db(-4)) * un(hay, int(.2 * SR))
+    V = np.c_[voz, voz]; V = V + signal.fftconvolve(V, iglesia(.5), axes=0)[:N] * .035; V *= db(-15.5 - lufs(V)); hay = np.zeros(N); [hay.__setitem__(slice(max(0, int((x['t'] - .1) * SR)), int((x['fin'] + .05) * SR)), {'08': 1.15, '10': 1.25, '11': 1.15}.get(l, 1)) for l, x in L.items()]; baja = 1 - (1 - db(-7.8)) * un(hay, int(.22 * SR)); baja2 = 1 - (1 - db(-4)) * un(hay, int(.2 * SR))
     guardar(musica * baja[:, None] + fx * baja2[:, None] + V, A + f'/mezcla-{tipo}.wav', -14); guardar(V + fx * baja2[:, None], A + f'/mezcla-{tipo}-sin-musica.wav', -15); guardar(V, A + '/pistas/voz-' + tipo + '.wav', -16)
     r = lambda z, a, b: 20 * np.log10(np.sqrt((z[int(a * SR):int(b * SR)] ** 2).mean()) + 1e-9); print('voz sobre la música, por línea:', {l: round(r(V, x['t'], x['fin']) - r(musica * baja[:, None] + fx * baja2[:, None], x['t'], x['fin']), 1) for l, x in L.items()})
 guardar(musica + fx, A + '/mezcla-sin-voz.wav', -14); guardar(musica, A + '/pistas/musica.wav', -16); guardar(fx, A + '/pistas/efectos.wav', -22)

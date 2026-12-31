@@ -7,3 +7,4 @@ sonido/mezcla-definitivas*.wav
 sonido/pistas/voz-*.wav
 __pycache__/
 *.zip
+voz/toma/

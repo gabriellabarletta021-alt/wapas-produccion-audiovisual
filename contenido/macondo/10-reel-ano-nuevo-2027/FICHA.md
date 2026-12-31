@@ -4,8 +4,8 @@ Reel 10. Índice en el [cerebro maestro](../../../docs/marca/CEREBRO_MACONDO_SNA
 
 | Campo | Estado al 31 dic 2026 |
 |---|---|
-| **Producción** | Imagen, música, efectos y portada terminados. 34,1 s |
-| **Falta** | Voz definitiva con licencia. La actual es una guía |
+| **Producción** | Terminado con la voz definitiva. 38,7 s |
+| **Voz** | Toma única de ElevenLabs entregada por Gabriella el 31 dic 2026. Confirmar que salió de un plan de pago |
 | **Por confirmar** | Que la crispeta de la foto es Delipop (pendiente desde el reel 08) |
 | **Aprobación** | Pendiente |
 | **Publicación** | No publicado |
@@ -51,16 +51,18 @@ Re mayor, 96 pulsos por minuto. Cuatro notas (la, re, mi, fa sostenido) hacen lo
 
 ## Dificultades y cómo se resolvieron
 
-- **Duración**: el pedido era de 26 a 32 s. A ritmo natural, el guion completo da 34,1 s. Se acortaron silencios, no se aceleró la voz.
-- **Voz**: Juan Carlos y Carlos no se pueden generar por API con el plan gratuito. Se montó con una guía.
+- **Duración**: el pedido era de 26 a 32 s. Con la interpretación definitiva da 38,7 s. No se aceleró la voz.
+- **Voz**: la primera toma salió plana, con ajustes conservadores y sin indicaciones. La segunda, con una indicación de actuación por línea, varió mucho más el tono.
+- **Sin transcriptor**: el tiempo de cada palabra salió de comparar la toma con la voz guía, que dice el mismo guion (`voz/alinear.py`), y de revisar a ojo las que siguen a una pausa.
+- **«Te la guardé»** se leía medio segundo con la voz nueva. Se le dio más tiempo.
 - **Primer pase**: sombras sucias en el mantel, «canción» tapada por flores, ciudad demasiado densa, 2027 gris. Corregidos.
 - **Segundo pase**, con el video completo: primer cuadro sin texto, «GRANDES» encima de «te desea», cuenco que llegaba vacío, fachada lisa y fuegos sobre «Feliz». Corregidos.
 - **Portada**: la versión de noche se confundía en el perfil con «Volvimos». La guayaba no repite el color de ninguna vecina.
 
 ## Pendientes técnicos
 
-- Voz definitiva.
-- Nadie del equipo de producción ha escuchado la mezcla: está medida (−14 LUFS, pico −2 dB, voz guía al menos 7 dB por encima de lo demás), no oída.
+- Confirmar la licencia de la voz.
+- Nadie del equipo de producción ha escuchado la mezcla: está medida (−14 LUFS, pico −2 dB, voz al menos 7 dB por encima de lo demás), no oída.
 
 ## Cierre: las diez preguntas de I4
 

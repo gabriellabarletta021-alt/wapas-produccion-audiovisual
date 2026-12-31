@@ -608,7 +608,7 @@ Antes de poner a Delipop en una pieza se decide **qué hace** en ella: protagoni
 - Reel 07, El oráculo de Macondo (D9), con historia «mantén presionado». Publicado entre el 24 y el 28 dic 2026 (captura del perfil).
 - Reel 08, Una crispeta. Mil universos. (D10). Versión 2 del 28 dic 2026, con foto entregada por Gabriella. Video y música aprobados el 28 dic; falta elegir portada y confirmar la foto. Sin publicar.
 - Pieza 09, dos historias animadas que continúan el reel 08 hacia la compra: el antojo (encuesta) y el sabor (enlace). Producidas el 29 dic 2026; sin aprobar ni publicar. Van al día siguiente del reel.
-- Reel 10, Que este año nos pasen muchas cosas pequeñas (D11). Producido el 31 dic 2026; falta la voz definitiva y la aprobación. Sin publicar.
+- Reel 10, Que este año nos pasen muchas cosas pequeñas (D11). Terminado el 31 dic 2026 con la voz que entregó Gabriella. Sin publicar.
 
 ## D4 · Semillas para desarrollar (sin aprobar)
 
@@ -796,7 +796,7 @@ Chips de papa premium en bolsas de 100 g, cinco sabores: Sal de los Andes y BBQ 
 | Dirección | Presupuesto y costo aceptable por pedido para pauta | Sin inversión |
 | Gabriella | Que la crispeta de `08-reel-una-crispeta/foto/crispeta.png` es Delipop y que tenemos derecho a usar la foto | El reel 08 no se publica |
 | Gabriella | Aprobar o corregir las dos historias del antojo (pieza 09) | No publicar |
-| Gabriella | Reel 10: grabar o generar la voz definitiva con licencia (texto en `voz/PARA-GRABAR.txt`), escuchar la mezcla y aprobar video y portada | No publicar con la voz guía |
+| Gabriella | Reel 10: aprobar video y portada, y confirmar que la voz salió de un plan de pago de ElevenLabs | No publicar |
 | Gabriella | Empaques originales en alta de Sal marina y De película (hoy tienen 272 y 415 px de ancho) | Usarlos pequeños |
 | Gabriella | Elegir la portada del reel 08: turquesa (recomendada) o guayaba | Usar la turquesa solo con su visto bueno |
 | Gabriella | Autor y licencia de las tres fotos sueltas de crispetas del carrusel 02 («Volvimos»), y si son Delipop | No reutilizarlas en piezas nuevas |
@@ -932,6 +932,7 @@ Sin entradas todavía. Aquí van también las frases que la comunidad aporte par
 | 31 dic 2026 | Que la forma diga lo mismo que el texto: «GRANDES» tapa la pantalla con toda la orquesta y lo pequeño entra con un piano solo | B | Ficha 10 |
 | 31 dic 2026 | Un paso distinto entre cada escena, siempre con un objeto o una luz que ya estaba ahí, evita la sensación de diapositivas | B | Ficha 10 |
 | 31 dic 2026 | Si el texto en pantalla lleva todo el guion, hay versión publicable sin voz mientras llega la definitiva | B | Ficha 10 |
+| 31 dic 2026 | Para que una voz de ElevenLabs no suene plana: una indicación de actuación por línea, puntos suspensivos y mayúsculas en la palabra clave. A Gabriella la primera toma, sin eso, le sonó plana | B | Ficha 10 |
 
 ## H6 · Recursos gráficos y archivos originales
 
@@ -970,7 +971,7 @@ Sin entradas todavía. Aquí van también las frases que la comunidad aporte par
 | El oráculo de Macondo, edición Nochebuena (reel 07 e historia) | [`07-reel-oraculo-nochebuena/FICHA.md`](../../contenido/macondo/07-reel-oraculo-nochebuena/FICHA.md) | Publicado | P05 | 386 visualizaciones al 28 dic 2026 |
 | Una crispeta. Mil universos. (reel 08) | [`08-reel-una-crispeta/FICHA.md`](../../contenido/macondo/08-reel-una-crispeta/FICHA.md) | Versión 2 aprobada; falta elegir portada y confirmar la foto | Sin publicar | Sin dato |
 | Historias del antojo (pieza 09) | [`09-historias-antojo/FICHA.md`](../../contenido/macondo/09-historias-antojo/FICHA.md) | Por aprobar | Sin publicar | Sin dato |
-| Que este año nos pasen muchas cosas pequeñas (reel 10) | [`10-reel-ano-nuevo-2027/FICHA.md`](../../contenido/macondo/10-reel-ano-nuevo-2027/FICHA.md) | Por aprobar; falta la voz definitiva | Sin publicar | Sin dato |
+| Que este año nos pasen muchas cosas pequeñas (reel 10) | [`10-reel-ano-nuevo-2027/FICHA.md`](../../contenido/macondo/10-reel-ano-nuevo-2027/FICHA.md) | Terminado; por aprobar | Sin publicar | Sin dato |
 
 ---
 
