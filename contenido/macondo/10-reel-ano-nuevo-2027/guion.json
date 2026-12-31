@@ -1,0 +1,23 @@
+{
+ "titulo": "Que este año nos pasen muchas cosas pequeñas",
+ "estado": "Guion definitivo aprobado por Gabriella el 31 dic 2026. No cambiar ni una palabra, ni en voz ni en pantalla.",
+ "sustituida": "La versión anterior del mensaje «caigan a la casa» y las tres de la mañana quedó sustituida por la línea 04.",
+ "voces": {"narrador": {
+  "papel": "Colombiano, adulto, natural, íntimo, cálido, contenido, con una sonrisa que apenas se oye. Le habla a una sola persona. Nada comercial, solemne, dramático ni apurado.",
+  "definitiva": {"nombre": "Juan Carlos - Expressive & Friendly", "id": "GMEpD7vcmVahuyz6NuZA"},
+  "alternativa": {"nombre": "Carlos - Colombian Spanish Narrator", "id": "Y4HwpMNrBWN5dFKi5Lw8"},
+  "guia": {"nombre": "George (provisional, no publicable)", "id": "JBFqnCBsd6RMkjVDRZzb"}}},
+ "lineas": [
+  {"id": "01", "texto": "Todo el mundo te desea grandes cosas para este año.", "actuacion": "[warmly] Todo el mundo te desea grandes cosas para este año."},
+  {"id": "02", "texto": "Nosotros queremos desearte muchas cosas pequeñas.", "actuacion": "[softly] Nosotros queremos desearte muchas cosas pequeñas."},
+  {"id": "03", "texto": "Un domingo que se sienta eterno.", "actuacion": "[relaxed] Un domingo que se sienta eterno."},
+  {"id": "04", "texto": "Planes improvisados que se vuelvan recuerdos favoritos.", "actuacion": "[playfully] Planes improvisados que se vuelvan recuerdos favoritos."},
+  {"id": "05", "texto": "Una canción que te arregle el día.", "actuacion": "[happily] Una canción que te arregle el día."},
+  {"id": "06", "texto": "Alguien que te guarde la última crispeta.", "actuacion": "[tenderly] Alguien que te guarde la última crispeta."},
+  {"id": "07", "texto": "Y muchos momentos en los que pienses…", "actuacion": "[softly] Y muchos momentos en los que pienses…"},
+  {"id": "08", "texto": "Qué bueno estar aquí.", "actuacion": "[warmly] Qué bueno estar aquí."},
+  {"id": "09", "texto": "Porque las cosas más pequeñas también hacen grandes los años.", "actuacion": "[warmly] Porque las cosas más pequeñas también hacen grandes los años."},
+  {"id": "10", "texto": "Feliz 2027.", "dicho": "Feliz dos mil veintisiete.", "actuacion": "[smiling] Feliz dos mil veintisiete."},
+  {"id": "11", "texto": "Con cariño, Macondo Snacks.", "actuacion": "[tenderly] Con cariño, Macondo Snacks."}
+ ]
+}

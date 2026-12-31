@@ -12,6 +12,7 @@ Kit reutilizable para todos los posts ilustrados de Macondo Snacks. Sigue el est
 | `kit.js` | Todos los elementos dibujados en SVG (`window.MK`) |
 | `objetos.js` | Objetos que amplían `MK` (cargar después de `kit.js`): `libro`, `buganvilia`, `hojaPalma`, `matera`, `regalo`, `llaves`, `lapiz`, `relojBolsillo`, `farolPared`, `pincelada`, `embaldosado`, `corredor`, `porton`. Nacieron en el post 4 |
 | `objetos-oraculo.js` | Objetos del reel 07 (cargar después de `objetos.js`): `bunuelo`, `natilla`, `hojaldra`, `manjar`, `platoArriba`, `lupa`, `corazon`, `medias`, `coca`, `regaloRojo`, `libroCerrado`, `baseBola`, `reflejosBola`. `regaloRojo` usa el degradado `calidaFuerte` de `motor.js` |
+| `objetos-ano-nuevo.js` | Objetos del reel 10 (cargar después de `objetos.js` y del `motor.js` del reel 08): `cuenco`, `cuencoVolcado`, `cuencoArriba`, `platico`, `radio`, `dial`, `perilla`, `veranera`, `hojita`, `ficha`, `vasoArriba`, `lampara`, `sofa`, `cojin`, `manta`, `tarjeta`, `instantanea`. En PNG sin fondo: `../10-reel-ano-nuevo-2027/recursos/` |
 | `kit.css` | Tipografías, grano y estilos de texto (`.mk-titular`, `.mk-script`, `.mk-apoyo`, `.mk-grano`, `.mk-noche`) |
 | `fuentes/` | Fraunces, Pinyon Script, DM Sans y DM Mono |
 | `marca/` | Logo de Macondo Tropical Foods sin fondo (solo como firma pequeña) |

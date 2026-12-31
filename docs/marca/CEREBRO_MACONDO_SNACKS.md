@@ -1,6 +1,6 @@
 # Macondo Snacks · Cerebro maestro de marca
 
-**Versión 3.4 · 28 de diciembre de 2026 · Archivo oficial y única fuente normativa del proyecto**
+**Versión 3.5 · 31 de diciembre de 2026 · Archivo oficial y única fuente normativa del proyecto**
 
 > **La vida entre crispetas.** Territorio creativo interno. No se publica como eslogan.
 >
@@ -178,6 +178,7 @@ Cada pieza tiene una promesa principal: antojo, plan, verdad, identificación, d
 **Estilo de ilustración "Macondo mágico"** (vector editorial con volumen suave). Referencia principal: el carrusel ilustrado de lanzamiento, versión B, Cali de noche (`contenido/macondo/02-carrusel-volvimos/version-b/carrusel-ilustrado.html`). Cada pieza nueva se compara con su riqueza de detalle y jerarquía. Si se ve más pobre, no está lista.
 
 - **Trazo original y límite de estilización (decisión permanente de Gabriella, 24 dic 2026).** El trazo, las proporciones, los ojos, las manos, las sombras y la textura del reel del diccionario (06 v2) son la referencia y el límite **hasta nueva decisión de Gabriella**. Ninguna pieza aumenta por su cuenta la caricatura ni la animación de los personajes. Se evitan ojos más grandes, acabado plástico, 3D o de peluche, sonrisas exageradas y exceso de brillos o partículas. La novedad se busca en dirección de arte, historia, composición, cámara, tipografía, encuadres, transiciones, sonido y montaje. **Antes de entregar se comparan fotogramas** con los del diccionario.
+- **Las referencias externas inspiran, no mandan (decisión permanente de Gabriella, 31 dic 2026).** Los storyboards, moodboards e imágenes de referencia se adaptan a la identidad vigente. No sustituyen el lenguaje gráfico de Macondo ni son instrucciones literales. **Coherencia de marca e innovación narrativa conviven en todas las piezas**: se conserva cómo dibujamos y se renueva cómo contamos.
 - **Técnica**: formas planas con 2 o 3 tonos por forma, bordes suaves, geometría amable, sin contornos negros gruesos. Degradados solo en cielo y luz. Grano fino de impresión en toda la pieza.
 - **Luz**: siempre una fuente cálida (luces navideñas, faroles, luna, ventanas encendidas) con resplandor suave.
 - **Realismo mágico**: lo cotidiano dibujado con fidelidad y **un solo elemento imposible por pieza**.
@@ -547,10 +548,12 @@ Orientan; no son una lista obligatoria. Se confirman o se corrigen con resultado
 **Continuidad sin repetición** (principios pedidos por Gabriella, 24 dic 2026):
 
 - **Continuidad no es repetir estructura.** Se conserva lo que nos hace reconocibles y se cambia la forma de contar. Cada publicación aporta una experiencia distinta.
-- **Una imagen de inspiración no reemplaza los recursos originales** ni actualiza el manual. Muestra una intención; se dibuja con el kit.
+- **Una imagen de inspiración no reemplaza los recursos originales.** Desde el 31 dic 2026 es decisión permanente: ver A8.
 - **Los recursos se reutilizan desde otra perspectiva.** El diccionario volvió en el reel 07 cerrado, debajo de la bola.
 - **Vigilar la infantilización progresiva.** Un poco más de ojos y un poco más de brillo en cada pieza, y en diez piezas es otra marca. Se compara con el diccionario, no con la última pieza.
 - **Un objeto que se vuelve el siguiente** puede reemplazar el corte y llevar la historia sin mover más al personaje (probado en el reel 07; efecto en la audiencia, sin dato).
+
+- **Emocionar sin mostrar a nadie** (reel 10, técnica comprobada; efecto en la audiencia, sin dato): un objeto que alguien dejó, una luz prendida o un sonido en el otro cuarto cuentan que hay personas. Un plato con una crispeta y «Te la guardé» dicen quién la guardó sin dibujarlo.
 
 ## C18 · Papeles del producto en la historia (Clase B)
 
@@ -605,6 +608,7 @@ Antes de poner a Delipop en una pieza se decide **qué hace** en ella: protagoni
 - Reel 07, El oráculo de Macondo (D9), con historia «mantén presionado». Publicado entre el 24 y el 28 dic 2026 (captura del perfil).
 - Reel 08, Una crispeta. Mil universos. (D10). Versión 2 del 28 dic 2026, con foto entregada por Gabriella. Video y música aprobados el 28 dic; falta elegir portada y confirmar la foto. Sin publicar.
 - Pieza 09, dos historias animadas que continúan el reel 08 hacia la compra: el antojo (encuesta) y el sabor (enlace). Producidas el 29 dic 2026; sin aprobar ni publicar. Van al día siguiente del reel.
+- Reel 10, Que este año nos pasen muchas cosas pequeñas (D11). Producido el 31 dic 2026; falta la voz definitiva y la aprobación. Sin publicar.
 
 ## D4 · Semillas para desarrollar (sin aprobar)
 
@@ -630,6 +634,7 @@ El plan del 19 dic al 2 ene (Clasificados de Navidad, Querida pandilla, Top 5 de
   - «Los colombianos han desarrollado una extraordinaria capacidad para convertir cualquier reunión de veinte minutos en un evento de seis horas».
 - **Relación con la pandilla**: él describe; la crispeta desmiente o confirma con la cara. En la prueba, ella reacciona después del remate.
 - **La voz**: se busca conservar la misma en futuras producciones, con derechos claros. En el reel 06 Gabriella usó a **Juan Carlos** (ElevenLabs, Expressive & Friendly). Alternativa colombiana: Carlos, Colombian Spanish Narrator. También puede grabar una persona, con permiso escrito. Si Juan Carlos será la voz fija del narrador está **por decidir** (G1).
+- **Otro registro (reel 10, exploración)**: el mismo narrador puede hablar en serio y con cariño, sin ironía: íntimo, contenido, con sonrisa sutil. Se pidió para Año Nuevo; no cambia la descripción de arriba.
 
 ## D7 · Identidad sonora (propuesta, 22 dic 2026)
 
@@ -685,6 +690,17 @@ El plan del 19 dic al 2 ene (Clasificados de Navidad, Querida pandilla, Top 5 de
 - **Territorios posibles**: animales, lugares, obras de arte propias, objetos cotidianos, constelaciones y los universos que propongan los comentarios (H2, I46 a I51).
 - **Límites**: no se publica con una crispeta que no sea Delipop; no se anuncia como serie ni se numera (A3).
 
+## D11 · Las cosas pequeñas también hacen grande la vida (territorio en exploración, 31 dic 2026)
+
+**Clase C.** Territorio editorial propuesto por Gabriella. El reel 10 es la primera prueba.
+
+- **Idea**: lo pequeño es lo que recordamos. Una crispeta es la medida de esa idea.
+- **Temas**: pequeños placeres, amistad, espontaneidad, nostalgia positiva, gestos de cariño, descanso, experiencias compartidas y belleza de lo cotidiano.
+- **Qué lo distingue**: emociona; no busca el chiste ni vende. El producto aparece como gesto de cariño (C18: símbolo de un pequeño placer y elemento compartido).
+- **Frase ancla**: «Alguien que te guarde la última crispeta».
+- **Límites**: sin personas reales (A6), sin frases de tarjeta genérica y sin volverlo fórmula. Cada pieza necesita un detalle concreto.
+- **Continuación anunciada**: «El primer POP del año». Solo se dejaron recursos; no está desarrollada ni aprobada.
+
 ---
 
 # PARTE E · Historial de decisiones
@@ -711,11 +727,13 @@ El plan del 19 dic al 2 ene (Clasificados de Navidad, Querida pandilla, Top 5 de
 - **24 dic 2026**: Gabriella informa que el reel del diccionario se publicó. v3.3: el trazo y la expresividad de ese reel quedan como límite permanente (A8). Producido el reel 07, «El oráculo de Macondo», sin aprobar ni publicar.
 - **28 dic 2026**: Gabriella propone «Una crispeta. Mil universos.». v3.4: entra como piloto (D10). Reel 08 previsualizado y rehecho el mismo día con la foto que entregó Gabriella y música con instrumentos reales. En la captura del perfil de ese día ya aparece publicado el reel 07, y la biografía dice «Y las papas Wapas vuelven pronto»: lo escribió Gabriella; la regla de no ofrecer Wapas (A6) no cambia mientras no lo decida.
 - **29 dic 2026**: producidas las dos historias del antojo (pieza 09), por encargo de Gabriella. Sin aprobar ni publicar.
+- **31 dic 2026**: Gabriella encarga el reel de Año Nuevo «Que este año nos pasen muchas cosas pequeñas», con guion definitivo que reemplaza el anterior. v3.5: las referencias externas son inspiración y no instrucciones literales (A8); entra en exploración el territorio de las cosas pequeñas (D11).
 
 ## E2 · Registro de cambios del cerebro
 
 | Fecha | Versión | Decisión anterior | Nueva decisión | Motivo | Secciones | Aprobación | Fuente | Próxima revisión |
 |---|---|---|---|---|---|---|---|---|
+| 31 dic 2026 | 3.5 | La relación con las imágenes de referencia era una buena práctica por evaluar (C17) | **Permanente**: las referencias externas inspiran y se adaptan a la identidad vigente; coherencia e innovación narrativa conviven en todas las piezas (A8). **En exploración**: Las cosas pequeñas también hacen grande la vida (D11). Registro del reel 10 y su guion definitivo | Que cada pieza innove sin perder identidad ni copiar referencias | A8, C17, D3, D6, D11, E1, F, G1, H2, H5, H6, H7 | Criterio y territorio pedidos por Gabriella; reel pendiente de aprobar | Mensaje del 31 dic y ficha 10 | Al publicar el reel 10 |
 | 28 dic 2026 | 3.4 | Sin una serie donde el producto real fuera el centro de la imagen | **Propuesta**: Una crispeta. Mil universos. (D10), con piloto en previsualización. Orquesta de instrumentos reales (CC0) en el kit sonoro. Ninguna regla permanente cambia | Explorar imaginación sin personajes ni humor | C6, D3, D10, E1, G1, H2, H5, H6, H7 | Concepto de Gabriella; piezas pendientes de aprobar | Mensaje del 28 dic y ficha 08 | Al publicar el reel 08 |
 | 24 dic 2026 | 3.3 | El estilo se describía sin un límite de estilización; la continuidad entre piezas no estaba definida | **Permanente**: el trazo y la expresividad del reel del diccionario son la referencia y el máximo hasta nueva decisión (A7, A8). **Principios**: continuidad sin repetición (C17). **Propuestas**: El oráculo de Macondo y los objetos mágicos (D9). Registro del diccionario como publicado | Evitar que los personajes se vuelvan más caricatura pieza a pieza, y que las piezas repitan estructura | A7, A8, C17, D1, D3, D9, E1, G1, H1, H2, H5–H7, I1 | Decisión explícita de Gabriella (24 dic). D9, sin aprobar | Encargo del 24 dic y producción del reel 07 | Al publicar el reel 07 |
 | 22 dic 2026 | 3.2 | Sin apartado audiovisual; la pandilla se describía por apariencia y personalidad; los aprendizajes se anotaban sin clasificar | A9 identidad audiovisual en cinco dimensiones; capacidades y microexpresiones de la pandilla (A7); siete preguntas para video (C13); humor (C16), narrativa (C17) y papeles del producto (C18); protocolo de aprendizaje y clases A–G (sección 0, I4); fichas de producción (H7). **Como propuestas, no decisiones**: narrador (D6), identidad sonora (D7), serie (D8) y veinte ediciones (H2). Se conserva todo lo anterior | Que cada producción haga más completo el cerebro y no se repitan errores | 0, A6, A7, A9, C4, C10, C11, C13, C14, C16–C18, D1, D3, D6–D8, E1, G1, H2, H4–H7, I1–I4 | Encargo explícito de Gabriella (22 dic). Lo registrado como propuesta sigue sin aprobar | Mensajes de Gabriella del 22 dic y producción del reel 06 | Al publicar el reel o ~18 ene 2027 |
@@ -751,6 +769,8 @@ El plan del 19 dic al 2 ene (Clasificados de Navidad, Querida pandilla, Top 5 de
 | Ideas demasiado cercanas a @kamochipsoficial ("Tu año en crispetas", "¿Dónde nos encuentras?") | Ideas propias | 18 dic 2026 |
 | Entrada «Es una cosita sencilla» del diccionario navideño | Las cinco entradas de D1 | 21 dic 2026 |
 | Fotografiar crispetas de otra marca como si fueran Delipop | Empaques reales, ilustración y material de fábrica | 18 dic 2026 |
+| Primera versión del guion de Año Nuevo (el mensaje «caigan a la casa» y las tres de la mañana) | Guion definitivo en `contenido/macondo/10-reel-ano-nuevo-2027/guion.json` | 31 dic 2026 |
+| Referencias externas como posible guía literal; antes solo buena práctica en C17 | Criterio permanente en A8 | 31 dic 2026 |
 | Destacar la historia de la fábrica familiar como "solo distribuidores" (enfoque deliwapas) | "Detrás de la magia" con historia documentada | 18 dic 2026 |
 
 ### Wapas en reserva (información histórica, no ofrecer)
@@ -776,6 +796,7 @@ Chips de papa premium en bolsas de 100 g, cinco sabores: Sal de los Andes y BBQ 
 | Dirección | Presupuesto y costo aceptable por pedido para pauta | Sin inversión |
 | Gabriella | Que la crispeta de `08-reel-una-crispeta/foto/crispeta.png` es Delipop y que tenemos derecho a usar la foto | El reel 08 no se publica |
 | Gabriella | Aprobar o corregir las dos historias del antojo (pieza 09) | No publicar |
+| Gabriella | Reel 10: grabar o generar la voz definitiva con licencia (texto en `voz/PARA-GRABAR.txt`), escuchar la mezcla y aprobar video y portada | No publicar con la voz guía |
 | Gabriella | Empaques originales en alta de Sal marina y De película (hoy tienen 272 y 415 px de ancho) | Usarlos pequeños |
 | Gabriella | Elegir la portada del reel 08: turquesa (recomendada) o guayaba | Usar la turquesa solo con su visto bueno |
 | Gabriella | Autor y licencia de las tres fotos sueltas de crispetas del carrusel 02 («Volvimos»), y si son Delipop | No reutilizarlas en piezas nuevas |
@@ -848,6 +869,8 @@ Las tres primeras se hicieron antes de la estrategia editorial v3.0. Son anteced
 | I49 | Una crispeta, mil obras de arte | Por definir | Pequeños placeres | Propuesta (D10). Solo composiciones propias o de dominio público |
 | I50 | Una crispeta, mil cosas de la casa | Por definir | Pequeños placeres | Propuesta (D10) |
 | I51 | Lo que ustedes vieron: universos de los comentarios | Por definir | Pequeños placeres | Propuesta (D10). Solo con comentarios reales y permiso para citarlos |
+| I52 | Que este año nos pasen muchas cosas pequeñas | Todos | Pequeños placeres | Producido: reel 10, por aprobar (D11) |
+| I53 | El primer POP del año | Por definir | Pequeños placeres | Solo recursos: `10-…/recursos/primer-pop/`. Sin desarrollar |
 
 **Campos**: ID / observación / público / universo / ángulos / evidencia pendiente / próxima oportunidad / estado.
 
@@ -876,6 +899,7 @@ Sin entradas todavía. Aquí van también las frases que la comunidad aporte par
 | Un villancico conocido en ritmo de parranda retiene más que una cumbia original | Reel 07 frente al 06 v2 | 7 días | Retención en los primeros 3 s | Sin publicar | Cambian más cosas entre las dos piezas: tomarlo como indicio |
 | Una pregunta abierta sobre una imagen trae más comentarios que una pregunta sobre la familia | Reel 08 frente al 06 v2 | 7 días | Comentarios ÷ alcance | Sin publicar | Llevar las respuestas a H4 y a I51 |
 | Una foto real que no cambia, con mundos dibujados que sí, sostiene la retención sin personajes ni voz | Reel 08 frente al 07 | 7 días | Retención y finalización | Sin publicar | También cambian duración y tema: tomarlo como indicio |
+| Una pieza que nombra un gesto («alguien que te guarde la última crispeta») se envía más que una de asombro | Reel 10 frente al 08 | 7 días | Envíos ÷ alcance | Sin publicar | Cambian también la fecha y la duración: tomarlo como indicio |
 
 **Aprendizajes de producción** (observados al trabajar; no dicen nada del desempeño con el público)
 
@@ -904,6 +928,10 @@ Sin entradas todavía. Aquí van también las frases que la comunidad aporte par
 | 28 dic 2026 | Instrumentos reales grabados (CC0) en vez de General MIDI, y que la orquesta haga los efectos con humor | B | Kit sonoro, ficha 08 |
 | 28 dic 2026 | La música puede contar el concepto: una melodía que no cambia y armonías que sí | B | Ficha 08 |
 | 29 dic 2026 | Conectar dos historias con el mismo objeto a la misma altura, un fondo que él trae y una melodía que pregunta en una y responde en la otra | B | Ficha 09 |
+| 31 dic 2026 | Se puede contar una historia emocional solo con objetos, escenarios, sonidos y detalles, sin personas reales. Efecto en la audiencia, sin dato | B | C17, ficha 10 |
+| 31 dic 2026 | Que la forma diga lo mismo que el texto: «GRANDES» tapa la pantalla con toda la orquesta y lo pequeño entra con un piano solo | B | Ficha 10 |
+| 31 dic 2026 | Un paso distinto entre cada escena, siempre con un objeto o una luz que ya estaba ahí, evita la sensación de diapositivas | B | Ficha 10 |
+| 31 dic 2026 | Si el texto en pantalla lleva todo el guion, hay versión publicable sin voz mientras llega la definitiva | B | Ficha 10 |
 
 ## H6 · Recursos gráficos y archivos originales
 
@@ -925,6 +953,9 @@ Sin entradas todavía. Aquí van también las frases que la comunidad aporte par
 | Universos dibujados alrededor de una foto: 26 ilustraciones sueltas, siete transiciones y foto reemplazable desde un solo archivo | `contenido/macondo/08-reel-una-crispeta/` (`LEEME.md`, `ilustraciones/`, `mundos/`, `foto.json`) |
 | Orquesta de 25 instrumentos reales grabados, CC0, y el programa que la toca | `contenido/macondo/kit-sonoro/orquesta/`, `orquesta.py` |
 | Crispeta 2, recortada de la misma foto (por confirmar que es Delipop) | `contenido/macondo/09-historias-antojo/foto/crispeta-2.png` |
+| Objetos de la vida diaria: vajilla azul, radio, lámpara, sofá, manta, dominó, vasos, instantánea, tarjeta y veraneras. PNG sin fondo y editables | `contenido/macondo/10-reel-ano-nuevo-2027/recursos/`, `contenido/macondo/kit-ilustracion/objetos-ano-nuevo.js` |
+| Cali de noche con cámara que se aleja y mira al cielo, luces que forman letras y constelación de crispeta | `contenido/macondo/10-reel-ano-nuevo-2027/fuente/escenas/` (`7-ciudad.js`, `8-cielo.js`) |
+| Para «El primer POP del año»: crispeta dorada, constelación y cielo de Cali | `contenido/macondo/10-reel-ano-nuevo-2027/recursos/primer-pop/` |
 | Portadas de destacadas | `contenido/macondo/perfil/destacadas/` |
 | Presentación inicial y pruebas tipográficas (archivo, no publicada) | `contenido/macondo/_archivo/01-presentacion/` |
 | Brief de la web | `web/brief.md` |
@@ -939,6 +970,7 @@ Sin entradas todavía. Aquí van también las frases que la comunidad aporte par
 | El oráculo de Macondo, edición Nochebuena (reel 07 e historia) | [`07-reel-oraculo-nochebuena/FICHA.md`](../../contenido/macondo/07-reel-oraculo-nochebuena/FICHA.md) | Publicado | P05 | 386 visualizaciones al 28 dic 2026 |
 | Una crispeta. Mil universos. (reel 08) | [`08-reel-una-crispeta/FICHA.md`](../../contenido/macondo/08-reel-una-crispeta/FICHA.md) | Versión 2 aprobada; falta elegir portada y confirmar la foto | Sin publicar | Sin dato |
 | Historias del antojo (pieza 09) | [`09-historias-antojo/FICHA.md`](../../contenido/macondo/09-historias-antojo/FICHA.md) | Por aprobar | Sin publicar | Sin dato |
+| Que este año nos pasen muchas cosas pequeñas (reel 10) | [`10-reel-ano-nuevo-2027/FICHA.md`](../../contenido/macondo/10-reel-ano-nuevo-2027/FICHA.md) | Por aprobar; falta la voz definitiva | Sin publicar | Sin dato |
 
 ---
 
