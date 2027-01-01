@@ -1,6 +1,6 @@
 # Macondo Snacks · Cerebro maestro de marca
 
-**Versión 3.6 · 1 de enero de 2027 · Archivo oficial y única fuente normativa del proyecto**
+**Versión 3.7 · 1 de enero de 2027 · Archivo oficial y única fuente normativa del proyecto**
 
 > **La vida entre crispetas.** Territorio creativo interno. No se publica como eslogan.
 >
@@ -609,7 +609,7 @@ Antes de poner a Delipop en una pieza se decide **qué hace** en ella: protagoni
 - Reel 08, Una crispeta. Mil universos. (D10). Versión 2 del 28 dic 2026, con foto entregada por Gabriella. Video y música aprobados el 28 dic; falta elegir portada y confirmar la foto. Sin publicar.
 - Pieza 09, dos historias animadas que continúan el reel 08 hacia la compra: el antojo (encuesta) y el sabor (enlace). Producidas el 29 dic 2026; sin aprobar ni publicar. Van al día siguiente del reel.
 - Reel 10, Que este año nos pasen muchas cosas pequeñas (D11). Terminado el 31 dic 2026 con la voz que entregó Gabriella. Sin publicar.
-- Pieza 11, Las 12 crispetas de la buena suerte (D12): reel de captura e historia de pausa. Terminada el 1 ene 2027. Por aprobar; sin publicar.
+- Pieza 11, Las 12 crispetas de la buena suerte (D12): reel de captura e historia de pausa. El 1 ene 2027 Gabriella decidió publicar solo la historia, en versión rápida. El reel queda terminado y sin publicar.
 
 ## D4 · Semillas para desarrollar (sin aprobar)
 
@@ -707,6 +707,7 @@ El plan del 19 dic al 2 ene (Clasificados de Navidad, Querida pandilla, Top 5 de
 **Clase D.** Encargo de Gabriella. La edición de Año Nuevo (pieza 11) es el piloto. **No se considera validado hasta tener resultados reales.**
 
 - **Cómo se juega**: en el reel, los números se encienden y una captura decide cuál te toca. En la historia, mantener presionada la pantalla detiene tu deseo. El número es el mismo en el reel, la historia y la descripción.
+- **Velocidad de la historia (decisión de Gabriella, 1 ene 2027)**: las opciones pasan tan rápido que no se alcanzan a leer. Solo se leen al pausar. Referencia usada: 15 por segundo, 2 cuadros cada una, en orden revuelto. La imagen parpadea: tenerlo en cuenta (ficha 11).
 - **Qué lo distingue**: la audiencia juega sin salir de Instagram ni usar stickers. Es contenido interactivo, no predicción (D9).
 - **Base cultural**: una costumbre conocida en la que la crispeta ocupa el lugar del objeto original.
 - **Reutilizable**: reloj de doce puestos, números encendidos, medallones, doce notas y verificador. Para otra edición cambian los textos y los dibujos.
@@ -741,6 +742,7 @@ El plan del 19 dic al 2 ene (Clasificados de Navidad, Querida pandilla, Top 5 de
 - **29 dic 2026**: producidas las dos historias del antojo (pieza 09), por encargo de Gabriella. Sin aprobar ni publicar.
 - **31 dic 2026**: Gabriella encarga el reel de Año Nuevo «Que este año nos pasen muchas cosas pequeñas», con guion definitivo que reemplaza el anterior. v3.5: las referencias externas son inspiración y no instrucciones literales (A8); entra en exploración el territorio de las cosas pequeñas (D11).
 - **1 ene 2027**: Gabriella encarga «Las 12 crispetas de la buena suerte», reel e historia conectados por números. v3.6: entra como formato piloto Las crispetas de la suerte (D12).
+- **1 ene 2027**: Gabriella decide publicar solo la historia de la pieza 11 y pide que los deseos pasen demasiado rápido para leerse. v3.7.
 
 ## E2 · Registro de cambios del cerebro
 
@@ -748,6 +750,7 @@ El plan del 19 dic al 2 ene (Clasificados de Navidad, Querida pandilla, Top 5 de
 |---|---|---|---|---|---|---|---|---|
 | 31 dic 2026 | 3.5 | La relación con las imágenes de referencia era una buena práctica por evaluar (C17) | **Permanente**: las referencias externas inspiran y se adaptan a la identidad vigente; coherencia e innovación narrativa conviven en todas las piezas (A8). **En exploración**: Las cosas pequeñas también hacen grande la vida (D11). Registro del reel 10 y su guion definitivo | Que cada pieza innove sin perder identidad ni copiar referencias | A8, C17, D3, D6, D11, E1, F, G1, H2, H5, H6, H7 | Criterio y territorio pedidos por Gabriella; reel pendiente de aprobar | Mensaje del 31 dic y ficha 10 | Al publicar el reel 10 |
 | 1 ene 2027 | 3.6 | No había formatos de juego por captura | **Piloto sin validar**: Las crispetas de la suerte (D12), con la pieza 11: reel e historia unidos por un número. Aprendizajes de producción y una hipótesis (H5) | Convertir una costumbre conocida en un juego con el producto | D3, D12, E1, G1, H2, H5, H6, H7 | Formato pedido por Gabriella como piloto; piezas por aprobar | Brief del 31 dic y ficha 11 | Con resultados a 7 días |
+| 1 ene 2027 | 3.7 | Historia de pausa con dos deseos por segundo y en orden (pieza 11, v1) | Las opciones pasan demasiado rápido para leerse y en orden revuelto. De la pieza 11 solo se publica la historia | Era predecible: se podía leer y escoger | D3, D12, E1, F, G1, H2, H5, H7 | Decidido por Gabriella; falta que apruebe la versión rápida | Mensaje del 1 ene y ficha 11 | Con resultados a 7 días |
 | 28 dic 2026 | 3.4 | Sin una serie donde el producto real fuera el centro de la imagen | **Propuesta**: Una crispeta. Mil universos. (D10), con piloto en previsualización. Orquesta de instrumentos reales (CC0) en el kit sonoro. Ninguna regla permanente cambia | Explorar imaginación sin personajes ni humor | C6, D3, D10, E1, G1, H2, H5, H6, H7 | Concepto de Gabriella; piezas pendientes de aprobar | Mensaje del 28 dic y ficha 08 | Al publicar el reel 08 |
 | 24 dic 2026 | 3.3 | El estilo se describía sin un límite de estilización; la continuidad entre piezas no estaba definida | **Permanente**: el trazo y la expresividad del reel del diccionario son la referencia y el máximo hasta nueva decisión (A7, A8). **Principios**: continuidad sin repetición (C17). **Propuestas**: El oráculo de Macondo y los objetos mágicos (D9). Registro del diccionario como publicado | Evitar que los personajes se vuelvan más caricatura pieza a pieza, y que las piezas repitan estructura | A7, A8, C17, D1, D3, D9, E1, G1, H1, H2, H5–H7, I1 | Decisión explícita de Gabriella (24 dic). D9, sin aprobar | Encargo del 24 dic y producción del reel 07 | Al publicar el reel 07 |
 | 22 dic 2026 | 3.2 | Sin apartado audiovisual; la pandilla se describía por apariencia y personalidad; los aprendizajes se anotaban sin clasificar | A9 identidad audiovisual en cinco dimensiones; capacidades y microexpresiones de la pandilla (A7); siete preguntas para video (C13); humor (C16), narrativa (C17) y papeles del producto (C18); protocolo de aprendizaje y clases A–G (sección 0, I4); fichas de producción (H7). **Como propuestas, no decisiones**: narrador (D6), identidad sonora (D7), serie (D8) y veinte ediciones (H2). Se conserva todo lo anterior | Que cada producción haga más completo el cerebro y no se repitan errores | 0, A6, A7, A9, C4, C10, C11, C13, C14, C16–C18, D1, D3, D6–D8, E1, G1, H2, H4–H7, I1–I4 | Encargo explícito de Gabriella (22 dic). Lo registrado como propuesta sigue sin aprobar | Mensajes de Gabriella del 22 dic y producción del reel 06 | Al publicar el reel o ~18 ene 2027 |
@@ -785,6 +788,7 @@ El plan del 19 dic al 2 ene (Clasificados de Navidad, Querida pandilla, Top 5 de
 | Fotografiar crispetas de otra marca como si fueran Delipop | Empaques reales, ilustración y material de fábrica | 18 dic 2026 |
 | Primera versión del guion de Año Nuevo (el mensaje «caigan a la casa» y las tres de la mañana) | Guion definitivo en `contenido/macondo/10-reel-ano-nuevo-2027/guion.json` | 31 dic 2026 |
 | Referencias externas como posible guía literal; antes solo buena práctica en C17 | Criterio permanente en A8 | 31 dic 2026 |
+| Historia de la pieza 11 con dos deseos por segundo, en orden | Versión rápida y revuelta (D12) | 1 ene 2027 |
 | Destacar la historia de la fábrica familiar como "solo distribuidores" (enfoque deliwapas) | "Detrás de la magia" con historia documentada | 18 dic 2026 |
 
 ### Wapas en reserva (información histórica, no ofrecer)
@@ -817,7 +821,7 @@ Chips de papa premium en bolsas de 100 g, cinco sabores: Sal de los Andes y BBQ 
 | Gabriella | Enlace y fecha del reel 07, y si se publicó la historia | Sin esos datos, no calcular resultados |
 | Gabriella | Que las voces de los reels 06 y 07 salieron de un plan de pago de ElevenLabs, que da la licencia comercial | Confirmar antes de publicar el 07 |
 | Gabriella | Enlace, fecha y cifras a 7 días del reel del diccionario; si el carrusel 05 se publica | Sin cifras; no calcular resultados |
-| Gabriella | Aprobar la pieza 11 (reel e historia) después de escucharla, y elegir cuál de los dos cierres se publica | No publicar |
+| Gabriella | Aprobar la historia rápida de la pieza 11 después de escucharla | No publicar |
 | Gabriella | Narrador (D6), firma sonora (D7) y serie (D8): ¿pasan de propuesta a decisión? | Se usan solo como prueba |
 
 ## G2 · Contradicciones detectadas sin resolver
@@ -885,7 +889,7 @@ Las tres primeras se hicieron antes de la estrategia editorial v3.0. Son anteced
 | I50 | Una crispeta, mil cosas de la casa | Por definir | Pequeños placeres | Propuesta (D10) |
 | I51 | Lo que ustedes vieron: universos de los comentarios | Por definir | Pequeños placeres | Propuesta (D10). Solo con comentarios reales y permiso para citarlos |
 | I52 | Que este año nos pasen muchas cosas pequeñas | Todos | Pequeños placeres | Producido: reel 10, por aprobar (D11) |
-| I54 | Las 12 crispetas de la buena suerte | Todos | Las crispetas de la suerte | Producido: pieza 11, por aprobar (D12) |
+| I54 | Las 12 crispetas de la buena suerte | Todos | Las crispetas de la suerte | Producido: pieza 11; solo se publicará la historia (D12) |
 | I53 | El primer POP del año | Por definir | Pequeños placeres | Solo recursos: `10-…/recursos/primer-pop/`. Sin desarrollar |
 
 **Campos**: ID / observación / público / universo / ángulos / evidencia pendiente / próxima oportunidad / estado.
@@ -954,6 +958,7 @@ Sin entradas todavía. Aquí van también las frases que la comunidad aporte par
 | 1 ene 2027 | Juego de captura: cambios en seco, un solo número grande, los mismos cuadros para todos y un tempo que dé cuadros enteros (112,5 ppm = 16 cuadros por pulso) | B | Ficha 11 |
 | 1 ene 2027 | Historia de pausa: solo cambia el centro, sin fundidos, con un cuadro clave en cada cambio. Se revisa cuadro por cuadro con `verificar.py` | B | Ficha 11 |
 | 1 ene 2027 | Un número conecta reel, historia y descripción. La descripción sigue respondiendo cuando la historia expira | B | Ficha 11 |
+| 1 ene 2027 | Historia de pausa: dos cuadros por opción dan una pausa nítida aun con mucha compresión. Uno por opción duplicaría el parpadeo | B | Ficha 11 |
 | 1 ene 2027 | Repetir una foto muchas veces se nota menos con dos tomas, un ángulo propio y espejo | B | Ficha 11 |
 
 ## H6 · Recursos gráficos y archivos originales
@@ -995,7 +1000,7 @@ Sin entradas todavía. Aquí van también las frases que la comunidad aporte par
 | Una crispeta. Mil universos. (reel 08) | [`08-reel-una-crispeta/FICHA.md`](../../contenido/macondo/08-reel-una-crispeta/FICHA.md) | Versión 2 aprobada; falta elegir portada y confirmar la foto | Sin publicar | Sin dato |
 | Historias del antojo (pieza 09) | [`09-historias-antojo/FICHA.md`](../../contenido/macondo/09-historias-antojo/FICHA.md) | Por aprobar | Sin publicar | Sin dato |
 | Que este año nos pasen muchas cosas pequeñas (reel 10) | [`10-reel-ano-nuevo-2027/FICHA.md`](../../contenido/macondo/10-reel-ano-nuevo-2027/FICHA.md) | Terminado; por aprobar | Sin publicar | Sin dato |
-| Las 12 crispetas de la buena suerte (pieza 11: reel e historia) | [`11-las-12-crispetas/FICHA.md`](../../contenido/macondo/11-las-12-crispetas/FICHA.md) | Terminada; por aprobar | Sin publicar | Sin dato |
+| Las 12 crispetas de la buena suerte (pieza 11: reel e historia) | [`11-las-12-crispetas/FICHA.md`](../../contenido/macondo/11-las-12-crispetas/FICHA.md) | Historia rápida: por aprobar. Reel: terminado; no se publica por ahora | Sin publicar | Sin dato |
 
 ---
 
