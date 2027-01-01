@@ -1,5 +1,5 @@
-/* «Tu deseo para 2027»: 360 cuadros = 12 deseos × 15 cuadros × 2 vueltas. En ningún cuadro hay dos deseos ni hueco: el cambio es en seco. Lo único que se mueve dentro del deseo es un gesto corto del dibujo. */
-let J, D12, FIJO, CARTAS = []; const M = [540, 848], RA = 325;
+/* «Tu deseo para 2027»: 360 cuadros = 180 cambios × 2 cuadros, en el orden revuelto de orden.json (cada deseo sale 15 veces). Va demasiado rápido para leer: el deseo se descubre al pausar. Cada cuadro es una tarjeta completa y quieta. */
+let J, ORDEN, D12, FIJO, CARTAS = []; const M = [540, 848], RA = 325;
 async function prepararHistoria() {
   const mo = '#48225F', txt = (g, s, x, y, tam, o = {}) => { const t = el('text', { x, y, 'text-anchor': o.al || 'middle', fill: o.color || mo, style: `font-family:'${o.f || 'Fraunces'}';font-size:${tam}px;font-weight:${o.w || 640}` + (o.f ? '' : FRA) }, g); if (o.trazo) { t.setAttribute('stroke', o.color); t.setAttribute('stroke-width', o.trazo); } t.textContent = s; return t; };
   const w1 = medir('Tu', 128, 'F'), w2 = medir('deseo', 190, 'P'), x0 = 540 - (w1 + 34 + w2) / 2;
@@ -27,6 +27,6 @@ function carta(c, n, u) {
   const [x, y] = polar(n + 1, RA + 12); brillo(c, M[0] + x + 3, M[1] + y + 5, 62, 1, mancha0, 62, 'multiply'); crispetaN(c, n + 1, M[0] + x, M[1] + y, 80, GIRO[n]); pon(c, q.t, { piv: [0, 0] });
 }
 const mancha0 = mancha('196,112,34', [[0, .9], [.5, .6], [.72, .2], [1, 0]]);
-async function dibujar(t) { const f = ((Math.round(t * 30) % 360) + 360) % 360, q = J.historia.cuadros_por_deseo; carta(cx0, Math.floor(f / q) % 12, f % q); T = 0; acabado(cx0, null, true); }
+async function dibujar(t) { const f = ((Math.round(t * 30) % 360) + 360) % 360, q = J.historia.cuadros_por_deseo; carta(cx0, ORDEN[Math.floor(f / q)] - 1, null); T = 0; acabado(cx0, null, true); }
 async function tarjeta(n) { carta(cx0, n - 1, null); T = 0; acabado(cx0, null, true); }
-(async () => { J = await leerJson(AQUI + 'tiempos.json'); D12 = await leerJson(AQUI + 'deseos.json'); Q = { bpm: J.bpm, lineas: {} }; await document.fonts.ready; for (const f of ["640 80px Fraunces", "700 80px Fraunces", "400 80px 'Pinyon Script'"]) await document.fonts.load(f); await cargarFuentes(); hacerPapel(); await prepararCrispeta(); await prepararDoce(); await prepararHistoria(); Object.assign(window, { dibujar, tarjeta }); await dibujar(+(new URLSearchParams(location.search).get('t') || 0)); document.documentElement.dataset.listo = '1'; })();
+(async () => { J = await leerJson(AQUI + 'tiempos.json'); D12 = await leerJson(AQUI + 'deseos.json'); ORDEN = await leerJson(AQUI + 'orden.json'); Q = { bpm: J.bpm, lineas: {} }; await document.fonts.ready; for (const f of ["640 80px Fraunces", "700 80px Fraunces", "400 80px 'Pinyon Script'"]) await document.fonts.load(f); await cargarFuentes(); hacerPapel(); await prepararCrispeta(); await prepararDoce(); await prepararHistoria(); Object.assign(window, { dibujar, tarjeta }); await dibujar(+(new URLSearchParams(location.search).get('t') || 0)); document.documentElement.dataset.listo = '1'; })();

@@ -3,4 +3,4 @@
   "pops": [4, 4.75, 5, 5.25, 5.5, 5.75, 6, 6.25, 6.5, 6.75, 7, 7.25],
   "llegadas": [5.25, 5.5, 5.75, 6, 6.25, 6.5, 6.75, 7, 7.25, 7.5, 7.75, 8],
   "juego": { "cuadro_inicial": 144, "cuadros_por_numero": 4, "vueltas": 2 },
-  "historia": { "duracion": 12, "cuadros_por_deseo": 15, "vueltas": 2 } }
+  "historia": { "duracion": 12, "cuadros_por_deseo": 2, "vueltas": 15, "orden": "orden.json" } }

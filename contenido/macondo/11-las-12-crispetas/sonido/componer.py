@@ -67,15 +67,18 @@ for i in range(10): r.e(c + i * .5, tic(i % 2 == 0), .12 + .05 * max(0, i - 4), 
 r.e(19.42, tono(POPS[1], 3), .6, .4, 'la crispeta vuelve a ser uva'); r.n('violinsPizz', 19, .3, 'D5', .36); r.n('violinsPizz', 19.5, .3, 'F#5', .42); r.n('celliPizz', 19, .5, 'D3', .5)
 NIV = dict(marimba=1.25, violins=.6, violas=.6, celli=.75, basses=.85, horn=.6, trombone=.45, clarinet=.6, harp=.95, glockenspiel=.7, celliPizz=1.05, violinsPizz=.95, timpani=.7, timpaniRoll=.45, cymbal=.35, bassdrum=.75, woodblock=.35)
 m1, f1 = r.cierra('reel', NIV)
-# =================================================================== HISTORIA: 120 ppm, un deseo por pulso
-h = Pieza(12, 120); AC = [('G2', 'D3', 'B3 D4'), ('E2', 'B2', 'G3 B3'), ('C3', 'G2', 'C4 E4'), ('D3', 'A2', 'C4 F#4')]
-for i in range(24):
-    k = i % 12; q = ESC[k]; v2 = i > 11; x, y, z = AC[k // 3]; h.n('marimba', i, .9, q, .62, humano=.2); h.n('glockenspiel', i, 1, midi(q) + (12 if midi(q) < 79 else 0), .18, humano=.2); h.e(i, tic(True), .3, -.2, f'deseo {k + 1}: {q}'); h.e(i + .5, tic(False), .2, .2)
-    h.n('celliPizz', i, .6, x if k % 3 != 1 else y, .58); h.n('violinsPizz', i + .5, .3, {'B3 D4': 'B4', 'G3 B3': 'G4', 'C4 E4': 'C5', 'C4 F#4': 'C5'}[z], .3)
-    if k % 3 == 0: h.n('violas', i, 2.9, z, .32, curva=largo); v2 and h.n('violins', i, 2.9, {'B3 D4': 'D5', 'G3 B3': 'E5', 'C4 E4': 'E5', 'C4 F#4': 'F#5'}[z], .32, curva=largo)
-    if v2: [h.e(i + u, maraca(.8 if u == 0 else .5), .7, .3) for u in (0, .25, .5, .75)]
-    if k == 11: h.e(i, BRI[1], .34, 0); h.e(i, POPS[1], .5); [h.n('harp', i + j * .08, 1, a, .42) for j, a in enumerate('D4 G4 B4 D5 G5 B5'.split())]
-    elif k == 0: h.e(i, POPS[0], .35)
+# =================================================================== HISTORIA: ruleta. 150 ppm en 3/4; 1 pulso = 12 cuadros = 6 deseos, así que la rueda y la música van juntas
+h = Pieza(12, 150); ORD = json.load(open(A + '/../orden.json'))
+def diente(v): t = np.arange(int(.03 * SR)) / SR; x = np.sin(6.283 * 1750 * 2 ** (v / 12) * t) * np.exp(-t * 260) + .4 * np.sin(6.283 * 3900 * t) * np.exp(-t * 420); return x / abs(x).max()
+DI = [diente(v) for v in (0, 2, 4)]
+for i, k in enumerate(ORD): h.e(i / 6, DI[i % 3 and 1 + i % 2], (.3 if i % 6 == 0 else .17 if i % 2 == 0 else .1), (-.35, .35)[i % 2], 'la rueda: 15 deseos por segundo' if i == 0 else None)
+AC = [('G2', 'D3', 'G4 B4 D5 G5'), ('E2', 'B2', 'G4 B4 E5 G5'), ('C3', 'G2', 'G4 C5 E5 G5'), ('D3', 'A2', 'F#4 A4 D5 F#5'), ('G2', 'D3', 'G4 B4 D5 G5'), ('E2', 'B2', 'G4 B4 E5 B5'), ('C3', 'G2', 'A4 C5 E5 A5'), ('A2', 'E3', 'A4 C5 E5 A5'), ('D3', 'A2', 'A4 D5 F#5 A5'), ('D3', 'F#3', 'A4 C5 F#5 D6')]
+for c, (x, y, z) in enumerate(AC):
+    b = c * 3; z = z.split(); h.n('celliPizz', b, .8, x, .66); [h.n('celliPizz', b + u, .4, y, .36) for u in (1, 2)]; [h.n('violinsPizz', b + u, .3, ' '.join(z[1:3]), .32) for u in (1, 2)]
+    for i, q in enumerate((0, 1, 2, 3, 2, 1, 2, 3, 2)): h.n('marimba', b + i / 3, .3, z[q], .5 + .1 * (i % 3 == 0) + .012 * c, humano=.15)
+    h.n('violas', b, 2.9, z[0], .24 + .012 * c, curva=largo); c > 4 and h.n('violins', b, 2.9, z[2], .26 + .012 * c, curva=largo); c % 2 == 0 and h.n('glockenspiel', b, 1, midi(z[3]) + (12 if midi(z[3]) < 79 else 0), .22)
+    [h.e(b + u, maraca(.8 if u == 0 else .45), .55, .3) for u in (0, 1, 2)]
+h.e(0, POPS[1], .5, 0, 'pop: empieza a girar'); h.e(0, BRI[0], .2); h.n('cymbal', 28, 2, None, .22, variante='swell')
 m2, f2 = h.cierra('historia', NIV)
 with open(A + '/guia-sincronizacion.csv', 'w', newline='') as f: w = csv.writer(f); w.writerow(['pieza', 'segundo', 'qué suena']); [w.writerow([n, *x]) for n, p in (('reel', r), ('historia', h)) for x in sorted(p.guia)]
 L = lambda z, a, b: round(20 * np.log10(np.sqrt((z[int(a * r.P * SR):int(b * r.P * SR)] ** 2).mean()) + 1e-9), 1)

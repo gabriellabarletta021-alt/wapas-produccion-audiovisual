@@ -6,7 +6,7 @@ Reel de 10,7 s e historia de 12 s. Vertical, 1080 × 1920, 30 fps. Por qué son 
 |---|---|
 | `reel-las-12-crispetas.mp4` | Reel. Cierra con «Tu deseo te espera en nuestras historias» |
 | `reel-las-12-crispetas-cierre-permanente.mp4` | El mismo, con «Busca tu número en la descripción» |
-| `historia-tu-deseo-2027.mp4` | Historia «mantén presionado». Los videos no están en el repositorio |
+| `historia-tu-deseo-2027-rapida.mp4` | Historia «mantén presionado», 15 deseos por segundo en orden revuelto (`orden.json`, `orden.py`). **Es la única pieza que se va a publicar.** Los videos no están en el repositorio |
 | `portada-mostaza.png` | Portada recomendada. `portada-noche.png` es la alternativa; `perfil-simulado.png` muestra la cuadrícula |
 | `descripcion.txt` | Descripción con los doce deseos |
 | `tarjetas/` | Las doce tarjetas completas |

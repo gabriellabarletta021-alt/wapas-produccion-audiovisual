@@ -5,7 +5,7 @@ const path = require('path'), fs = require('fs'), os = require('os');
 const { spawn, execFileSync } = require('child_process');
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
 const Q = JSON.parse(fs.readFileSync(path.join(__dirname, 'tiempos.json')));
-const PZ = { reel: ['fuente/reel.html', 'reel-las-12-crispetas.mp4', 'mezcla-reel.wav', Q.duracion], 'reel-descripcion': ['fuente/reel.html?cierre=descripcion', 'reel-las-12-crispetas-cierre-permanente.mp4', 'mezcla-reel.wav', Q.duracion], historia: ['fuente/historia.html', 'historia-tu-deseo-2027.mp4', 'mezcla-historia.wav', 12] }[arg('--pieza', 'reel')]; Q.duracion = PZ[3];
+const PZ = { reel: ['fuente/reel.html', 'reel-las-12-crispetas.mp4', 'mezcla-reel.wav', Q.duracion], 'reel-descripcion': ['fuente/reel.html?cierre=descripcion', 'reel-las-12-crispetas-cierre-permanente.mp4', 'mezcla-reel.wav', Q.duracion], historia: ['fuente/historia.html', 'historia-tu-deseo-2027-rapida.mp4', 'mezcla-historia.wav', 12] }[arg('--pieza', 'reel')]; Q.duracion = PZ[3];
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'reel-')), P = +arg('--procesos', 4);
 
 async function pagina(b) {
@@ -39,6 +39,6 @@ const foto = async (p, t, o) => { await p.evaluate(t => window.dibujar(t), t); r
   }));
   const lista = path.join(tmp, 'lista.txt'); fs.writeFileSync(lista, fs.readdirSync(tmp).filter(f => f.endsWith('.mkv')).sort().map(f => `file '${path.join(tmp, f)}'`).join('\n'));
   const sal = path.join(__dirname, arg('--video', PZ[1]));
-  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', lista, '-i', path.join(__dirname, 'sonido', arg('--sonido', PZ[2])), '-c:v', 'libx264', '-preset', 'slow', '-crf', arg('--crf', '16'), ...(PZ[3] === 12 ? ['-g', '15', '-keyint_min', '15', '-sc_threshold', '0', '-bf', '0'] : []), '-maxrate', '20M', '-bufsize', '40M', '-pix_fmt', 'yuv420p', '-profile:v', 'high', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:a', 'aac', '-b:a', '320k', '-ar', '48000', '-t', String(Q.duracion), '-movflags', '+faststart', path.join(tmp, 'final.mp4')], { stdio: 'inherit' }); fs.copyFileSync(path.join(tmp, 'final.mp4'), sal);
+  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', lista, '-i', path.join(__dirname, 'sonido', arg('--sonido', PZ[2])), '-c:v', 'libx264', '-preset', 'slow', '-crf', arg('--crf', '16'), ...(PZ[3] === 12 ? ['-g', '2', '-keyint_min', '2', '-sc_threshold', '0', '-bf', '0'] : []), '-maxrate', PZ[3] === 12 ? '45M' : '20M', '-bufsize', PZ[3] === 12 ? '60M' : '40M', '-pix_fmt', 'yuv420p', '-profile:v', 'high', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:a', 'aac', '-b:a', '320k', '-ar', '48000', '-t', String(Q.duracion), '-movflags', '+faststart', path.join(tmp, 'final.mp4')], { stdio: 'inherit' }); fs.copyFileSync(path.join(tmp, 'final.mp4'), sal);
   fs.rmSync(tmp, { recursive: true, force: true }); console.log('listo:', sal);
 })();

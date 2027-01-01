@@ -4,7 +4,7 @@
 |---|---|
 | ID y formato | 11 · reel de 10,7 s e historia interactiva de 12 s |
 | Encargo | Brief de Gabriella, 31 dic 2026 (hora de Colombia), con dos tableros de inspiración |
-| Estado | Terminada, **por aprobar. Sin publicar** |
+| Estado | Gabriella decidió (1 ene 2027) publicar **solo la historia**, en su versión rápida. El reel queda terminado y sin publicar |
 | Objetivo | Que alguien juegue, busque su número y se lo cuente a otra persona |
 | Persona y momento | Quien mira el celular entre el 31 de diciembre y los primeros días de enero |
 | Marca | Crispeta dorada de siempre (las dos crispetas de la foto que entregó Gabriella). La de gorra morada y la del parche, sin cambios, en el deseo 7 |
@@ -27,7 +27,7 @@ Una costumbre que todos conocen, las doce uvas, cambia de protagonista. Las uvas
 | 4,8–8 | El juego: 12 números × 4 cuadros × 2 vueltas | Haz una captura. ¿Qué número te tocó? |
 | 8–10,7 | La crispeta 12 sale. El reloj se abre, vuelve y la deja hecha uva | Tu deseo te espera en nuestras historias / Busca tu número en la descripción |
 
-La historia pasa los doce deseos dos veces, 15 cuadros cada uno, con cambios en seco.
+La historia hace 180 cambios en seco, de 2 cuadros cada uno, en orden revuelto.
 
 ## Decisiones
 
@@ -37,6 +37,16 @@ La historia pasa los doce deseos dos veces, 15 cuadros cada uno, con cambios en 
 - **Las doce posiciones son geometría**: 30° exactos. Nada sale de una ilustración generada.
 - **Portada mostaza**: no repite el color de ninguna vecina. Es una portada aparte, no un cuadro del reel.
 - No se dice que las doce uvas sean de origen colombiano: es una costumbre heredada de España. El juego no promete suerte; la ofrece como deseo.
+
+## Versión 2 de la historia (1 ene 2027)
+
+La primera mostraba dos deseos por segundo y en orden. Gabriella la encontró predecible: se alcanzaba a leer cada opción y a escoger dónde poner el dedo. Ahora:
+
+- **15 deseos por segundo.** Solo se lee al pausar. Dos cuadros por deseo, y no uno, para que la pausa caiga en una tarjeta nítida.
+- **Orden revuelto**, distinto en cada tanda. Cada deseo sale 15 veces y no vuelve antes de otros cuatro.
+- **Sin gesto en el dibujo**: cada cuadro es una tarjeta completa y quieta.
+- **Sonido de ruleta**: un clic por deseo, y música a 150 ppm para que 6 deseos quepan exactos en un pulso. Las doce notas por número quedan solo en el reel.
+- **Parpadeo**: el medallón, que ocupa cerca del 13 % de la pantalla, da unos 6 destellos por segundo. Supera el límite estricto de WCAG 2.3.1 (3 por segundo en un área grande). El resto de la pantalla queda fijo.
 
 ## Las siete preguntas (hipótesis)
 
@@ -57,7 +67,7 @@ Medido en los MP4 finales con `verificar.py`, y repetido con una copia recomprim
 | Formato | 1080 × 1920, 30 fps, H.264 y AAC. Reel 320 cuadros; historia 360 cuadros y 12 s exactos. Sin errores al decodificar |
 | Número correcto en cada cuadro del juego | 96 de 96 |
 | Oportunidad de cada número | 8 cuadros cada uno, iguales |
-| Deseo correcto en cada cuadro de la historia | 360 de 360, 30 por deseo. Ninguno vacío ni mezclado |
+| Deseo correcto en cada cuadro de la historia | 360 de 360, 30 por deseo. Ninguno vacío ni mezclado. Igual a 2,5 y a 1,5 Mbps |
 | Cambio de brillo de la pantalla entre cuadros del juego | 0,8 % como máximo |
 | Pops y campanada frente a la imagen | 1 ms o menos en la pista de efectos |
 | Volumen | −14 LUFS en las tres piezas |
@@ -79,9 +89,10 @@ Composición original, sin voz. Instrumentos VSCO 2 CE (CC0). Pops, pestillo y d
 | Las historias de pausa funcionan técnicamente si solo cambia el centro y se fuerza un cuadro completo en cada cambio | B | H5 |
 | El número conecta reel, historia y descripción, y la descripción sigue sirviendo cuando la historia expira | B | H5 |
 | Una foto repetida doce veces se nota menos con dos tomas, ángulos propios y espejo | B | H5 |
+| En una historia de pausa, si se alcanza a leer, se puede escoger y se acaba la sorpresa. Corrección de Gabriella: que pase rápido y se lea solo al pausar | A, para este formato | D12, H5 |
 | Las crispetas de la suerte como formato | D | D12 |
 
 ## Pendiente
 
-- Gabriella: aprobar las piezas, escucharlas y confirmar que la crispeta de la foto es Delipop.
-- Publicar primero la historia, para que el cierre del reel sea cierto. Cuando expire, la descripción responde.
+- Gabriella: escuchar y aprobar la historia rápida, y confirmar que la crispeta de la foto es Delipop.
+- Después de publicar: respuestas a la historia, compartidos y toques hacia atrás.

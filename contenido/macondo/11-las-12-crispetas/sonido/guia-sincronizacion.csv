@@ -40,27 +40,5 @@ reel,6.267,se enciende el 12: G6
 reel,8.0,sale la crispeta 12
 reel,9.077,"firma: re, sol, si y destello"
 reel,10.357,la crispeta vuelve a ser uva
-historia,0.0,deseo 1: D4
-historia,0.5,deseo 2: G4
-historia,1.0,deseo 3: A4
-historia,1.5,deseo 4: B4
-historia,2.0,deseo 5: D5
-historia,2.5,deseo 6: E5
-historia,3.0,deseo 7: G5
-historia,3.5,deseo 8: A5
-historia,4.0,deseo 9: B5
-historia,4.5,deseo 10: D6
-historia,5.0,deseo 11: E6
-historia,5.5,deseo 12: G6
-historia,6.0,deseo 1: D4
-historia,6.5,deseo 2: G4
-historia,7.0,deseo 3: A4
-historia,7.5,deseo 4: B4
-historia,8.0,deseo 5: D5
-historia,8.5,deseo 6: E5
-historia,9.0,deseo 7: G5
-historia,9.5,deseo 8: A5
-historia,10.0,deseo 9: B5
-historia,10.5,deseo 10: D6
-historia,11.0,deseo 11: E6
-historia,11.5,deseo 12: G6
+historia,0.0,la rueda: 15 deseos por segundo
+historia,0.0,pop: empieza a girar
