@@ -15,7 +15,7 @@ Revisado el 1 de enero de 2027 sobre los MP4 terminados (`python3 verificar.py`)
 | Compresión | A 2,5 Mbps, los subtítulos y los títulos se leen a 390 px de ancho |
 | Zona segura | Textos entre y = 250 y 1.545. Los subtítulos quedan apenas bajo el límite recomendado de 1.500 |
 | Sin sonido | Los subtítulos y los títulos llevan todo el guion |
-| Ciencia | Cada paso tiene respaldo en `FUENTES.md` |
+| Ciencia | Cada paso tiene respaldo en `FUENTES.md`. Tres fuentes leídas; la hoja de ACS, no |
 | Empaque | Imagen original de Dulces & Saladitas, sin editar y sin nada encima |
 | Portada | Probada en una simulación del perfil con sus vecinas (`perfil-simulado.png`) |
 
