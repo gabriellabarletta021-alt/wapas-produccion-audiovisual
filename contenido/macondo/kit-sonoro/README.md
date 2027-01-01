@@ -27,6 +27,7 @@ Hay un `.mid` de cada una para tocarla con otros instrumentos. En el reel 06 v2 
 | «Una crispeta. Mil universos.», reel 08 (120 ppm, 17 s, sin Navidad) | Original del proyecto. Instrumentos reales grabados: VSCO 2 Community Edition, Versilian Studios, CC0 1.0 (uso comercial libre) | `../08-reel-una-crispeta/sonido/` (`componer.py`, `pistas/musica.wav`) |
 | Historias del antojo, pieza 09 (120 ppm, 6 y 7 s) | Original del proyecto, con la melodía del reel 08. Instrumentos VSCO 2 CE, CC0 | `../09-historias-antojo/sonido/componer.py` |
 | «Muchas cosas pequeñas», reel 10 (96 ppm, 39 s, re mayor) | Original del proyecto. Orquesta VSCO 2 CE (CC0); piano, bajo y percusión menor FluidR3 GM (MIT) | `../10-reel-ano-nuevo-2027/sonido/` (`componer.py`, `*.mid`) |
+| «Las 12 crispetas», pieza 11 (reel 112,5 ppm, 10,7 s; historia 120 ppm, 12 s; sol mayor) | Original del proyecto. Instrumentos VSCO 2 CE, CC0. Cada número del 1 al 12 tiene su nota | `../11-las-12-crispetas/sonido/` (`componer.py`, `pistas/`) |
 
 ### Orquesta de instrumentos reales
 
@@ -41,6 +42,7 @@ Hay un `.mid` de cada una para tocarla con otros instrumentos. En el reel 06 v2 
 | Bandera, ráfaga, oleaje, hojas, aleteo (reel 08) | Síntesis propia, en `componer.py`. La oveja y el avión los toca la orquesta (CC0). **Provisionales**: falta que alguien los escuche | `../08-reel-una-crispeta/sonido/efectos-solos.wav` (mezclados) |
 | Crujido, bolsa, llaves, bisagra | Síntesis propia, en `montar.py`. **Provisionales**: conviene grabarlos | `../06-reel-diccionario-navidad/v2/sonido/pistas/efectos.wav` (mezclados) |
 | Lluvia, vasos, dial, grillos y ciudad, fuegos lejanos, aire (reel 10) | Síntesis propia, en `componer.py`. El resto sale de Wyzowl (CC0). **Provisionales**: falta que alguien los escuche | `../10-reel-ano-nuevo-2027/sonido/componer.py` |
+| Tic tac, campana de medianoche y maraca (pieza 11) | Síntesis propia, en `componer.py`. El resto sale de Wyzowl (CC0). **Provisionales**: falta que alguien los escuche | `../11-las-12-crispetas/sonido/pistas/` |
 
 ## Ambientes
 

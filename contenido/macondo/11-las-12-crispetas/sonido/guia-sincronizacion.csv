@@ -1,0 +1,66 @@
+pieza,segundo,qué suena
+reel,0.0,tic tac
+reel,2.133,pop de la uva 1
+reel,2.533,pop de la uva 2
+reel,2.667,pop de la uva 3
+reel,2.8,llega la crispeta 1: D4
+reel,2.8,pop de la uva 4
+reel,2.933,llega la crispeta 2: G4
+reel,2.933,pop de la uva 5
+reel,3.067,llega la crispeta 3: A4
+reel,3.067,pop de la uva 6
+reel,3.2,llega la crispeta 4: B4
+reel,3.2,pop de la uva 7
+reel,3.333,llega la crispeta 5: D5
+reel,3.333,pop de la uva 8
+reel,3.467,llega la crispeta 6: E5
+reel,3.467,pop de la uva 9
+reel,3.6,llega la crispeta 7: G5
+reel,3.6,pop de la uva 10
+reel,3.733,llega la crispeta 8: A5
+reel,3.733,pop de la uva 11
+reel,3.867,llega la crispeta 9: B5
+reel,3.867,pop de la uva 12
+reel,4.0,llega la crispeta 10: D6
+reel,4.133,llega la crispeta 11: E6
+reel,4.267,campanada de medianoche
+reel,4.267,llega la crispeta 12: G6
+reel,4.8,se enciende el 1: D4
+reel,4.933,se enciende el 2: G4
+reel,5.067,se enciende el 3: A4
+reel,5.2,se enciende el 4: B4
+reel,5.333,se enciende el 5: D5
+reel,5.467,se enciende el 6: E5
+reel,5.6,se enciende el 7: G5
+reel,5.733,se enciende el 8: A5
+reel,5.867,se enciende el 9: B5
+reel,6.0,se enciende el 10: D6
+reel,6.133,se enciende el 11: E6
+reel,6.267,se enciende el 12: G6
+reel,8.0,sale la crispeta 12
+reel,9.077,"firma: re, sol, si y destello"
+reel,10.357,la crispeta vuelve a ser uva
+historia,0.0,deseo 1: D4
+historia,0.5,deseo 2: G4
+historia,1.0,deseo 3: A4
+historia,1.5,deseo 4: B4
+historia,2.0,deseo 5: D5
+historia,2.5,deseo 6: E5
+historia,3.0,deseo 7: G5
+historia,3.5,deseo 8: A5
+historia,4.0,deseo 9: B5
+historia,4.5,deseo 10: D6
+historia,5.0,deseo 11: E6
+historia,5.5,deseo 12: G6
+historia,6.0,deseo 1: D4
+historia,6.5,deseo 2: G4
+historia,7.0,deseo 3: A4
+historia,7.5,deseo 4: B4
+historia,8.0,deseo 5: D5
+historia,8.5,deseo 6: E5
+historia,9.0,deseo 7: G5
+historia,9.5,deseo 8: A5
+historia,10.0,deseo 9: B5
+historia,10.5,deseo 10: D6
+historia,11.0,deseo 11: E6
+historia,11.5,deseo 12: G6
