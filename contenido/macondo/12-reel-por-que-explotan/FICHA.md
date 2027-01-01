@@ -14,7 +14,7 @@
 
 Un documental muy serio con dos investigadoras que no lo son. El narrador nunca se entera del chiste: lo que dice es cierto y lo que pasa al lado es la comedia.
 
-**Diferencia con lo anterior.** El diccionario define y el oráculo predice: este explica. Cada escena es una figura de enciclopedia con su propio color, no un fondo beige.
+**Diferencia con lo anterior.** El diccionario define y el oráculo predice: este explica. Cada escena es una página de enciclopedia con su propio color, no un fondo beige.
 
 **De las referencias**: se tomaron el orden de las ocho escenas, el grano gigante, el medidor, «Todo bajo control», la sombrilla inútil y el pedestal. Se cambiaron los personajes por los oficiales, el tratamiento pintado por vectores propios y los fondos parecidos entre sí por uno distinto en cada etapa.
 
@@ -30,7 +30,7 @@ Un documental muy serio con dos investigadoras que no lo son. El narrador nunca 
 | 18,9–20,3 | ¡Pop! | Vuelan el casco y la sombrilla |
 | 20,3–26,9 | Otra vez, en cámara lenta: se rompe, se expande, se enfría | La crispeta queda en un pedestal que dice «No tocar» |
 | 26,9–33,1 | | Alguien se la come. «Días sin explosiones: 0». Las dos miran a cámara |
-| 33,1–35,5 | | Sello: las dos presentan el logo |
+| 33,1–35,5 | | La escena se queda quieta y el logo aparece donde estaba el título |
 
 ## Decisiones
 
@@ -41,7 +41,8 @@ Un documental muy serio con dos investigadoras que no lo son. El narrador nunca 
 - **La aguja no tiene números** y el vapor no sale del grano hasta la ruptura.
 - **Música**: el clarinete hace una pregunta de cinco notas, «¿y e-so por qué?», en sol menor. Sube un escalón por etapa y solo se responde, en sol mayor, al final.
 - **Abre y cierra con la firma sonora** (pedido de Gabriella). Al abrir, cada nota empuja un renglón del título; la voz entra después. Al cerrar, suena con el logo original.
-- **El sello va sobre morado**: el logo es amarillo y naranja, y sobre el amarillo del final no se leía.
+- **El cierre no cambia de escena** (corrección de Gabriella: la tarjeta morada con el logo grande se veía forzada). La última escena se pausa, el título se desvanece y el logo queda en su lugar, sobre una luz crema que permite leerlo.
+- **Sin «Fig. 1 · El grano»** (marcado por Gabriella): arriba solo queda el nombre de la serie, centrado.
 - **Gags agregados, por aprobar**: «Días sin explosiones» y «No tocar».
 
 ## Las siete preguntas (hipótesis)

@@ -4,11 +4,11 @@ Revisado el 1 de enero de 2027 sobre los MP4 terminados (`python3 verificar.py`)
 
 | Prueba | Resultado |
 |---|---|
-| Formato | 1080 × 1920, 30 cuadros por segundo, H.264 y AAC a 48 kHz. 35,5 s, 1.064 de 1.064 cuadros, 48 MB |
+| Formato | 1080 × 1920, 30 cuadros por segundo, H.264 y AAC a 48 kHz. 35,5 s, 1.064 de 1.064 cuadros, 47 MB |
 | Duración pedida (28 a 34 s) | 1,5 s por encima: la firma del inicio y el sello del final, pedidos después |
 | Sincronía del POP | Imagen y sonido en el mismo cuadro (18,93 s) |
 | Silencio antes del POP | Silencio total en los últimos dos décimos de segundo |
-| Sonoridad | Versión final: −14 LUFS. Sin música: −15 LUFS. Picos entre −1,7 y −1,4 dB |
+| Sonoridad | Versión final: −14 LUFS. Sin música: −15 LUFS. Picos entre −1,5 y −1,3 dB |
 | Voz sobre música y efectos | Por encima en las nueve líneas, de 6 a 25 dB |
 | Cuadros | Ninguno negro. Nunca hay más de 3 cuadros seguidos casi iguales |
 | Render repetible | 4 cuadros pintados dos veces en distinto orden: 3 idénticos y 1 con diferencia imperceptible |

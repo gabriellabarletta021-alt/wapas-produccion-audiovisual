@@ -29,4 +29,4 @@ Los MP4 y las voces no se suben al repositorio. Requiere Node con Playwright, Py
 
 ## Hacer otro episodio
 
-Se cambian `guion.json`, `voz/tiempos.py` (cortes) y las escenas. Se conservan el encabezado de figura, los subtítulos, las etiquetas, las investigadoras, los accesorios y los instrumentos.
+Se cambian `guion.json`, `voz/tiempos.py` (cortes) y las escenas. Se conservan el encabezado con el nombre de la serie, los subtítulos, las etiquetas, las investigadoras, los accesorios y los instrumentos.

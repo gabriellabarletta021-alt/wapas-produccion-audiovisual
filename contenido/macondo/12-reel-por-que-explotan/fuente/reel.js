@@ -14,14 +14,12 @@ async function cuadro(c, t) {
 }
 function subtitulos(c, t) { const s = TX.subs.find(s => t >= s.t && t < s.fin); if (!s) return; const u = t - s.t, r = resorte(u, 2.4, 10); pon(c, s.cp, { piv: [540, 1500], k: .94 + .06 * r, a: tramo(u, 0, .07) * (1 - tramo(t, s.fin - .06, s.fin)) }); }
 const CLARO = t => t < K('presion') || t > K('crujido');
-/* El sello: la pandilla presenta el logo original, sin tocarlo. El logo va después del acabado para conservar sus colores */
-let LOGO; const prepararSello = async () => { const i = new Image(); i.src = AQUI + '../kit-ilustracion/marca/macondo-tropical-foods.png'; await i.decode(); LOGO = await createImageBitmap(i, { resizeWidth: 700, resizeQuality: 'high' }); };
-async function sello(c, t) {
-  const u = t - K('sello') + .1; if (u <= 0) return; c.save(); c.beginPath(); c.arc(540, 820, 1500 * sale(tramo(u, 0, .32)), 0, 7); c.clip(); fondo(c, '#2C0F42', 'rgba(84,36,112,.85)', '#22093A'); c.save(); c.globalAlpha = .22; c.beginPath(); c.rect(0, 0, W, 1310); c.clip(); rayos(c, 540, 800, '#7A3F9C', t * .1, 14, 1500); c.restore(); c.restore();
-  const s = Math.abs(Math.sin(u * 6.5)) * 44 * Math.exp(-1.5 * u); for (const [x, o, d] of [[176, { sabor: 'parche' }, 0], [904, { casco: true }, 3]]) await investigadora(c, x, PISO, .6, { ...o, brazos: ['arriba', 'arriba'], mira: [x < 540 ? .8 : -.8, -.6], ojos: 'feliz', boca: 'abierta' }, { y: -s, ky: respira(t, d) });
-}
-function logo(c, t) { const u = t - K('sello'), r = resorte(u + .03, 1.7, 7); if (u < -.03 || r <= .01) return; const w = 690 * r, h = w * LOGO.height / LOGO.width; c.save(); c.globalAlpha = lim(r * 2); c.imageSmoothingQuality = 'high'; c.drawImage(LOGO, 540 - w / 2, 800 - h / 2, w, h); c.restore(); }
-async function dibujar(t) { t = lim(t, 0, Q.duracion); const c = cx0; await cuadro(c, t); await sello(c, t); c.setTransform(1, 0, 0, 1, 0, 0); T = t; const f = t > K('final') && t < K('sello') - .1 ? [[540 - 150, 555], [540 + 150, 555], [540 + 150, 1050], [540 - 150, 1050]] : null; acabado(c, f, CLARO(t) && t < K('sello')); logo(c, t); subtitulos(c, t); }
+/* El cierre: la última escena se queda quieta, el título se va y el logo original aparece en su lugar, sobre una luz crema. Nada más cambia. El logo va después del acabado para conservar sus colores */
+let LOGO; const prepararSello = async () => { const i = new Image(); i.src = AQUI + '../kit-ilustracion/marca/macondo-tropical-foods.png'; await i.decode(); LOGO = await createImageBitmap(i, { resizeWidth: 420, resizeQuality: 'high' }); };
+const cierre = t => suave(tramo(t, K('sello') - .1, K('sello') + .4));
+function luz(c, t) { const a = suave(tramo(t, K('sello'), K('sello') + .8)); if (!a) return; c.save(); c.globalAlpha = a; c.translate(540, 372); c.scale(1.45, 1); const g = c.createRadialGradient(0, 0, 40, 0, 0, 430); [[0, 1], [.45, .97], [.7, .6], [.88, .18], [1, 0]].forEach(([k, o]) => g.addColorStop(k, `rgba(255,251,240,${o})`)); c.fillStyle = g; c.fillRect(-540, -372, W, 860); c.restore(); }
+function logo(c, t) { const a = suave(tramo(t, K('sello') + .22, K('sello') + .95)); if (!a) return; const w = 384 * (.97 + .03 * a), h = w * LOGO.height / LOGO.width; c.save(); c.globalAlpha = a; c.imageSmoothingQuality = 'high'; c.drawImage(LOGO, 540 - w / 2, 366 - h / 2, w, h); c.restore(); }
+async function dibujar(t) { t = lim(t, 0, Q.duracion); const c = cx0; CIERRE = cierre(t); RELOJ = t; await cuadro(c, Math.min(t, K('sello'))); c.setTransform(1, 0, 0, 1, 0, 0); T = t; const f = t > K('final') ? [[540 - 150, 555], [540 + 150, 555], [540 + 150, 1050], [540 - 150, 1050]] : null; acabado(c, f, CLARO(t)); logo(c, t); subtitulos(c, t); }
 /* Portada: todo lo importante cabe en el recorte 3:4 de la cuadrícula (y de 240 a 1680) */
 async function portada() {
   const c = cx0; T = 4; c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; fondo(c, '#FFD04F', 'rgba(255,240,178,.9)', '#F3B232', 1440); c.save(); c.globalAlpha = .5; c.beginPath(); c.rect(0, 0, W, 1424); c.clip(); rayos(c, 540, 1070, '#FFE48F', .1, 16, 1700); c.restore();

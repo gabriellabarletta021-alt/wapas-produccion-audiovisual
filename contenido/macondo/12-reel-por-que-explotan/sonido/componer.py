@@ -80,7 +80,7 @@ for d_, a in ((0, 'G4'), (.5, 'B4'), (1, 'D5'), (1.5, 'C#5'), (2, 'D5')): n('tru
 n('violins', F + 1, 1.9, 'D5 B4', .42, curva=largo); E_ = B0['sello']; tf = C['sello']
 for d_, a in ((3, 'E5'), (3.5, 'D5'), (4, 'C5'), (4.5, 'A4')): n('clarinet', F + d_, .45, midi(a) + 12, .5); n('marimba', F + d_, .4, midi(a) + 12, .5)
 n('violins', F + 3, 1.9, 'F#5 C5', .4, curva=crece); n('violas', F + 3, 1.9, 'A3 D4', .4, curva=crece)
-n('timpani', E_, 1.5, 'G2', .5); n('celliPizz', E_, .6, 'G2 D3', .7)                                          # el sello: la orquesta se aparta y la firma responde
+n('celliPizz', E_, .6, 'G2 D3', .45)                                          # el sello: la orquesta se aparta y la firma responde
 n('violins', E_, FIN - E_ - .1, 'G5 D5', .3, curva=[(0, .9), (1, 0)]); n('violas', E_, FIN - E_ - .1, 'B3 D4', .3, curva=[(0, .9), (1, 0)]); n('celli', E_, FIN - E_ - .1, 'G2 D3', .36, curva=[(0, 1), (1, 0)]); n('harp', E_ + .1, 2, 'G2 D3 G3', .45)
 # ---- mezcla de la música
 seco, sala = O.mezclar(dict(marimba=1.15, violins=.6, violas=.6, celli=.8, basses=.95, horn=.6, trumpet=.4, trombone=.48, tuba=.6, flute=.55, clarinet=.8, bassoon=.9, harp=.95, glockenspiel=.7, celliPizz=1.1, violinsPizz=.9, timpani=.65, timpaniRoll=.5, cymbal=.4, bassdrum=.85, woodblock=.5, snare=.4, triangle=.5)); musica = seco * 1 + sala * .9
@@ -137,7 +137,7 @@ u = T(1.1); poner(np.sin(2 * np.pi * np.cumsum(64 - 18 * u) / SR) * np.interp(u,
 for i, (s, v) in enumerate(((0, .78), (.2, .5), (.375, .4))): poner(mordida(), z + s, v, [0, .15, -.15][i], 'Crujido' if i == 0 else None)
 for i in range(9): poner(tono(bib('foley-wood-touch'), 2.3 + .1 * (i % 4)), z + .24 + i * .045, .05, rng.uniform(-.5, .5), 'Caen las migas' if i == 0 else None)
 poner(tono(bib('foley-wood-touch'), 1.1), z + .36, .2, -.1, 'El letrero «No tocar» queda colgando')
-poner(barrido(.3, 1800, 300, .6), C['final'] - .28, .16); poner(bib('foley-plastic-touch'), C['final'], .4, 0, 'El empaque aterriza'); fm = leer(A + '/../../kit-sonoro/firma/firma-macondo.wav'); poner(fm, .04, .62, 0, 'Firma sonora de Macondo: abre'); poner(barrido(.3, 400, 2200, 1), tf - .2, .16); poner(fm, tf, .62, 0, 'Sello de Macondo, con la firma sonora')
+poner(barrido(.3, 1800, 300, .6), C['final'] - .28, .16); poner(bib('foley-plastic-touch'), C['final'], .4, 0, 'El empaque aterriza'); fm = leer(A + '/../../kit-sonoro/firma/firma-macondo.wav'); poner(fm, .04, .62, 0, 'Firma sonora de Macondo: abre'); poner(fm, tf + .12, .42, 0, 'Sello de Macondo, con la firma sonora')
 fx = fx[:N] + signal.fftconvolve(fx, iglesia(.8), axes=0)[:N] * .09; musica = musica[:N] * np.interp(np.arange(N) / SR, [0, D - .3, D], [1, 1, 0])[:, None]; w_ = np.interp(np.arange(N) / SR, [SIL, SIL + .05, o - .01, o], [1, 0, 0, 1]); i0 = int((L['05']['fin'] + .3) * SR); w_[i0:int(o * SR)] = np.interp(np.arange(int(o * SR) - i0) / SR, [0, .01, .2, .26], [0, 1, 1, 0]); fx *= w_[:, None]; fx *= np.interp(np.arange(N) / SR, [C['pop'] - .01, C['pop'], C['pop'] + .5, C['pop'] + .7, C['crujido'] - .05, C['crujido'], C['crujido'] + .5, C['crujido'] + .7], [1.9, 1, 1, 1.4, 1.4, 1.25, 1.25, 1.5])[:, None]; fx *= np.interp(np.arange(N) / SR, [0, D - .1, D], [1, 1, 0])[:, None]
 # ---- voz
 voz = np.zeros(N); tipo = Q['voz']

@@ -725,9 +725,9 @@ El plan del 19 dic al 2 ene (Clasificados de Navidad, Querida pandilla, Top 5 de
 - **Estructura en ocho pasos**: una pregunta aparentemente sencilla; una exploración visual; un descubrimiento inesperado; una explicación verificada; una historia secundaria con humor; una demostración audiovisual; un remate memorable; una conexión natural con Macondo.
 - **Doble narrativa**: el narrador explica en serio y no se entera del chiste. La comedia pasa al lado, en lo que hacen dos investigadoras diminutas.
 - **Investigadoras (papel de esta serie, no cambia A7)**: la del parche es la principal, seria y metódica; la de gorra morada es la asistente, optimista y distraída. Accesorios removibles: casco, lupa, libreta, lápiz, sombrilla, paño y carteles.
-- **Estética de prueba**: enciclopedia animada. Cada etapa es una figura numerada con su propio color, etiquetas y una palabra grande.
+- **Estética de prueba**: enciclopedia animada. Cada etapa tiene su propio color, etiquetas y una palabra grande. Arriba, solo el nombre de la serie: sin «Fig. 1» ni numeración (corrección de Gabriella).
 - **Rigor**: cada afirmación va en un archivo de fuentes. Las máquinas son metáfora y no llevan cifras. Nada se atribuye a Delipop sin respaldo (B6).
-- **Apertura y cierre (probados en el episodio 01, a pedido de Gabriella)**: firma sonora al abrir, antes de la voz, y al cerrar con el sello de Macondo.
+- **Apertura y cierre (probados en el episodio 01, a pedido de Gabriella)**: firma sonora al abrir, antes de la voz, y al cerrar con el logo de Macondo. El logo entra suave sobre la última escena en pausa, en el lugar del título; no en una tarjeta aparte (corrección de Gabriella).
 - **Por aprobar en el episodio 01**: los letreros «Días sin explosiones» y «No tocar», que no estaban en el guion.
 - **Siguientes episodios**: I55 a I65 (H2). Ninguno está aprobado ni investigado.
 
@@ -997,7 +997,7 @@ Sin entradas todavía. Aquí van también las frases que la comunidad aporte par
 | 1 ene 2027 | Una explosión se programa con pedazos recortados del dibujo original y una función de «segundos desde la ruptura»: sirve rápida, lenta y al revés | B | `objetos-laboratorio.js` |
 | 1 ene 2027 | Revisar la ciencia también en la imagen: el vapor dibujado se escapaba antes de tiempo aunque el texto estaba bien | B | Ficha 12 |
 | 1 ene 2027 | Guardar el video por tramos permite repintar solo la escena corregida. Las exportaciones simultáneas necesitan archivos temporales distintos | B | `12-…/render.js` |
-| 1 ene 2027 | El logo de Macondo, amarillo y naranja, no se lee sobre fondos amarillos. Sobre morado oscuro funciona sin tocarlo | B | Ficha 12 |
+| 1 ene 2027 | El logo de Macondo, amarillo y naranja, no se lee sobre fondos amarillos. Una luz crema detrás lo resuelve sin tocarlo ni cambiar la escena. Una tarjeta aparte con el logo grande se sintió forzada (Gabriella) | B | Ficha 12 |
 | 1 ene 2027 | Comprobar el MP4 terminado, no solo que exporte: tres salieron dañados sin dar error | B | `12-…/verificar.py` |
 
 ## H6 · Recursos gráficos y archivos originales

@@ -19,7 +19,7 @@ Duración: 35.5 s. ¡POP!: 18.93 s. Mordisco: 26.93 s. Firma sonora: 0,04 s y 33
 ## Solo en pantalla
 
 - «El primer POP de muchos.» y «Magia sí. Cuento no.» (desde 30.4 s).
-- Sello: logo original de Macondo Tropical Foods sobre morado (33.1 s).
+- Cierre: la escena se pausa y aparece el logo original de Macondo Tropical Foods (33.1 s).
 - Palabras grandes: agua, vapor, presión, almidón, ¡POP!, esponjoso.
 - Letreros del chiste: «Todo bajo control», «Días sin explosiones: 7» (después, 0) y «No tocar».
 
