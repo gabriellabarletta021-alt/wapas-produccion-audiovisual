@@ -1,0 +1,26 @@
+TEXTO PARA LA VOZ DEFINITIVA · Reel 12 · ¿Por qué explotan las crispetas?
+Voz: la misma del narrador de los reels anteriores (Juan Carlos, ElevenLabs), generada con un plan de pago. El plan gratuito no da licencia comercial.
+Tono: documental serio. Nunca se ríe ni sabe que es chistoso. Ágil, sin pausas largas.
+Ajustes sugeridos: modelo Eleven v3, estabilidad media (50), velocidad 1,1.
+Un solo archivo sirve: deja más o menos un segundo de silencio entre líneas.
+Meta: que las nueve líneas sumen entre 24 y 27 segundos, sin contar los silencios.
+
+[curious, lively pace] ¿Por qué EXPLOTAN las crispetas?
+
+[intrigued, brisk documentary narrator] Aunque no lo parezca, dentro de este granito hay AGUA.
+
+[explaining, brisk] Cuando lo calentamos, parte de esa agua se convierte en VAPOR.
+
+[slightly worried, brisk] Pero su cubierta es TAN resistente que la presión empieza a acumularse.
+
+[building suspense, faster and faster] El almidón se ablanda, la presión AUMENTA y llega un momento en que…
+
+[deadpan, dry] ¡Pop!
+
+[in awe, brisk documentary] La cubierta se ROMPE y el almidón se expande, se enfría y se vuelve esponjoso.
+
+[solemn, proud] Todo ese trabajo…
+
+[completely serious, deadpan, brisk] Para que te la comas en MEDIO segundo.
+
+Lo que va entre corchetes es la actuación: no se lee en voz alta.

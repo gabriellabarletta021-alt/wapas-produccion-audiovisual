@@ -1,0 +1,79 @@
+{
+ "titulo": "¿Por qué explotan las crispetas?",
+ "serie": "¿Y eso por qué? · Episodio 01",
+ "estado": "Guion del brief de Gabriella (1 ene 2027), sin cambiar una palabra.",
+ "voces": {
+  "narrador": {
+   "papel": "Colombiano, adulto, natural, cercano, curioso, inteligente, sutilmente irónico. Un investigador que estudia un acontecimiento de enorme importancia. Nunca se ríe ni avisa el chiste.",
+   "definitiva": {
+    "nombre": "Juan Carlos - Expressive & Friendly",
+    "id": "GMEpD7vcmVahuyz6NuZA"
+   },
+   "alternativa": {
+    "nombre": "Carlos - Colombian Spanish Narrator",
+    "id": "Y4HwpMNrBWN5dFKi5Lw8"
+   },
+   "guia": {
+    "nombre": "George (provisional, no publicable)",
+    "id": "JBFqnCBsd6RMkjVDRZzb"
+   }
+  }
+ },
+ "lineas": [
+  {
+   "id": "01",
+   "texto": "¿Por qué explotan las crispetas?",
+   "actuacion": "[curious, lively pace] ¿Por qué EXPLOTAN las crispetas?",
+   "dicho": "¿Por qué EXPLOTAN las crispetas?"
+  },
+  {
+   "id": "02",
+   "texto": "Aunque no lo parezca, dentro de este granito hay agua.",
+   "actuacion": "[intrigued, brisk documentary narrator] Aunque no lo parezca, dentro de este granito hay AGUA.",
+   "dicho": "Aunque no lo parezca, dentro de este granito hay AGUA."
+  },
+  {
+   "id": "03",
+   "texto": "Cuando lo calentamos, parte de esa agua se convierte en vapor.",
+   "actuacion": "[explaining, brisk] Cuando lo calentamos, parte de esa agua se convierte en VAPOR.",
+   "dicho": "Cuando lo calentamos, parte de esa agua se convierte en VAPOR."
+  },
+  {
+   "id": "04",
+   "texto": "Pero su cubierta es tan resistente que la presión empieza a acumularse.",
+   "actuacion": "[slightly worried, brisk] Pero su cubierta es TAN resistente que la presión empieza a acumularse.",
+   "dicho": "Pero su cubierta es TAN resistente que la presión empieza a acumularse."
+  },
+  {
+   "id": "05",
+   "texto": "El almidón se ablanda, la presión aumenta y llega un momento en que…",
+   "actuacion": "[building suspense, faster and faster] El almidón se ablanda, la presión AUMENTA y llega un momento en que…",
+   "dicho": "El almidón se ablanda, la presión AUMENTA y llega un momento en que…"
+  },
+  {
+   "id": "06",
+   "texto": "¡POP!",
+   "actuacion": "[deadpan, dry] ¡Pop!",
+   "dicho": "¡Pop!"
+  },
+  {
+   "id": "07",
+   "texto": "La cubierta se rompe y el almidón se expande, se enfría y se vuelve esponjoso.",
+   "actuacion": "[in awe, brisk documentary] La cubierta se ROMPE y el almidón se expande, se enfría y se vuelve esponjoso.",
+   "dicho": "La cubierta se ROMPE y el almidón se expande, se enfría y se vuelve esponjoso."
+  },
+  {
+   "id": "08",
+   "texto": "Todo ese trabajo…",
+   "actuacion": "[solemn, proud] Todo ese trabajo…",
+   "dicho": "Todo ese trabajo…"
+  },
+  {
+   "id": "09",
+   "texto": "Para que te la comas en medio segundo.",
+   "actuacion": "[completely serious, deadpan, brisk] Para que te la comas en MEDIO segundo.",
+   "dicho": "Para que te la comas en MEDIO segundo."
+  }
+ ],
+ "velocidad": 1.15
+}

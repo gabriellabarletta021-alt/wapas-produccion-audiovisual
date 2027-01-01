@@ -28,6 +28,7 @@ Hay un `.mid` de cada una para tocarla con otros instrumentos. En el reel 06 v2 
 | Historias del antojo, pieza 09 (120 ppm, 6 y 7 s) | Original del proyecto, con la melodía del reel 08. Instrumentos VSCO 2 CE, CC0 | `../09-historias-antojo/sonido/componer.py` |
 | «Muchas cosas pequeñas», reel 10 (96 ppm, 39 s, re mayor) | Original del proyecto. Orquesta VSCO 2 CE (CC0); piano, bajo y percusión menor FluidR3 GM (MIT) | `../10-reel-ano-nuevo-2027/sonido/` (`componer.py`, `*.mid`) |
 | «Las 12 crispetas», pieza 11 (reel 112,5 ppm, 10,7 s; historia 120 ppm, 12 s; sol mayor) | Original del proyecto. Instrumentos VSCO 2 CE, CC0. Cada número del 1 al 12 tiene su nota | `../11-las-12-crispetas/sonido/` (`componer.py`, `pistas/`) |
+| «¿Y eso por qué?», reel 12 (112,5 ppm, 34 s, sol menor a sol mayor) | Original del proyecto. Instrumentos VSCO 2 CE, CC0. La pregunta del clarinete tiene cinco notas y puede volver en otros episodios (propuesta) | `../12-reel-por-que-explotan/sonido/` (`componer.py`, `pistas/`) |
 
 ### Orquesta de instrumentos reales
 
@@ -43,6 +44,7 @@ Hay un `.mid` de cada una para tocarla con otros instrumentos. En el reel 06 v2 
 | Crujido, bolsa, llaves, bisagra | Síntesis propia, en `montar.py`. **Provisionales**: conviene grabarlos | `../06-reel-diccionario-navidad/v2/sonido/pistas/efectos.wav` (mezclados) |
 | Lluvia, vasos, dial, grillos y ciudad, fuegos lejanos, aire (reel 10) | Síntesis propia, en `componer.py`. El resto sale de Wyzowl (CC0). **Provisionales**: falta que alguien los escuche | `../10-reel-ano-nuevo-2027/sonido/componer.py` |
 | Tic tac, campana de medianoche y maraca (pieza 11) | Síntesis propia, en `componer.py`. El resto sale de Wyzowl (CC0). **Provisionales**: falta que alguien los escuche | `../11-las-12-crispetas/sonido/pistas/` |
+| POP, mordisco, grieta, vapor, fuego, alarma y sombra (reel 12) | Síntesis propia, en `componer.py`. El resto sale de Wyzowl (CC0). Música original. **Provisionales**: falta que alguien los escuche | `../12-reel-por-que-explotan/sonido/componer.py` |
 
 ## Ambientes
 
@@ -58,6 +60,7 @@ Sin entradas todavía.
 | Toma del reel 10 | Narrador | Entregada por Gabriella el 31 dic 2026 (ElevenLabs). **Confirmar que salió de un plan de pago** | Montada. No se guarda aquí |
 | Carlos, Colombian Spanish Narrator | Candidata a narrador (D6) | Requiere plan de pago de ElevenLabs | Sin elegir |
 | Guía del reel 10 (voz de catálogo «George») | Solo para medir tiempos | Plan gratuito de ElevenLabs: **sin uso comercial** | No se publica ni se guarda aquí |
+| Guía del reel 12 (voz de catálogo «George») | Solo para medir tiempos | Plan gratuito de ElevenLabs: **sin uso comercial** | No se publica ni se guarda aquí |
 | Grabaciones propias | Familia | Requieren permiso escrito. El permiso no se sube a este repositorio | Sin grabar |
 
 ## Por hacer

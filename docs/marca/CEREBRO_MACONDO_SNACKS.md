@@ -1,6 +1,6 @@
 # Macondo Snacks · Cerebro maestro de marca
 
-**Versión 3.7 · 1 de enero de 2027 · Archivo oficial y única fuente normativa del proyecto**
+**Versión 3.8 · 1 de enero de 2027 · Archivo oficial y única fuente normativa del proyecto**
 
 > **La vida entre crispetas.** Territorio creativo interno. No se publica como eslogan.
 >
@@ -208,6 +208,7 @@ Son cinco dimensiones que se desarrollan poco a poco. La meta es permanente; los
 - **No todo a la vez.** Una pieza puede reconocerse por dos o tres dimensiones. Usar siempre las cinco la vuelve fórmula.
 - **La prueba**: tapar el logo y el empaque, y después quitar el sonido. ¿Todavía parece nuestro? Complementa la prueba de valor (A5).
 - **Ninguna temporada define la marca.** La estética navideña es de esa edición; no pasa a la identidad permanente.
+- **Se conceptualiza con lo que de verdad podemos producir (permanente, decisión de Gabriella, 1 ene 2027).** Cada idea tiene en cuenta la capacidad real de ejecución de Claude Code y los recursos disponibles. Se priorizan la programación, la ilustración, la animación, la composición, los recursos existentes y las herramientas autorizadas. Las limitaciones técnicas son oportunidades para un lenguaje propio. Las imágenes generadas siguen siendo inspiración, sujetas a la identidad oficial (A8).
 
 ---
 
@@ -364,6 +365,7 @@ El formato se escoge **después** de la idea. Ninguno tiene cuota obligatoria ni
 - **Identificación**: clasificados ficticios, conversaciones, reglas no escritas, diccionarios, confesiones de personajes, top cinco, fe de erratas de una broma previa (nunca para ocultar un error comercial).
 - **Juego**: horóscopo lúdico, test, trivias, dilemas, encuentra las diferencias, mapas, búsquedas visuales. Siempre con respuesta o desenlace.
 - **Conocimiento**: anatomía de una crispeta, cómo leer la etiqueta en diez segundos, cronología, comparación, mini documental, preguntas de producto.
+- **Ciencia cotidiana** (piloto, D13): «¿Y eso por qué?», una pregunta sencilla con explicación verificada y humor al margen.
 - **Servicio**: guías, itinerarios, planes, combinaciones, listas, demostraciones de compra. Indicar la vigencia de datos sensibles al tiempo.
 - **Narrativa**: falso documental claramente humorístico (narrador, D6), entrevistas con la pandilla, microhistorias, cartas, debates, consultorio "Querida pandilla", notas afectuosas ("Nota de la pandilla"), personajes que responden. Las consultas atribuidas al público deben existir y tener permiso.
 - **Sensorial**: macros reales, secuencias de textura, sonido original, mundos ilustrados por sabor. La fantasía nunca se presenta como fotografía de producto.
@@ -610,6 +612,7 @@ Antes de poner a Delipop en una pieza se decide **qué hace** en ella: protagoni
 - Pieza 09, dos historias animadas que continúan el reel 08 hacia la compra: el antojo (encuesta) y el sabor (enlace). Producidas el 29 dic 2026; sin aprobar ni publicar. Van al día siguiente del reel.
 - Reel 10, Que este año nos pasen muchas cosas pequeñas (D11). Terminado el 31 dic 2026 con la voz que entregó Gabriella. Sin publicar.
 - Pieza 11, Las 12 crispetas de la buena suerte (D12): reel de captura e historia de pausa. El 1 ene 2027 Gabriella decidió publicar solo la historia, en versión rápida. El reel queda terminado y sin publicar.
+- Reel 12, ¿Por qué explotan las crispetas?, primer episodio de «¿Y eso por qué?» (D13). Imagen, música y efectos terminados el 1 ene 2027; falta la voz definitiva. Sin aprobar ni publicar.
 
 ## D4 · Semillas para desarrollar (sin aprobar)
 
@@ -714,6 +717,19 @@ El plan del 19 dic al 2 ene (Clasificados de Navidad, Querida pandilla, Top 5 de
 - **Ediciones posibles, sin aprobar**: cumpleaños, San Valentín, vacaciones, fines de semana y otras temporadas.
 - **Límites** (sugeridos): deseos amables, sin prometer suerte, salud ni dinero. Sin premios, salvo que existan y tengan reglas claras.
 
+## D13 · ¿Y eso por qué? (serie piloto, 1 ene 2027)
+
+**Clase D.** Encargo de Gabriella. **Experimental hasta tener resultados reales.** Episodio 01: ¿Por qué explotan las crispetas? (reel 12).
+
+- **Territorio**: entretenimiento educativo, ciencia cotidiana, curiosidades, gastronomía y funcionamiento de las cosas.
+- **Estructura en ocho pasos**: una pregunta aparentemente sencilla; una exploración visual; un descubrimiento inesperado; una explicación verificada; una historia secundaria con humor; una demostración audiovisual; un remate memorable; una conexión natural con Macondo.
+- **Doble narrativa**: el narrador explica en serio y no se entera del chiste. La comedia pasa al lado, en lo que hacen dos investigadoras diminutas.
+- **Investigadoras (papel de esta serie, no cambia A7)**: la del parche es la principal, seria y metódica; la de gorra morada es la asistente, optimista y distraída. Accesorios removibles: casco, lupa, libreta, lápiz, sombrilla, paño y carteles.
+- **Estética de prueba**: enciclopedia animada. Cada etapa es una figura numerada con su propio color, etiquetas y una palabra grande.
+- **Rigor**: cada afirmación va en un archivo de fuentes. Las máquinas son metáfora y no llevan cifras. Nada se atribuye a Delipop sin respaldo (B6).
+- **Por aprobar en el episodio 01**: los letreros «Días sin explosiones» y «No tocar», que no estaban en el guion.
+- **Siguientes episodios**: I55 a I65 (H2). Ninguno está aprobado ni investigado.
+
 ---
 
 # PARTE E · Historial de decisiones
@@ -743,6 +759,7 @@ El plan del 19 dic al 2 ene (Clasificados de Navidad, Querida pandilla, Top 5 de
 - **31 dic 2026**: Gabriella encarga el reel de Año Nuevo «Que este año nos pasen muchas cosas pequeñas», con guion definitivo que reemplaza el anterior. v3.5: las referencias externas son inspiración y no instrucciones literales (A8); entra en exploración el territorio de las cosas pequeñas (D11).
 - **1 ene 2027**: Gabriella encarga «Las 12 crispetas de la buena suerte», reel e historia conectados por números. v3.6: entra como formato piloto Las crispetas de la suerte (D12).
 - **1 ene 2027**: Gabriella decide publicar solo la historia de la pieza 11 y pide que los deseos pasen demasiado rápido para leerse. v3.7.
+- **1 ene 2027**: Gabriella encarga la serie «¿Y eso por qué?» y su primer episodio, y fija como criterio permanente conceptualizar según la capacidad real de ejecución. v3.8.
 
 ## E2 · Registro de cambios del cerebro
 
@@ -751,6 +768,7 @@ El plan del 19 dic al 2 ene (Clasificados de Navidad, Querida pandilla, Top 5 de
 | 31 dic 2026 | 3.5 | La relación con las imágenes de referencia era una buena práctica por evaluar (C17) | **Permanente**: las referencias externas inspiran y se adaptan a la identidad vigente; coherencia e innovación narrativa conviven en todas las piezas (A8). **En exploración**: Las cosas pequeñas también hacen grande la vida (D11). Registro del reel 10 y su guion definitivo | Que cada pieza innove sin perder identidad ni copiar referencias | A8, C17, D3, D6, D11, E1, F, G1, H2, H5, H6, H7 | Criterio y territorio pedidos por Gabriella; reel pendiente de aprobar | Mensaje del 31 dic y ficha 10 | Al publicar el reel 10 |
 | 1 ene 2027 | 3.6 | No había formatos de juego por captura | **Piloto sin validar**: Las crispetas de la suerte (D12), con la pieza 11: reel e historia unidos por un número. Aprendizajes de producción y una hipótesis (H5) | Convertir una costumbre conocida en un juego con el producto | D3, D12, E1, G1, H2, H5, H6, H7 | Formato pedido por Gabriella como piloto; piezas por aprobar | Brief del 31 dic y ficha 11 | Con resultados a 7 días |
 | 1 ene 2027 | 3.7 | Historia de pausa con dos deseos por segundo y en orden (pieza 11, v1) | Las opciones pasan demasiado rápido para leerse y en orden revuelto. De la pieza 11 solo se publica la historia | Era predecible: se podía leer y escoger | D3, D12, E1, F, G1, H2, H5, H7 | Decidido por Gabriella; falta que apruebe la versión rápida | Mensaje del 1 ene y ficha 11 | Con resultados a 7 días |
+| 1 ene 2027 | 3.8 | La capacidad real de producción no era un criterio escrito. No había una línea de divulgación | **Permanente**: los contenidos se conceptualizan según la capacidad real de ejecución y los recursos disponibles (A9). **Piloto experimental**: ¿Y eso por qué? (D13), con el reel 12. Laboratorio de piezas reutilizables | Abrir el entretenimiento educativo con medios propios | A9, C4, D3, D13, E1, G1, H2, H5, H6, H7 | Criterio y piloto: decididos por Gabriella. Reel 12: por aprobar | Brief del 1 ene y ficha 12 | Con resultados a 7 días |
 | 28 dic 2026 | 3.4 | Sin una serie donde el producto real fuera el centro de la imagen | **Propuesta**: Una crispeta. Mil universos. (D10), con piloto en previsualización. Orquesta de instrumentos reales (CC0) en el kit sonoro. Ninguna regla permanente cambia | Explorar imaginación sin personajes ni humor | C6, D3, D10, E1, G1, H2, H5, H6, H7 | Concepto de Gabriella; piezas pendientes de aprobar | Mensaje del 28 dic y ficha 08 | Al publicar el reel 08 |
 | 24 dic 2026 | 3.3 | El estilo se describía sin un límite de estilización; la continuidad entre piezas no estaba definida | **Permanente**: el trazo y la expresividad del reel del diccionario son la referencia y el máximo hasta nueva decisión (A7, A8). **Principios**: continuidad sin repetición (C17). **Propuestas**: El oráculo de Macondo y los objetos mágicos (D9). Registro del diccionario como publicado | Evitar que los personajes se vuelvan más caricatura pieza a pieza, y que las piezas repitan estructura | A7, A8, C17, D1, D3, D9, E1, G1, H1, H2, H5–H7, I1 | Decisión explícita de Gabriella (24 dic). D9, sin aprobar | Encargo del 24 dic y producción del reel 07 | Al publicar el reel 07 |
 | 22 dic 2026 | 3.2 | Sin apartado audiovisual; la pandilla se describía por apariencia y personalidad; los aprendizajes se anotaban sin clasificar | A9 identidad audiovisual en cinco dimensiones; capacidades y microexpresiones de la pandilla (A7); siete preguntas para video (C13); humor (C16), narrativa (C17) y papeles del producto (C18); protocolo de aprendizaje y clases A–G (sección 0, I4); fichas de producción (H7). **Como propuestas, no decisiones**: narrador (D6), identidad sonora (D7), serie (D8) y veinte ediciones (H2). Se conserva todo lo anterior | Que cada producción haga más completo el cerebro y no se repitan errores | 0, A6, A7, A9, C4, C10, C11, C13, C14, C16–C18, D1, D3, D6–D8, E1, G1, H2, H4–H7, I1–I4 | Encargo explícito de Gabriella (22 dic). Lo registrado como propuesta sigue sin aprobar | Mensajes de Gabriella del 22 dic y producción del reel 06 | Al publicar el reel o ~18 ene 2027 |
@@ -822,6 +840,8 @@ Chips de papa premium en bolsas de 100 g, cinco sabores: Sal de los Andes y BBQ 
 | Gabriella | Que las voces de los reels 06 y 07 salieron de un plan de pago de ElevenLabs, que da la licencia comercial | Confirmar antes de publicar el 07 |
 | Gabriella | Enlace, fecha y cifras a 7 días del reel del diccionario; si el carrusel 05 se publica | Sin cifras; no calcular resultados |
 | Gabriella | Aprobar la historia rápida de la pieza 11 después de escucharla | No publicar |
+| Gabriella | Reel 12: generar la voz definitiva con un plan de pago (`voz/PARA-GRABAR.txt`), escuchar el sonido y aprobar video, portada y los dos letreros agregados | No publicar. La voz guía no tiene licencia comercial |
+| Gabriella | Plan con el que se generó la voz de cada reel. El 1 ene 2027, la cuenta de ElevenLabs conectada a la sesión respondió que es gratuita | No generar voces publicables desde esa cuenta |
 | Gabriella | Narrador (D6), firma sonora (D7) y serie (D8): ¿pasan de propuesta a decisión? | Se usan solo como prueba |
 
 ## G2 · Contradicciones detectadas sin resolver
@@ -891,6 +911,17 @@ Las tres primeras se hicieron antes de la estrategia editorial v3.0. Son anteced
 | I52 | Que este año nos pasen muchas cosas pequeñas | Todos | Pequeños placeres | Producido: reel 10, por aprobar (D11) |
 | I54 | Las 12 crispetas de la buena suerte | Todos | Las crispetas de la suerte | Producido: pieza 11; solo se publicará la historia (D12) |
 | I53 | El primer POP del año | Por definir | Pequeños placeres | Solo recursos: `10-…/recursos/primer-pop/`. Sin desarrollar |
+| I55 | ¿Por qué explotan las crispetas? | Todos | ¿Y eso por qué? | Producido: reel 12; falta la voz (D13) |
+| I56 | ¿Por qué algunos granos no explotan? | Por definir | ¿Y eso por qué? | Propuesta (D13). Explicación sin investigar |
+| I57 | ¿Por qué las crispetas tienen formas diferentes? | Por definir | ¿Y eso por qué? | Propuesta (D13). Explicación sin investigar |
+| I58 | ¿Por qué nos gusta la comida crujiente? | Por definir | ¿Y eso por qué? | Propuesta (D13). Explicación sin investigar |
+| I59 | ¿Por qué se nos hace agua la boca? | Por definir | ¿Y eso por qué? | Propuesta (D13). Explicación sin investigar |
+| I60 | ¿Por qué comemos crispetas en el cine? | Por definir | ¿Y eso por qué? | Propuesta (D13). Explicación sin investigar |
+| I61 | ¿Cómo funciona un microondas? | Por definir | ¿Y eso por qué? | Propuesta (D13). Explicación sin investigar |
+| I62 | ¿Por qué nos gustan las combinaciones dulces y saladas? | Por definir | ¿Y eso por qué? | Propuesta (D13). Explicación sin investigar |
+| I63 | ¿Por qué algunos olores nos traen recuerdos? | Por definir | ¿Y eso por qué? | Propuesta (D13). Explicación sin investigar |
+| I64 | ¿Cómo percibimos los sabores? | Por definir | ¿Y eso por qué? | Propuesta (D13). Explicación sin investigar |
+| I65 | ¿Por qué las crispetas pierden su textura? | Por definir | ¿Y eso por qué? | Propuesta (D13). Explicación sin investigar |
 
 **Campos**: ID / observación / público / universo / ángulos / evidencia pendiente / próxima oportunidad / estado.
 
@@ -960,6 +991,12 @@ Sin entradas todavía. Aquí van también las frases que la comunidad aporte par
 | 1 ene 2027 | Un número conecta reel, historia y descripción. La descripción sigue respondiendo cuando la historia expira | B | Ficha 11 |
 | 1 ene 2027 | Historia de pausa: dos cuadros por opción dan una pausa nítida aun con mucha compresión. Uno por opción duplicaría el parpadeo | B | Ficha 11 |
 | 1 ene 2027 | Repetir una foto muchas veces se nota menos con dos tomas, un ángulo propio y espejo | B | Ficha 11 |
+| 1 ene 2027 | Una explicación seria con comedia al lado permite enseñar sin volver infantil la pieza. Efecto en la audiencia, sin dato | C | D13, ficha 12 |
+| 1 ene 2027 | Hipótesis: repetir el momento fuerte en cámara lenta retiene más que explicarlo con otra escena. Medir retención | C | Ficha 12 |
+| 1 ene 2027 | Una explosión se programa con pedazos recortados del dibujo original y una función de «segundos desde la ruptura»: sirve rápida, lenta y al revés | B | `objetos-laboratorio.js` |
+| 1 ene 2027 | Revisar la ciencia también en la imagen: el vapor dibujado se escapaba antes de tiempo aunque el texto estaba bien | B | Ficha 12 |
+| 1 ene 2027 | Guardar el video por tramos permite repintar solo la escena corregida. Las exportaciones simultáneas necesitan archivos temporales distintos | B | `12-…/render.js` |
+| 1 ene 2027 | Comprobar el MP4 terminado, no solo que exporte: tres salieron dañados sin dar error | B | `12-…/verificar.py` |
 
 ## H6 · Recursos gráficos y archivos originales
 
@@ -985,6 +1022,7 @@ Sin entradas todavía. Aquí van también las frases que la comunidad aporte par
 | Cali de noche con cámara que se aleja y mira al cielo, luces que forman letras y constelación de crispeta | `contenido/macondo/10-reel-ano-nuevo-2027/fuente/escenas/` (`7-ciudad.js`, `8-cielo.js`) |
 | Para «El primer POP del año»: crispeta dorada, constelación y cielo de Cali | `contenido/macondo/10-reel-ano-nuevo-2027/recursos/primer-pop/` |
 | Reloj de la suerte: aro, doce números encendidos, engranajes, manecillas, uvas, noche de Cali por capas y doce medallones de deseos | `contenido/macondo/11-las-12-crispetas/recursos/`, `fuente/reloj.js`, `fuente/deseos.js` |
+| Laboratorio de «¿Y eso por qué?»: grano, corte, agua, vapor, almidón, hornilla, termómetro, medidor, lupa que amplía, carteles, sombrilla, pedestal, explosión por piezas y accesorios de la pandilla | `contenido/macondo/kit-ilustracion/objetos-laboratorio.js`; lámina en `contenido/macondo/12-reel-por-que-explotan/biblioteca.png` |
 | Portadas de destacadas | `contenido/macondo/perfil/destacadas/` |
 | Presentación inicial y pruebas tipográficas (archivo, no publicada) | `contenido/macondo/_archivo/01-presentacion/` |
 | Brief de la web | `web/brief.md` |
@@ -1001,6 +1039,7 @@ Sin entradas todavía. Aquí van también las frases que la comunidad aporte par
 | Historias del antojo (pieza 09) | [`09-historias-antojo/FICHA.md`](../../contenido/macondo/09-historias-antojo/FICHA.md) | Por aprobar | Sin publicar | Sin dato |
 | Que este año nos pasen muchas cosas pequeñas (reel 10) | [`10-reel-ano-nuevo-2027/FICHA.md`](../../contenido/macondo/10-reel-ano-nuevo-2027/FICHA.md) | Terminado; por aprobar | Sin publicar | Sin dato |
 | Las 12 crispetas de la buena suerte (pieza 11: reel e historia) | [`11-las-12-crispetas/FICHA.md`](../../contenido/macondo/11-las-12-crispetas/FICHA.md) | Historia rápida: por aprobar. Reel: terminado; no se publica por ahora | Sin publicar | Sin dato |
+| ¿Por qué explotan las crispetas? (reel 12) | [`12-reel-por-que-explotan/FICHA.md`](../../contenido/macondo/12-reel-por-que-explotan/FICHA.md) | Falta la voz definitiva; por aprobar | Sin publicar | Sin dato |
 
 ---
 
