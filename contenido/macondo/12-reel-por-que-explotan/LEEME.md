@@ -1,6 +1,6 @@
 # Reel 12 · ¿Por qué explotan las crispetas?
 
-Piloto de la serie «¿Y eso por qué?». **Sin publicar.** Falta la voz definitiva y la aprobación de Gabriella.
+Piloto de la serie «¿Y eso por qué?». **Sin publicar.** Falta la aprobación final de Gabriella.
 
 | Qué | Dónde |
 |---|---|
@@ -15,12 +15,12 @@ Piloto de la serie «¿Y eso por qué?». **Sin publicar.** Falta la voz definit
 | Escenas y montaje | `fuente/escenas.js`, `fuente/reel.js` |
 | Música, efectos y mezclas | `sonido/componer.py`, `sonido/pistas/` |
 
-## Montar la voz definitiva
+## Montar otra voz
 
 Los MP4 y las voces no se suben al repositorio. Requiere Node con Playwright, Python con numpy, scipy y mido, y ffmpeg.
 
 1. Guardar la toma en `voz/toma/`.
-2. `python3 voz/cortar.py voz/toma/archivo.mp3` separa las líneas y `python3 voz/tiempos.py` recalcula los cortes.
+2. `python3 voz/cortar.py voz/toma/archivo.mp3` separa las líneas, `python3 voz/tiempos.py` recalcula los cortes. Para subtítulos exactos, antes se usa `voz/alinear.py` (necesita la voz guía).
 3. `python3 sonido/componer.py` rehace la música y los efectos en los nuevos tiempos.
 4. `node render.js --sonido mezcla-definitivas.wav --video reel-FINAL.mp4`
 5. `python3 verificar.py`

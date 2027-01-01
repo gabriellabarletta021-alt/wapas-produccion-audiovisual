@@ -4,12 +4,12 @@ Revisado el 1 de enero de 2027 sobre los MP4 terminados (`python3 verificar.py`)
 
 | Prueba | Resultado |
 |---|---|
-| Formato | 1080 × 1920, 30 cuadros por segundo, H.264 y AAC a 48 kHz. 34,4 s, 1.032 de 1.032 cuadros, 47 MB |
-| Duración pedida (28 a 34 s) | 0,4 s por encima. Depende de la voz definitiva |
-| Sincronía del POP | Imagen y sonido en el mismo cuadro (19,73 s) |
+| Formato | 1080 × 1920, 30 cuadros por segundo, H.264 y AAC a 48 kHz. 35,5 s, 1.064 de 1.064 cuadros, 48 MB |
+| Duración pedida (28 a 34 s) | 1,5 s por encima: la firma del inicio y el sello del final, pedidos después |
+| Sincronía del POP | Imagen y sonido en el mismo cuadro (18,93 s) |
 | Silencio antes del POP | Silencio total en los últimos dos décimos de segundo |
-| Sonoridad | Versión sin voz y versión guía: −14 LUFS. Guía sin música: −15 LUFS. Picos entre −1,7 y −1,5 dB |
-| Voz guía sobre la música | Por encima en las nueve líneas |
+| Sonoridad | Versión final: −14 LUFS. Sin música: −15 LUFS. Picos entre −1,7 y −1,4 dB |
+| Voz sobre música y efectos | Por encima en las nueve líneas, de 6 a 25 dB |
 | Cuadros | Ninguno negro. Nunca hay más de 3 cuadros seguidos casi iguales |
 | Render repetible | 4 cuadros pintados dos veces en distinto orden: 3 idénticos y 1 con diferencia imperceptible |
 | Compresión | A 2,5 Mbps, los subtítulos y los títulos se leen a 390 px de ancho |
@@ -34,6 +34,6 @@ Revisado el 1 de enero de 2027 sobre los MP4 terminados (`python3 verificar.py`)
 ## Límites
 
 - **No puedo oír.** El sonido está medido, no escuchado. Falta que alguien lo oiga completo, sobre todo el crujido y el POP.
-- La locución definitiva falta. La versión con voz guía es solo para revisar.
+- La licencia de la voz depende de que se haya generado con un plan de pago.
 - La explosión tiene un cuadro de destello claro y fondo de alto contraste. Es un solo destello, no un parpadeo.
 - El crujido es síntesis: un mordisco real grabado sonaría mejor.

@@ -25,7 +25,7 @@ def paso(b, e, sec, v, palos=True):                                             
         if palos and x + .75 < e and i % 2: n('woodblock', x + .75, .2, None, v * .22)
         i += 1
 # 1 · la pregunta
-c = B0['corte']; n('celliPizz', 0, .5, 'G2 G3', .8); n('violinsPizz', 0, .4, 'D5 G5', .6); paso(1, c, ['Gm', 'Gm'], .6); pregunta('clarinet', .5, 'G4', .62, hasta=c); n('triangle', .5, 1, None, .25)
+c = B0['corte']; n('celliPizz', .08, .5, 'G2 D3', .7); paso(2, c, ['Gm', 'Gm'], .6); pregunta('clarinet', 2, 'G4', .62, hasta=c); n('triangle', 2, 1, None, .25)
 # 2 · por dentro: entra la lupa
 k = B0['calor']; paso(c, k, ['Gm', 'Cm', 'D', 'Gm'], .62); n('harp', c, 1, 'G3 D4 G4 Bb4', .45)
 for i, a in enumerate('D5 C#5 D5 Bb4 G4 A4 Bb4 C5 C#5 D5'.split()): n('clarinet', c + 1 + i * .5, .4, a, .42)
@@ -75,10 +75,13 @@ w9 = L['09']['t'] / P; n('bassoon', B0['migas'] + .1, .3, 'D3', .5); n('clarinet
 q9 = L['09']['fin'] / P; n('celliPizz', q9 + .2, .4, 'G2', .55); n('celliPizz', q9 + .7, .4, 'D3', .5)
 F = B0['final']
 for ins, no, v in (('horn', 'B3 D4 G4', .72), ('trombone', 'G2 D3', .66), ('violins', 'D5 G5 B5', .7), ('violas', 'B3 D4', .6), ('celli', 'G2 D3', .7), ('tuba', 'G1', .6)): n(ins, F, .6, no, v, curva=cae)
-n('timpani', F, 1.5, 'G2', .7); n('bassdrum', F, 1, None, .6, variante='hit'); n('cymbal', F, 2, None, .32, variante='crash'); paso(F, F + 2.9, ['G', 'D7'], .85)
+n('timpani', F, 1.5, 'G2', .7); n('bassdrum', F, 1, None, .6, variante='hit'); n('cymbal', F, 2, None, .32, variante='crash'); paso(F, F + 4.6, ['G', 'D7', 'D7'], .85)
 for d_, a in ((0, 'G4'), (.5, 'B4'), (1, 'D5'), (1.5, 'C#5'), (2, 'D5')): n('trumpet', F + d_, .45, a, .6); n('clarinet', F + d_, .45, midi(a) + 12, .55); n('marimba', F + d_, .4, midi(a) + 12, .6)                 # la pregunta, ahora en mayor: respondida
-n('violins', F + 1, 1.9, 'D5 B4', .42, curva=largo); tf = (F + 3) * P
-n('violins', F + 3, FIN - F - 3.1, 'G5 D5', .3, curva=[(0, .9), (1, 0)]); n('violas', F + 3, FIN - F - 3.1, 'B3 D4', .3, curva=[(0, .9), (1, 0)]); n('celli', F + 3, FIN - F - 3.1, 'G2 D3', .36, curva=[(0, 1), (1, 0)]); n('harp', F + 3.1, 2, 'G2 D3 G3', .45)
+n('violins', F + 1, 1.9, 'D5 B4', .42, curva=largo); E_ = B0['sello']; tf = C['sello']
+for d_, a in ((3, 'E5'), (3.5, 'D5'), (4, 'C5'), (4.5, 'A4')): n('clarinet', F + d_, .45, midi(a) + 12, .5); n('marimba', F + d_, .4, midi(a) + 12, .5)
+n('violins', F + 3, 1.9, 'F#5 C5', .4, curva=crece); n('violas', F + 3, 1.9, 'A3 D4', .4, curva=crece)
+n('timpani', E_, 1.5, 'G2', .5); n('celliPizz', E_, .6, 'G2 D3', .7)                                          # el sello: la orquesta se aparta y la firma responde
+n('violins', E_, FIN - E_ - .1, 'G5 D5', .3, curva=[(0, .9), (1, 0)]); n('violas', E_, FIN - E_ - .1, 'B3 D4', .3, curva=[(0, .9), (1, 0)]); n('celli', E_, FIN - E_ - .1, 'G2 D3', .36, curva=[(0, 1), (1, 0)]); n('harp', E_ + .1, 2, 'G2 D3 G3', .45)
 # ---- mezcla de la música
 seco, sala = O.mezclar(dict(marimba=1.15, violins=.6, violas=.6, celli=.8, basses=.95, horn=.6, trumpet=.4, trombone=.48, tuba=.6, flute=.55, clarinet=.8, bassoon=.9, harp=.95, glockenspiel=.7, celliPizz=1.1, violinsPizz=.9, timpani=.65, timpaniRoll=.5, cymbal=.4, bassdrum=.85, woodblock=.5, snare=.4, triangle=.5)); musica = seco * 1 + sala * .9
 t = np.arange(len(musica)) / SR; a_, b_ = SIL - .01, C['pop']; musica *= np.interp(t, [a_, a_ + .05, b_ - .012, b_ - .004], [1, 0, 0, 1])[:, None]      # silencio de verdad antes del POP
@@ -104,7 +107,7 @@ def vapor(d, f=5200): y = ban(ru(d), f * .55, min(f * 2, 15000)); return y * np.
 c, k, p, r, o, l7, m, z = (C[q] for q in ('corte', 'calor', 'presion', 'grieta', 'pop', 'lento', 'museo', 'crujido'))
 e1 = pal('01', 2)
 for i in range(16): poner(tono(bib('foley-wood-touch'), 1.9 + .2 * (i % 3)), e1 + i * .043, .17 * np.exp(-i / 9), (-1) ** i * .25, 'El grano tiembla' if i == 0 else None)
-poner(bib('pop-small-bubble'), 1.03, .12, .5, 'La asistente se detiene')
+poner(bib('pop-small-bubble'), 1.6, .12, .5, 'La asistente se detiene')
 poner(barrido(.45, 500, 3800, 1.6), c - .12, .22, 0, 'El corte recorre el grano'); poner(tono(bib('foley-wood-slide'), 1.2), c, .22, 0)
 for i in range(9): poner(tono(bib('pop-small-bubble'), 1.3 + .12 * (i * 5 % 7)), c + .75 + i * .075, .06, (-1) ** i * .5, 'Aparece la humedad repartida' if i == 0 else None)
 poner(tono(bib('foley-wood-slide'), .8), c + .45, .2, .4, 'La lupa entra rodando'); tA = pal('02', 8) - .08
@@ -134,7 +137,7 @@ u = T(1.1); poner(np.sin(2 * np.pi * np.cumsum(64 - 18 * u) / SR) * np.interp(u,
 for i, (s, v) in enumerate(((0, .78), (.2, .5), (.375, .4))): poner(mordida(), z + s, v, [0, .15, -.15][i], 'Crujido' if i == 0 else None)
 for i in range(9): poner(tono(bib('foley-wood-touch'), 2.3 + .1 * (i % 4)), z + .24 + i * .045, .05, rng.uniform(-.5, .5), 'Caen las migas' if i == 0 else None)
 poner(tono(bib('foley-wood-touch'), 1.1), z + .36, .2, -.1, 'El letrero «No tocar» queda colgando')
-poner(barrido(.3, 1800, 300, .6), C['final'] - .28, .16); poner(bib('foley-plastic-touch'), C['final'], .4, 0, 'El empaque aterriza'); fm = leer(A + '/../../kit-sonoro/firma/firma-macondo.wav'); poner(fm, tf - .1, .5, 0, 'Firma sonora de Macondo')
+poner(barrido(.3, 1800, 300, .6), C['final'] - .28, .16); poner(bib('foley-plastic-touch'), C['final'], .4, 0, 'El empaque aterriza'); fm = leer(A + '/../../kit-sonoro/firma/firma-macondo.wav'); poner(fm, .04, .62, 0, 'Firma sonora de Macondo: abre'); poner(barrido(.3, 400, 2200, 1), tf - .2, .16); poner(fm, tf, .62, 0, 'Sello de Macondo, con la firma sonora')
 fx = fx[:N] + signal.fftconvolve(fx, iglesia(.8), axes=0)[:N] * .09; musica = musica[:N] * np.interp(np.arange(N) / SR, [0, D - .3, D], [1, 1, 0])[:, None]; w_ = np.interp(np.arange(N) / SR, [SIL, SIL + .05, o - .01, o], [1, 0, 0, 1]); i0 = int((L['05']['fin'] + .3) * SR); w_[i0:int(o * SR)] = np.interp(np.arange(int(o * SR) - i0) / SR, [0, .01, .2, .26], [0, 1, 1, 0]); fx *= w_[:, None]; fx *= np.interp(np.arange(N) / SR, [C['pop'] - .01, C['pop'], C['pop'] + .5, C['pop'] + .7, C['crujido'] - .05, C['crujido'], C['crujido'] + .5, C['crujido'] + .7], [1.9, 1, 1, 1.4, 1.4, 1.25, 1.25, 1.5])[:, None]; fx *= np.interp(np.arange(N) / SR, [0, D - .1, D], [1, 1, 0])[:, None]
 # ---- voz
 voz = np.zeros(N); tipo = Q['voz']
@@ -151,11 +154,12 @@ def guardar(x, f, meta):
 musica *= db(-17 - lufs(musica)); q = un(mx(np.abs(musica).max(1), 9600), 9600); musica *= np.minimum(1, (.42 / np.maximum(q, 1e-6)) ** .45)[:, None]; musica *= db(-17 - lufs(musica))
 if tipo:
     V = np.c_[voz, voz]; V = V + signal.fftconvolve(V, iglesia(.5), axes=0)[:N] * .035; V *= db(-15.5 - lufs(V)); hay = np.zeros(N); [hay.__setitem__(slice(max(0, int((x['t'] - .1) * SR)), int((x['fin'] + .05) * SR)), 1) for l, x in L.items()]; baja = 1 - (1 - db(-7.8)) * un(hay, int(.22 * SR)); baja2 = 1 - (1 - db(-6)) * un(hay, int(.2 * SR))
+    z6 = np.interp(np.arange(N) / SR, [L['06']['t'] - .12, L['06']['t'] - .03, L['06']['fin'], L['06']['fin'] + .15], [1, db(-5), db(-5), 1]); baja *= z6; baja2 *= z6                  # el «¡Pop!» seco del narrador se oye después del golpe
     guardar(musica * baja[:, None] + fx * baja2[:, None] + V, A + f'/mezcla-{tipo}.wav', -14); guardar(V + fx * baja2[:, None], A + f'/mezcla-{tipo}-sin-musica.wav', -15); guardar(V, A + '/pistas/voz-' + tipo + '.wav', -16)
     r = lambda z, a, b: 20 * np.log10(np.sqrt((z[int(a * SR):int(b * SR)] ** 2).mean()) + 1e-9); print('voz sobre la música, por línea:', {l: round(r(V, x['t'], x['fin']) - r(musica * baja[:, None] + fx * baja2[:, None], x['t'], x['fin']), 1) for l, x in L.items()})
 guardar(musica + fx, A + '/mezcla-sin-voz.wav', -14); guardar(musica, A + '/pistas/musica.wav', -16); guardar(fx, A + '/pistas/efectos.wav', -22)
 K = [0] + sorted(C.values()) + [D]
 for a, b in zip(K, K[1:]): r = lambda z: 20 * np.log10(np.sqrt((z[int(a * SR):int(b * SR)] ** 2).mean()) + 1e-9); print(f'{a:6.2f}-{b:<6.2f} música {r(musica):6.1f}  efectos {r(fx):6.1f}')
-for s, t_ in ((0, 'Pizzicato y clarinete: la pregunta'), (C['corte'], 'Arpa, marimba y clarinete curioso'), (C['calor'], 'La misma figura sube un escalón por vez'), (C['presion'], 'Marcha pequeñita con metales; se corta cuando cae el cartel'), (C['grieta'], 'Nota repetida que sube'), (SIL, 'SILENCIO'), (C['pop'], 'Golpe de toda la orquesta en sol mayor'), (C['lento'], 'Arpa, carillón y cuerdas: cámara lenta'), (C['museo'], 'Fanfarria de museo'), (C['final'], 'La pregunta vuelve en mayor y cierra con la firma')): GUIA.append((round(s, 2), 'música', t_))
+for s, t_ in ((0, 'Pizzicato y clarinete: la pregunta'), (C['corte'], 'Arpa, marimba y clarinete curioso'), (C['calor'], 'La misma figura sube un escalón por vez'), (C['presion'], 'Marcha pequeñita con metales; se corta cuando cae el cartel'), (C['grieta'], 'Nota repetida que sube'), (SIL, 'SILENCIO'), (C['pop'], 'Golpe de toda la orquesta en sol mayor'), (C['lento'], 'Arpa, carillón y cuerdas: cámara lenta'), (C['museo'], 'Fanfarria de museo'), (C['final'], 'La pregunta vuelve en mayor'), (C['sello'], 'La orquesta se aparta y responde la firma')): GUIA.append((round(s, 2), 'música', t_))
 for l, x in L.items(): GUIA.append((x['t'], 'voz', next(q['texto'] for q in json.load(open(A + '/../guion.json'))['lineas'] if q['id'] == l)))
 with open(A + '/guia-sincronizacion.csv', 'w', newline='') as f: w = csv.writer(f); w.writerow(['segundo', 'pista', 'qué suena']); w.writerows(sorted((round(float(a), 2), b, c) for a, b, c in GUIA))

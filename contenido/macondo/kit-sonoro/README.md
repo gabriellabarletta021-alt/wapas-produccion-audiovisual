@@ -58,6 +58,7 @@ Sin entradas todavía.
 | Tomas del reel 06 v2 (Juan Carlos, narrador; Claudia Isabel, tía; Marcela, prima; las demás, por anotar) | Todos | ElevenLabs. **Confirmar que se generaron con un plan de pago** antes de publicar | Montadas en la versión final. No se guardan aquí |
 | Tomas del reel 07 | Narrador, tía, prima y primo | Entregadas por Gabriella el 24 dic 2026. **Confirmar que salieron de un plan de pago** | Montadas. No se guardan aquí |
 | Toma del reel 10 | Narrador | Entregada por Gabriella el 31 dic 2026 (ElevenLabs). **Confirmar que salió de un plan de pago** | Montada. No se guarda aquí |
+| Toma del reel 12 | Narrador | Entregada por Gabriella el 1 ene 2027 (ElevenLabs). **Confirmar que salió de un plan de pago** | Montada. No se guarda aquí |
 | Carlos, Colombian Spanish Narrator | Candidata a narrador (D6) | Requiere plan de pago de ElevenLabs | Sin elegir |
 | Guía del reel 10 (voz de catálogo «George») | Solo para medir tiempos | Plan gratuito de ElevenLabs: **sin uso comercial** | No se publica ni se guarda aquí |
 | Guía del reel 12 (voz de catálogo «George») | Solo para medir tiempos | Plan gratuito de ElevenLabs: **sin uso comercial** | No se publica ni se guarda aquí |

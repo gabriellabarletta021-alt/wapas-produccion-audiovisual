@@ -1,24 +1,25 @@
 # Guion sincronizado · ¿Por qué explotan las crispetas?
 
-Tiempos medidos con la **voz guía** (no publicable). Se recalculan solos al montar la definitiva.
+Tiempos medidos con la **voz definitiva** que entregó Gabriella el 1 de enero de 2027.
 
 | Entra | Sale | Escena | Narrador |
 |---|---|---|---|
-| 0.10 | 1.85 | 1 · La pregunta | ¿Por qué explotan las crispetas? |
-| 2.29 | 5.37 | 2 · Por dentro | Aunque no lo parezca, dentro de este granito hay agua. |
-| 5.72 | 9.17 | 3 · El calor | Cuando lo calentamos, parte de esa agua se convierte en vapor. |
-| 9.43 | 13.67 | 4 · La presión | Pero su cubierta es tan resistente que la presión empieza a acumularse. |
-| 14.50 | 18.84 | 5 · La emergencia | El almidón se ablanda, la presión aumenta y llega un momento en que… |
-| 20.15 | 20.53 | 6 · ¡Pop! | ¡POP! |
-| 20.90 | 26.32 | 7 · Cámara lenta y museo | La cubierta se rompe y el almidón se expande, se enfría y se vuelve esponjoso. |
-| 26.54 | 27.79 | 7 · El museo | Todo ese trabajo… |
-| 28.96 | 31.10 | 8 · El remate | Para que te la comas en medio segundo. |
+| 0.68 | 2.52 | 1 · La pregunta | ¿Por qué explotan las crispetas? |
+| 2.83 | 6.07 | 2 · Por dentro | Aunque no lo parezca, dentro de este granito hay agua. |
+| 6.52 | 9.70 | 3 · El calor | Cuando lo calentamos, parte de esa agua se convierte en vapor. |
+| 9.97 | 13.67 | 4 · La presión | Pero su cubierta es tan resistente que la presión empieza a acumularse. |
+| 14.50 | 18.13 | 5 · La emergencia | El almidón se ablanda, la presión aumenta y llega un momento en que… |
+| 19.35 | 19.89 | 6 · ¡Pop! | ¡POP! |
+| 20.37 | 24.88 | 7 · Cámara lenta y museo | La cubierta se rompe y el almidón se expande, se enfría y se vuelve esponjoso. |
+| 25.10 | 26.30 | 7 · El museo | Todo ese trabajo… |
+| 27.63 | 29.74 | 8 · El remate | Para que te la comas en medio segundo. |
 
-Duración: 34.4 s. ¡POP!: 19.73 s. Mordisco: 28.27 s.
+Duración: 35.5 s. ¡POP!: 18.93 s. Mordisco: 26.93 s. Firma sonora: 0,04 s y 33.07 s, con el sello.
 
 ## Solo en pantalla
 
-- «El primer POP de muchos.» y «Magia sí. Cuento no.» (desde 31.7 s).
+- «El primer POP de muchos.» y «Magia sí. Cuento no.» (desde 30.4 s).
+- Sello: logo original de Macondo Tropical Foods sobre morado (33.1 s).
 - Palabras grandes: agua, vapor, presión, almidón, ¡POP!, esponjoso.
 - Letreros del chiste: «Todo bajo control», «Días sin explosiones: 7» (después, 0) y «No tocar».
 

@@ -11,7 +11,7 @@ def leer(l):
     d = json.load(open(f'{A}/{tipo}/{l["id"]}.json')); s2 = re.sub(r'\[[^\]]*\]', lambda m: ' ' * len(m.group()), ''.join(d['letras']))
     return a, b, [[m.group(), max(a, d['inicio'][m.start()])] for m in re.finditer(r'\S+', s2)]
 # antes: del corte (o de la línea anterior) a la voz. corte: escena que empieza y respiro mínimo después de la línea anterior
-ANTES = {'01': .1, '02': .16, '03': .12, '04': .1, '05': .1, '06': .42, '07': .1, '08': .22, '09': .16}
+ANTES = {'01': .68, '02': .16, '03': .12, '04': .1, '05': .1, '06': .42, '07': .1, '08': .22, '09': .16}
 CORTE = {'02': ('corte', .16), '03': ('calor', .16), '04': ('presion', .14), '05': ('grieta', .75), '06': ('pop', .7), '07': ('lento', .3), '09': ('migas', 1.0)}
 t, L, C = 0., {}, {}
 for l in G['lineas']:
@@ -21,7 +21,7 @@ for l in G['lineas']:
 W = lambda l, i: L[l]['palabras'][i][1]
 C['museo'] = round(round((next(t for w, t in L['07']['palabras'] if w.startswith('enfr')) - .1) * 30) / 30, 4)      # «se enfría»: el vapor se va y queda la crispeta de verdad
 C['crujido'] = round(C['migas'] - P, 4)                                            # un pulso antes de ver las migas
-C['final'] = round(float(np.ceil((t + .4) / P * 2) * P / 2), 4); dur = C['final'] + 5 * P
+C['final'] = round(float(np.ceil((t + .4) / P * 2) * P / 2), 4); C['sello'] = round(C['final'] + 5 * P, 4); dur = C['sello'] + 4.5 * P      # 01: antes de la voz suena la firma. sello: el logo, con la firma otra vez
 Q = {'fps': 30, 'bpm': BPM, 'duracion': round(dur, 4), 'voz': tipo, 'cortes': C, 'lineas': L}
 json.dump(Q, open(A + '/../tiempos.json', 'w'), ensure_ascii=False, indent=1)
 print(tipo, Q['duracion'], C); [print(i, x['t'], x['fin'], ' '.join(f'{w}@{t}' for w, t in x['palabras'])) for i, x in L.items()]

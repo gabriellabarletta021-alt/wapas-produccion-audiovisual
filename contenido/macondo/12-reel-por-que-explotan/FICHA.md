@@ -2,9 +2,9 @@
 
 | Campo | Valor |
 |---|---|
-| ID y formato | 12 · reel de 34,4 s (con voz guía). Serie «¿Y eso por qué?», episodio 01 |
+| ID y formato | 12 · reel de 35,5 s. Serie «¿Y eso por qué?», episodio 01 |
 | Encargo | Brief de Gabriella con storyboard de ocho escenas, 1 ene 2027. Campaña «El primer POP del año» |
-| Estado | Terminado en imagen, música y efectos. **Falta la voz definitiva.** Por aprobar. Sin publicar |
+| Estado | Terminado, con la voz que entregó Gabriella el 1 ene 2027. Falta que lo escuche completo y lo apruebe. Sin publicar |
 | Objetivo | Que alguien aprenda algo cierto, se ría y quiera contárselo a otra persona |
 | Persona y momento | Quien mira el celular con o sin sonido en los primeros días de enero |
 | Marca | La del parche (investigadora principal) y la de gorra morada (asistente), sin cambios. Casco, lupa, libreta, sombrilla y paño se ponen y se quitan |
@@ -22,14 +22,15 @@ Un documental muy serio con dos investigadoras que no lo son. El narrador nunca 
 
 | Segundo | Lo que se aprende | Lo que pasa al lado |
 |---|---|---|
-| 0–2,1 | La pregunta | El grano tiembla. La asistente deja de saludar y mira a la otra |
-| 2,1–5,6 | Hay agua repartida en el almidón | La asistente carga una lupa más grande que ella; la otra anota |
-| 5,6–9,3 | Parte del agua se vuelve vapor | Una se abanica con la libreta; la otra mira subir el termómetro |
-| 9,3–14,4 | La cubierta aguanta y la presión sube | «Todo bajo control» se cae. Ella sigue mirando al frente |
-| 14,4–19,7 | El almidón se ablanda y la cubierta cede | Una se baja las gafas. La otra abre una sombrilla. Silencio |
-| 19,7–20,8 | ¡Pop! | Vuelan el casco y la sombrilla |
-| 20,8–28,3 | Otra vez, en cámara lenta: se rompe, se expande, se enfría | La crispeta queda en un pedestal que dice «No tocar» |
-| 28,3–34,4 | | Alguien se la come. «Días sin explosiones: 0». Las dos miran a cámara |
+| 0–2,7 | La pregunta | El grano tiembla. La asistente deja de saludar y mira a la otra |
+| 2,7–6,4 | Hay agua repartida en el almidón | La asistente carga una lupa más grande que ella; la otra anota |
+| 6,4–9,9 | Parte del agua se vuelve vapor | Una se abanica con la libreta; la otra mira subir el termómetro |
+| 9,9–14,4 | La cubierta aguanta y la presión sube | «Todo bajo control» se cae. Ella sigue mirando al frente |
+| 14,4–18,9 | El almidón se ablanda y la cubierta cede | Una se baja las gafas. La otra abre una sombrilla. Silencio |
+| 18,9–20,3 | ¡Pop! | Vuelan el casco y la sombrilla |
+| 20,3–26,9 | Otra vez, en cámara lenta: se rompe, se expande, se enfría | La crispeta queda en un pedestal que dice «No tocar» |
+| 26,9–33,1 | | Alguien se la come. «Días sin explosiones: 0». Las dos miran a cámara |
+| 33,1–35,5 | | Sello: las dos presentan el logo |
 
 ## Decisiones
 
@@ -39,6 +40,8 @@ Un documental muy serio con dos investigadoras que no lo son. El narrador nunca 
 - **Foto real solo al final**: el vapor tapa el dibujo y al irse queda la crispeta de verdad.
 - **La aguja no tiene números** y el vapor no sale del grano hasta la ruptura.
 - **Música**: el clarinete hace una pregunta de cinco notas, «¿y e-so por qué?», en sol menor. Sube un escalón por etapa y solo se responde, en sol mayor, al final.
+- **Abre y cierra con la firma sonora** (pedido de Gabriella). Al abrir, cada nota empuja un renglón del título; la voz entra después. Al cerrar, suena con el logo original.
+- **El sello va sobre morado**: el logo es amarillo y naranja, y sobre el amarillo del final no se leía.
 - **Gags agregados, por aprobar**: «Días sin explosiones» y «No tocar».
 
 ## Las siete preguntas (hipótesis)
@@ -60,7 +63,7 @@ Un documental muy serio con dos investigadoras que no lo son. El narrador nunca 
 5. **¿Qué funcionó en producción?** Una función por escena, un solo reloj para dibujo y música, y repintar solo los tramos que cambian.
 6. **¿Qué falló?** Ver `CALIDAD.md`.
 7. **¿Qué hipótesis quedan?** Que el humor al margen invite a repetir, y que la cámara lenta retenga más que una segunda explicación.
-8. **¿Qué falta verificar?** La voz y su licencia, el sonido a oído, y que la crispeta de la foto es Delipop.
+8. **¿Qué falta verificar?** La licencia de la voz, el sonido a oído, y que la crispeta de la foto es Delipop.
 9. **¿Qué se reutiliza?** Ver «Hacer otro episodio» en `LEEME.md`.
 10. **¿Qué se registra después de publicar?** Solo cifras reales: retención, guardados, compartidos y comentarios con porqués.
 

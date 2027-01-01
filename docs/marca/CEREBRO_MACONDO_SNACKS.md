@@ -612,7 +612,7 @@ Antes de poner a Delipop en una pieza se decide **qué hace** en ella: protagoni
 - Pieza 09, dos historias animadas que continúan el reel 08 hacia la compra: el antojo (encuesta) y el sabor (enlace). Producidas el 29 dic 2026; sin aprobar ni publicar. Van al día siguiente del reel.
 - Reel 10, Que este año nos pasen muchas cosas pequeñas (D11). Terminado el 31 dic 2026 con la voz que entregó Gabriella. Sin publicar.
 - Pieza 11, Las 12 crispetas de la buena suerte (D12): reel de captura e historia de pausa. El 1 ene 2027 Gabriella decidió publicar solo la historia, en versión rápida. El reel queda terminado y sin publicar.
-- Reel 12, ¿Por qué explotan las crispetas?, primer episodio de «¿Y eso por qué?» (D13). Imagen, música y efectos terminados el 1 ene 2027; falta la voz definitiva. Sin aprobar ni publicar.
+- Reel 12, ¿Por qué explotan las crispetas?, primer episodio de «¿Y eso por qué?» (D13). Terminado el 1 ene 2027 con la voz entregada por Gabriella, firma sonora al abrir y sello al cerrar. Falta su aprobación final. Sin publicar.
 
 ## D4 · Semillas para desarrollar (sin aprobar)
 
@@ -727,6 +727,7 @@ El plan del 19 dic al 2 ene (Clasificados de Navidad, Querida pandilla, Top 5 de
 - **Investigadoras (papel de esta serie, no cambia A7)**: la del parche es la principal, seria y metódica; la de gorra morada es la asistente, optimista y distraída. Accesorios removibles: casco, lupa, libreta, lápiz, sombrilla, paño y carteles.
 - **Estética de prueba**: enciclopedia animada. Cada etapa es una figura numerada con su propio color, etiquetas y una palabra grande.
 - **Rigor**: cada afirmación va en un archivo de fuentes. Las máquinas son metáfora y no llevan cifras. Nada se atribuye a Delipop sin respaldo (B6).
+- **Apertura y cierre (probados en el episodio 01, a pedido de Gabriella)**: firma sonora al abrir, antes de la voz, y al cerrar con el sello de Macondo.
 - **Por aprobar en el episodio 01**: los letreros «Días sin explosiones» y «No tocar», que no estaban en el guion.
 - **Siguientes episodios**: I55 a I65 (H2). Ninguno está aprobado ni investigado.
 
@@ -840,7 +841,7 @@ Chips de papa premium en bolsas de 100 g, cinco sabores: Sal de los Andes y BBQ 
 | Gabriella | Que las voces de los reels 06 y 07 salieron de un plan de pago de ElevenLabs, que da la licencia comercial | Confirmar antes de publicar el 07 |
 | Gabriella | Enlace, fecha y cifras a 7 días del reel del diccionario; si el carrusel 05 se publica | Sin cifras; no calcular resultados |
 | Gabriella | Aprobar la historia rápida de la pieza 11 después de escucharla | No publicar |
-| Gabriella | Reel 12: generar la voz definitiva con un plan de pago (`voz/PARA-GRABAR.txt`), escuchar el sonido y aprobar video, portada y los dos letreros agregados | No publicar. La voz guía no tiene licencia comercial |
+| Gabriella | Reel 12: confirmar que la voz salió de un plan de pago, escuchar el sonido y aprobar video, portada y los dos letreros agregados | No publicar |
 | Gabriella | Plan con el que se generó la voz de cada reel. El 1 ene 2027, la cuenta de ElevenLabs conectada a la sesión respondió que es gratuita | No generar voces publicables desde esa cuenta |
 | Gabriella | Narrador (D6), firma sonora (D7) y serie (D8): ¿pasan de propuesta a decisión? | Se usan solo como prueba |
 
@@ -911,7 +912,7 @@ Las tres primeras se hicieron antes de la estrategia editorial v3.0. Son anteced
 | I52 | Que este año nos pasen muchas cosas pequeñas | Todos | Pequeños placeres | Producido: reel 10, por aprobar (D11) |
 | I54 | Las 12 crispetas de la buena suerte | Todos | Las crispetas de la suerte | Producido: pieza 11; solo se publicará la historia (D12) |
 | I53 | El primer POP del año | Por definir | Pequeños placeres | Solo recursos: `10-…/recursos/primer-pop/`. Sin desarrollar |
-| I55 | ¿Por qué explotan las crispetas? | Todos | ¿Y eso por qué? | Producido: reel 12; falta la voz (D13) |
+| I55 | ¿Por qué explotan las crispetas? | Todos | ¿Y eso por qué? | Producido: reel 12 (D13) |
 | I56 | ¿Por qué algunos granos no explotan? | Por definir | ¿Y eso por qué? | Propuesta (D13). Explicación sin investigar |
 | I57 | ¿Por qué las crispetas tienen formas diferentes? | Por definir | ¿Y eso por qué? | Propuesta (D13). Explicación sin investigar |
 | I58 | ¿Por qué nos gusta la comida crujiente? | Por definir | ¿Y eso por qué? | Propuesta (D13). Explicación sin investigar |
@@ -996,6 +997,7 @@ Sin entradas todavía. Aquí van también las frases que la comunidad aporte par
 | 1 ene 2027 | Una explosión se programa con pedazos recortados del dibujo original y una función de «segundos desde la ruptura»: sirve rápida, lenta y al revés | B | `objetos-laboratorio.js` |
 | 1 ene 2027 | Revisar la ciencia también en la imagen: el vapor dibujado se escapaba antes de tiempo aunque el texto estaba bien | B | Ficha 12 |
 | 1 ene 2027 | Guardar el video por tramos permite repintar solo la escena corregida. Las exportaciones simultáneas necesitan archivos temporales distintos | B | `12-…/render.js` |
+| 1 ene 2027 | El logo de Macondo, amarillo y naranja, no se lee sobre fondos amarillos. Sobre morado oscuro funciona sin tocarlo | B | Ficha 12 |
 | 1 ene 2027 | Comprobar el MP4 terminado, no solo que exporte: tres salieron dañados sin dar error | B | `12-…/verificar.py` |
 
 ## H6 · Recursos gráficos y archivos originales
@@ -1039,7 +1041,7 @@ Sin entradas todavía. Aquí van también las frases que la comunidad aporte par
 | Historias del antojo (pieza 09) | [`09-historias-antojo/FICHA.md`](../../contenido/macondo/09-historias-antojo/FICHA.md) | Por aprobar | Sin publicar | Sin dato |
 | Que este año nos pasen muchas cosas pequeñas (reel 10) | [`10-reel-ano-nuevo-2027/FICHA.md`](../../contenido/macondo/10-reel-ano-nuevo-2027/FICHA.md) | Terminado; por aprobar | Sin publicar | Sin dato |
 | Las 12 crispetas de la buena suerte (pieza 11: reel e historia) | [`11-las-12-crispetas/FICHA.md`](../../contenido/macondo/11-las-12-crispetas/FICHA.md) | Historia rápida: por aprobar. Reel: terminado; no se publica por ahora | Sin publicar | Sin dato |
-| ¿Por qué explotan las crispetas? (reel 12) | [`12-reel-por-que-explotan/FICHA.md`](../../contenido/macondo/12-reel-por-que-explotan/FICHA.md) | Falta la voz definitiva; por aprobar | Sin publicar | Sin dato |
+| ¿Por qué explotan las crispetas? (reel 12) | [`12-reel-por-que-explotan/FICHA.md`](../../contenido/macondo/12-reel-por-que-explotan/FICHA.md) | Terminado; por aprobar | Sin publicar | Sin dato |
 
 ---
 
